@@ -6,9 +6,11 @@ import { krxClient } from "@/lib/sources/krx-client";
 import { readSectorPublication } from "@/lib/sources/sector-publication";
 import { atomicJson } from "@/lib/financials/source";
 import { readMarketCaps } from "@/lib/valuation/market-caps";
+import { collectNaverSectorCaps } from "@/lib/sources/naver-sector-data";
 
 type CapRow = { close: number; cap: number };
-type Publication = { version: 2; exchange: "KRX"; priceBasis: "KRX_REGULAR_CLOSE"; priceTime: SectorCapPriceTime; priceTimeByDate?: Record<string, SectorCapPriceTime>; fetchedAt: string; dates: Record<string, Record<string, CapRow>> };
+type CapSource = "KRX_WEB" | "NAVER_KRX_CLOSE";
+type Publication = { version: 2; exchange: "KRX"; priceBasis: "KRX_REGULAR_CLOSE"; priceTime: SectorCapPriceTime; priceTimeByDate?: Record<string, SectorCapPriceTime>; sourceByDate?: Record<string, CapSource>; fetchedAt: string; dates: Record<string, Record<string, CapRow>> };
 type SectorCapPriceTime = `${ReturnType<typeof krxCloseTime>} KST`;
 const closeTimeFor = (date: string): SectorCapPriceTime => `${krxCloseTime(date)} KST`;
 export const sectorCapsPath = path.join(process.cwd(), "data", "sectors", "market-caps.json");
@@ -83,26 +85,47 @@ export async function collectSectorCaps() {
   if (!latest) throw new Error("섹터 거래일 없음");
   const old = await readSectorCaps().catch(() => null);
   const collected: Publication["dates"] = {};
+  const sourceByDate: NonNullable<Publication["sourceByDate"]> = {};
+  const failures: string[] = [];
+  let changed = false;
   for (const date of dates) {
-    if (old?.dates[date]) { collected[date] = old.dates[date]; continue; }
-    const day: Record<string, CapRow> = {};
-    for (const market of ["STK", "KSQ"] as const) {
-      const caps = parseSectorCaps(await krxClient.query("MDCSTAT01501", { trdDd: date.replaceAll("-", ""), mktId: market }), market);
-      const universe = market === "STK" ? "kospi200" : "kosdaq150";
-      const rows = sectors.snapshots[universe][date].rows;
-      Object.assign(day, caps);
-      if (Object.keys(matchingCaps(rows, caps)).length < Math.floor(rows.length * 0.9)) throw new Error(`${date} ${market} KRX 종가 대조 실패`);
+    if (old?.dates[date]) {
+      collected[date] = old.dates[date];
+      if (old.sourceByDate?.[date]) sourceByDate[date] = old.sourceByDate[date];
+      continue;
     }
-    collected[date] = day;
-    console.log(`${date} KRX 시총 확인`);
+    const isLatest = date === latest;
+    try {
+      const day: Record<string, CapRow> = {};
+      for (const market of ["STK", "KSQ"] as const) {
+        const universe = market === "STK" ? "kospi200" : "kosdaq150";
+        const rows = sectors.snapshots[universe][date].rows;
+        // Naver's market list is a current snapshot. Historical gaps need a dated KRX query.
+        const caps = isLatest
+          ? await collectNaverSectorCaps(market === "STK" ? "KOSPI" : "KOSDAQ", date, rows)
+          : parseSectorCaps(await krxClient.query("MDCSTAT01501", { trdDd: date.replaceAll("-", ""), mktId: market }), market);
+        const matched = Object.keys(matchingCaps(rows, caps)).length;
+        if (matched < Math.ceil(rows.length * 0.9)) throw new Error([market, "정규장 종가·시총 대조 부족", matched + "/" + rows.length].join(" "));
+        Object.assign(day, caps);
+      }
+      collected[date] = day;
+      sourceByDate[date] = isLatest ? "NAVER_KRX_CLOSE" : "KRX_WEB";
+      changed = true;
+      console.log(date, sourceByDate[date], "KRX 정규장 시총 확인");
+    } catch (error) {
+      failures.push(date + " " + (error as Error).message);
+    }
   }
-  const priceTimeByDate = Object.fromEntries(dates.map(date => [date, closeTimeFor(date)]));
-  const reusedAll = old && dates.length === Object.keys(old.dates).length && dates.every(date => old.dates[date]);
-  if (reusedAll && old.priceTimeByDate) return;
-  const publication: Publication = {
-    version: 2, exchange: "KRX", priceBasis: "KRX_REGULAR_CLOSE",
-    priceTime: closeTimeFor(latest), priceTimeByDate,
-    fetchedAt: reusedAll ? old.fetchedAt : new Date().toISOString(), dates: collected,
-  };
-  await atomicJson(sectorCapsPath, publication);
+  const completedDates = Object.keys(collected);
+  const lastCompleted = completedDates.at(-1);
+  if (lastCompleted && (changed || !old?.priceTimeByDate ||
+      completedDates.length !== Object.keys(old.dates).length)) {
+    const priceTimeByDate = Object.fromEntries(completedDates.map(date => [date, closeTimeFor(date)]));
+    await atomicJson(sectorCapsPath, {
+      version: 2, exchange: "KRX", priceBasis: "KRX_REGULAR_CLOSE",
+      priceTime: closeTimeFor(lastCompleted), priceTimeByDate, sourceByDate,
+      fetchedAt: changed || !old ? new Date().toISOString() : old.fetchedAt, dates: collected,
+    } satisfies Publication);
+  }
+  if (failures.length) throw new Error(failures.join(" · "));
 }

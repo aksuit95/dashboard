@@ -2,12 +2,12 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { krxCloseTime } from "@/config/market-calendar";
 import type { MinerviniUniverse } from "@/config/minervini";
-import { krxClient } from "@/lib/sources/krx-client";
+import { readNaverSectorJson } from "@/lib/sources/naver-sector-data";
 import { fetchKrxDailyCloses } from "@/lib/sources/krx-daily-prices";
 
 type IndexPriceTime = `${ReturnType<typeof krxCloseTime>} KST`;
 export type IndexDaily = { priceTime?: IndexPriceTime; close: number; previousDate: string; previousClose: number; change: number };
-export type IndexPublication = { version: 1; exchange: "KRX"; priceTime: IndexPriceTime; fetchedAt: string; series: Record<MinerviniUniverse, Record<string, IndexDaily>> };
+export type IndexPublication = { version: 1; exchange: "KRX"; source?: "NAVER_KRX_INDEX"; priceTime: IndexPriceTime; fetchedAt: string; series: Record<MinerviniUniverse, Record<string, IndexDaily>> };
 export const indexPath = path.join(process.cwd(), "data", "sectors", "index-daily.json");
 export function parseIndexHistory(payload: unknown, through: string, sessions: string[]): Record<string, IndexDaily> {
   const rows = (payload as { output?: Record<string, unknown>[] })?.output;
@@ -27,16 +27,64 @@ export function parseIndexHistory(payload: unknown, through: string, sessions: s
     return [row.date, { priceTime: `${krxCloseTime(row.date)} KST`, close: row.close, previousDate: prior.date, previousClose: prior.close, change: (row.close / prior.close - 1) * 100 }];
   }));
 }
-export async function collectIndexPublication(through: string): Promise<IndexPublication> {
-  const start = new Date(Date.parse(`${through}T00:00:00Z`) - 60 * 86400000).toISOString().slice(0, 10).replaceAll("-", "");
-  const end = through.replaceAll("-", "");
-  const sessions = (await fetchKrxDailyCloses("005930", through, fetch, 60)).map(row => row.date);
-  const series = {} as IndexPublication["series"];
-  for (const [universe, indIdx, indIdx2] of [["kospi200", "1", "028"], ["kosdaq150", "2", "203"]] as const) {
-    series[universe] = parseIndexHistory(await krxClient.query("MDCSTAT00301", { indIdx, indIdx2, strtDd: start, endDd: end }), through, sessions);
-    if (!series[universe][through]) throw new Error(`${universe} 전 거래일 지수 종가 없음`);
+const naverIndices = {
+  kospi200: { code: "KPI200", name: "코스피200", exchange: "KS" },
+  kosdaq150: { code: "KQI150", name: "코스닥150", exchange: "KQ" },
+} as const;
+
+export function parseNaverSectorIndex(
+  universe: MinerviniUniverse, summary: unknown, history: unknown, through: string,
+  sessions: string[], previous: Record<string, IndexDaily>,
+) {
+  const spec = naverIndices[universe];
+  const info = summary as {
+    itemCode?: string; stockEndType?: string; stockName?: string; localTradedAt?: string; marketStatus?: string;
+    closePrice?: string; stockExchangeType?: { code?: string; zoneId?: string; endTime?: string };
+  };
+  const timestamp = info?.localTradedAt;
+  const observed = typeof timestamp === "string" && timestamp.endsWith("+09:00") && Number.isFinite(Date.parse(timestamp))
+    ? timestamp.slice(0, 10) : "";
+  if (info?.itemCode !== spec.code || info.stockEndType !== "index" || typeof info.stockName !== "string" ||
+      info.stockName.replace(/\s/g, "") !== spec.name || info.stockExchangeType?.code !== spec.exchange ||
+      info.stockExchangeType.zoneId !== "Asia/Seoul" || info.stockExchangeType.endTime !== "1530" || observed < through ||
+      !Array.isArray(history)) throw new Error("네이버 KRX 지수 식별 실패 · " + spec.name);
+
+  const sessionDates = new Set(sessions);
+  const output = history.flatMap(row => {
+    const date = row?.localTradedAt;
+    if (typeof date !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error("네이버 지수 거래일 오류");
+    if (!sessionDates.has(date)) return [];
+    if (previous[date] && previous[date].close !== Number(String(row.closePrice).replaceAll(",", ""))) {
+      throw new Error(date + " " + spec.name + " 저장된 KRX 종가와 불일치");
+    }
+    return [{ TRD_DD: date, CLSPRC_IDX: row.closePrice }];
+  });
+  const days = parseIndexHistory({ output }, through, sessions);
+  const latest = days[through];
+  const closeConfirmed = observed !== through || (info.marketStatus === "CLOSE" &&
+    Date.parse(timestamp!) >= Date.parse(through + "T" + krxCloseTime(through) + ":00+09:00") &&
+    latest?.close === Number(String(info.closePrice).replaceAll(",", "")));
+  if (!latest || !closeConfirmed) {
+    throw new Error(through + " " + spec.name + " 네이버 KRX 정규장 종가 확인 실패");
   }
-  return { version: 1, exchange: "KRX", priceTime: `${krxCloseTime(through)} KST`, fetchedAt: new Date().toISOString(), series };
+  return days;
+}
+
+export async function collectIndexPublication(through: string, previous?: IndexPublication | null): Promise<IndexPublication> {
+  const sessions = (await fetchKrxDailyCloses("005930", through, fetch, 50)).map(row => row.date);
+  const series = {} as IndexPublication["series"];
+  for (const universe of Object.keys(naverIndices) as MinerviniUniverse[]) {
+    const path = "index/" + naverIndices[universe].code;
+    const [basic, daily] = await Promise.all([
+      readNaverSectorJson(path + "/basic"),
+      readNaverSectorJson(path + "/price?pageSize=60&page=1"),
+    ]);
+    series[universe] = parseNaverSectorIndex(universe, basic, daily, through, sessions, previous?.series[universe] ?? {});
+  }
+  return {
+    version: 1, exchange: "KRX", source: "NAVER_KRX_INDEX", priceTime: `${krxCloseTime(through)} KST`,
+    fetchedAt: new Date().toISOString(), series,
+  };
 }
 export async function readIndexPublication(): Promise<IndexPublication | null> {
   try {

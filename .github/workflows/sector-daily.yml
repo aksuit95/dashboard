@@ -103,12 +103,9 @@ jobs:
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
         run: npx tsx jobs/sector-market-caps-export.ts
-      - name: Collect KRX index daily closes
+      - name: Collect KRX index daily closes from Naver
         id: sector-index
         continue-on-error: true
-        env:
-          KRX_ID: ${{ secrets.KRX_ID }}
-          KRX_PW: ${{ secrets.KRX_PW }}
         run: npx tsx jobs/sector-index-export.ts
       - name: Collect KRX index candles and volume
         id: index-bars

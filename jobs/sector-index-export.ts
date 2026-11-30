@@ -1,11 +1,12 @@
 import { loadEnv } from "@/lib/env";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { atomicJson } from "@/lib/financials/source";
-import { collectIndexPublication, indexPath } from "@/lib/sources/sector-index";
+import { collectIndexPublication, indexPath, readIndexPublication } from "@/lib/sources/sector-index";
 async function main() {
   loadEnv();
   const asOf = reviewedCloseSession();
-  const data = await collectIndexPublication(asOf);
+  const previous = await readIndexPublication().catch(() => null);
+  const data = await collectIndexPublication(asOf, previous);
   await atomicJson(indexPath, data);
   console.log(`${asOf} KRX 코스피200·코스닥150 지수 수집 완료`);
 }
