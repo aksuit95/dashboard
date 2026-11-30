@@ -1,39 +1,9 @@
 {
   "feeds": {
     "show": {
-      "updatedAt": "2026-11-30T12:34:28.802Z",
+      "updatedAt": "2026-11-30T19:59:57.867Z",
       "error": null,
       "events": [
-        {
-          "id": "smt-usd-manufacturing-pmi.20261123T1445",
-          "date": "2026-11-23",
-          "time": "23:45",
-          "country": "US",
-          "category": "매크로",
-          "title": "S&P Global Manufacturing PMI",
-          "detail": "대상 기간 2026-11",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "forecast": "54.6",
-          "actual": "54.5",
-          "previous": "54.9"
-        },
-        {
-          "id": "smt-usd-services-pmi.20261123T1445",
-          "date": "2026-11-23",
-          "time": "23:45",
-          "country": "US",
-          "category": "매크로",
-          "title": "S&P Global Services PMI",
-          "detail": "대상 기간 2026-11",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "forecast": "55.8",
-          "actual": "54.7",
-          "previous": "56.1"
-        },
         {
           "id": "smt-usd-gdp-annualized.20261125T1330",
           "date": "2026-11-25",
@@ -121,7 +91,23 @@
           "sourceName": "ShowMyTrades",
           "tentative": false,
           "forecast": "55",
+          "actual": "57.4",
           "previous": "55.3"
+        },
+        {
+          "id": "smt-usd-manufacturing-pmi.20261201T1445",
+          "date": "2026-12-01",
+          "time": "23:45",
+          "country": "US",
+          "category": "매크로",
+          "title": "S&P Global Manufacturing PMI",
+          "detail": "대상 기간 2026-11",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "forecast": "54.5",
+          "actual": "54.5",
+          "previous": "54.9"
         },
         {
           "id": "smt-usd-jolts-job-openings.20261201T1500",
@@ -204,6 +190,21 @@
           "tentative": false,
           "forecast": "80K",
           "previous": "86K"
+        },
+        {
+          "id": "smt-usd-services-pmi.20261203T1445",
+          "date": "2026-12-03",
+          "time": "23:45",
+          "country": "US",
+          "category": "매크로",
+          "title": "S&P Global Services PMI",
+          "detail": "대상 기간 2026-11",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "forecast": "54.7",
+          "actual": "54.7",
+          "previous": "56.1"
         },
         {
           "id": "smt-usd-ism-services-employment-index.20261203T1500",
@@ -620,12 +621,25 @@
           "sourceName": "ShowMyTrades",
           "tentative": false,
           "previous": "4.3%"
+        },
+        {
+          "id": "smt-usd-chicago-pmi.20261230T1445",
+          "date": "2026-12-30",
+          "time": "23:45",
+          "country": "US",
+          "category": "매크로",
+          "title": "Chicago PMI",
+          "detail": "대상 기간 2026-12",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "previous": "57.4"
         }
       ],
-      "generatedAt": "2026-11-30T12:30:14Z"
+      "generatedAt": "2026-11-30T19:59:21Z"
     },
     "ism": {
-      "updatedAt": "2026-11-30T12:34:28.802Z",
+      "updatedAt": "2026-11-30T19:59:57.867Z",
       "error": null,
       "events": [
         {
@@ -657,11 +671,11 @@
           "previous": "54.5"
         }
       ],
-      "generatedAt": "2026-11-30T12:30:14Z"
+      "generatedAt": "2026-11-30T19:59:21Z"
     },
     "dart": {
       "updatedAt": "2026-11-27T17:16:50.674Z",
-      "error": "DART 기업 목록 수집 실패: DART 네트워크 연결 실패 (TimeoutError) · 3회 시도",
+      "error": "KRX 코스피 시총 수집·검증 실패: KRX 로그인 실패 (CD007)",
       "capAsOf": "2026-11-27",
       "companies": [
         {
@@ -896,7 +910,7 @@
       ]
     },
     "krRate": {
-      "updatedAt": "2026-11-29T16:02:43.459Z",
+      "updatedAt": "2026-11-30T19:59:57.867Z",
       "error": null,
       "events": [
         {
@@ -918,7 +932,7 @@
       ]
     },
     "krCpi": {
-      "updatedAt": "2026-11-29T16:02:43.459Z",
+      "updatedAt": "2026-11-30T19:59:57.867Z",
       "error": null,
       "events": [
         {
@@ -939,7 +953,7 @@
       ]
     },
     "krJobs": {
-      "updatedAt": "2026-11-29T16:02:43.459Z",
+      "updatedAt": "2026-11-30T19:59:57.867Z",
       "error": null,
       "events": [
         {
@@ -957,7 +971,7 @@
       ]
     },
     "krIndustry": {
-      "updatedAt": "2026-11-29T16:02:43.459Z",
+      "updatedAt": "2026-11-30T19:59:57.867Z",
       "error": null,
       "events": [
         {
@@ -975,7 +989,7 @@
       ]
     },
     "krGdp": {
-      "updatedAt": "2026-11-29T16:02:43.459Z",
+      "updatedAt": "2026-11-30T19:59:57.867Z",
       "error": null,
       "events": [
         {
@@ -996,7 +1010,7 @@
       ]
     },
     "krExports": {
-      "updatedAt": "2026-11-29T16:02:43.459Z",
+      "updatedAt": "2026-11-30T19:59:57.867Z",
       "error": null,
       "events": [
         {
@@ -1018,7 +1032,7 @@
       ]
     },
     "krConsensus": {
-      "updatedAt": "2026-11-29T16:02:43.459Z",
+      "updatedAt": "2026-11-30T19:59:57.867Z",
       "error": null,
       "events": []
     }
