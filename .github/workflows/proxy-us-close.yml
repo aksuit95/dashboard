@@ -1,6 +1,10 @@
 name: Publish US proxy close
 on:
-  # Scheduled collection is part of market-indicators-us.yml at 09:00 KST.
+  schedule:
+    - cron: '25 16,17 * * 1-5' # Normal close +25 min, then retry one hour later.
+      timezone: "America/New_York"
+    - cron: '25 13 * * 1-5' # Only an early-close session can advance the snapshot here.
+      timezone: "America/New_York"
   workflow_dispatch:
 permissions:
   contents: write

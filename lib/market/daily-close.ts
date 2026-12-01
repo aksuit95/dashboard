@@ -16,15 +16,30 @@ export function nextCloseDelay(now = new Date()): number {
   while (next.getUTCDay() === 0 || next.getUTCDay() === 6) next.setUTCDate(next.getUTCDate() + 1);
   return next.getTime() - now.getTime();
 }
+export function usRegularCloseAt(date: string): number {
+  return zonedTime(date, US_EARLY_CLOSE.has(date) ? 780 : 960, "America/New_York");
+}
+
+function isUsSession(date: string): boolean {
+  const weekday = new Date(`${date}T12:00:00Z`).getUTCDay();
+  return weekday !== 0 && weekday !== 6 && !US_HOLIDAYS[date];
+}
+
 /** Latest completed US cash session, in New York trading dates. */
 export function usCloseDate(now = new Date()): string {
   let date = localDate(now.getTime(), "America/New_York");
-  for (;;) {
-    const weekday = new Date(`${date}T12:00:00Z`).getUTCDay();
-    const close = zonedTime(date, US_EARLY_CLOSE.has(date) ? 780 : 960, "America/New_York");
-    if (weekday !== 0 && weekday !== 6 && !US_HOLIDAYS[date] && close <= now.getTime()) return date;
+  while (!isUsSession(date) || usRegularCloseAt(date) > now.getTime()) {
     date = shiftDate(date, -1);
   }
+  return date;
+}
+
+export function nextUsCloseDelay(now = new Date()): number {
+  let date = localDate(now.getTime(), "America/New_York");
+  while (!isUsSession(date) || usRegularCloseAt(date) <= now.getTime()) {
+    date = shiftDate(date, 1);
+  }
+  return usRegularCloseAt(date) - now.getTime();
 }
 
 function lastSeoulMorningRefresh(now: Date): number {

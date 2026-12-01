@@ -3,11 +3,13 @@
 | 항목 | 한국시간 | 실행 위치 |
 | --- | --- | --- |
 | NASDAQ·S&P 500 이격도와 VIX·SOX·미국 장단기 금리차 | 매일 오전 9시. 미반영 지표만 오전 10시와 11시 재시도 | GitHub Actions `market-indicators-us.yml` (`0 0 * * *`, `0 1,2 * * *`, UTC) |
-| 미국 ADR·환율 | 매일 오전 9시 | GitHub Actions `market-indicators-us.yml` (`0 0 * * *`, UTC) |
+| 미국 ADR·환율 | 정규장 마감 25분 후 (통상 서머타임 05:25, 표준시 06:25). 미반영 시 1시간 후와 09:00 재시도 | GitHub Actions `proxy-us-close.yml` (뉴욕 13:25·16:25·17:25, 평일), `market-indicators-us.yml` (09:00) |
 | 한국 프록시 종가·섹터·미너비니·시가총액 | 평일 오후 4시 | GitHub Actions `sector-daily.yml` (`0 7 * * 1-5`, UTC) |
 | CNN 공포·탐욕 지수 | 매일 오전 10시 | Vercel Cron `/api/cron/fear-greed` (`0 1 * * *`, UTC) |
 
-프록시 작업은 `data/proxy-close/board.json`을 검증 후 커밋하고 Vercel Git 배포를 유발합니다. 한국의 기준일 KRX Open API 종가와 네이버 명시적 정규장 종가 이력을 대조합니다. 가격 기준은 **KRX 15:30**이며 수집 시각과 구분합니다. 한국·미국 휴장일은 해당 시장의 직전 완료 거래일을 사용합니다. ADR은 미국 종가, 환율은 Yahoo 일별 값이며 각각의 날짜를 표시합니다. KRX Open API 접속 실패·미발표 시 네이버 KRX 정규장 종가만 사용하며 출처를 표시합니다. 자료 누락·두 국내 소스 불일치·미국 종가 지연 시 기존 정상 파일을 유지하고 실패를 기록합니다. 한국·미국 GitHub 워크플로는 같은 concurrency 그룹으로 파일 업데이트 충돌을 방지합니다. 오전 미국 작업은 저장된 검증된 KRX 종가를 유지하며 ADR·환율만 갱신하고 미국 지표와 같은 커밋으로 배포합니다. `proxy-us-close.yml`은 수동 복구용이며 별도 예약은 없습니다.
+프록시 작업은 `data/proxy-close/board.json`을 검증 후 커밋해 Vercel에 배포합니다. 한국 종가는 KRX Open API와 네이버 KRX 정규장 이력을 대조합니다. Open API 접속 실패·미발표 시 네이버 KRX 정규장 종가를 사용하고 화면에 출처를 표시합니다. 통상 가격 기준은 **KRX 15:30**이고 수집 시각은 별도로 표시합니다. 국내 배치는 저장된 ADR·환율을 유지합니다.
+
+미국 배치는 저장된 국내 종가를 사용합니다. Yahoo Finance의 SKHY 정규장 종가와 같은 마감 시각에 끝나는 USD/KRW 5분 봉을 함께 확인합니다. 기존 환율 이력은 그대로 두고 새 세션의 값부터 마감 시각에 맞춥니다. 뉴욕 13:25 예약은 조기폐장일의 첫 수집에 사용합니다. 휴장이나 수집을 이미 완료한 날에는 기존 결과를 재사용합니다. 한쪽 자료가 지연되면 마지막 정상 비교를 표시하고 배치 로그에 누락을 남깁니다. 한국·미국 워크플로는 같은 concurrency 그룹을 사용합니다.
 
 GitHub 예약 및 Vercel 배포는 지연될 수 있습니다. `KRX_API_KEY`는 GitHub Actions Secrets에 필요합니다. `npm run proxy-close:export`로 로컬에서 수동 수집할 수 있습니다. 화면 조회는 배포된 파일만 읽습니다. 데이터 수집 전에 가격·과거 이력을 KRX 정규장 기준으로 확인하며 기존 Yahoo 국내 가격이나 통합 종가 캐시는 사용하지 않습니다.
 

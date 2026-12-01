@@ -4,10 +4,22 @@ import { useEffect, useState } from "react";
 import { RangeChart } from "@/components/RangeChart";
 import { formatNumber, formatSigned } from "@/lib/format";
 import { useDailyClose } from "@/components/useDailyClose";
+import { timeText } from "@/lib/market/market-hours";
 
 type Point = { date: string; value: number; commonKrw: number; adrPerShareKrw: number; adrDate?: string; fxDate?: string };
+type Snapshot = {
+  points: Point[];
+  krSource?: "KRX_OPEN_API" | "NAVER_KRX_REGULAR";
+  krFetchedAt?: string;
+  usFetchedAt?: string;
+  expectedUsAsOf?: string;
+  usAsOf?: string;
+  fxCloseAt?: string;
+  usdkrw?: number;
+  adrUsd?: number;
+};
 
-function isBook(value: unknown): value is { points: Point[] } {
+function isBook(value: unknown): value is Snapshot {
   if (!value || typeof value !== "object" || !Array.isArray((value as { points?: unknown }).points)) return false;
   return (value as { points: unknown[] }).points.every((point) => {
     if (!point || typeof point !== "object") return false;
@@ -18,15 +30,17 @@ function isBook(value: unknown): value is { points: Point[] } {
 
 export function AdrPremiumChart() {
   const dailyClose = useDailyClose(true);
-  const [points, setPoints] = useState<Point[] | null>(null);
-  const [krSource, setKrSource] = useState<string | null>(null);
-  const [krFetchedAt, setKrFetchedAt] = useState<string | null>(null);
-  const [usFetchedAt, setUsFetchedAt] = useState<string | null>(null);
+  const [snapshot, setSnapshot] = useState<Snapshot | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     const controller = new AbortController();
+    let timer: ReturnType<typeof setTimeout>;
+    let loading = false;
     async function load() {
+      if (controller.signal.aborted || document.hidden || loading) return;
+      clearTimeout(timer);
+      loading = true;
       try {
         const response = await fetch("/api/proxy/adr-premium", { signal: controller.signal });
         const payload: unknown = await response.json();
@@ -43,22 +57,28 @@ export function AdrPremiumChart() {
         }
         if (controller.signal.aborted) return;
         setError(null);
-        setPoints(payload.points);
-        const source = (payload as { krSource?: unknown }).krSource;
-        if (typeof source === "string") setKrSource(source);
-        const collected = (payload as { krFetchedAt?: unknown }).krFetchedAt;
-        if (typeof collected === "string") setKrFetchedAt(collected);
-        const usCollected = (payload as { usFetchedAt?: unknown }).usFetchedAt;
-        if (typeof usCollected === "string") setUsFetchedAt(usCollected);
+        setSnapshot(payload);
+        if (payload.usAsOf !== payload.expectedUsAsOf || !payload.fxCloseAt) {
+          timer = setTimeout(load, 3 * 60_000);
+        }
       } catch (reason) {
         if (reason instanceof DOMException && reason.name === "AbortError") return;
         setError("괴리율을 불러오지 못했습니다.");
+      } finally {
+        loading = false;
       }
     }
     void load();
-    return () => controller.abort();
+    document.addEventListener("visibilitychange", load);
+    return () => {
+      controller.abort();
+      clearTimeout(timer);
+      document.removeEventListener("visibilitychange", load);
+    };
   }, [dailyClose]);
 
+  const { points, krSource, krFetchedAt, usFetchedAt, expectedUsAsOf, fxCloseAt, usdkrw, adrUsd } = snapshot ?? {};
+  const pending = expectedUsAsOf && (snapshot?.usAsOf !== expectedUsAsOf || !fxCloseAt);
   const latest = points?.at(-1) ?? null;
   const tone = latest == null || latest.value === 0 ? "text-zinc-200" : latest.value > 0 ? "text-rose-400" : "text-sky-400";
 
@@ -76,10 +96,12 @@ export function AdrPremiumChart() {
       {latest ? (
         <p className="mt-2 text-xs text-zinc-400">
           본주 {latest.date} {latest.date === "2026-11-19" ? "16:30" : "15:30"} KST · ₩{formatNumber(latest.commonKrw, 0)} · ADR 1주 환산 ₩{formatNumber(latest.adrPerShareKrw, 0)}
-          {latest.adrDate ? ` · ADR ${latest.adrDate} 미국장 종가 · 환율 ${latest.fxDate}` : ""}
+          {latest.adrDate ? ` · ADR ${latest.adrDate} 미국 정규장 종가${adrUsd ? ` $${formatNumber(adrUsd, 2)}` : ""}` : ""}
+          {latest.fxDate ? ` · USD/KRW ${latest.fxDate}${fxCloseAt ? ` ${timeText(Date.parse(fxCloseAt), "America/New_York")} ET` : " 일별 값"}${usdkrw ? ` ₩${formatNumber(usdkrw, 2)}` : ""}` : ""}
         </p>
       ) : null}
-      <p className="mt-2 text-xs text-zinc-500">한국 KRX 정규장 종가(통상 15:30, 2026-11-19은 16:30) · ADR 미국 정규장 종가 · 환율 Yahoo 일별 값 · 한국 16:00, 미국 09:00 이후 미국 지표와 함께 수집 · 휴장일은 직전 종가 유지{krSource ? ` · 한국 종가 출처 ${krSource === "KRX_OPEN_API" ? "KRX Open API" : "네이버 KRX 정규장"}` : ""}{krFetchedAt ? ` · 한국 수집 ${new Date(krFetchedAt).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", hour12: false })} KST` : ""}{usFetchedAt ? ` · 미국·환율 수집 ${new Date(usFetchedAt).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", hour12: false })} KST` : ""}</p>
+      {pending ? <p className="mt-2 text-xs text-amber-300">{expectedUsAsOf} 미국 정규장 ADR·환율 반영 대기 중입니다. 마지막 저장값을 표시합니다.</p> : null}
+      <p className="mt-2 text-xs text-zinc-500">한국 KRX 정규장 종가(통상 15:30, 2026-11-19은 16:30) · ADR 및 마감 시점 환율 Yahoo Finance · 미국 정규장 마감 25분 후 수집 예약 · 휴장일은 직전 완료 거래일 기준{krSource ? ` · 한국 종가 출처 ${krSource === "KRX_OPEN_API" ? "KRX Open API" : "네이버 KRX 정규장"}` : ""}{krFetchedAt ? ` · 한국 수집 ${new Date(krFetchedAt).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", hour12: false })} KST` : ""}{usFetchedAt ? ` · 미국·환율 수집 ${new Date(usFetchedAt).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", hour12: false })} KST` : ""}</p>
       <div className="mt-4">
         {points == null && !error ? <p className="py-8 text-sm text-zinc-500">괴리율 차트를 불러오는 중입니다.</p> : null}
         {error ? <p className="py-8 text-sm text-amber-300">{error}</p> : null}

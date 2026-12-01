@@ -13,13 +13,15 @@ const yahoo = vi.fn(async (symbol: string) => ({ status: "ok" as const, data: [
   { date: "2026-11-02", close: symbol === "SKHY" ? 9 : 1410 },
   { date: "2026-11-03", close: 9999 },
 ] }));
-const dep = { krx, history, yahoo } as unknown as NonNullable<Parameters<typeof exportProxyPublication>[2]>;
+const fxAtClose = vi.fn(async (date: string): Promise<{ date: string; close: number } | null> => ({ date, close: date === "2026-10-30" ? 1400 : 1410 }));
+const regularClose = vi.fn(async (_symbol: string, date: string): Promise<{ date: string; close: number } | null> => ({ date, close: date === "2026-10-30" ? 8 : 9 }));
+const dep = { krx, history, yahoo, fxAtClose, regularClose } as unknown as NonNullable<Parameters<typeof exportProxyPublication>[2]>;
 beforeEach(async () => { vi.clearAllMocks(); const root = path.join(process.cwd(), "tmp"); await fs.mkdir(root, { recursive: true }); dir = await fs.mkdtemp(path.join(root, "proxy-publication-")); file = path.join(dir, "board.json"); });
 afterEach(async () => { await fs.rm(dir, { recursive: true, force: true }); });
 
 describe("published proxy close", () => {
   it("fills a missing ADR daily bar with a verified regular close", async () => {
-    await exportProxyPublication(file, new Date("2026-11-03T08:59:00+09:00"), dep);
+    await exportProxyPublication(file, new Date("2026-11-03T05:59:00+09:00"), dep);
     yahoo.mockResolvedValueOnce({ status: "ok", data: [{ date: "2026-10-30", close: 8 }] });
     const regularClose = vi.fn(async () => ({ date: "2026-11-02", close: 9 }));
     await exportProxyPublication(file, new Date("2026-11-03T09:00:00+09:00"), { ...dep, regularClose }, { usOnly: true });
@@ -36,13 +38,21 @@ describe("published proxy close", () => {
     expect(after!.kr).toEqual(before!.kr);
     expect(krx).not.toHaveBeenCalled();
     expect(history).not.toHaveBeenCalled();
-    expect(yahoo).toHaveBeenCalledTimes(2);
+    expect(yahoo).toHaveBeenCalledExactlyOnceWith("SKHY", "5y");
+    expect(fxAtClose).toHaveBeenCalledOnce();
   });
   it("preserves the publication when the US close has not arrived yet", async () => {
-    await exportProxyPublication(file, new Date("2026-11-03T08:59:00+09:00"), dep);
+    await exportProxyPublication(file, new Date("2026-11-03T05:59:00+09:00"), dep);
     const before = await fs.readFile(file, "utf8");
-    yahoo.mockResolvedValueOnce({ status: "ok", data: [{ date: "2026-10-30", close: 8 }] });
+    regularClose.mockResolvedValueOnce(null);
     await expect(exportProxyPublication(file, new Date("2026-11-03T09:00:00+09:00"), dep, { usOnly: true })).rejects.toThrow("종가 미반영");
+    expect(await fs.readFile(file, "utf8")).toBe(before);
+  });
+  it("preserves the complete saved pair if the new close lacks a matching FX bar", async () => {
+    await exportProxyPublication(file, new Date("2026-11-03T05:59:00+09:00"), dep);
+    const before = await fs.readFile(file, "utf8");
+    fxAtClose.mockResolvedValueOnce(null);
+    await expect(exportProxyPublication(file, new Date("2026-11-03T06:25:00+09:00"), dep, { usOnly: true })).rejects.toThrow("환율 미반영");
     expect(await fs.readFile(file, "utf8")).toBe(before);
   });
   it("requires a verified Korean snapshot for US-only collection", async () => {
@@ -50,15 +60,17 @@ describe("published proxy close", () => {
     expect(krx).not.toHaveBeenCalled();
     expect(yahoo).not.toHaveBeenCalled();
   });
-  it("updates US at 09:00 while reusing KRX 15:30 data", async () => {
-    await exportProxyPublication(file, new Date("2026-11-03T08:59:00+09:00"), dep);
+  it("updates after the US regular close while reusing KRX 15:30 data", async () => {
+    await exportProxyPublication(file, new Date("2026-11-03T05:59:00+09:00"), dep);
     expect((await publishedProxyClose(file)).adr.at(-1)).toMatchObject({ date: "2026-11-02", adrDate: "2026-10-30" });
-    await exportProxyPublication(file, new Date("2026-11-03T09:00:00+09:00"), dep);
+    expect((await exportProxyPublication(file, new Date("2026-11-03T05:59:59+09:00"), dep, { usOnly: true })).changed).toBe(false);
+    await exportProxyPublication(file, new Date("2026-11-03T06:25:00+09:00"), dep, { usOnly: true });
     const result = await publishedProxyClose(file);
+    expect(result).toMatchObject({ fxCloseAt: "2026-11-02T21:00:00.000Z", adrUsd: 9, usdkrw: 1410 });
     expect(result.adr.at(-1)).toMatchObject({ date: "2026-11-02", adrDate: "2026-11-02", fxDate: "2026-11-02", adrPerShareKrw: 126900 });
     expect(result.samsung.at(-1)).toMatchObject({ date: "2026-11-02", value: 20 });
     expect(krx).toHaveBeenCalledTimes(1);
-    expect((await exportProxyPublication(file, new Date("2026-11-03T10:00:00+09:00"), dep)).changed).toBe(false);
+    expect((await exportProxyPublication(file, new Date("2026-11-03T10:00:00+09:00"), dep, { usOnly: true })).changed).toBe(false);
   });
   it("preserves old publication if a KRX close is missing or inconsistent", async () => {
     await exportProxyPublication(file, new Date("2026-11-03T09:00:00+09:00"), dep);
