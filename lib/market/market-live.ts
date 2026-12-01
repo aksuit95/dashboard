@@ -38,12 +38,14 @@ export type MarketLiveClosingSnapshot = {
   stocks: { code: string; price: number; turnover: number; baselineClose?: number; marketCap?: number }[];
 };
 export type MarketLiveMember = Pick<MarketLiveStock, "code" | "name" | "market"> & { sector: Sector };
-export type MarketLiveQuote = Pick<MarketLiveStock, "code" | "price" | "turnover" | "asOf">;
+export type MarketLiveQuote = Pick<MarketLiveStock, "code" | "price" | "turnover" | "asOf"> & { openPrice?: number };
 export type MarketLiveRotationStock = Pick<MarketLiveStock, "code" | "market" | "sector" | "asOf"> & { price: number; close: number };
 export type MarketLiveSectorStock = Pick<MarketLiveMember, "code" | "name" | "market"> & {
   price: number | null;
   changePct: number | null;
   asOf: string | null;
+  turnover?: number | null;
+  openPrice?: number;
 };
 export const marketLiveRotationWindows = [10, 30, 60] as const;
 export type MarketLiveRotationWindow = typeof marketLiveRotationWindows[number];
@@ -70,6 +72,7 @@ export type MarketLiveBoardData = {
   indexes: MarketLiveIndex[];
   sectors: MarketLiveSector[];
   leaders: MarketLiveStock[];
+  surgeLeaders: MarketLiveStock[];
   buyStrengthLeaders?: MarketLiveBuyStrengthStock[];
   closingSnapshot?: MarketLiveClosingSnapshot;
   rotationStocks: MarketLiveRotationStock[];
@@ -82,7 +85,7 @@ export type MarketLiveResponse = Omit<MarketLiveBoardData, "rotationStocks" | "s
 };
 
 export function marketLiveChange(price: number | null, close: number | undefined): number | null {
-  return price != null && close != null && close > 0 ? (price / close - 1) * 100 : null;
+  return price != null && close != null && close > 0 ? (price - close) * 100 / close : null;
 }
 
 export function summarizeMarketLiveStocks(
@@ -92,7 +95,7 @@ export function summarizeMarketLiveStocks(
   minimumQuoteTime: number,
   leaderOrder: "turnover" | "change" = "turnover",
   marketCaps?: ReadonlyMap<string, number>,
-): Pick<MarketLiveBoardData, "sectors" | "leaders" | "buyStrengthLeaders" | "breadth" | "rotationStocks" | "sectorStocks"> {
+): Pick<MarketLiveBoardData, "sectors" | "leaders" | "surgeLeaders" | "buyStrengthLeaders" | "breadth" | "rotationStocks" | "sectorStocks"> {
   const byCode = new Map(quotes.map(quote => [quote.code, quote]));
   const groups = new Map<Sector, MarketLiveStock[]>();
   const sizes = new Map<Sector, number>();
@@ -105,7 +108,10 @@ export function summarizeMarketLiveStocks(
     const fresh = quote && Date.parse(quote.asOf) >= minimumQuoteTime ? quote : undefined;
     const close = closes.get(member.code);
     const changePct = marketLiveChange(fresh?.price ?? null, close);
-    sectorStocks.push({ ...member, price: fresh?.price ?? null, changePct, asOf: fresh?.asOf ?? null });
+    sectorStocks.push({
+      ...member, price: fresh?.price ?? null, changePct, asOf: fresh?.asOf ?? null,
+      turnover: fresh?.turnover, openPrice: fresh?.openPrice,
+    });
     if (!fresh || close === undefined || changePct == null) continue;
     const stock = { ...member, ...fresh, changePct };
     stocks.push(stock);
@@ -126,15 +132,20 @@ export function summarizeMarketLiveStocks(
       asOf: rows.reduce<string | null>((oldest, row) => oldest == null || Date.parse(row.asOf) < Date.parse(oldest) ? row.asOf : oldest, null),
     };
   }).sort((a, b) => (b.changePct ?? -Infinity) - (a.changePct ?? -Infinity) || a.name.localeCompare(b.name, "ko"));
-  const rank = (a: MarketLiveStock, b: MarketLiveStock) =>
-    (leaderOrder === "turnover" ? (b.turnover ?? 0) - (a.turnover ?? 0) : 0) || b.changePct - a.changePct || a.code.localeCompare(b.code);
-  const leaders = marketLiveSymbols.flatMap(market => stocks
-    .filter(row => row.market === market && row.changePct > 0 && (leaderOrder === "change" || (row.turnover ?? 0) > 0))
-    .sort(rank).slice(0, MARKET_LIVE_LEADER_LIMIT)).sort(rank);
+  const surgeLeaders = rankRisingStocks(stocks, "change");
+  const leaders = leaderOrder === "change" ? surgeLeaders : rankRisingStocks(stocks, "turnover");
   const buyStrengthLeaders = marketCaps && rankBuyStrength(stocks, marketCaps);
   const up = countUp(stocks);
   const down = stocks.filter(row => row.changePct < 0).length;
-  return { sectors, leaders, buyStrengthLeaders, rotationStocks, sectorStocks, breadth: { up, down, flat: stocks.length - up - down, compared: stocks.length, total: members.length } };
+  return { sectors, leaders, surgeLeaders, buyStrengthLeaders, rotationStocks, sectorStocks, breadth: { up, down, flat: stocks.length - up - down, compared: stocks.length, total: members.length } };
+}
+
+function rankRisingStocks(stocks: MarketLiveStock[], order: "turnover" | "change") {
+  const rank = (a: MarketLiveStock, b: MarketLiveStock) =>
+    (order === "turnover" ? (b.turnover ?? 0) - (a.turnover ?? 0) : 0) || b.changePct - a.changePct || a.code.localeCompare(b.code);
+  return marketLiveSymbols.flatMap(market => stocks
+    .filter(row => row.market === market && row.changePct > 0 && (order === "change" || (row.turnover ?? 0) > 0))
+    .sort(rank).slice(0, MARKET_LIVE_LEADER_LIMIT)).sort(rank);
 }
 
 function rankBuyStrength(stocks: MarketLiveStock[], marketCaps: ReadonlyMap<string, number>) {

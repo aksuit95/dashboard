@@ -11,6 +11,11 @@ import { MarketLiveSectorStocks, MarketLiveSectorToggle } from "@/components/Mar
 import { formatCompact, formatNumber, formatSigned } from "@/lib/format";
 import { marketLiveTradingWindow } from "@/lib/market/market-live-session";
 import {
+  MARKET_LIVE_SURGE_PCT, MARKET_LIVE_SURGE_TURNOVER_MULTIPLE,
+  readMarketLiveSurgeHistory, saveMarketLiveSurgeHistory, updateMarketLiveSurge,
+  type MarketLiveSurge, type MarketLiveSurgeRow,
+} from "@/lib/market/market-live-surge";
+import {
   MARKET_LIVE_POLL_MS,
   MARKET_LIVE_LEADER_LIMIT,
   marketLiveSymbols,
@@ -54,6 +59,7 @@ function percent(value: number | null): string {
 
 function useMarketLiveBoard() {
   const [board, setBoard] = useState<MarketLiveResponse | null>(null);
+  const [nowSurge, setNowSurge] = useState<MarketLiveSurge | null>(null);
   const [failed, setFailed] = useState(false);
   const [refreshing, setRefreshing] = useState(true);
   const refresh = useRef<() => void>(() => undefined);
@@ -63,6 +69,7 @@ function useMarketLiveBoard() {
     let timer: number | undefined;
     let pending: AbortController | null = null;
     let delay = MARKET_LIVE_POLL_MS;
+    const history = readMarketLiveSurgeHistory();
 
     async function load() {
       window.clearTimeout(timer);
@@ -76,6 +83,9 @@ function useMarketLiveBoard() {
         const value: MarketLiveResponse = await response.json();
         if (!active) return;
         setBoard(value);
+        const previousCollection = history.collectedAt;
+        setNowSurge(updateMarketLiveSurge(history, value));
+        if (history.collectedAt !== previousCollection) saveMarketLiveSurgeHistory(history);
         setFailed(false);
         delay = value.state === "open" || value.state === "auction" ? MARKET_LIVE_POLL_MS : 60_000;
       } catch {
@@ -106,12 +116,12 @@ function useMarketLiveBoard() {
     };
   }, []);
 
-  return { board, failed, refreshing, refresh: () => refresh.current() };
+  return { board, nowSurge, failed, refreshing, refresh: () => refresh.current() };
 }
 
 export function MarketLiveBoard() {
   const [sector, setSector] = useState<string | null>(null);
-  const { board, failed, refreshing, refresh } = useMarketLiveBoard();
+  const { board, nowSurge, failed, refreshing, refresh } = useMarketLiveBoard();
   const sectorStocks = sector == null ? [] : board?.sectorStocks?.filter(stock => stock.sector === sector) ?? [];
   const status = failed
     ? { text: "갱신 실패", style: "border-amber-400/25 bg-amber-400/10 text-amber-200" }
@@ -123,6 +133,8 @@ export function MarketLiveBoard() {
     ...(board?.indexes.map(index => index.asOf) ?? []),
     ...(board?.sectors.map(sector => sector.asOf) ?? []),
     ...(board?.leaders.map(stock => stock.asOf) ?? []),
+    ...(board?.surgeLeaders?.map(stock => stock.asOf) ?? []),
+    ...(nowSurge?.rows.map(stock => stock.asOf) ?? []),
   ]);
 
   return (
@@ -165,8 +177,7 @@ export function MarketLiveBoard() {
       <div className="grid items-start gap-4 xl:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
         <SectorPanel sectors={board?.sectors ?? []} closed={closed} selected={sector}
           stocks={sectorStocks} onToggle={name => setSector(current => current === name ? null : name)} />
-        <LeaderPanel leaders={board?.leaders ?? []} buyStrengthLeaders={board?.buyStrengthLeaders}
-          baselineDate={board?.baselineDate} closed={closed} />
+        <LeaderPanel board={board} nowSurge={nowSurge} loading={!board && refreshing} failed={failed} closed={closed} />
       </div>
     </div>
   );
@@ -353,37 +364,72 @@ function SectorPanel({ sectors, closed, selected, stocks, onToggle }: {
 }
 
 const leaderFilters = { all: "전체", KOSPI: "코스피", KOSDAQ: "코스닥" } as const;
+const surgeThresholds = [5, 10, 15] as const;
+type LeaderMode = "leaders" | "surge" | "nowSurge" | "buyStrength";
 type LeaderRow = MarketLiveStock & Partial<Pick<MarketLiveBuyStrengthStock, "marketCap" | "buyStrengthPct">>;
 const leaderColumn = "whitespace-nowrap px-2 py-2.5 font-medium";
+const leaderModeButton = `${action} aria-pressed:border-emerald-400/25 aria-pressed:bg-emerald-400/15 aria-pressed:text-emerald-200`;
 
-function LeaderPanel({ leaders, buyStrengthLeaders, baselineDate, closed }: {
-  leaders: MarketLiveStock[];
-  buyStrengthLeaders: MarketLiveBuyStrengthStock[] | undefined;
-  baselineDate: string | null | undefined;
+function LeaderPanel({ board, nowSurge, loading, failed, closed }: {
+  board: MarketLiveResponse | null;
+  nowSurge: MarketLiveSurge | null;
+  loading: boolean;
+  failed: boolean;
   closed: boolean;
 }) {
   const [market, setMarket] = useState<keyof typeof leaderFilters>("all");
-  const [buyStrengthSelected, setBuyStrengthSelected] = useState(false);
-  const showBuyStrength = buyStrengthSelected && buyStrengthLeaders !== undefined;
+  const [mode, setMode] = useState<LeaderMode>("leaders");
+  const [surgeThreshold, setSurgeThreshold] = useState<(typeof surgeThresholds)[number]>(5);
+  const buyStrengthLeaders = board?.buyStrengthLeaders;
+  const baselineDate = board?.baselineDate;
+  const showSurges = mode === "surge";
+  const showNowSurge = mode === "nowSurge";
+  const showBuyStrength = mode === "buyStrength" && buyStrengthLeaders !== undefined;
   const showTurnover = !closed || showBuyStrength;
-  const ranked: LeaderRow[] = (showBuyStrength ? buyStrengthLeaders : leaders)
-    .filter((stock) => market === "all" || stock.market === market).slice(0, MARKET_LIVE_LEADER_LIMIT);
+  const rows = showSurges ? board?.surgeLeaders : showBuyStrength ? buyStrengthLeaders : board?.leaders;
+  const ranked: LeaderRow[] = (rows ?? []).filter(stock =>
+    (market === "all" || stock.market === market) && (!showSurges || stock.changePct >= surgeThreshold),
+  ).slice(0, MARKET_LIVE_LEADER_LIMIT);
   const priceLabel = closed ? "종가" : "현재가";
   const timeLabel = closed ? "가격 기준 시각" : "시세 시각";
+  let description = closed ? "KRX 정규장 종가 상승률 상위" : "상승 종목 중 누적 거래대금 상위";
+  let emptyText = closed ? "표시할 정규장 종가 상승 종목이 없습니다." : "표시할 장중 주도주가 없습니다.";
+  if (showSurges) {
+    description = closed ? "직전 KRX 종가 대비 정규장 마감 상승률 상위" : "직전 KRX 종가 대비 장중 상승률 상위";
+    const hasComparisons = board?.sectorStocks?.some(stock => stock.changePct != null && (market === "all" || stock.market === market));
+    emptyText = hasComparisons
+      ? `+${surgeThreshold}% 이상 상승한 종목이 없습니다.`
+      : "KRX 시세와 비교 종가를 함께 확인한 종목이 없습니다.";
+  }
+  if (showBuyStrength) {
+    description = closed ? "KRX 정규장 종가 상승 종목의 시총 대비 매수강도 상위" : "상승 종목 중 시총 대비 매수강도 상위";
+    emptyText = closed ? "정규장 마감 거래대금과 기준 시가총액이 확인된 상승 종목이 없습니다." : "거래대금과 기준 시가총액이 확인된 상승 종목이 없습니다.";
+  }
+  if (showNowSurge) description = `KRX 정규장 연속매매 · 최근 5분 +${MARKET_LIVE_SURGE_PCT}% 이상`;
   return (
     <section className={`${panel} @container`} aria-labelledby="market-live-leaders">
       <div className="flex flex-wrap items-start justify-between gap-2 px-4 py-3.5">
         <div>
           <h2 id="market-live-leaders" className="font-semibold">{closed ? "정규장 주도주" : "장중 주도주"}</h2>
-          <p className="mt-1 text-xs text-zinc-400">코스피200·코스닥150 {showBuyStrength ? (closed ? "KRX 정규장 종가 상승 종목의 시총 대비 매수강도 상위" : "상승 종목 중 시총 대비 매수강도 상위") : closed ? "KRX 정규장 종가 상승률 상위" : "상승 종목 중 누적 거래대금 상위"}</p>
+          <p className="mt-1 text-xs text-zinc-400">코스피200·코스닥150 · {description}</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          {buyStrengthLeaders !== undefined && (
-            <button type="button" onClick={() => setBuyStrengthSelected(selected => !selected)}
-              aria-pressed={showBuyStrength} className={`${action} aria-pressed:border-emerald-400/25 aria-pressed:bg-emerald-400/15 aria-pressed:text-emerald-200`}>
-              시총 대비 매수강도
+          <div className="flex flex-wrap gap-1.5" role="group" aria-label="주도주 보기">
+            <button type="button" onClick={() => setMode("leaders")} aria-pressed={!showSurges && !showNowSurge && !showBuyStrength} className={leaderModeButton}>
+              {closed ? "상승률" : "거래대금"}
             </button>
-          )}
+            <button type="button" onClick={() => setMode("surge")} aria-pressed={showSurges} className={leaderModeButton}>
+              급등주
+            </button>
+            <button type="button" onClick={() => setMode("nowSurge")} aria-pressed={showNowSurge} className={leaderModeButton}>
+              지금 급등
+            </button>
+            {buyStrengthLeaders !== undefined && (
+              <button type="button" onClick={() => setMode(current => current === "buyStrength" ? "leaders" : "buyStrength")} aria-pressed={showBuyStrength} className={leaderModeButton}>
+                시총 대비 매수강도
+              </button>
+            )}
+          </div>
           <div className="flex rounded-md border border-white/10 p-0.5" role="group" aria-label="주도주 시장 선택">
             {(Object.keys(leaderFilters) as (keyof typeof leaderFilters)[]).map((value) => (
               <button key={value} type="button" onClick={() => setMarket(value)} aria-pressed={market === value} className={`rounded px-2 py-1 text-xs focus-visible:outline-2 focus-visible:outline-emerald-400 ${market === value ? "bg-emerald-400/15 font-semibold text-emerald-200" : "text-zinc-400 hover:text-zinc-100"}`}>
@@ -392,6 +438,16 @@ function LeaderPanel({ leaders, buyStrengthLeaders, baselineDate, closed }: {
             ))}
           </div>
         </div>
+        {showSurges && (
+          <div className="flex basis-full flex-wrap items-center gap-1.5" role="group" aria-label="급등주 최소 상승률">
+            <span className="mr-1 text-xs text-zinc-400">최소 상승률</span>
+            {surgeThresholds.map(value => (
+              <button key={value} type="button" onClick={() => setSurgeThreshold(value)} aria-pressed={surgeThreshold === value} className={leaderModeButton}>
+                +{value}% 이상
+              </button>
+            ))}
+          </div>
+        )}
         {showBuyStrength && (
           <p className="basis-full text-xs leading-relaxed text-zinc-400">
             KRX 정규장{closed ? " 마감" : ""} 누적 거래대금 ÷ 직전 거래일 시가총액. 전체 거래대금으로 상승 종목의 매수강도를 추정합니다.
@@ -399,13 +455,15 @@ function LeaderPanel({ leaders, buyStrengthLeaders, baselineDate, closed }: {
           </p>
         )}
       </div>
-      <div className="overflow-x-auto">
+      {showNowSurge ? (
+        <NowSurgeTable surge={nowSurge} market={market} state={board?.state} loading={loading} failed={failed} />
+      ) : <div className="overflow-x-auto">
         <table role="table" className="block w-full text-left text-xs tabular-nums @min-[34rem]:table">
           <thead role="rowgroup" className="hidden border-y border-white/[0.08] bg-white/[0.025] text-zinc-400 @min-[34rem]:table-header-group">
             <tr role="row" className="text-right">
               <th scope="col" className={`${leaderColumn} text-left`}>종목</th>
               <th scope="col" className={leaderColumn}>{priceLabel}</th>
-              <th scope="col" className={leaderColumn}>등락률</th>
+              <th scope="col" aria-sort={showSurges || (closed && !showBuyStrength) ? "descending" : undefined} className={leaderColumn}>등락률</th>
               {showTurnover && <th scope="col" aria-label={closed ? "정규장 거래대금" : undefined} className={leaderColumn}>거래대금</th>}
               {showBuyStrength && <>
                 <th scope="col" className={leaderColumn}>시가총액</th>
@@ -433,11 +491,86 @@ function LeaderPanel({ leaders, buyStrengthLeaders, baselineDate, closed }: {
               </tr>
             ))}
             {!ranked.length && <EmptyRow columns={showBuyStrength ? 7 : closed ? 4 : 5}
-              text={showBuyStrength ? (closed ? "정규장 마감 거래대금과 기준 시가총액이 확인된 상승 종목이 없습니다." : "거래대금과 기준 시가총액이 확인된 상승 종목이 없습니다.") : closed ? "표시할 정규장 종가 상승 종목이 없습니다." : "표시할 장중 주도주가 없습니다."} />}
+              text={loading ? "종목 시세를 불러오는 중입니다." : emptyText} />}
+          </tbody>
+        </table>
+      </div>}
+    </section>
+  );
+}
+
+function NowSurgeTable({ surge, market, state, loading, failed }: {
+  surge: MarketLiveSurge | null;
+  market: keyof typeof leaderFilters;
+  state: MarketLiveResponse["state"] | undefined;
+  loading: boolean;
+  failed: boolean;
+}) {
+  if (loading || failed || state !== "open") {
+    const message = loading ? "종목 시세를 불러오는 중입니다." : failed ? "최신 시세를 받으면 급등 탐지를 재개합니다." : "KRX 정규장 연속매매 중에 확인할 수 있습니다.";
+    return <p className="border-t border-white/10 px-4 py-7 text-center text-xs text-zinc-400">{message}</p>;
+  }
+  const compared = market === "all" ? (surge?.compared.KOSPI ?? 0) + (surge?.compared.KOSDAQ ?? 0) : surge?.compared[market] ?? 0;
+  const rows = surge?.rows.filter(row => market === "all" || row.market === market).slice(0, MARKET_LIVE_LEADER_LIMIT) ?? [];
+  return (
+    <>
+      <p className="px-4 pb-3 text-xs leading-relaxed text-zinc-400">
+        거래 급증은 최근 5분 거래대금이 직전 15분의 5분당 평균 대비 {MARKET_LIVE_SURGE_TURNOVER_MULTIPLE}배 이상일 때, 상승 지속은 최근 1분도 올랐을 때 표시합니다.
+        {compared > 0 && <span className="ml-2 whitespace-nowrap">5분 비교 {compared}종목</span>}
+      </p>
+      <div className="overflow-x-auto">
+        <table aria-label="최근 5분 급등주" role="table" className="block w-full text-left text-xs tabular-nums @min-[34rem]:table">
+          <thead role="rowgroup" className="hidden border-y border-white/[0.08] bg-white/[0.025] text-zinc-400 @min-[34rem]:table-header-group">
+            <tr role="row" className="text-right">
+              <th scope="col" className={`${leaderColumn} text-left`}>종목</th>
+              <th scope="col" className={leaderColumn}>현재가</th>
+              <th scope="col" aria-sort="descending" className={leaderColumn}>5분 상승률</th>
+              <th scope="col" className={leaderColumn}>5분 거래대금</th>
+              <th scope="col" className={leaderColumn}>1분 흐름</th>
+              <th scope="col" className={leaderColumn}>시세 시각</th>
+            </tr>
+          </thead>
+          <tbody role="rowgroup" className="block divide-y divide-white/[0.06] border-t border-white/[0.08] @min-[34rem]:table-row-group @min-[34rem]:border-t-0">
+            {rows.map(stock => <NowSurgeRow key={stock.code} stock={stock} />)}
+            {!rows.length && <EmptyRow columns={6} text={compared
+              ? `최근 5분간 +${MARKET_LIVE_SURGE_PCT}% 이상 상승한 종목이 없습니다.`
+              : "최근 5분간 비교에 필요한 장중 시세가 쌓이면 급등 종목을 찾습니다."} />}
           </tbody>
         </table>
       </div>
-    </section>
+    </>
+  );
+}
+
+function NowSurgeRow({ stock }: { stock: MarketLiveSurgeRow }) {
+  const turnoverSurge = stock.turnoverMultiple != null && stock.turnoverMultiple >= MARKET_LIVE_SURGE_TURNOVER_MULTIPLE;
+  const continuing = stock.change1m != null && stock.change1m > 0;
+  return (
+    <tr role="row" className="grid grid-cols-3 gap-x-2 gap-y-2 px-3 py-2.5 @min-[34rem]:table-row @min-[34rem]:p-0">
+      <th scope="row" role="rowheader" title={stock.sector} className="col-span-3 whitespace-nowrap text-left font-medium text-zinc-100 @min-[34rem]:px-2 @min-[34rem]:py-2.5">
+        <StockChartButton code={stock.code} name={stock.name} />
+      </th>
+      <LeaderValue label="현재가">
+        {formatNumber(stock.price, 0)}원
+        <span className="block text-[10px] text-zinc-400">전일 {percent(stock.changePct)}</span>
+        {stock.changeFromOpen != null && <span className="block text-[10px] text-zinc-400">시가 {percent(stock.changeFromOpen)}</span>}
+      </LeaderValue>
+      <LeaderValue label="5분 상승률" tone="font-semibold text-rose-400">{percent(stock.change5m)}</LeaderValue>
+      <LeaderValue label="5분 거래대금">
+        {stock.turnover5m == null ? "—" : `${formatCompact(stock.turnover5m, "")}원`}
+        <span className={`block text-[10px] ${turnoverSurge ? "font-semibold text-amber-200" : "text-zinc-400"}`}>
+          {stock.turnoverMultiple == null ? "배수 미확인" : `${formatNumber(stock.turnoverMultiple, 1)}배${turnoverSurge ? " · 급증" : ""}`}
+        </span>
+      </LeaderValue>
+      <LeaderValue label="1분 흐름" tone={continuing ? "font-semibold text-rose-400" : direction(stock.change1m)}>
+        {percent(stock.change1m)}
+        <span className="block text-[10px]">{stock.change1m == null ? "비교 대기" : continuing ? "상승 지속" : stock.change1m === 0 ? "보합" : "하락"}</span>
+      </LeaderValue>
+      <LeaderValue label="시세 시각" tone="text-zinc-400">
+        {clock(stock.asOf)}
+        <span className="block text-[10px]">포착 {clock(stock.detectedAt)}</span>
+      </LeaderValue>
+    </tr>
   );
 }
 

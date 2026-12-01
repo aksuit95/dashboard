@@ -23,6 +23,7 @@ describe("market live buy strength", () => {
     }
     expect(summary.leaders.slice(0, 20).every(stock => stock.market === "KOSDAQ")).toBe(true);
     expect(summary.buyStrengthLeaders?.slice(0, 20).every(stock => stock.market === "KOSPI")).toBe(true);
+    expect(summary.surgeLeaders).toEqual(summary.leaders);
   });
 
   it("ranks the full rising universe by turnover relative to market cap before applying per-market limits", () => {
@@ -63,5 +64,33 @@ describe("market live buy strength", () => {
     expect(summarizeMarketLiveStocks(members, quotes, closes, cutoff, "turnover", caps).buyStrengthLeaders?.map(stock => stock.code))
       .toEqual([codes[0]]);
     expect(summarizeMarketLiveStocks(members, quotes, closes, cutoff, "change").buyStrengthLeaders).toBeUndefined();
+  });
+});
+
+describe("market live surge ranking", () => {
+  it("ranks by change across fresh KRX quotes with comparable closes, including rises with no turnover", () => {
+    const members: MarketLiveMember[] = Array.from({ length: 7 }, (_, index) => ({
+      code: String(index + 1).padStart(6, "0"),
+      name: String(index + 1),
+      market: index === 0 ? "KOSDAQ" : "KOSPI",
+      sector: "반도체",
+    }));
+    const [top, boundary, highTurnover, loss, stale, unverified, fivePct] = members;
+    const quotes: MarketLiveQuote[] = [
+      { code: top.code, price: 120, turnover: null, asOf },
+      { code: boundary.code, price: 115, turnover: 50, asOf },
+      { code: highTurnover.code, price: 104, turnover: 10_000, asOf },
+      { code: loss.code, price: 99, turnover: 40, asOf },
+      { code: stale.code, price: 140, turnover: 40, asOf: "2026-11-20T09:58:00+09:00" },
+      { code: unverified.code, price: 140, turnover: 40, asOf },
+      { code: fivePct.code, price: 105, turnover: 40, asOf },
+    ];
+    const closes = new Map(members.filter(stock => stock !== unverified).map(stock => [stock.code, 100]));
+    const { leaders, surgeLeaders } = summarizeMarketLiveStocks(members, quotes, closes, cutoff);
+
+    expect(leaders[0].code).toBe(highTurnover.code);
+    expect(surgeLeaders.map(({ code, changePct }) => [code, changePct])).toEqual([
+      [top.code, 20], [boundary.code, 15], [fivePct.code, 5], [highTurnover.code, 4],
+    ]);
   });
 });

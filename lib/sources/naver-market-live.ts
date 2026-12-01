@@ -7,7 +7,7 @@ const STOCK_BATCH_SIZE = 100;
 type IndexSymbol = "KOSPI" | "KOSDAQ";
 type IndexPoint = { time: string; value: number };
 type IndexBreadth = { advancers: number; decliners: number; unchanged: number };
-type StockQuote = { code: string; price: number; turnover: number; asOf: string };
+type StockQuote = { code: string; price: number; turnover: number; asOf: string; openPrice?: number };
 type Session = { date: string; openAt: number; closeAt: number; now: number };
 type IndexChart = {
   points: IndexPoint[];
@@ -126,9 +126,10 @@ async function stockBatch(codes: string[], session: Session, fetcher: typeof fet
         (row.stockExchangeType !== "KOSPI" && row.stockExchangeType !== "KOSDAQ") || row.currencyType !== "KRW") continue;
     // The explicitly selected KRX group also carries an NXT quote inside overMarketPriceInfo.
     const price = positive(row.currentPrice);
+    const openPrice = positive(row.openPrice);
     const turnover = nonNegative(row.accumulatedTradingValue);
     const asOf = sessionTime(row.localTradedAt, session);
-    if (price !== null && turnover !== null && asOf) quotes.push({ code, price, turnover, asOf });
+    if (price !== null && turnover !== null && asOf) quotes.push({ code, price, turnover, asOf, openPrice: openPrice ?? undefined });
   }
   return quotes;
 }

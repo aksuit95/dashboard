@@ -10,9 +10,10 @@ const asOf = `${date}T14:00:00+09:00`;
 const board: MarketLiveBoardData = {
   state: "open", date, baselineDate: "2026-11-19", note: null, collectedAt: asOf,
   indexes: [], sectors: [], leaders: [], rotationStocks: [], warnings: [],
+  surgeLeaders: [{ code: "005930", name: "삼성전자", market: "KOSPI", sector: "반도체", price: 70_000, changePct: 10, turnover: null, asOf }],
   breadth: { up: 1, flat: 0, down: 1, compared: 2, total: 2 },
   sectorStocks: [
-    { code: "005930", name: "삼성전자", market: "KOSPI", sector: "반도체", price: 70_000, changePct: 1, asOf },
+    { code: "005930", name: "삼성전자", market: "KOSPI", sector: "반도체", price: 70_000, openPrice: 68_000, turnover: 200_000_000, changePct: 10, asOf },
     { code: "005380", name: "현대차", market: "KOSPI", sector: "자동차", price: 200_000, changePct: -1, asOf },
   ],
 };
@@ -30,7 +31,7 @@ afterEach(() => {
 });
 
 describe("shared KRX intraday response", () => {
-  it("returns all sector constituents in one cacheable snapshot", async () => {
+  it("returns surge rankings and all sector constituents in one cacheable snapshot", async () => {
     const response = await GET(request());
     const value = await response.json();
 
@@ -38,6 +39,7 @@ describe("shared KRX intraday response", () => {
     expect(response.headers.get("vercel-cdn-cache-control")).toBe("public, s-maxage=15");
     expect(response.headers.get("cache-control")).toBe("public, max-age=0, must-revalidate");
     expect(value.sectorStocks).toEqual(board.sectorStocks);
+    expect(value.surgeLeaders).toEqual(board.surgeLeaders);
     expect(value).not.toHaveProperty("rotationStocks");
     expect(value).not.toHaveProperty("closingSnapshot");
   });

@@ -15,7 +15,7 @@ function stock(code: string, time: string, price: number): MarketLiveRotationSto
 
 function board(time: string, rotationStocks: MarketLiveRotationStock[], state: MarketLiveBoardData["state"] = "open"): MarketLiveBoardData {
   return {
-    state, note: null, date, baselineDate, collectedAt: new Date(at(time)).toISOString(), indexes: [], leaders: [],
+    state, note: null, date, baselineDate, collectedAt: new Date(at(time)).toISOString(), indexes: [], leaders: [], surgeLeaders: [],
     sectors: [{ name: "반도체", changePct: 99, up: 3, compared: 3, total: 3, asOf: new Date(at(time)).toISOString() }],
     rotationStocks, breadth: { up: 0, flat: 0, down: 0, compared: 3, total: 3 }, warnings: [],
   };

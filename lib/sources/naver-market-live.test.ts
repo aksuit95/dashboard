@@ -10,8 +10,8 @@ const quoteAt = `${date}T14:59:55+09:00`;
 function stock(itemCode: string, localTradedAt = quoteAt) {
   return {
     itemCode, localTradedAt, stockEndType: "stock", stockExchangeType: "KOSPI", currencyType: "KRW",
-    tradableStatus: "tradable", currentPrice: "120000", accumulatedTradingValue: "250000000",
-    overMarketPriceInfo: { overPrice: "190000", localTradedAt: quoteAt },
+    tradableStatus: "tradable", currentPrice: "120000", openPrice: "118000", accumulatedTradingValue: "250000000",
+    overMarketPriceInfo: { overPrice: "190000", openPrice: "190000", localTradedAt: quoteAt },
   };
 }
 
@@ -30,7 +30,7 @@ describe("Naver KRX intraday stocks", () => {
     }));
     const codes = ["005930", "000660", "035420", "066570", "005380", "035720", "051910", "005930", "x&y=1"];
     const result = await fetchNaverLiveStocks(codes, date, openAt, closeAt, now, fetcher);
-    expect(result).toEqual({ quotes: [{ code: "005930", price: 120000, turnover: 250000000, asOf: quoteAt }], failedBatches: 0 });
+    expect(result).toEqual({ quotes: [{ code: "005930", price: 120000, openPrice: 118000, turnover: 250000000, asOf: quoteAt }], failedBatches: 0 });
     expect(fetcher.mock.calls[0][0]).toContain("domesticKrxCodes=005930,000660,035420,066570,005380,035720,051910");
   });
 
