@@ -1,14 +1,18 @@
+param([switch]$RecoverPreviousSession)
+
 $ErrorActionPreference = 'Stop'
 $projectRoot = 'C:\dashboard'
 $runnerRoot = 'C:\dashboard\tmp\investor-flow-runner'
 $git = 'C:\Program Files\Git\cmd\git.exe'
-$npm = 'C:\Program Files\nodejs\npm.cmd'
+$node = 'C:\Program Files\nodejs\node.exe'
+$snapshot = 'data/investor-flow/board.json'
 $logPath = 'C:\dashboard\tmp\investor-flow-scheduled.log'
 Start-Transcript -LiteralPath $logPath -Append | Out-Null
 $taskMutex = [System.Threading.Mutex]::new($false, 'Local\DashboardInvestorFlowCollector')
 $locked = $false
 try {
-  $locked = $taskMutex.WaitOne(0)
+  try { $locked = $taskMutex.WaitOne(0) }
+  catch [System.Threading.AbandonedMutexException] { $locked = $true }
   if (-not $locked) { Write-Output 'Another collector is running.'; exit 0 }
   foreach ($line in [System.IO.File]::ReadLines((Join-Path $projectRoot '.env'))) {
     if ($line -match '^\s*(KRX_ID|KRX_PW|TOSS_CLIENT_ID|TOSS_CLIENT_SECRET|toss_API_KEY|toss_API_SECRET)\s*=(.*)$') {
@@ -18,12 +22,22 @@ try {
   if (-not (Test-Path -LiteralPath (Join-Path $runnerRoot '.git'))) { throw 'Isolated collector checkout not installed.' }
   Push-Location -LiteralPath $runnerRoot
   try {
+    $pending = & $git status --porcelain -- $snapshot
+    if ($LASTEXITCODE -ne 0) { throw 'Cannot inspect pending snapshot.' }
+    if ($pending) {
+      # The collector database keeps the results for export after Git is synchronized.
+      & $git -c user.name='Dashboard Collector' -c user.email='dashboard-collector@users.noreply.github.com' stash push --message 'Preserve interrupted investor flow export' -- $snapshot
+      if ($LASTEXITCODE -ne 0) { throw 'Cannot preserve pending snapshot.' }
+    }
     & $git pull --rebase origin cursor/personal-dashboard-readme
     if ($LASTEXITCODE -ne 0) { throw 'Cannot update collector checkout.' }
-    & $npm run investor-flow:export -- --retry-failed
+
+    $collectArgs = @('--retry-failed')
+    if ($RecoverPreviousSession) { $collectArgs += '--recover-previous-session' }
+    & $node --import tsx jobs/investor-flow-export.ts @collectArgs
     $collectExit = $LASTEXITCODE
-    if (Test-Path -LiteralPath 'data/investor-flow/board.json') {
-      & $git add -- data/investor-flow/board.json
+    if (Test-Path -LiteralPath $snapshot) {
+      & $git add -- $snapshot
       if ($LASTEXITCODE -ne 0) { throw 'Cannot stage snapshot.' }
       & $git diff --cached --quiet
       if ($LASTEXITCODE -eq 1) {
