@@ -5,6 +5,7 @@ import { addMarketCapsToLegacyRadar, collectStockRadar } from "@/lib/stock-radar
 import { localDate } from "@/lib/market/market-hours";
 import { radarCloseTime } from "@/lib/stock-radar/krx";
 import { readStockRadar, stockRadarPath } from "@/lib/stock-radar/publication";
+import { collectNaverStockRadar } from "@/lib/stock-radar/naver-publication";
 import { publishIndexBreadth } from "@/lib/sources/index-breadth";
 
 async function main() {
@@ -19,13 +20,16 @@ async function main() {
   const useWebFallback = process.argv.includes("--krx-web-fallback");
   const previous = await readStockRadar();
   if (previous && previous.asOf > asOf) throw new Error("KRX 레이더 기준일 역행");
-  if (!force && previous?.asOf === asOf && previous.source === "KRX_OPEN_API" && previous.version === 2 && previous.aboveSma20) {
+  if (!force && previous?.asOf === asOf && previous.version === 2 && previous.aboveSma20) {
     await publishIndexBreadth(previous);
     console.log(`${asOf} KRX 레이더 저장본 유지`);
     return;
   }
   const snapshot = !force && !useKrxWeb && previous?.version === 1 && previous.source === "NAVER_KRX_CLOSE" && previous.asOf === asOf && asOf === localDate(Date.now())
-    ? await addMarketCapsToLegacyRadar(previous) : await collectStockRadar(asOf, { force, useKrxWeb, useWebFallback });
+    ? await addMarketCapsToLegacyRadar(previous)
+    : !useKrxWeb && previous && previous.asOf < asOf
+      ? await collectNaverStockRadar(asOf, previous)
+      : await collectStockRadar(asOf, { force, useKrxWeb, useWebFallback });
   if (previous?.asOf === asOf &&
       ((previous.source === "KRX_OPEN_API" && snapshot.source !== "KRX_OPEN_API") ||
        (previous.source === "KRX_WEB_VERIFIED" && snapshot.source === "NAVER_KRX_CLOSE"))) {

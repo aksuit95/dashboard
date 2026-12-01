@@ -37,8 +37,7 @@ jobs:
         id: market-caps
         continue-on-error: true
         env:
-          KRX_ID: ${{ secrets.KRX_ID }}
-          KRX_PW: ${{ secrets.KRX_PW }}
+          KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
         run: npm run valuation:market-caps:export
       - name: Collect KRX closes for investment risk outlook
         id: investment-risk
@@ -50,9 +49,6 @@ jobs:
       - name: Collect KRX stock returns
         id: stock-returns
         continue-on-error: true
-        env:
-          KRX_ID: ${{ secrets.KRX_ID }}
-          KRX_PW: ${{ secrets.KRX_PW }}
         run: npx tsx jobs/stock-returns-export.ts
       - name: Collect proxy closes
         id: proxy-close
@@ -68,13 +64,17 @@ jobs:
         id: adr
         continue-on-error: true
         run: npm run adr:export
+      - name: Collect Korean cash index closes from Naver
+        id: cash-index
+        continue-on-error: true
+        run: npx tsx jobs/naver-cash-index-export.ts
       - name: Collect long-term Korean indicators and exchange rate
         id: market-indicators
         continue-on-error: true
         env:
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
-        run: python scripts/market_indicators/collect.py --only kospi kosdaq adr_kospi adr_kosdaq usdkrw
+        run: python scripts/market_indicators/collect.py --only adr_kospi adr_kosdaq usdkrw
       - name: Collect and validate both indices
         id: sectors
         continue-on-error: true
@@ -164,5 +164,5 @@ jobs:
           git rebase "origin/$BRANCH"
           git push origin "HEAD:$BRANCH"
       - name: Report collection failures after publishing available results
-        if: steps.sectors.outcome == 'failure' || steps.sector-caps.outcome == 'failure' || steps.sector-index.outcome == 'failure' || steps.index-bars.outcome == 'failure' || steps.annual-estimates.outcome == 'failure' || steps.minervini.outcome == 'failure' || steps.proxy-close.outcome == 'failure' || steps.market-caps.outcome == 'failure' || steps.investment-risk.outcome == 'failure' || steps.stock-returns.outcome == 'failure' || steps.adr.outcome == 'failure' || steps.market-indicators.outcome == 'failure'
+        if: steps.sectors.outcome == 'failure' || steps.sector-caps.outcome == 'failure' || steps.sector-index.outcome == 'failure' || steps.index-bars.outcome == 'failure' || steps.annual-estimates.outcome == 'failure' || steps.minervini.outcome == 'failure' || steps.proxy-close.outcome == 'failure' || steps.market-caps.outcome == 'failure' || steps.investment-risk.outcome == 'failure' || steps.stock-returns.outcome == 'failure' || steps.adr.outcome == 'failure' || steps.market-indicators.outcome == 'failure' || steps.cash-index.outcome == 'failure'
         run: exit 1

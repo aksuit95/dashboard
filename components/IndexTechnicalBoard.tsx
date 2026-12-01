@@ -143,7 +143,7 @@ function Levels({ analysis, rules, timeframe }: { analysis: IndexTechnicalAnalys
           })}
         </div>
       </> : <p className="mt-2 text-xs text-zinc-400">확인된 KRX 거래량 이력이 부족합니다.</p>}
-      <p className="mt-2 text-xs leading-relaxed text-zinc-400">각 거래일의 KRX 거래량을 그날의 지수 종가 구간에 배정합니다.</p>
+      <p className="mt-2 text-xs leading-relaxed text-zinc-400">각 거래일의 KRX 거래량을 그날의 지수 종가 구간에 배정합니다. 네이버 일봉의 거래량은 천 주 단위입니다.</p>
     </section>
   </div>;
 }

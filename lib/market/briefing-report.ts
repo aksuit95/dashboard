@@ -1,3 +1,4 @@
+import { fetchNaverCashIndex, isKrxCashIndexSource } from "@/lib/sources/naver-cash-index";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { resolvePeriod } from "@/lib/market/briefing";
@@ -5,31 +6,7 @@ import { readSectorPublication } from "@/lib/sources/sector-publication";
 import { readInvestorPublication } from "@/lib/sources/investor-flow-publication";
 import { summarizeBriefingMovers } from "@/lib/market/briefing-movers";
 import { KR_CSAT_2026, krxCloseTime } from "@/config/market-calendar";
-import { requestKrxOpenApi } from "@/lib/sources/krx-openapi";
-
 type Point = { date: string; value: number };
-const indexServices = { kospi: ["idx/kospi_dd_trd", "코스피"], kosdaq: ["idx/kosdaq_dd_trd", "코스닥"] } as const;
-const officialCloses = new Map<string, Promise<{ value: number; fetchedAt: string }>>();
-
-function loadOfficialClose(id: keyof typeof indexServices, date: string) {
-  const key = `${id}:${date}`;
-  const existing = officialCloses.get(key);
-  if (existing) return existing;
-  const [service, name] = indexServices[id];
-  const tradeDate = date.replaceAll("-", "");
-  const promise = requestKrxOpenApi(service, tradeDate).then(rows => {
-    const matching = rows.filter(row => row.BAS_DD === tradeDate && String(row.IDX_NM).replace(/\s/g, "") === name);
-    const raw = matching.length === 1 ? matching[0].CLSPRC_IDX : null;
-    const value = typeof raw === "string" || typeof raw === "number" ? Number(String(raw).replaceAll(",", "")) : NaN;
-    if (!Number.isFinite(value) || value <= 0) throw new Error(`${name} ${date} KRX 정규장 종가를 확인할 수 없습니다.`);
-    return { value, fetchedAt: new Date().toISOString() };
-  }).catch(error => {
-    officialCloses.delete(key);
-    throw error;
-  });
-  officialCloses.set(key, promise);
-  return promise;
-}
 
 async function publishedIndex(id: string, root: string) {
   try {
@@ -38,13 +15,13 @@ async function publishedIndex(id: string, root: string) {
       fs.readFile(path.join(dir, `${id}.json`), "utf8").then(JSON.parse) as Promise<Point[]>,
       fs.readFile(path.join(dir, `${id}.meta.json`), "utf8").then(JSON.parse),
     ]);
-    if (meta.status === "ok" && meta.source === "KRX 정보데이터시스템" && typeof meta.asOf === "string" &&
+    if (meta.status === "ok" && isKrxCashIndexSource(meta.source) && typeof meta.asOf === "string" &&
         meta.basis === `KRX 정규장 ${krxCloseTime(meta.asOf)} KST` && Array.isArray(points)) {
       return { points: new Map(points.filter(point => point.date <= meta.asOf && Number.isFinite(point.value) && point.value > 0)
         .map(point => [point.date, point.value])), fetchedAt: typeof meta.fetchedAt === "string" ? meta.fetchedAt : null };
     }
   } catch {
-    // A missing publication can be recovered using the official dated index endpoint.
+    // A missing publication can be recovered using the Naver KRX index series.
   }
   return null;
 }
@@ -54,13 +31,17 @@ export async function buildBriefing(type: "daily" | "weekly", selected: string, 
     const indices = await Promise.all((["kospi", "kosdaq"] as const).map(async (id) => {
       try {
         const published = await publishedIndex(id, root);
-        const points = await Promise.all([period.base, ...period.days].map(async date => {
+        const required = [period.base, ...period.days];
+        const missing = required.filter(date => published?.points.get(date) == null);
+        if (missing.includes(KR_CSAT_2026)) throw new Error(KR_CSAT_2026 + " KRX 정규장 16:30 지수 종가가 없습니다.");
+        const backup = missing.length ? await fetchNaverCashIndex(id === "kospi" ? "KOSPI" : "KOSDAQ", missing[0], missing.at(-1)!) : [];
+        const points = required.map(date => {
           const value = published?.points.get(date);
           if (value != null) return { date, value, fetchedAt: published?.fetchedAt ?? null };
-          // The delayed CSAT session requires the verified 16:30 publication.
-          if (date === KR_CSAT_2026) throw new Error(`${date} KRX 정규장 16:30 지수 종가가 없습니다.`);
-          return { date, ...await loadOfficialClose(id, date) };
-        }));
+          const close = backup.find(bar => bar.date === date)?.close;
+          if (close == null) throw new Error(date + " 네이버 KRX 정규장 지수 종가가 없습니다.");
+          return { date, value: close, fetchedAt: new Date().toISOString() };
+        });
         const base = points[0].value, close = points.at(-1)!.value;
         const fetchedAt = points.flatMap(point => point.fetchedAt ? [point.fetchedAt] : [])
           .sort((a, b) => Date.parse(b) - Date.parse(a))[0] ?? null;

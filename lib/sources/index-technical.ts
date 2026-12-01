@@ -1,3 +1,4 @@
+import { isKrxCashIndexSource } from "@/lib/sources/naver-cash-index";
 import { CALENDAR_YEAR, KR_HOLIDAYS, krxCloseTime } from "@/config/market-calendar";
 import { calculateIndexTechnical, indexChange, type IndexSession } from "@/lib/market/index-technical";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
@@ -35,7 +36,7 @@ function readIndexSessions(
   through: string,
   bars: IndexBar[] = [],
 ) {
-  if (meta.status !== "ok" || meta.source !== "KRX 정보데이터시스템" || !validDate(meta.asOf) ||
+  if (meta.status !== "ok" || !isKrxCashIndexSource(meta.source) || !validDate(meta.asOf) ||
     meta.basis !== `KRX 정규장 ${krxCloseTime(meta.asOf)} KST` || !Number.isFinite(Date.parse(meta.fetchedAt)) ||
     !Array.isArray(points) || points.at(-1)?.date !== meta.asOf) return null;
 

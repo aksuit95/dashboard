@@ -2,7 +2,8 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { createInvestorKrxWebQuery } from "@/lib/sources/investor-flow-krx-web";
 import { krxClient } from "@/lib/sources/krx-client";
-import { fetchKrxDailyCloses } from "@/lib/sources/krx-daily-prices";
+import { readMarketCaps } from "@/lib/valuation/market-caps";
+import { fetchKrxDailyCloses, fetchKrxDailyObservations } from "@/lib/sources/krx-daily-prices";
 import { dangerRules, priceThreshold, priceWindowLength, warningRules, type TradedClose } from "./scenarios";
 
 export type PriceDay = { date: string; closes: Record<string, TradedClose> };
@@ -51,12 +52,22 @@ export async function collectRiskPrices(asOf: string, previous: RiskPriceHistory
     }) };
   },
     (code, through) => fetchKrxDailyCloses(code, through, fetch, 1), { allowInvalidRows: true });
+  const caps = await readMarketCaps().catch(() => null);
   const days: PriceDay[] = [];
   const latestMarket: RiskPriceHistory["latestMarket"] = {};
   for (const { date } of sessions) {
     const saved = previous?.days.find(day => day.date === date);
     if (saved && date !== asOf) { days.push(saved); continue; }
     const closes: PriceDay["closes"] = {};
+    if (date === asOf && caps?.asOf === asOf && caps.securities) {
+      for (const [code, security] of Object.entries(caps.securities)) {
+        const close = caps.closes[code], cap = caps.values[code];
+        if (close != null && cap != null && Number.isSafeInteger(cap / close)) closes[code] = [close, cap / close];
+        latestMarket[code] = { ...security, cap };
+      }
+      days.push({ date, closes });
+      continue;
+    }
     for (const market of ["STK", "KSQ"]) {
       const payload = await query("MDCSTAT01501", { trdDd: date.replaceAll("-", ""), mktId: market });
       for (const row of payload.OutBlock_1 as Record<string, unknown>[]) {
@@ -83,9 +94,9 @@ export async function collectRiskPrices(asOf: string, previous: RiskPriceHistory
   for (let i = 0; i < shortlist.length; i += 4) {
     const batch = await Promise.all(shortlist.slice(i, i + 4).map(async code => {
       try {
-        const closes = await fetchKrxDailyCloses(code, asOf, fetch, priceWindowLength);
+        const closes = await fetchKrxDailyObservations(code, asOf, fetch, priceWindowLength);
         return closes.length === days.length && closes.every((bar, index) =>
-          bar.date === days[index].date && bar.close === days[index].closes[code]?.[0]) ? code : null;
+          bar.date === days[index].date && bar.volume != null && bar.volume > 0 && bar.close === days[index].closes[code]?.[0]) ? code : null;
       } catch {
         return null;
       }

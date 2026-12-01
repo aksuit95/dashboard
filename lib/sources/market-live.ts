@@ -1,3 +1,4 @@
+import { isKrxCashIndexSource } from "@/lib/sources/naver-cash-index";
 import { minerviniUniverseIds, minerviniUniverses } from "@/config/minervini";
 import { classifySector } from "@/config/sectors";
 import { latestDataTime } from "@/lib/format";
@@ -47,7 +48,7 @@ async function publishedIndexClose(symbol: MarketLiveSymbol, date: string) {
       readFile(`${file}.json`, "utf8").then(JSON.parse) as Promise<{ date: string; value: unknown }[]>,
       readFile(`${file}.meta.json`, "utf8").then(JSON.parse),
     ]);
-    if (metadata?.status !== "ok" || metadata.source !== "KRX 정보데이터시스템" ||
+    if (metadata?.status !== "ok" || !isKrxCashIndexSource(metadata.source) ||
         typeof metadata.asOf !== "string" || metadata.asOf < date || metadata.basis !== `KRX 정규장 ${krxCloseTime(metadata.asOf)} KST`) return null;
     const value = points.find(point => point.date === date)?.value;
     return typeof value === "number" && Number.isFinite(value) && value > 0

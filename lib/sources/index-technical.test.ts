@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { calculateIndexTechnical, summarizeIndexTrend } from "@/lib/market/index-technical";
+import { parseNaverCashChart } from "./naver-cash-index";
 import { parseIndexBars, type IndexBar } from "./index-bars";
 import { indexAdr, loadIndexTechnical, readIndexTechnicalHistory } from "./index-technical";
 
@@ -91,4 +92,12 @@ describe("지수 기술적 분석", () => {
     expect(indexAdr(history, days)).toBe(200);
     expect(indexAdr(history.slice(0, 20), days)).toBeNull();
   });
+});
+
+it("keeps Naver index volume in shares with its original thousand-share precision", () => {
+  const chart = '<chartdata symbol="KOSPI" timeframe="day"><item data="20261130|5012.87|5221.17|5012.87|5221.17|255468" /></chartdata>';
+  expect(parseNaverCashChart(chart, "KOSPI")).toEqual([
+    { date: "2026-11-30", open: 5012.87, high: 5221.17, low: 5012.87, close: 5221.17, volume: 255468000, volumePrecision: 1000 },
+  ]);
+  expect(() => parseNaverCashChart(chart, "KOSDAQ")).toThrow();
 });

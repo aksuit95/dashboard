@@ -1,5 +1,6 @@
 import { crc32, inflateRawSync } from "node:zlib";
-import { createInvestorKrxWebQuery } from "@/lib/sources/investor-flow-krx-web";
+import { readMarketCaps } from "@/lib/valuation/market-caps";
+import { fetchNaverValuationMarketCaps } from "@/lib/valuation/naver-market-caps";
 import { extractCorpXml, parseCorpCodes } from "@/lib/financials/source";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
 import { addDays, seoulDate, type MarketEvent } from "./calendar";
@@ -141,11 +142,20 @@ export async function collectDartEarnings(now=new Date(), key=process.env.DART_A
     const corpResponse=await dartFetch("corpCode.xml",{},key);
     codes=parseCorpCodes(extractCorpXml(Buffer.from(await corpResponse.arrayBuffer())));
   } catch (error) { throw new Error(`DART 기업 목록 수집 실패: ${error instanceof Error ? error.message : "알 수 없는 오류"}`); }
-  let payload:Record<string,unknown>;
-  try { payload=await createInvestorKrxWebQuery()("MDCSTAT01501",{trdDd:asOf.replaceAll("-",""),mktId:"STK"}); }
-  catch (error) { throw new Error(`KRX 코스피 시총 수집·검증 실패: ${error instanceof Error ? error.message : "알 수 없는 오류"}`); }
-  if(!Array.isArray(payload.OutBlock_1))throw new Error("KRX 코스피 시총 누락");
-  const top=selectTopCompanies(payload.OutBlock_1 as Record<string,unknown>[],codes);
+  let top: Company[];
+  try {
+    const saved = await readMarketCaps().catch(() => null);
+    const caps = saved?.asOf === asOf && saved.securities ? saved : await fetchNaverValuationMarketCaps(asOf);
+    const rows = Object.entries(caps.securities ?? {}).flatMap(([code, security]) => {
+      const close = caps.closes[code], cap = caps.values[code];
+      return security.market === "KOSPI" && close != null && cap != null
+        ? [{ ISU_SRT_CD: code, ISU_ABBRV: security.name, MKT_ID: "STK", MKTCAP: cap, TDD_CLSPRC: close, LIST_SHRS: cap / close }]
+        : [];
+    });
+    top = selectTopCompanies(rows, codes);
+  } catch (error) {
+    throw new Error("코스피 정규장 시총 확인 실패: " + (error instanceof Error ? error.message : "알 수 없는 오류"));
+  }
   const companies:EarningsCompany[]=[], events:MarketEvent[]=[];
   for(const company of top) {
     const filings=await listFilings(company,today,key);

@@ -69,6 +69,22 @@ export async function fetchKrxDailyCloses(code: string, through: string, fetchIm
 
 const numeric = (value: unknown) => typeof value === "number" ? value : typeof value === "string" && /^\d+(?:\.\d+)?$/.test(value) ? Number(value) : NaN;
 
+export async function fetchKrxDailyObservations(code: string, through: string, fetchImpl: typeof fetch = fetch, count = 253) {
+  const { closes, items } = await fetchKrxDailyRows(code, through, fetchImpl, count);
+  return closes.map(({ date, close }) => {
+    const item = items.get(date)!;
+    const reference = numeric(item.basePrice);
+    const change = typeof item.regularMarketChangePrice === "string" || typeof item.regularMarketChangePrice === "number"
+      ? Number(item.regularMarketChangePrice) : NaN;
+    const volume = numeric(item.tradingVolume), turnover = numeric(item.tradingValue);
+    return { date, close,
+      reference: close != null && Number.isSafeInteger(reference) && reference > 0 && close - reference === change ? reference : null,
+      volume: Number.isSafeInteger(volume) && volume >= 0 ? volume : null,
+      turnover: Number.isSafeInteger(turnover) && turnover >= 0 ? turnover : null,
+    };
+  });
+}
+
 /** KRX daily OHLCV, with the explicit 15:30 close rather than the later closingPrice. */
 export async function fetchKrxDailyBars(code: string, through: string, fetchImpl: typeof fetch = fetch, count = 360): Promise<MinerviniBar[]> {
   const { closes, items } = await fetchKrxDailyRows(code, through, fetchImpl, count);

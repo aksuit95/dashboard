@@ -55,7 +55,9 @@ export function validateLiquidityPublication(value: unknown): LiquidityPublicati
       if ((key === "KOSPI" || key === "KOSDAQ") && (krxCloseTime(date) !== "15:30" || (row.close as number) <= 0)) {
         throw new Error(`배포용 시장지표 정규장 종가 오류 · ${key}`);
       }
-      if (fields[key].some(field => !(field === "forcedSalePct" && row[field] === null) && !Number.isFinite(row[field]))) {
+      const nullable = (field: string) => field === "forcedSalePct" ||
+        ((key === "KOSPI" || key === "KOSDAQ") && (field === "turnover" || field === "marketCap"));
+      if (fields[key].some(field => !(nullable(field) && row[field] === null) && !Number.isFinite(row[field]))) {
         throw new Error(`배포용 시장지표 금액·수량 오류 · ${key}`);
       }
       previous = date;

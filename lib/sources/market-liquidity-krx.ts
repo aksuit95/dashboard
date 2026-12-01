@@ -1,3 +1,4 @@
+import { isKrxCashIndexSource } from "@/lib/sources/naver-cash-index";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { krxCloseTime } from "@/config/market-calendar";
@@ -58,7 +59,7 @@ export async function readPublishedCashIndex(market: IndexMarket, from: string, 
     readFile(`${base}.json`, "utf8").then(text => JSON.parse(text) as Point[]),
     readFile(`${base}.meta.json`, "utf8").then(text => JSON.parse(text)), turnoverFromPublication,
   ]);
-  if (metadata.source !== "KRX 정보데이터시스템" || !/^KRX 정규장 (15:30|16:30) KST$/.test(metadata.basis) || !Array.isArray(prices) || metadata.asOf !== prices.at(-1)?.date) throw new Error("저장된 KRX 지수 종가 기준 확인 실패");
+  if (!isKrxCashIndexSource(metadata.source) || !/^KRX 정규장 (15:30|16:30) KST$/.test(metadata.basis) || !Array.isArray(prices) || metadata.asOf !== prices.at(-1)?.date) throw new Error("저장된 KRX 지수 종가 기준 확인 실패");
   const turnover = new Map<string, number>();
   for (const point of savedTurnover) turnover.set(krxDate(point.date), nonNegative(point.value));
   return between(prices.filter(point => regular1530(point.date)).map(point => ({

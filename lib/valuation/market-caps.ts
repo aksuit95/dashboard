@@ -4,7 +4,7 @@ import { createInvestorKrxWebQuery } from "@/lib/sources/investor-flow-krx-web";
 type Row = Record<string, unknown>;
 type Query = (bld: string, params: Record<string, string>) => Promise<Row>;
 export type ValuationMarketCaps = {
-  version: 1; source: "KRX_WEB_VERIFIED"; asOf: string; fetchedAt: string; exchange: "KRX"; priceTime: "15:30 KST" | "16:30 KST";
+  version: 1; source: "KRX_WEB_VERIFIED" | "NAVER_KRX_CLOSE"; asOf: string; fetchedAt: string; exchange: "KRX"; priceTime: "15:30 KST" | "16:30 KST";
   priceBasis: "KRX_REGULAR_CLOSE"; values: Record<string, number | null>; closes: Record<string, number | null>;
   securities?: Record<string, { name: string; market: "KOSPI" | "KOSDAQ" }>;
 };
@@ -12,7 +12,7 @@ export const marketCapsPath = path.join(process.cwd(), "data", "valuation", "mar
 export const marketCapCloseTime = (day: string): "15:30 KST" | "16:30 KST" => day === "2026-11-19" ? "16:30 KST" : "15:30 KST";
 export function validateMarketCaps(value: unknown): ValuationMarketCaps {
   const p = value as ValuationMarketCaps;
-  if (p?.version !== 1 || p.source !== "KRX_WEB_VERIFIED" || p.exchange !== "KRX" || p.priceTime !== marketCapCloseTime(p.asOf) || p.priceBasis !== "KRX_REGULAR_CLOSE" || !/^\d{4}-\d{2}-\d{2}$/.test(p.asOf) || !Number.isFinite(Date.parse(p.fetchedAt)) || !p.values || !p.closes || Object.keys(p.values).length < 10 || Object.keys(p.values).length !== Object.keys(p.closes).length) throw new Error("KRX 시총 파일 형식 오류");
+  if (p?.version !== 1 || (p.source !== "KRX_WEB_VERIFIED" && p.source !== "NAVER_KRX_CLOSE") || p.exchange !== "KRX" || p.priceTime !== marketCapCloseTime(p.asOf) || p.priceBasis !== "KRX_REGULAR_CLOSE" || !/^\d{4}-\d{2}-\d{2}$/.test(p.asOf) || !Number.isFinite(Date.parse(p.fetchedAt)) || !p.values || !p.closes || Object.keys(p.values).length < 10 || Object.keys(p.values).length !== Object.keys(p.closes).length) throw new Error("KRX 시총 파일 형식 오류");
   for (const [code, cap] of Object.entries(p.values)) {
     const close = p.closes[code];
     if (!/^[0-9A-Z]{6}$/.test(code) || !Object.hasOwn(p.closes, code) || !(cap === null && close === null) && (!Number.isSafeInteger(cap) || cap! <= 0 || !Number.isSafeInteger(close) || close! <= 0)) throw new Error("KRX 시총 종목 검증 오류");

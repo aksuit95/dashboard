@@ -1,9 +1,10 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { krxCloseTime } from "@/config/market-calendar";
+import { fetchNaverCashIndex } from "./naver-cash-index";
 import { krxClient } from "./krx-client";
 
-export type IndexBar = { date: string; open: number; high: number; low: number; close: number; volume: number };
+export type IndexBar = { date: string; open: number; high: number; low: number; close: number; volume: number; volumePrecision?: 1000 };
 const markets = { kospi: "1", kosdaq: "2" } as const;
 export const indexBarsPath = path.join(process.cwd(), "data", "index-technical", "bars.json");
 const priceBasis = "KRX_REGULAR_CLOSE_1530";
@@ -58,11 +59,18 @@ export async function collectIndexBars(asOf: string, previous?: IndexBarsPublica
   for (const market of Object.keys(markets) as (keyof typeof markets)[]) {
     const queryStart = extend ? Math.max(start, time(previous.asOf)) : start;
     if (extend) result[market] = previous.markets[market].filter(bar => bar.date >= iso(start) && bar.date < iso(queryStart));
-    for (let cursor = queryStart; cursor <= time(asOf); cursor += 360 * dayMs) {
-      const from = iso(cursor);
-      const through = iso(Math.min(cursor + 359 * dayMs, time(asOf)));
-      const payload = await krxClient.query("MDCSTAT00301", { indIdx: markets[market], indIdx2: "001", strtDd: compact(from), endDd: compact(through) });
-      result[market].push(...parseIndexBars(payload, from, through));
+    if (extend) {
+      const anchor = previous.markets[market].at(-1)!;
+      const bars = await fetchNaverCashIndex(market === "kospi" ? "KOSPI" : "KOSDAQ", anchor.date, asOf);
+      if (bars[0]?.date !== anchor.date || bars[0].close !== anchor.close) throw new Error("이전 KRX 일봉 종가 불일치");
+      result[market].push(anchor, ...bars.slice(1).filter(bar => krxCloseTime(bar.date) === "15:30"));
+    } else {
+      for (let cursor = queryStart; cursor <= time(asOf); cursor += 360 * dayMs) {
+        const from = iso(cursor);
+        const through = iso(Math.min(cursor + 359 * dayMs, time(asOf)));
+        const payload = await krxClient.query("MDCSTAT00301", { indIdx: markets[market], indIdx2: "001", strtDd: compact(from), endDd: compact(through) });
+        result[market].push(...parseIndexBars(payload, from, through));
+      }
     }
     if (result[market].length < 1100 || result[market].at(-1)?.date !== asOf) throw new Error(`${market} KRX 15:30 일봉 이력 부족`);
   }

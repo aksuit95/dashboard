@@ -1,10 +1,12 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import { krxCloseTime } from "@/config/market-calendar";
 import { loadEnv } from "@/lib/env";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { collectMarketFunds, collectMarginLoans, collectFundBalance, collectFundFlows, dateBefore,
   kofiaPublishedAmountUnit, preserveFinerKofiaAmounts, type Dated } from "@/lib/sources/market-liquidity-kofia";
-import { collectCashIndex, collectDerivativeTotals, collectForeignFutures, collectPutCallSeries, collectVolatilityIndex } from "@/lib/sources/market-liquidity-krx";
+import { fetchNaverCashIndex } from "@/lib/sources/naver-cash-index";
+import { collectDerivativeTotals, collectForeignFutures, collectPutCallSeries, collectVolatilityIndex } from "@/lib/sources/market-liquidity-krx";
 import { liquidityPublicationPath, readLiquidityPublication, validateLiquidityPublication, type LiquidityPublication, type PublishedSeries } from "@/lib/sources/market-liquidity-publication";
 
 loadEnv();
@@ -47,9 +49,18 @@ async function main() {
     refreshKofia("주식형 설정원본", () => collectFundBalance(balanceFrom, koreaDay, "principal", amountUnit), previous?.principal),
     refreshKofia("주식형 순자산", () => collectFundBalance(balanceFrom, koreaDay, "nav", amountUnit), previous?.nav),
   ]);
+  async function cashIndex(market: "KOSPI" | "KOSDAQ") {
+    const bars = await fetchNaverCashIndex(market, cashFrom, cashSession);
+    const old = new Map((previous?.[market]?.value ?? []).map(row => [row.date, row]));
+    return bars.filter(row => krxCloseTime(row.date) === "15:30").map(row => {
+      const saved = old.get(row.date);
+      // Volume/amount and capitalization are independent from the index close.
+      return saved?.close === row.close ? saved : { date: row.date, close: row.close, turnover: null, marketCap: null };
+    });
+  }
   const krx = Promise.all([
-    refresh("코스피", () => collectCashIndex("KOSPI", cashFrom, cashSession), previous?.KOSPI),
-    refresh("코스닥", () => collectCashIndex("KOSDAQ", cashFrom, cashSession), previous?.KOSDAQ),
+    refresh("코스피", () => cashIndex("KOSPI"), previous?.KOSPI),
+    refresh("코스닥", () => cashIndex("KOSDAQ"), previous?.KOSDAQ),
     refresh("선물 미결제약정", () => collectDerivativeTotals(derivativeFrom, derivativeSession), previous?.totals),
     refresh("선물 외국인 순매수", () => collectForeignFutures(derivativeFrom, derivativeSession), previous?.foreign),
     refresh("변동성지수", () => collectVolatilityIndex(dateBefore(derivativeSession, 400), derivativeSession), previous?.volatility),

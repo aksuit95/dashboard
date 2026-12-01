@@ -3,6 +3,7 @@ import { krxCloseTime } from "@/config/market-calendar";
 type Market = "KOSPI" | "KOSDAQ";
 type MarketRow = {
   itemCode?: unknown;
+  stockName?: unknown;
   stockEndType?: unknown;
   marketStatus?: unknown;
   stockExchangeType?: { name?: unknown; code?: unknown; zoneId?: unknown };
@@ -40,13 +41,9 @@ export function naverRegularMarketCap(row: MarketRow, market: Market, date: stri
     Number.isSafeInteger(cap) ? { close: regularClose, cap } : null;
 }
 
-export async function collectNaverSectorCaps(
-  market: Market, date: string, rows: { code: string; price: number | null }[], fetchImpl: typeof fetch = fetch,
-): Promise<Record<string, { close: number; cap: number }>> {
-  const pending = new Map(rows.flatMap(({ code, price }) => price != null ? [[code, price] as const] : []));
-  const caps: Record<string, { close: number; cap: number }> = {};
+export async function* readNaverMarketPages(market: Market, fetchImpl: typeof fetch = fetch) {
   const pageSize = 100;
-  for (let page = 1; pending.size > 0; page++) {
+  for (let page = 1; ; page++) {
     const data = await readNaverSectorJson(
       "stocks/marketValue/" + market + "?page=" + page + "&pageSize=" + pageSize, fetchImpl,
     ) as { stocks?: MarketRow[]; page?: number; pageSize?: number; totalCount?: number; stockListCategoryType?: string };
@@ -55,7 +52,18 @@ export async function collectNaverSectorCaps(
         data.stocks.length !== Math.min(pageSize, data.totalCount - (page - 1) * pageSize)) {
       throw new Error("네이버 시총 목록 형식 오류 · " + market);
     }
-    for (const row of data.stocks) {
+    yield data.stocks;
+    if (page * pageSize >= data.totalCount) return;
+  }
+}
+
+export async function collectNaverSectorCaps(
+  market: Market, date: string, rows: { code: string; price: number | null }[], fetchImpl: typeof fetch = fetch,
+): Promise<Record<string, { close: number; cap: number }>> {
+  const pending = new Map(rows.flatMap(({ code, price }) => price != null ? [[code, price] as const] : []));
+  const caps: Record<string, { close: number; cap: number }> = {};
+  for await (const rows of readNaverMarketPages(market, fetchImpl)) {
+    for (const row of rows) {
       if (typeof row.itemCode !== "string") continue;
       const close = pending.get(row.itemCode);
       if (close == null) continue;
@@ -64,7 +72,7 @@ export async function collectNaverSectorCaps(
       caps[row.itemCode] = cap;
       pending.delete(row.itemCode);
     }
-    if (page * pageSize >= data.totalCount) break;
+    if (!pending.size) break;
   }
   return caps;
 }
