@@ -13,6 +13,33 @@ $git = $GitExe
 $branch = $Branch
 if (-not (Test-Path -LiteralPath (Join-Path $runner '.git'))) { throw '브리핑 게시 전용 작업 공간이 없습니다.' }
 if (-not (Test-Path -LiteralPath $source)) { Write-Output '게시할 브리핑이 없습니다.'; exit 0 }
+function Test-FlowRepair($Previous, $Report) {
+  if (@($Previous.flows).Count -ne @($Report.flows).Count) { return $false }
+  $oldFields = @($Previous.PSObject.Properties.Name | Where-Object { $_ -notin 'createdAt', 'flows' })
+  $newFields = @($Report.PSObject.Properties.Name | Where-Object { $_ -notin 'createdAt', 'flows' })
+  if (Compare-Object $oldFields $newFields -CaseSensitive) { return $false }
+  foreach ($field in $oldFields) {
+    if ((ConvertTo-Json -Depth 50 -Compress -InputObject $Previous.$field) -cne
+        (ConvertTo-Json -Depth 50 -Compress -InputObject $Report.$field)) { return $false }
+  }
+  $improved = $false
+  for ($i = 0; $i -lt $Report.flows.Count; $i++) {
+    $before = $Previous.flows[$i]
+    $after = $Report.flows[$i]
+    if ((ConvertTo-Json -Depth 20 -Compress -InputObject $before) -ceq
+        (ConvertTo-Json -Depth 20 -Compress -InputObject $after)) { continue }
+    if ($before.universe -cne $after.universe -or -not $before.error -or $after.error -or @($after.missing).Count -ne 0 -or
+        ($after.points.date -join ',') -cne ($Report.period.days -join ',')) { return $false }
+    foreach ($point in $after.points) {
+      foreach ($value in @($point.individual, $point.foreign, $point.institution)) {
+        if ($value -isnot [int] -and $value -isnot [long] -and $value -isnot [double] -and $value -isnot [decimal]) { return $false }
+      }
+    }
+    $improved = $true
+  }
+  return $improved
+}
+
 Push-Location -LiteralPath $runner
 try {
   & $git -c "safe.directory=$runner" pull --rebase origin $branch
@@ -54,10 +81,15 @@ try {
       $destination = Join-Path $archive $entry[1]
       if ((Test-Path -LiteralPath $destination) -and (Get-FileHash -LiteralPath $entry[0] -Algorithm SHA256).Hash -ne (Get-FileHash -LiteralPath $destination -Algorithm SHA256).Hash) { $mismatch = $true; break }
     }
-    if ($mismatch) { Write-Warning "Keeping existing published briefing: $id"; continue }
+    if ($mismatch) {
+      $existing = Join-Path $archive "$id.json"
+      if (-not (Test-Path -LiteralPath $existing -PathType Leaf)) { Write-Warning "Keeping existing published briefing: $id"; continue }
+      $previous = Get-Content -LiteralPath $existing -Raw -Encoding utf8 | ConvertFrom-Json
+      if (-not (Test-FlowRepair $previous $report)) { Write-Warning "Keeping existing published briefing: $id"; continue }
+    }
     foreach ($entry in $entries) {
       $destination = Join-Path $archive $entry[1]
-      if (-not (Test-Path -LiteralPath $destination)) { Copy-Item -LiteralPath $entry[0] -Destination $destination }
+      if ($mismatch -or -not (Test-Path -LiteralPath $destination)) { Copy-Item -LiteralPath $entry[0] -Destination $destination -Force }
     }
     if ($hasDeletion) { Remove-Item -LiteralPath $deletedPath }
   }

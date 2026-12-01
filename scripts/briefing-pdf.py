@@ -9,7 +9,7 @@ from reportlab.lib.enums import TA_RIGHT
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, KeepTogether, PageBreak
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Table, TableStyle, KeepTogether, PageBreak
 from xml.sax.saxutils import escape
 
 data=json.load(open(sys.argv[1], encoding='utf-8'))
@@ -73,7 +73,9 @@ for f in data['flows']:
     items.append(table(rows,[130,110,110,110]))
     if f['missing']: items.append(para('결측 거래일: '+', '.join(f['missing']),small))
     flow.append(KeepTogether(items))
-flow += [Spacer(1,10),para('정보 제공 및 개인 리서치용이며 투자 권유나 매매 신호가 아닙니다.',small)]
 def page(canvas,doc):
-    canvas.setFont('Malgun',7); canvas.setFillColor(colors.HexColor('#61717c')); canvas.drawRightString(A4[0]-17*mm,11*mm,str(doc.page))
+    canvas.setFont('Malgun',7)
+    canvas.setFillColor(colors.HexColor('#61717c'))
+    canvas.drawString(17*mm,11*mm,'정보 제공 및 개인 리서치용이며 투자 권유나 매매 신호가 아닙니다.')
+    canvas.drawRightString(A4[0]-17*mm,11*mm,str(doc.page))
 SimpleDocTemplate(sys.argv[2],pagesize=A4,leftMargin=17*mm,rightMargin=17*mm,topMargin=15*mm,bottomMargin=16*mm,title='시장 브리핑').build(flow,onFirstPage=page,onLaterPages=page)

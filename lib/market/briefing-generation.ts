@@ -22,6 +22,17 @@ export async function buildLocalBriefing(type: Report["type"], date: string, roo
   return report;
 }
 
+export function fillMissingBriefingFlows(saved: Report, current: Report): Report | null {
+  if (saved.type !== current.type || saved.period.end !== current.period.end ||
+      saved.period.days.join(",") !== current.period.days.join(",")) return null;
+  const flows = saved.flows.map(flow => flow.error
+    ? current.flows.find(item => item.universe === flow.universe && !item.error) ?? flow
+    : flow);
+  return flows.some((flow, i) => flow !== saved.flows[i])
+    ? { ...saved, flows, createdAt: current.createdAt }
+    : null;
+}
+
 async function briefingPython() {
   const configured = process.env.BRIEFING_PYTHON;
   if (configured && await fs.access(configured).then(() => true).catch(() => false)) return configured;
