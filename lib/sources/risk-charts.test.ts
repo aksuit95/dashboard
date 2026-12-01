@@ -50,6 +50,15 @@ describe("risk charts", () => {
     expect(vix.error).toContain("수집 실패");
   });
 
+  it("retains the latest common Treasury date when only one maturity is updated", async () => {
+    files.set("us2y.meta.json", { ...files.get("us2y.meta.json") as object, status: "error" });
+    files.set("us10y.json", [...files.get("us10y.json") as object[], { date: "2026-11-23", value: 4.6 }]);
+    files.set("us10y.meta.json", { ...files.get("us10y.meta.json") as object, asOf: "2026-11-23" });
+    const [, , spread] = await loadRiskCharts(new Date("2026-11-24T10:00:00+09:00"));
+    expect(spread.asOf).toBe("2026-11-20");
+    expect(spread.error).toContain("2026-11-23 금리 갱신");
+  });
+
   it.each(["wrong-source", "wrong-date", "duplicate", "future"])("rejects an invalid publication: %s", async (kind) => {
     if (kind === "wrong-source") files.set("vix.meta.json", { ...files.get("vix.meta.json") as object, source: "Yahoo Finance ^SOX" });
     if (kind === "wrong-date") files.set("vix.meta.json", { ...files.get("vix.meta.json") as object, asOf: "2026-11-19" });

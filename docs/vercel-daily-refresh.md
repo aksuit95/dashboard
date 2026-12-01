@@ -2,8 +2,8 @@
 
 | 항목 | 한국시간 | 실행 위치 |
 | --- | --- | --- |
-| NASDAQ·S&P 500 이격도와 VIX·SOX | 매일 오전 9시. 미반영 지표만 오전 10시와 11시 재시도 | GitHub Actions `market-indicators-us.yml` (`0 0 * * *`, `0 1,2 * * *`, UTC) |
-| 미국 ADR·환율·국채 금리 | 매일 오전 9시 | GitHub Actions `market-indicators-us.yml` (`0 0 * * *`, UTC) |
+| NASDAQ·S&P 500 이격도와 VIX·SOX·미국 장단기 금리차 | 매일 오전 9시. 미반영 지표만 오전 10시와 11시 재시도 | GitHub Actions `market-indicators-us.yml` (`0 0 * * *`, `0 1,2 * * *`, UTC) |
+| 미국 ADR·환율 | 매일 오전 9시 | GitHub Actions `market-indicators-us.yml` (`0 0 * * *`, UTC) |
 | 한국 프록시 종가·섹터·미너비니·시가총액 | 평일 오후 4시 | GitHub Actions `sector-daily.yml` (`0 7 * * 1-5`, UTC) |
 | CNN 공포·탐욕 지수 | 매일 오전 10시 | Vercel Cron `/api/cron/fear-greed` (`0 1 * * *`, UTC) |
 

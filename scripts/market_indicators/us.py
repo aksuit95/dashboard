@@ -83,6 +83,19 @@ def collect_index(start, end, symbol, now=None, fetch=None):
             raise ValueError(f"{expected} 미국 일봉과 정규장 종가 불일치")
     return points
 
+def latest_treasury_session(now):
+    text = (Path(__file__).resolve().parents[2] / 'config/market-calendar.ts').read_text(encoding='utf-8')
+    holidays = set(re.findall(r'"(\d{4}-\d{2}-\d{2})"', text.split('export const US_TREASURY_HOLIDAYS', 1)[1].split(';', 1)[0]))
+    years = {int(date[:4]) for date in holidays}
+    clock = eastern_time(now.timestamp())
+    day = clock.date() - dt.timedelta(days=clock.hour < 17)
+    for _ in range(15):
+        if day.year not in years: raise ValueError('미국 국채 공표 캘린더 업데이트 필요')
+        if day.weekday() < 5 and day.isoformat() not in holidays: return day
+        day -= dt.timedelta(days=1)
+    raise ValueError('최근 미국 국채 금리 공표일 확인 실패')
+
+
 NS={'m':'http://schemas.microsoft.com/ado/2007/08/dataservices/metadata','d':'http://schemas.microsoft.com/ado/2007/08/dataservices'}
 def collect_treasury(start, end, maturity, fetch=None):
     fields={'10':'BC_10YEAR','2':'BC_2YEAR'}

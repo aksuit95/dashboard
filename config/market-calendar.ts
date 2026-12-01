@@ -35,6 +35,14 @@ export const US_HOLIDAYS: Record<string, string> = {
 };
 // https://www.nyse.com/trade/hours-calendars
 export const US_EARLY_CLOSE = new Set(["2026-11-27", "2026-12-24", "2027-11-26"]);
+// Treasury publishes on Good Friday and skips federal holidays such as Columbus Day and Veterans Day.
+// https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
+export const US_TREASURY_HOLIDAYS = new Set([
+  "2026-01-01", "2026-01-19", "2026-02-16", "2026-05-25", "2026-06-19", "2026-07-03",
+  "2026-09-07", "2026-10-12", "2026-11-11", "2026-11-26", "2026-12-25",
+  "2027-01-01", "2027-01-18", "2027-02-15", "2027-05-31", "2027-06-18", "2027-07-05",
+  "2027-09-06", "2027-10-11", "2027-11-11", "2027-11-25", "2027-12-24", "2027-12-31",
+]);
 // Do not infer exceptional opening hours before an exchange notice is verified.
 export const KR_UNCONFIRMED: Record<string, string> = {
   "2026-01-02": "연초 개장 시간 확인 필요",

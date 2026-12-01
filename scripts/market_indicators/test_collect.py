@@ -144,6 +144,32 @@ class TestMarketIndicators(unittest.TestCase):
                         self.assertEqual(meta['asOf'], '2026-11-27' if name in failures else '2026-11-30')
                         self.assertEqual(meta['status'], 'error' if name in failures else 'ok')
 
+    def test_treasury_waits_for_new_rows_and_skips_published_maturities(self):
+        with tempfile.TemporaryDirectory() as temp:
+            target = Path(temp)
+            previous = [{'date':'2026-11-27','value':4.5}]
+            for name, years in [('us2y','2'), ('us10y','10')]:
+                (target/f'{name}.json').write_text(json.dumps(previous),encoding='utf-8')
+                (target/f'{name}.meta.json').write_text(json.dumps({
+                    'status':'ok','source':'미국 재무부',
+                    'basis':f'{years}년 만기 국채 파 수익률(%) · 뉴욕 약 15:30 호가 기준','asOf':'2026-11-27',
+                }),encoding='utf-8')
+            now = dt.datetime(2026,12,1,0,tzinfo=dt.timezone.utc)
+            latest = {'date':'2026-11-30','value':4.74}
+            with patch.object(collect,'DEST',target), patch.object(us,'collect_treasury') as fetch:
+                fetch.side_effect = lambda _, __, maturity: previous + ([latest] if maturity == '2' else [])
+                self.assertEqual(collect.run(now=now,only={'us2y','us10y'}), ['us10y'])
+                self.assertEqual(json.loads((target/'us10y.json').read_text(encoding='utf-8')), previous)
+                fetch.reset_mock()
+                fetch.side_effect = None
+                fetch.return_value = previous + [latest]
+                self.assertEqual(collect.run(now=now+dt.timedelta(hours=1),only={'us2y','us10y'}), [])
+                fetch.assert_called_once_with(dt.date(2026,11,27),dt.date(2026,11,30),'10')
+
+    def test_treasury_calendar_uses_federal_holidays(self):
+        self.assertEqual(us.latest_treasury_session(dt.datetime(2026,11,12,0,tzinfo=dt.timezone.utc)), dt.date(2026,11,10))
+        self.assertEqual(us.latest_treasury_session(dt.datetime(2026,4,4,0,tzinfo=dt.timezone.utc)), dt.date(2026,4,3))
+
     def test_treasury_reads_rate_not_price(self):
         xml=b'''<feed xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices"><m:properties><d:NEW_DATE>2026-11-06T00:00:00</d:NEW_DATE><d:BC_10YEAR>4.86</d:BC_10YEAR><d:BC_2YEAR>4.51</d:BC_2YEAR></m:properties></feed>'''
         data=us.collect_treasury(dt.date(2026,1,1),dt.date(2026,11,6),'10',lambda _:xml)

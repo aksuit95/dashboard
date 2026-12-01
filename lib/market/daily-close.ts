@@ -1,4 +1,4 @@
-import { US_EARLY_CLOSE, US_HOLIDAYS } from "@/config/market-calendar";
+import { US_EARLY_CLOSE, US_HOLIDAYS, US_TREASURY_HOLIDAYS } from "@/config/market-calendar";
 import { localDate, shiftDate, zonedTime } from "@/lib/market/market-hours";
 
 /** 마지막으로 지난 서울 16:00 갱신 시점. 장중·주말에는 직전 평일 종가까지만 허용한다. */
@@ -27,12 +27,24 @@ export function usCloseDate(now = new Date()): string {
   }
 }
 
+function lastSeoulMorningRefresh(now: Date): number {
+  const date = localDate(now.getTime());
+  const refresh = zonedTime(date, 540, "Asia/Seoul");
+  return refresh <= now.getTime() ? refresh : zonedTime(shiftDate(date, -1), 540, "Asia/Seoul");
+}
+
 /** Publish completed US closes with the daily 09:00 Seoul US indicators refresh. */
 export function usRefreshDate(now = new Date()): string {
-  const seoulDate = localDate(now.getTime());
-  let refresh = zonedTime(seoulDate, 540, "Asia/Seoul");
-  if (refresh > now.getTime()) refresh = zonedTime(shiftDate(seoulDate, -1), 540, "Asia/Seoul");
-  return usCloseDate(new Date(refresh));
+  return usCloseDate(new Date(lastSeoulMorningRefresh(now)));
+}
+
+export function usTreasuryRefreshDate(now = new Date()): string {
+  let date = localDate(lastSeoulMorningRefresh(now), "America/New_York");
+  for (;;) {
+    const weekday = new Date(`${date}T12:00:00Z`).getUTCDay();
+    if (weekday !== 0 && weekday !== 6 && !US_TREASURY_HOLIDAYS.has(date)) return date;
+    date = shiftDate(date, -1);
+  }
 }
 
 export function nextUsRefreshDelay(now = new Date()): number {
