@@ -20,4 +20,18 @@ describe("disparity publications", () => {
       expect(item.series50).toHaveLength(11);
     }
   });
+
+  it("keeps the last validated US series when post-close data is delayed", async () => {
+    vi.mocked(readFile).mockImplementation(async file => {
+      const name = String(file);
+      if (!name.endsWith(".meta.json")) return JSON.stringify(dates) as never;
+      return JSON.stringify({
+        status: "error", source: name.includes("nasdaq") ? "Yahoo Finance ^IXIC" : "Yahoo Finance ^GSPC",
+        basis: "미국 정규장 종가 · 뉴욕 거래일 (ET)", asOf: dates.at(-1)?.date,
+      }) as never;
+    });
+    const result = await loadDisparityIndicators(new Date("2026-12-01T06:05:00+09:00"));
+    expect(result[2]).toMatchObject({ error: false, latest50: 100, asOf: dates.at(-1)?.date });
+    expect(result[2].warning).toContain("2026-11-30 종가 갱신 지연");
+  });
 });

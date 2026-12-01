@@ -82,14 +82,42 @@ class TestMarketIndicators(unittest.TestCase):
     def test_us_index_excludes_intraday_and_uses_new_york_dates(self):
         utc=dt.timezone.utc
         ts=lambda s:int(dt.datetime.fromisoformat(s).replace(tzinfo=utc).timestamp())
-        sample={'chart':{'result':[{'meta':{'symbol':'^IXIC','currency':'USD','exchangeTimezoneName':'America/New_York','instrumentType':'INDEX'},'timestamp':[ts('2026-11-06T14:30:00'),ts('2026-11-09T14:30:00')],'indicators':{'quote':[{'close':[25000,26000]}]}}]}}
+        sample={'chart':{'result':[{'meta':{'symbol':'^IXIC','currency':'USD','exchangeTimezoneName':'America/New_York','instrumentType':'INDEX','regularMarketTime':ts('2026-11-09T21:01:00'),'regularMarketPrice':26000},'timestamp':[ts('2026-11-06T14:30:00'),ts('2026-11-09T14:30:00')],'indicators':{'quote':[{'close':[25000,26000]}]}}]}}
         start,end=dt.date(2026,11,1),dt.date(2026,11,9)
         data=us.collect_index(start,end,'^IXIC',dt.datetime(2026,11,9,19,tzinfo=utc),lambda _:sample)
         self.assertEqual(data,[{'date':'2026-11-06','value':25000}])
-        data=us.collect_index(start,end,'^IXIC',dt.datetime(2026,11,9,23,tzinfo=utc),lambda _:sample)
+        now=dt.datetime(2026,11,9,21,5,tzinfo=utc)
+        data=us.collect_index(start,end,'^IXIC',now,lambda _:sample)
         self.assertEqual(data[-1]['date'],'2026-11-09')
+        meta=sample['chart']['result'][0]['meta']
+        meta['regularMarketPrice']=25000
+        with self.assertRaisesRegex(ValueError,'일봉과 정규장 종가 불일치'):
+            us.collect_index(start,end,'^IXIC',now,lambda _:sample)
+        meta['regularMarketPrice']=26000
+        meta['regularMarketTime']=ts('2026-11-09T20:59:59')
+        with self.assertRaisesRegex(ValueError,'종가 시각 미확인'):
+            us.collect_index(start,end,'^IXIC',now,lambda _:sample)
         self.assertEqual(us.eastern_time(ts('2026-03-08T06:59:00')).hour,1)
         self.assertEqual(us.eastern_time(ts('2026-03-08T07:00:00')).hour,3)
+    def test_disparity_close_respects_dst_early_close_and_holidays(self):
+        for moment,expected in [
+            ('2026-10-29T19:59:59','2026-10-28'),
+            ('2026-10-29T20:00:00','2026-10-29'),
+            ('2026-11-27T17:59:59','2026-11-25'),
+            ('2026-11-27T18:00:00','2026-11-27'),
+            ('2027-01-01T21:05:00','2026-12-31'),
+            ('2027-11-26T18:05:00','2027-11-26'),
+        ]:
+            now=dt.datetime.fromisoformat(moment).replace(tzinfo=dt.timezone.utc)
+            self.assertEqual(us.latest_index_session(now,cash_close=True).isoformat(),expected)
+
+    def test_scheduled_disparity_skips_before_close_and_on_holidays(self):
+        with patch.object(us,'collect_index') as fetch:
+            for now in [dt.datetime(2026,11,30,18,5,tzinfo=dt.timezone.utc),
+                        dt.datetime(2026,11,26,21,5,tzinfo=dt.timezone.utc)]:
+                self.assertEqual(collect.run(now=now,only={'nasdaq','sp500'},us_close_only=True),[])
+            fetch.assert_not_called()
+
     def test_treasury_reads_rate_not_price(self):
         xml=b'''<feed xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices"><m:properties><d:NEW_DATE>2026-11-06T00:00:00</d:NEW_DATE><d:BC_10YEAR>4.86</d:BC_10YEAR><d:BC_2YEAR>4.51</d:BC_2YEAR></m:properties></feed>'''
         data=us.collect_treasury(dt.date(2026,1,1),dt.date(2026,11,6),'10',lambda _:xml)

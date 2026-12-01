@@ -27,8 +27,14 @@ export const US_HOLIDAYS: Record<string, string> = {
   "2026-05-25": "Memorial Day", "2026-06-19": "Juneteenth",
   "2026-07-03": "Independence Day (observed)", "2026-09-07": "Labor Day",
   "2026-11-26": "Thanksgiving", "2026-12-25": "Christmas Day",
+  "2027-01-01": "New Year’s Day", "2027-01-18": "Martin Luther King Jr. Day",
+  "2027-02-15": "Presidents Day", "2027-03-26": "Good Friday",
+  "2027-05-31": "Memorial Day", "2027-06-18": "Juneteenth (observed)",
+  "2027-07-05": "Independence Day (observed)", "2027-09-06": "Labor Day",
+  "2027-11-25": "Thanksgiving", "2027-12-24": "Christmas Day (observed)",
 };
-export const US_EARLY_CLOSE = new Set(["2026-11-27", "2026-12-24"]);
+// https://www.nyse.com/trade/hours-calendars
+export const US_EARLY_CLOSE = new Set(["2026-11-27", "2026-12-24", "2027-11-26"]);
 // Do not infer exceptional opening hours before an exchange notice is verified.
 export const KR_UNCONFIRMED: Record<string, string> = {
   "2026-01-02": "연초 개장 시간 확인 필요",

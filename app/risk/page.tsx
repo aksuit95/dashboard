@@ -6,6 +6,8 @@ import { loadRiskCharts } from "@/lib/sources/risk-charts";
 import { RangeChart } from "@/components/RangeChart";
 import { formatNumber } from "@/lib/format";
 
+export const dynamic = "force-dynamic";
+
 function formatPlain(value: number | null) {
   return value == null ? "—" : formatNumber(value);
 }
@@ -26,7 +28,7 @@ export default async function RiskPage() {
             <h2 className="font-medium">{item.name}</h2>
             <p className="mt-1 text-xs text-zinc-500">{item.asOf ? `기준일 ${item.asOf} · ${item.basis}` : `데이터 없음 · ${item.basis}`}</p>
             {item.fetchedAt ? <p className="mt-1 text-xs text-zinc-500">수집 시각 {new Date(item.fetchedAt).toLocaleString("ko-KR", { timeZone: "Asia/Seoul" })} KST</p> : null}
-            {item.error ? <p role="status" className="mt-1 text-xs text-amber-300">종가 데이터를 불러오지 못했습니다.</p> : null}
+            {item.error || item.warning ? <p role="status" className="mt-1 text-xs text-amber-300">{item.warning ?? "종가 데이터를 불러오지 못했습니다."}</p> : null}
             <p className="mt-1 text-sm text-zinc-400">25일 {formatPlain(item.latest25)} · 50일 {formatPlain(item.latest50)}</p>
             <div className="mt-3">
               <p className="mb-1 text-xs text-zinc-500">50일 이격도</p>
@@ -35,7 +37,7 @@ export default async function RiskPage() {
           </section>
         ))}
       </div>
-      <p className="mt-6 text-xs text-zinc-500">미국 지표는 매일 오전 9시 KST 이후 자동 수집·배포합니다. 휴장일에는 직전 완료 거래일 종가를 표시합니다.</p>
+      <p className="mt-6 text-xs text-zinc-500">나스닥·S&amp;P 500 이격도는 뉴욕 정규장 마감 5분 뒤부터 수집을 시도합니다. 아래 VIX·반도체 지수·국채 금리는 오전 9시 KST 배치에서 갱신합니다.</p>
       <div className="mt-4 grid gap-4 lg:grid-cols-2">
         {charts.map(item => <section key={item.id} className="rounded-xl border border-white/10 bg-[#151a22] p-4">
           <h2 className="font-medium">{item.name}</h2>

@@ -10,15 +10,26 @@ import xml.etree.ElementTree as ET
 
 UTC = dt.timezone.utc
 
-def latest_index_session(now):
-    """Use completed US sessions with a conservative 17:00 ET publication cutoff."""
+def regular_close_time(day, early_closes):
+    return dt.time(13 if day.isoformat() in early_closes else 16)
+
+
+def us_calendar():
     text = (Path(__file__).resolve().parents[2] / 'config/market-calendar.ts').read_text(encoding='utf-8')
-    year = int(re.search(r'CALENDAR_YEAR\s*=\s*(\d{4})', text).group(1))
     holidays = set(re.findall(r'"(\d{4}-\d{2}-\d{2})"\s*:', text.split('export const US_HOLIDAYS', 1)[1].split('};', 1)[0]))
+    early_closes = set(re.findall(r'"(\d{4}-\d{2}-\d{2})"', text.split('export const US_EARLY_CLOSE', 1)[1].split(';', 1)[0]))
+    return holidays, early_closes
+
+
+def latest_index_session(now, *, cash_close=False):
+    """NASDAQ/S&P close at 16:00 ET (13:00 early); VIX/SOX keep their publication cutoff."""
+    holidays, early_closes = us_calendar()
+    years = {int(date[:4]) for date in holidays}
     clock = eastern_time(now.timestamp())
-    day = clock.date() - dt.timedelta(days=clock.hour < 17)
+    cutoff = regular_close_time(clock.date(), early_closes) if cash_close else dt.time(17)
+    day = clock.date() - dt.timedelta(days=clock.time() < cutoff)
     for _ in range(15):
-        if day.year != year: raise ValueError('미국 거래 캘린더 업데이트 필요')
+        if day.year not in years: raise ValueError('미국 거래 캘린더 업데이트 필요')
         if day.weekday() < 5 and day.isoformat() not in holidays: return day
         day -= dt.timedelta(days=1)
     raise ValueError('최근 미국 거래일 확인 실패')
@@ -47,16 +58,29 @@ def collect_index(start, end, symbol, now=None, fetch=None):
     if meta.get('symbol') != symbol or meta.get('currency') != 'USD' or meta.get('exchangeTimezoneName') != timezone or meta.get('instrumentType') != 'INDEX': raise ValueError('미국 지수 심볼·시간대 오류')
     timestamps=result['timestamp']; closes=result['indicators']['quote'][0]['close']
     if len(timestamps)!=len(closes): raise ValueError('미국 지수 일봉 길이 불일치')
-    ny_now=eastern_time(now.timestamp()); values={}
+    is_disparity = symbol in ('^IXIC', '^GSPC')
+    ny_now = eastern_time(now.timestamp())
+    expected = min(end, latest_index_session(now, cash_close=is_disparity))
+    values = {}
     for stamp,close in zip(timestamps,closes):
         day=eastern_time(stamp).date()
-        if not start <= day <= end or close is None or day > ny_now.date() or (day == ny_now.date() and ny_now.hour < 17): continue
+        if not start <= day <= expected or close is None: continue
         if not isinstance(close,(int,float)) or isinstance(close,bool) or not math.isfinite(close) or close<=0 or day.isoformat() in values: raise ValueError('미국 지수 날짜·값 오류')
         values[day.isoformat()]=close
     points=[{'date':d,'value':v} for d,v in sorted(values.items())]
     if not points: raise ValueError('확정된 미국 지수 종가 없음')
-    expected = min(end, latest_index_session(now))
     if points[-1]['date'] != expected.isoformat(): raise ValueError(f"미국 지수 종가 지연: {points[-1]['date']} (필요 {expected})")
+    if is_disparity and expected == ny_now.date():
+        reported_at = meta.get('regularMarketTime')
+        reported_close = meta.get('regularMarketPrice')
+        if type(reported_at) is not int or not 0 < reported_at <= now.timestamp():
+            raise ValueError(f"{expected} 미국 정규장 종가 시각 미확인")
+        quote_clock = eastern_time(reported_at)
+        _, early_closes = us_calendar()
+        if quote_clock.date() != expected or quote_clock.time() < regular_close_time(expected, early_closes):
+            raise ValueError(f"{expected} 미국 정규장 종가 시각 미확인")
+        if type(reported_close) not in (int, float) or not math.isclose(points[-1]['value'], reported_close, abs_tol=0.005):
+            raise ValueError(f"{expected} 미국 일봉과 정규장 종가 불일치")
     return points
 
 NS={'m':'http://schemas.microsoft.com/ado/2007/08/dataservices/metadata','d':'http://schemas.microsoft.com/ado/2007/08/dataservices'}

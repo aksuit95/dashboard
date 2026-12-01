@@ -1,0 +1,58 @@
+name: Collect US disparity after market close
+
+on:
+  schedule:
+    - cron: '5 13 * * 1-5'
+      timezone: 'America/New_York'
+    - cron: '5 16 * * 1-5'
+      timezone: 'America/New_York'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sector-daily-production
+  cancel-in-progress: false
+
+jobs:
+  collect-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Collect completed NASDAQ and S&P 500 closes
+        id: indicators
+        continue-on-error: true
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          args=(--only nasdaq sp500)
+          if [[ "$EVENT" == "schedule" ]]; then args+=(--us-close-only); fi
+          for attempt in 1 2 3 4 5; do
+            if python scripts/market_indicators/collect.py "${args[@]}"; then exit 0; fi
+            if [[ "$attempt" != '5' ]]; then sleep 180; fi
+          done
+          exit 1
+      - name: Publish validated results
+        env:
+          OWNER: ${{ github.repository_owner }}
+          OWNER_ID: ${{ github.event.repository.owner.id }}
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git add -- public/data/market-indicators-live/{nasdaq,sp500}{,.meta}.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --author="$OWNER <$OWNER_ID+$OWNER@users.noreply.github.com>" -m 'chore(data): publish US disparity closes'
+          git fetch origin "$BRANCH"
+          git rebase "origin/$BRANCH"
+          git push origin "HEAD:$BRANCH"
+      - name: Report delayed or failed sources
+        if: steps.indicators.outcome == 'failure'
+        run: exit 1

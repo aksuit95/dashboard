@@ -14,6 +14,7 @@ import us
 
 ROOT = Path(__file__).resolve().parents[2]
 DEST = ROOT / 'public/data/market-indicators-live'
+US_DISPARITY = {'nasdaq', 'sp500'}
 
 def validate(points, start, end, allow_zero=False):
     if not isinstance(points, list) or not points: raise ValueError('데이터가 비어 있습니다')
@@ -38,9 +39,15 @@ def atomic(file, value):
     finally:
         if name and os.path.exists(name): os.unlink(name)
 
-def run(end=None, now=None, only=None):
+def run(end=None, now=None, only=None, us_close_only=False):
     now = now or dt.datetime.now(dt.timezone.utc)
     us_end = us.eastern_time(now.timestamp()).date()
+    if us_close_only:
+        if not only or not only <= US_DISPARITY:
+            raise ValueError('--us-close-only는 나스닥·S&P 500 수집에만 사용할 수 있습니다')
+        if us.latest_index_session(now, cash_close=True) != us_end:
+            print(f'{us_end} 미국 정규장 완료 전 또는 휴장 · 수집 건너뜀')
+            return []
     us_indexes = {'nasdaq','sp500','vix','sox'}
     us_only = only is not None and only <= us_indexes | {'us10y','us2y'}
     if us_only:
@@ -89,7 +96,10 @@ def run(end=None, now=None, only=None):
                 validate(old_points, dt.date.fromisoformat(old_points[0]['date']), us_end if name in us_indexes else end)
                 if old_meta.get('asOf') != old_points[-1]['date']: raise ValueError('기존 이력 기준일 불일치')
                 query_start = dt.date.fromisoformat(old_points[-1]['date'])
-                if name in ('kospi','kosdaq') and query_start == end and old_meta.get('status') == 'ok':
+                if old_meta.get('status') == 'ok' and (
+                    (name in ('kospi','kosdaq') and query_start == end)
+                    or (name in US_DISPARITY and query_start == us.latest_index_session(now, cash_close=True))
+                ):
                     print(f'{name}: 변경 없음')
                     continue
             points, fetched = collect()
@@ -128,9 +138,11 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='KRX 정규장 및 환율 이력을 수집합니다')
     parser.add_argument('--through', help='최신 완료 거래일 확인용 YYYY-MM-DD')
     parser.add_argument('--only', nargs='+', choices=['kospi','kosdaq','adr_kospi','adr_kosdaq','usdkrw','nasdaq','sp500','vix','sox','us10y','us2y'])
+    parser.add_argument('--us-close-only', action='store_true', help='뉴욕 당일 정규장이 완료된 경우에만 이격도 종가 수집')
     args = parser.parse_args()
     try:
-        bad = run(dt.date.fromisoformat(args.through) if args.through else None, only=set(args.only) if args.only else None)
+        bad = run(dt.date.fromisoformat(args.through) if args.through else None,
+                  only=set(args.only) if args.only else None, us_close_only=args.us_close_only)
         raise SystemExit(1 if bad else 0)
     except Exception as error:
         print(f'수집 중단: {error}')
