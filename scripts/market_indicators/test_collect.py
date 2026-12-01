@@ -111,12 +111,38 @@ class TestMarketIndicators(unittest.TestCase):
             now=dt.datetime.fromisoformat(moment).replace(tzinfo=dt.timezone.utc)
             self.assertEqual(us.latest_index_session(now,cash_close=True).isoformat(),expected)
 
-    def test_scheduled_disparity_skips_before_close_and_on_holidays(self):
-        with patch.object(us,'collect_index') as fetch:
-            for now in [dt.datetime(2026,11,30,18,5,tzinfo=dt.timezone.utc),
-                        dt.datetime(2026,11,26,21,5,tzinfo=dt.timezone.utc)]:
-                self.assertEqual(collect.run(now=now,only={'nasdaq','sp500'},us_close_only=True),[])
-            fetch.assert_not_called()
+    def test_hourly_retries_fetch_only_unpublished_index_closes(self):
+        with tempfile.TemporaryDirectory() as temp:
+            target = Path(temp)
+            symbols = {'nasdaq':'^IXIC','sp500':'^GSPC','vix':'^VIX','sox':'^SOX'}
+            previous = [{'date':'2026-11-27','value':100}]
+            for name, symbol in symbols.items():
+                (target/f'{name}.json').write_text(json.dumps(previous),encoding='utf-8')
+                (target/f'{name}.meta.json').write_text(json.dumps({
+                    'status':'ok','source':f'Yahoo Finance {symbol}',
+                    'basis':'미국 정규장 종가 · 뉴욕 거래일 (ET)','asOf':'2026-11-27',
+                }),encoding='utf-8')
+
+            def provider(_start, _end, symbol, now):
+                if (symbol == '^VIX' and now.hour < 2) or (symbol == '^SOX' and now.hour == 0):
+                    raise ValueError('delayed close')
+                return previous + [{'date':'2026-11-30','value':110}]
+
+            with patch.object(collect,'DEST',target), patch.object(us,'collect_index',side_effect=provider) as fetch:
+                for hour, failures, calls in [
+                    (0, ['vix','sox'], ['^IXIC','^GSPC','^VIX','^SOX']),
+                    (1, ['vix'], ['^VIX','^SOX']),
+                    (2, [], ['^VIX']),
+                    (3, [], []),
+                ]:
+                    fetch.reset_mock()
+                    now = dt.datetime(2026,12,1,hour,tzinfo=dt.timezone.utc)
+                    self.assertEqual(collect.run(now=now,only=set(symbols)), failures)
+                    self.assertEqual([call.args[2] for call in fetch.call_args_list], calls)
+                    for name in symbols:
+                        meta = json.loads((target/f'{name}.meta.json').read_text(encoding='utf-8'))
+                        self.assertEqual(meta['asOf'], '2026-11-27' if name in failures else '2026-11-30')
+                        self.assertEqual(meta['status'], 'error' if name in failures else 'ok')
 
     def test_treasury_reads_rate_not_price(self):
         xml=b'''<feed xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices"><m:properties><d:NEW_DATE>2026-11-06T00:00:00</d:NEW_DATE><d:BC_10YEAR>4.86</d:BC_10YEAR><d:BC_2YEAR>4.51</d:BC_2YEAR></m:properties></feed>'''

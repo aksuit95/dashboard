@@ -37,7 +37,7 @@ export default async function RiskPage() {
           </section>
         ))}
       </div>
-      <p className="mt-6 text-xs text-zinc-500">나스닥·S&amp;P 500 이격도는 뉴욕 정규장 마감 5분 뒤부터 수집을 시도합니다. 아래 VIX·반도체 지수·국채 금리는 오전 9시 KST 배치에서 갱신합니다.</p>
+      <p className="mt-6 text-xs text-zinc-500">나스닥·S&amp;P 500 이격도와 VIX·필라델피아 반도체 지수는 오전 9시 KST에 수집합니다. 미반영 지표는 오전 10시와 11시에 다시 확인합니다. 미국 국채 금리는 오전 9시 배치에서 갱신합니다.</p>
       <div className="mt-4 grid gap-4 lg:grid-cols-2">
         {charts.map(item => <section key={item.id} className="rounded-xl border border-white/10 bg-[#151a22] p-4">
           <h2 className="font-medium">{item.name}</h2>

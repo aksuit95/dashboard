@@ -2,8 +2,8 @@
 
 | 항목 | 한국시간 | 실행 위치 |
 | --- | --- | --- |
-| NASDAQ·S&P 500 이격도 | 정규장 마감 5분 뒤 수집 시도. 서머타임 05:05, 표준시 06:05. 조기 폐장 시 동일하게 마감 5분 뒤 | GitHub Actions `market-disparity-us-close.yml` (뉴욕 시간 13:05·16:05, 휴장 및 마감 전 건너뜀) |
-| 미국 ADR·환율·VIX·SOX·국채 금리 | 매일 오전 9시 | GitHub Actions `market-indicators-us.yml` (`0 0 * * *`, UTC). NASDAQ·S&P 500 종가가 누락되었으면 이 배치에서 다시 수집 |
+| NASDAQ·S&P 500 이격도와 VIX·SOX | 매일 오전 9시. 미반영 지표만 오전 10시와 11시 재시도 | GitHub Actions `market-indicators-us.yml` (`0 0 * * *`, `0 1,2 * * *`, UTC) |
+| 미국 ADR·환율·국채 금리 | 매일 오전 9시 | GitHub Actions `market-indicators-us.yml` (`0 0 * * *`, UTC) |
 | 한국 프록시 종가·섹터·미너비니·시가총액 | 평일 오후 4시 | GitHub Actions `sector-daily.yml` (`0 7 * * 1-5`, UTC) |
 | CNN 공포·탐욕 지수 | 매일 오전 10시 | Vercel Cron `/api/cron/fear-greed` (`0 1 * * *`, UTC) |
 
@@ -11,7 +11,7 @@
 
 GitHub 예약 및 Vercel 배포는 지연될 수 있습니다. `KRX_API_KEY`는 GitHub Actions Secrets에 필요합니다. `npm run proxy-close:export`로 로컬에서 수동 수집할 수 있습니다. 화면 조회는 배포된 파일만 읽습니다. 데이터 수집 전에 가격·과거 이력을 KRX 정규장 기준으로 확인하며 기존 Yahoo 국내 가격이나 통합 종가 캐시는 사용하지 않습니다.
 
-NASDAQ·S&P 500은 해당 뉴욕 거래일의 정규장 종료 이후 발행된 시세와 일봉 종가가 일치하면 게시합니다. 원본이 늦으면 3분 간격으로 최대 네 번 다시 확인합니다.
+NASDAQ·S&P 500은 해당 뉴욕 거래일의 정규장 종료 이후 발행된 시세와 일봉 종가가 일치하면 게시합니다. 각 지수는 최신 완료 거래일의 정상 저장본이 있으면 원본을 다시 요청하지 않습니다.
 
 VIX·SOX는 `public/data/market-indicators-live/{vix,sox}.json`과 대응하는 `.meta.json`을 사용합니다. 페이지 조회 중 Yahoo를 직접 호출하던 `risk-history-us-v1` 캐시는 사용하지 않습니다. 수집기는 요청한 심볼·USD 통화·지수 유형·거래소 시간대(VIX Chicago, SOX New York), 완료 거래일과 최신성까지 확인합니다. 뉴욕 17시 전의 당일 일봉은 제외합니다. 원본 응답이 최신 완료 거래일보다 뒤처지면 기존 파일을 유지하고 실패를 기록합니다. 화면은 수집 실패나 게시본 지연을 경고하고 마지막 유효 종가와 실제 수집 시각을 표시합니다. 수동 복구는 `python scripts/market_indicators/collect.py --only vix sox`입니다.
 

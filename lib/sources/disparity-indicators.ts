@@ -2,7 +2,7 @@ import { isKrxCashIndexSource } from "@/lib/sources/naver-cash-index";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { disparity, disparitySeries } from "@/lib/market/series";
-import { usCloseDate } from "@/lib/market/daily-close";
+import { usCloseDate, usRefreshDate } from "@/lib/market/daily-close";
 
 const markets = [
   { id: "kospi", name: "KOSPI", source: "KRX 정보데이터시스템", basis: "KRX 정규장 15:30 KST" },
@@ -12,7 +12,8 @@ const markets = [
 ] as const;
 
 export async function loadDisparityIndicators(now = new Date()) {
-  const expectedUsClose = usCloseDate(now);
+  const completedUsClose = usCloseDate(now);
+  const expectedUsClose = usRefreshDate(now);
   return Promise.all(markets.map(async market => {
     const isUs = market.id === "nasdaq" || market.id === "sp500";
     try {
@@ -33,7 +34,7 @@ export async function loadDisparityIndicators(now = new Date()) {
         previous = point.date;
         return { date: point.date, close: point.value };
       });
-      if (previous !== meta.asOf || (isUs && previous > expectedUsClose)) throw new Error("inconsistent date");
+      if (previous !== meta.asOf || (isUs && previous > completedUsClose)) throw new Error("inconsistent date");
       const closes = bars.map(bar => bar.close);
       const warning = isUs && previous < expectedUsClose
         ? `${expectedUsClose} 종가 갱신 ${meta.status === "error" ? "지연" : "대기"} · 마지막으로 확인된 종가를 표시합니다.`
