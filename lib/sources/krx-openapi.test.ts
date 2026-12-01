@@ -18,6 +18,19 @@ describe("KRX official Open API", () => {
     expect(await requestKrxOpenApi("sto/stk_bydd_trd", "20261102", fetcher)).toHaveLength(1);
     await expect(requestKrxOpenApi("sto/stk_bydd_trd", "20261103", async () => Response.json({ OutBlock_1: [{ BAS_DD: "20261102" }] }))).rejects.toThrow("기준일 불일치");
   });
+  it("requests the stock master for the exact date even without a BAS_DD response field", async () => {
+    vi.stubEnv("KRX_API_KEY", "test-private-key");
+    const listing = { ISU_SRT_CD: "086520", MKT_TP_NM: "KOSDAQ" };
+    const fetcher: typeof fetch = async url => {
+      expect(String(url)).toBe("https://data-dbg.krx.co.kr/svc/apis/sto/ksq_isu_base_info?basDd=20261130");
+      return Response.json({ OutBlock_1: [listing] });
+    };
+    await expect(requestKrxOpenApi("sto/ksq_isu_base_info", "20261130", fetcher)).resolves.toEqual([listing]);
+    await expect(requestKrxOpenApi("sto/stk_isu_base_info", "20261130", async () =>
+      Response.json({ OutBlock_1: [{ ...listing, BAS_DD: "20261127" }] }),
+    )).rejects.toThrow("기준일 불일치");
+  });
+
   it("explains individual approval on 401 and never returns raw response or secrets", async () => {
     vi.stubEnv("KRX_API_KEY", "test-private-key");
     await expect(requestKrxOpenApi("idx/kospi_dd_trd", "20261102", async () => new Response("test-private-key", { status: 401 }))).rejects.toThrow("개별 이용 승인");

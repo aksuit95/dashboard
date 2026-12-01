@@ -17,7 +17,9 @@ export default async function StockRadarPage() {
     else if (snapshot?.asOf !== expected) notice = `${expected} 기준 자료가 아직 게시되지 않았습니다.`;
     else {
       stale = false;
-      notice = snapshot.source === "NAVER_KRX_CLOSE" ? `네이버 KRX 종가로 먼저 집계했습니다. 보통주 목록 기준일은 ${snapshot.universeAsOf}이며, KRX 일별매매정보가 확인되면 갱신합니다.` : null;
+      notice = snapshot.universeAsOf < snapshot.asOf
+        ? `${snapshot.asOf} 종가로 집계했습니다. 보통주 목록은 ${snapshot.universeAsOf} 기준이며, 거래일에 맞는 목록을 확인하면 갱신합니다.`
+        : null;
     }
   } catch {
     notice = "최근 KRX 거래일을 확인 중입니다.";

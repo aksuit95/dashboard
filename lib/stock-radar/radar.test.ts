@@ -1,5 +1,5 @@
 import { extendRadarSeries } from "./naver-publication";
-import type { RadarRow, RadarSnapshot } from "./model";
+import type { RadarRow } from "./model";
 import { describe, expect, it } from "vitest";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { buildRadarSnapshot, marketCapFromNaverListedShares, parseNaverRadarQuote, parseRadarQuotes, parseRadarSecurities, radarCloseTime, type KrxRadarDay, type KrxRadarQuote, type RadarSecurity } from "./krx";
@@ -115,11 +115,27 @@ describe("closing stock radar", () => {
 
 it("carries a verified radar history forward and breaks or adjusts a discontinuity", () => {
   const row = { code: "005930", close: 100, marketCap: 10000 } as RadarRow;
-  const saved = { series: { "005930": { prices: [90, 100], adjustedFrom: null } } } as unknown as RadarSnapshot;
+  const saved = { asOf: "2026-11-27", series: { "005930": { prices: [90, 100], adjustedFrom: null } } };
   const date = "2026-11-30";
   const quote = { date, close: 110, reference: 100, volume: 1, turnover: 110 };
   expect(extendRadarSeries(saved, row, [date], new Map([[date, quote]])).prices).toEqual([90, 100, 110]);
   const split = { ...quote, close: 55, reference: 50 };
   expect(extendRadarSeries(saved, row, [date], new Map([[date, split]])).prices).toEqual([55]);
   expect(extendRadarSeries(saved, row, [date], new Map([[date, split]]), 11000)).toEqual({ prices: [45, 50, 55], adjustedFrom: date });
+});
+
+it("replaces the saved close on a same-session retry without duplicating or readjusting history", () => {
+  const date = "2026-11-30";
+  const row = { code: "005930", close: 55, marketCap: 11000 } as RadarRow;
+  const saved = {
+    asOf: date,
+    series: { "005930": { prices: [45, 50, 55], adjustedFrom: date } },
+  };
+  const corrected = { date, close: 57, reference: 50, volume: 1, turnover: 57 };
+
+  expect(extendRadarSeries(saved, row, [date], new Map([[date, corrected]]), 11400))
+    .toEqual({ prices: [45, 50, 57], adjustedFrom: date });
+  expect(saved.series["005930"].prices).toEqual([45, 50, 55]);
+  expect(extendRadarSeries(saved, row, [date], new Map()))
+    .toEqual({ prices: [], adjustedFrom: null });
 });

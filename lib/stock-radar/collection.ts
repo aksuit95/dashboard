@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { atomicJson } from "@/lib/financials/source";
+import { localDate } from "@/lib/market/market-hours";
 import { createInvestorKrxWebQuery } from "@/lib/sources/investor-flow-krx-web";
 import { krxClient } from "@/lib/sources/krx-client";
 import { fetchKrxDailyCloses } from "@/lib/sources/krx-daily-prices";
@@ -24,6 +25,13 @@ function cachePath(date: string) {
 
 function webMarketMatches(market: RadarMarket, value: unknown) {
   return value === market || (market === "KOSDAQ" && value === "KOSDAQ GLOBAL");
+}
+
+function parseListings(listings: Record<string, unknown>[], market: RadarMarket, date: string) {
+  return parseRadarSecurities(listings.map(row => {
+    if (!webMarketMatches(market, row.MKT_TP_NM)) throw new Error(`${date} ${market} KRX 종목기본정보 시장 불일치`);
+    return { ...row, MKT_TP_NM: market, LIST_DD: String(row.LIST_DD ?? "").replaceAll("/", "-") };
+  }), market, date);
 }
 
 export async function addMarketCapsToLegacyRadar(snapshot: RadarSnapshot): Promise<RadarSnapshot> {
@@ -137,17 +145,32 @@ async function collectWebUniverse(day: KrxRadarDay) {
     const listings = await krxClient.query("MDCSTAT01901", { mktId: webMarketIds[market] });
     if (!Array.isArray(listings.OutBlock_1)) throw new Error(`${date} ${market} KRX 웹 종목기본정보 누락`);
     const matched = listings.OutBlock_1.filter(row => Object.hasOwn(day.markets[market], row.ISU_SRT_CD));
-    if (matched.length !== Object.keys(day.markets[market]).length) throw new Error(`${date} ${market} KRX 웹 종목기본정보 누락`);
-    const securities = parseRadarSecurities(matched.map(row => {
-      if (!webMarketMatches(market, row.MKT_TP_NM)) throw new Error(`${date} ${market} KRX 웹 종목기본정보 시장 불일치`);
-      return { ...row, MKT_TP_NM: market, LIST_DD: String(row.LIST_DD ?? "").replaceAll("/", "-") };
-    }), market, date);
+    const matchedCodes = new Set(matched.map(row => row.ISU_SRT_CD));
+    const missing = Object.keys(day.markets[market]).filter(code => !matchedCodes.has(code));
+    if (missing.length) throw new Error(`${date} ${market} KRX 웹 종목기본정보 ${missing.length}종목 누락 · ${missing.slice(0, 30).join(", ")}`);
+    const securities = parseListings(matched, market, date);
     if (securities.length < 100) throw new Error(`${date} ${market} KRX 웹 보통주 목록 누락`);
     return securities;
   }));
   const securities = results.flat();
   if (new Set(securities.map(item => item.code)).size !== securities.length) throw new Error("KRX 웹 보통주 목록 중복");
   return securities;
+}
+
+export async function collectDatedRadarUniverse(date: string, benchmarks: Benchmarks) {
+  try {
+    const groups = await Promise.all(radarMarkets.map(async market => {
+      const service = market === "KOSPI" ? "sto/stk_isu_base_info" : "sto/ksq_isu_base_info";
+      const listings = await requestKrxOpenApi(service, date.replaceAll("-", ""));
+      return parseListings(listings, market, date);
+    }));
+    return groups.flat();
+  } catch (error) {
+    if (date !== localDate(Date.now())) throw error;
+    // The web master has no date parameter. Only use it on the same date and verify its codes against that session.
+    console.log(`${date} KRX 날짜별 종목 목록 확인 보류 · ${(error as Error).message}`);
+    return collectWebUniverse(await collectWebQuotes(date, benchmarks));
+  }
 }
 
 async function collectHistoricalDay(date: string, benchmarks: Benchmarks, useWebFallback: boolean) {

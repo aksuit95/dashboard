@@ -20,17 +20,18 @@ async function main() {
   const useWebFallback = process.argv.includes("--krx-web-fallback");
   const previous = await readStockRadar();
   if (previous && previous.asOf > asOf) throw new Error("KRX 레이더 기준일 역행");
-  if (!force && previous?.asOf === asOf && previous.version === 2 && previous.aboveSma20) {
+  const hasLatestPrices = previous?.asOf === asOf && previous.version === 2 && previous.aboveSma20 != null;
+  if (!force && !useKrxWeb && hasLatestPrices && previous.universeAsOf === asOf) {
     await publishIndexBreadth(previous);
     console.log(`${asOf} KRX 레이더 저장본 유지`);
     return;
   }
   const snapshot = !force && !useKrxWeb && previous?.version === 1 && previous.source === "NAVER_KRX_CLOSE" && previous.asOf === asOf && asOf === localDate(Date.now())
     ? await addMarketCapsToLegacyRadar(previous)
-    : !useKrxWeb && previous && previous.asOf < asOf
-      ? await collectNaverStockRadar(asOf, previous)
+    : !useKrxWeb && previous
+      ? await collectNaverStockRadar(asOf, previous, !force && hasLatestPrices)
       : await collectStockRadar(asOf, { force, useKrxWeb, useWebFallback });
-  if (previous?.asOf === asOf &&
+  if (useKrxWeb && previous?.asOf === asOf &&
       ((previous.source === "KRX_OPEN_API" && snapshot.source !== "KRX_OPEN_API") ||
        (previous.source === "KRX_WEB_VERIFIED" && snapshot.source === "NAVER_KRX_CLOSE"))) {
     throw new Error(`${asOf} 기존 검증된 KRX 저장본 유지`);

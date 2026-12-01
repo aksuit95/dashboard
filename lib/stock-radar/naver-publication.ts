@@ -1,22 +1,23 @@
-import { localDate } from "@/lib/market/market-hours";
-import { krxClient } from "@/lib/sources/krx-client";
 import { fetchKrxDailyCloses, fetchKrxDailyObservations } from "@/lib/sources/krx-daily-prices";
 import { fetchNaverKrxStockBatch } from "@/lib/sources/naver-market-live";
 import { readMarketCaps } from "@/lib/valuation/market-caps";
-import { marketCapFromNaverListedShares, parseRadarSecurities, radarCloseTime, radarHistoryLength, radarMarkets } from "./krx";
+import { collectDatedRadarUniverse } from "./collection";
+import { marketCapFromNaverListedShares, radarCloseTime, radarHistoryLength, radarMarkets } from "./krx";
 import { calculateRadarMetrics, radarPeriods, type RadarRow, type RadarSnapshot } from "./model";
 
 type Observation = Awaited<ReturnType<typeof fetchKrxDailyObservations>>[number];
 
-export function extendRadarSeries(previous: RadarSnapshot, row: RadarRow, days: string[], observations: Map<string, Observation>, lastCap: number | null = null) {
+export function extendRadarSeries(previous: Pick<RadarSnapshot, "asOf" | "series">, row: RadarRow, days: string[], observations: Map<string, Observation>, lastCap: number | null = null) {
   const saved = previous.series[row.code];
   let prices = saved?.prices.slice() ?? [];
   let adjustedFrom = saved?.adjustedFrom ?? null;
-  let prior = row.close;
+  const recollect = days[0] === previous.asOf;
+  if (recollect) prices.pop();
+  let prior = recollect ? prices.at(-1) ?? null : row.close;
   for (const date of days) {
     const point = observations.get(date);
     if (point?.reference == null || point.reference !== prior || !point.volume) {
-      const ratio = days.length === 1 && row.marketCap && row.close && lastCap && point?.close
+      const ratio = !recollect && days.length === 1 && row.marketCap && row.close && lastCap && point?.close
         ? (row.marketCap / row.close) / (lastCap / point.close) : null;
       if (ratio && point?.volume && point.reference != null && (ratio <= 0.9 || ratio >= 1.1) &&
           Math.abs(row.close! * ratio - point.reference) < 1e-8) {
@@ -33,54 +34,49 @@ export function extendRadarSeries(previous: RadarSnapshot, row: RadarRow, days: 
   return { prices: prices.slice(-radarHistoryLength), adjustedFrom };
 }
 
-async function currentUniverse(asOf: string, previous: RadarSnapshot): Promise<RadarRow[] | null> {
-  if (localDate(Date.now()) !== asOf) return null;
+async function currentUniverse(asOf: string, previous: RadarSnapshot, benchmarks: Parameters<typeof collectDatedRadarUniverse>[1]) {
+  if (previous.universeAsOf === asOf) return null;
   try {
+    const securities = await collectDatedRadarUniverse(asOf, benchmarks);
+    for (const market of radarMarkets) {
+      const count = securities.filter(row => row.market === market).length;
+      const before = previous.rows.filter(row => row.market === market).length;
+      if (count < Math.max(100, before * 0.9)) throw new Error(`${market} KRX 상장 목록 검증 범위 부족 · ${count}/${before}`);
+    }
+    if (new Set(securities.map(row => row.code)).size !== securities.length) throw new Error("KRX 상장 목록 중복");
     const known = new Map(previous.rows.map(row => [row.code, row]));
-    const groups = await Promise.all(radarMarkets.map(async market => {
-      const data = await krxClient.query("MDCSTAT01901", { mktId: market === "KOSPI" ? "STK" : "KSQ" });
-      if (!Array.isArray(data.OutBlock_1)) throw new Error("KRX 상장 목록 누락");
-      const listings = data.OutBlock_1.map(row => ({
-        ...row,
-        MKT_TP_NM: market === "KOSDAQ" && row.MKT_TP_NM === "KOSDAQ GLOBAL" ? market : row.MKT_TP_NM,
-        LIST_DD: String(row.LIST_DD ?? "").replaceAll("/", "-"),
-      }));
-      const now = parseRadarSecurities(listings, market, asOf);
-      if (now.length < previous.rows.filter(row => row.market === market).length * 0.9) {
-        throw new Error("KRX 상장 목록 검증 범위 부족");
-      }
-      return now.map(({ code, name, market }): RadarRow => {
-        const old = known.get(code);
-        return old?.market === market ? { ...old, name } : {
-          code, name, market, close: null, marketCap: null, turnover: null,
-          metrics: { "1m": null, "3m": null, "52w": null },
-        };
-      });
-    }));
-    const members = groups.flat();
-    if (new Set(members.map(row => row.code)).size !== members.length) throw new Error("KRX 상장 목록 중복");
-    return members;
+    return securities.map(({ code, name, market }): RadarRow => {
+      const old = known.get(code);
+      return old?.market === market ? { ...old, name } : {
+        code, name, market, close: null, marketCap: null, turnover: null,
+        metrics: { "1m": null, "3m": null, "52w": null },
+      };
+    });
   } catch (error) {
-    console.log("KRX 상장 목록 확인 보류 · 기존 검증 목록 사용 · " + (error as Error).message);
+    console.log(`${asOf} KRX 상장 목록 확인 보류 · ${previous.universeAsOf} 목록 사용 · ${(error as Error).message}`);
     return null;
   }
 }
 
-export async function collectNaverStockRadar(asOf: string, previous: RadarSnapshot): Promise<RadarSnapshot> {
+export async function collectNaverStockRadar(asOf: string, previous: RadarSnapshot, refreshUniverseOnly = false): Promise<RadarSnapshot> {
   const [kospi, kosdaq] = await Promise.all(["005930", "086520"].map(code => fetchKrxDailyCloses(code, asOf, fetch, radarHistoryLength + 10)));
   const calendar = kospi.map(row => row.date);
   if (kosdaq.length !== calendar.length || kosdaq.some((row, index) => row.date !== calendar[index])) {
     throw new Error("코스피·코스닥 거래일 이력 불일치");
   }
   if (!calendar.includes(previous.asOf)) throw new Error("레이더 이전 검증 이력과 거래일 연결 실패");
-  const days = calendar.filter(date => date > previous.asOf);
+  const days = asOf === previous.asOf ? [asOf] : calendar.filter(date => date > previous.asOf);
   const dates = calendar.filter(date => radarCloseTime(date) === "15:30").slice(-radarHistoryLength);
   const priorDates = dates.filter(date => date <= previous.asOf);
   if (!days.length || dates.length !== radarHistoryLength || dates.at(-1) !== asOf ||
       priorDates.some((date, index) => date !== previous.dates.at(index - priorDates.length))) {
     throw new Error("레이더 KRX 거래일 순서 불일치");
   }
-  const refreshed = await currentUniverse(asOf, previous);
+  const refreshed = await currentUniverse(asOf, previous, {
+    KOSPI: new Map(kospi.map(point => [point.date, point.close])),
+    KOSDAQ: new Map(kosdaq.map(point => [point.date, point.close])),
+  });
+  if (refreshUniverseOnly && asOf === previous.asOf && !refreshed) return previous;
   const universe = refreshed ?? previous.rows;
   const storedCaps = await readMarketCaps().catch(() => null);
   const series: RadarSnapshot["series"] = {};
@@ -97,7 +93,7 @@ export async function collectNaverStockRadar(asOf: string, previous: RadarSnapsh
   for (let i = 0; i < universe.length; i += 24) {
     await Promise.all(universe.slice(i, i + 24).map(async row => {
       const daily = await fetchKrxDailyObservations(row.code, asOf, fetch, days.length).catch(() => []);
-      const latest = daily.at(-1);
+      const latest = daily.find(day => day.date === asOf);
       const close = latest?.close ?? null;
       const savedCap = storedCaps?.asOf === asOf && storedCaps.closes[row.code] === close && storedCaps.securities?.[row.code]?.market === row.market
         ? storedCaps.values[row.code] : null;
