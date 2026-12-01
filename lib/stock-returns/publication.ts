@@ -33,18 +33,33 @@ export async function collectStockReturns(asOf: string): Promise<StockReturnsPub
   const current = saved?.asOf === asOf ? saved : await fetchNaverValuationMarketCaps(asOf);
   const history = Object.fromEntries(Object.values(baseDates).map(date => [date, { closes: {} }])) as Record<string, Pick<ValuationMarketCaps, "closes">>;
   const codes = Object.keys(current.closes).filter(code => current.closes[code] !== null);
-  let matched = 0;
-  for (let i = 0; i < codes.length; i += 32) {
-    await Promise.all(codes.slice(i, i + 32).map(async code => {
-      const series = await fetchKrxDailyCloses(code, asOf, fetch, 253).catch(() => []);
-      if (series.at(-1)?.close !== current.closes[code]) return;
-      matched++;
-      const pricing = new Map(series.map(day => [day.date, day.close]));
-      for (const [date, day] of Object.entries(history)) day.closes[code] = pricing.get(date) ?? null;
+  const matched = new Set<string>();
+  const errors = new Map<string, number>();
+  async function collect(candidates: string[], workers: number) {
+    let next = 0, completed = 0;
+    await Promise.all(Array.from({ length: workers }, async () => {
+      while (next < candidates.length) {
+        const code = candidates[next++];
+        try {
+          const series = await fetchKrxDailyCloses(code, asOf, fetch, 253);
+          if (series.at(-1)?.close !== current.closes[code]) throw new Error("당일 종가 대조 불일치");
+          const pricing = new Map(series.map(day => [day.date, day.close]));
+          for (const [date, day] of Object.entries(history)) day.closes[code] = pricing.get(date) ?? null;
+          matched.add(code);
+        } catch (error) {
+          const reason = (error as Error).message.replace(/^[0-9A-Z]{6} /, "");
+          errors.set(reason, (errors.get(reason) ?? 0) + 1);
+        }
+        if (++completed % 500 === 0) console.log("네이버 KRX 종목 비교", completed, "/", candidates.length, "종가 일치", matched.size);
+      }
     }));
-    if ((i + 32) % 480 === 0) console.log("네이버 KRX 종목 비교", i + 32, "/", codes.length);
   }
-  if (matched < codes.length * 0.9) throw new Error("네이버 KRX 종목 비교 이력 부족");
+  await collect(codes, 12);
+  if (matched.size < codes.length * 0.9) await collect(codes.filter(code => !matched.has(code)), 6);
+  if (matched.size < codes.length * 0.9) {
+    const common = [...errors].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([reason, count]) => reason + " " + count + "건").join(", ");
+    throw new Error("네이버 KRX 종목 비교 이력 부족 " + matched.size + "/" + codes.length + " · " + common);
+  }
   return buildStockReturns(current, history, baseDates);
 }
 export async function readStockReturns(): Promise<StockReturnsPublication | null> {
