@@ -1,4 +1,4 @@
-name: Collect Korean market liquidity and derivatives
+name: Collect Korean market indices and derivatives
 
 on:
   schedule:
@@ -32,7 +32,7 @@ jobs:
         env:
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
-        run: npx tsx jobs/market-liquidity-export.ts
+        run: npx tsx jobs/market-liquidity-export.ts --krx-only
       - name: Publish available results and trigger Vercel deployment
         shell: bash
         env:

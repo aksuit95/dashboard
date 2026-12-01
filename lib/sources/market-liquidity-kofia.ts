@@ -1,9 +1,23 @@
 import { readHttpsResponse } from "./https-response";
+import { minerviniSession } from "@/lib/market/minervini-session";
+import { zonedTime } from "@/lib/market/market-hours";
 
 const origin = "https://freesis.kofia.or.kr";
 export const kofiaStatisticsUrl = `${origin}/stats/siteMap.do`;
 export const kofiaPublishedAmountUnit = 1_000_000;
 type AmountUnit = 1 | typeof kofiaPublishedAmountUnit;
+
+export function kofiaReleaseWindow(now: Date) {
+  try {
+    const publicationDay = minerviniSession(now, 18 * 60 + 30);
+    return {
+      cutoff: zonedTime(publicationDay, 18 * 60 + 30, "Asia/Seoul"),
+      expected: minerviniSession(new Date(`${publicationDay}T00:00:00+09:00`)),
+    };
+  } catch {
+    return null;
+  }
+}
 
 export type Dated = { date: string };
 type Row = Record<string, unknown>;
@@ -102,8 +116,9 @@ export function parseFundFlows(payload: unknown, from: string, through: string, 
 const compact = (date: string) => date.replaceAll("-", "");
 
 function freeSis(object: string, from: string, through: string, unit: AmountUnit, filters: Record<string, string> = {}): Promise<unknown> {
+  const signal = AbortSignal.timeout(12_000);
   return readHttpsResponse(`${origin}/meta/getMetaDataList.do`, {
-    method: "POST", cache: "no-store", signal: AbortSignal.timeout(12_000),
+    method: "POST", cache: "no-store", signal,
     headers: { "content-type": "application/json", accept: "application/json", referer: `${origin}/` },
     body: JSON.stringify({ dmSearch: { tmpV40: String(unit), tmpV41: "1", tmpV1: "D", tmpV45: compact(from), tmpV46: compact(through), OBJ_NM: object, ...filters } }),
   }, async response => {
@@ -113,6 +128,9 @@ function freeSis(object: string, from: string, through: string, unit: AmountUnit
     } catch (error) {
       throw new Error("금투협 통계 JSON 응답 오류", { cause: error });
     }
+  }).catch(error => {
+    if (signal.aborted) throw new Error("FreeSIS 응답 시간 초과 (12초)", { cause: error });
+    throw error;
   });
 }
 

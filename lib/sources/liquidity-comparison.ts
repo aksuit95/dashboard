@@ -26,10 +26,11 @@ export async function readLiquidityComparison(): Promise<SupplementalIndicator[]
       const value = getValue(row);
       return value !== null && Number.isFinite(value) ? [{ date: row.date, value }] : [];
     });
+    const seriesError = publication?.check?.error ?? error;
     return {
       group,
       definition: { id, label, color, unit, rawGroup, axis: "right", calendar: "KRX", sourceUrl: source.sourceUrl, change: differenceUnit ? "absolute" : "return", differenceUnit },
-      data: { points, ...(error ? { error } : {}), meta: { status: error ? "error" : points.length ? "ok" : "not_configured", source: source.source, basis: source.basis,
+      data: { points, ...(seriesError ? { error: seriesError } : {}), meta: { status: seriesError ? "error" : points.length ? "ok" : "not_configured", source: source.source, basis: source.basis,
         asOf: points.at(-1)?.date, coverageStart: points[0]?.date, fetchedAt: publication?.collectedAt } },
     };
   }

@@ -3,7 +3,7 @@ import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
 
 const nextConfig: NextConfig = {
   serverExternalPackages: ["node:sqlite"],
-  outputFileTracingIncludes: { "/etf-holdings": ["./data/etf/holdings.json"], "/api/investor-flow/pension": ["./data/pension/board.json"], "/risk": ["./public/data/market-indicators-live/*.json"], "/adr": ["./data/adr/board.json", "./data/market-liquidity/board.json"], "/events": ["./data/events/board.json"], "/api/proxy/adr-premium": ["./data/proxy-close/board.json"], "/api/proxy/samsung-preferred": ["./data/proxy-close/board.json"], "/api/minervini": ["./data/minervini/board.json"], "/api/valuation/us-sectors": ["./data/us-sectors/board.json"],
+  outputFileTracingIncludes: { "/etf-holdings": ["./data/etf/holdings.json"], "/api/investor-flow/pension": ["./data/pension/board.json"], "/risk": ["./public/data/market-indicators-live/*.json"], "/adr": ["./data/adr/board.json", "./data/market-liquidity/board.json", "./data/market-liquidity/kofia.json"], "/events": ["./data/events/board.json"], "/api/proxy/adr-premium": ["./data/proxy-close/board.json"], "/api/proxy/samsung-preferred": ["./data/proxy-close/board.json"], "/api/minervini": ["./data/minervini/board.json"], "/api/valuation/us-sectors": ["./data/us-sectors/board.json"],
     "/api/briefing": ["./public/data/market-indicators-live/kospi*.json", "./public/data/market-indicators-live/kosdaq*.json", "./data/sectors/board.json", "./data/investor-flow/board.json"],
     "/api/briefing/automatic": ["./public/data/briefing-archive/*.json"],
     "/api/briefing/automatic/pdf": ["./public/data/briefing-archive/*.json"],
@@ -13,7 +13,7 @@ const nextConfig: NextConfig = {
     "/api/valuation/sectors": ["./data/sectors/board.json", "./data/sectors/index-daily.json", "./data/sectors/market-caps.json"],
     "/api/investor-flow": ["./data/investor-flow/board.json"],
     "/api/investor-flow/toss": ["./data/investor-flow/board.json"],
-    "/market-liquidity": ["./data/market-liquidity/board.json"],
+    "/market-liquidity": ["./data/market-liquidity/board.json", "./data/market-liquidity/kofia.json"],
     "/api/stock-returns": ["./data/stock-returns/board.json"],
     "/stock-radar": ["./data/stock-radar/board.json"],
     "/index-technical": ["./data/index-technical/*.json", "./data/adr/board.json"],

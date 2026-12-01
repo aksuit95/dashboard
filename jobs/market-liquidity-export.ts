@@ -3,19 +3,24 @@ import path from "node:path";
 import { krxCloseTime } from "@/config/market-calendar";
 import { loadEnv } from "@/lib/env";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
-import { collectMarketFunds, collectMarginLoans, collectFundBalance, collectFundFlows, dateBefore,
-  kofiaPublishedAmountUnit, preserveFinerKofiaAmounts, type Dated } from "@/lib/sources/market-liquidity-kofia";
+import { dateBefore, type Dated } from "@/lib/sources/market-liquidity-kofia";
 import { fetchNaverCashIndex } from "@/lib/sources/naver-cash-index";
 import { collectDerivativeTotals, collectForeignFutures, collectPutCallSeries, collectVolatilityIndex } from "@/lib/sources/market-liquidity-krx";
-import { liquidityPublicationPath, readLiquidityPublication, validateLiquidityPublication, type LiquidityPublication, type PublishedSeries } from "@/lib/sources/market-liquidity-publication";
-
-loadEnv();
+import { liquidityPublicationPath, readBaseLiquidityPublication, validateLiquidityPublication, type LiquidityPublication, type PublishedSeries } from "@/lib/sources/market-liquidity-publication";
+import { refreshKofiaPublication } from "./market-liquidity-kofia-export";
 
 async function main() {
   const now = new Date();
-  const koreaDay = new Date(now.getTime() + 9 * 3_600_000).toISOString().slice(0, 10);
+  const kofiaOnly = process.argv.includes("--kofia-only");
+  const krxOnly = process.argv.includes("--krx-only");
+  if (kofiaOnly) {
+    await refreshKofiaPublication(now, process.argv.includes("--retry-kofia"));
+    return;
+  }
+  const previous = await readBaseLiquidityPublication();
+  loadEnv();
+  const kofia = krxOnly ? Promise.resolve(previous) : refreshKofiaPublication(now, false, previous);
   const cashSession = reviewedCloseSession(now, 0), derivativeSession = reviewedCloseSession(now, 160);
-  const previous = await readLiquidityPublication();
 
   async function refresh<T extends Dated>(name: string, collect: () => Promise<T[]>, saved?: PublishedSeries<T>): Promise<PublishedSeries<T>> {
     let failure: unknown;
@@ -35,20 +40,7 @@ async function main() {
     return saved;
   }
 
-  const fundFrom = dateBefore(koreaDay, 400), balanceFrom = dateBefore(koreaDay, 100);
   const cashFrom = dateBefore(cashSession, 400), derivativeFrom = dateBefore(derivativeSession, 95);
-  const amountUnit = kofiaPublishedAmountUnit;
-  function refreshKofia<T extends Dated>(name: string, collect: () => Promise<T[]>, saved?: PublishedSeries<T>) {
-    return refresh(name, async () => preserveFinerKofiaAmounts(await collect(), saved?.value ?? []), saved);
-  }
-  const kofia = Promise.all([
-    refreshKofia("투자자예탁금", () => collectMarketFunds(fundFrom, koreaDay, amountUnit), previous?.balance),
-    refreshKofia("신용융자", () => collectMarginLoans(fundFrom, koreaDay, amountUnit), previous?.loans),
-    refreshKofia("주식형 순설정액", () => collectFundFlows(fundFrom, koreaDay, true, amountUnit), previous?.including),
-    refreshKofia("주식형 순설정액 ETF 제외", () => collectFundFlows(fundFrom, koreaDay, false, amountUnit), previous?.excluding),
-    refreshKofia("주식형 설정원본", () => collectFundBalance(balanceFrom, koreaDay, "principal", amountUnit), previous?.principal),
-    refreshKofia("주식형 순자산", () => collectFundBalance(balanceFrom, koreaDay, "nav", amountUnit), previous?.nav),
-  ]);
   async function cashIndex(market: "KOSPI" | "KOSDAQ") {
     const bars = await fetchNaverCashIndex(market, cashFrom, cashSession);
     const old = new Map((previous?.[market]?.value ?? []).map(row => [row.date, row]));
@@ -65,7 +57,10 @@ async function main() {
     refresh("선물 외국인 순매수", () => collectForeignFutures(derivativeFrom, derivativeSession), previous?.foreign),
     refresh("변동성지수", () => collectVolatilityIndex(dateBefore(derivativeSession, 400), derivativeSession), previous?.volatility),
   ]);
-  const [[balance, loans, including, excluding, principal, nav], [KOSPI, KOSDAQ, totals, foreign, volatility]] = await Promise.all([kofia, krx]);
+  const [collectedKofia, [KOSPI, KOSDAQ, totals, foreign, volatility]] = await Promise.all([kofia, krx]);
+  const legacyKofia = previous ?? collectedKofia;
+  if (!legacyKofia) throw new Error("초기 통합 스냅샷에는 금투협 자료가 필요합니다.");
+  const { balance, loans, including, excluding, principal, nav } = legacyKofia;
   const putCall = await refresh("풋·콜 거래량 비율", async () => {
     const { ratio, ratioMissing } = await collectPutCallSeries(totals.value);
     if (ratioMissing) throw new Error(`거래량 대조 실패 ${ratioMissing}일`);

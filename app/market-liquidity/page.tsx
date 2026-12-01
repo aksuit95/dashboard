@@ -64,13 +64,16 @@ function Notices({ errors }: { errors: (string | null)[] }) {
   return messages.length ? <p role="status" className="my-4 text-sm text-amber-300">{messages.join(" · ")}</p> : null;
 }
 
-type DatedSeries = { value: { date: string }[] | null; collectedAt: string | null };
+type DatedSeries = { value: { date: string }[] | null; collectedAt: string | null; checkedAt?: string | null };
 
 function LiquidityFreshness({ sources, basisDetail }: { sources: DatedSeries[]; basisDetail?: string }) {
   const available = sources.filter(source => source.value?.length);
   const basis = latestDataTime(available.map(source => source.value?.at(-1)?.date));
+  const checked = latestDataTime(available.map(source => source.checkedAt));
   return <DataFreshness basis={basis} updatedAt={latestDataTime(available.map(source => source.collectedAt))}
-    basisDetail={basisDetail ?? krxCloseDetail(basis)} updateDetail="표시 지표의 최근 수집 시각" />;
+    basisDetail={basisDetail ?? krxCloseDetail(basis)} updateDetail={checked
+      ? `원본 최근 확인 ${new Date(checked).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", hour12: false })} KST`
+      : "표시 지표의 최근 수집 시각"} />;
 }
 
 function comparison(indices: Awaited<ReturnType<typeof loadLiquidityIndices>>) {

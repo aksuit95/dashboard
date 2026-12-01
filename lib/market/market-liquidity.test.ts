@@ -1,11 +1,24 @@
 import { describe, expect, it } from "vitest";
 import { changeOver, creditToMarketCap, indexTurnoverProfile } from "./market-liquidity";
-import { kofiaPublishedAmountUnit, parseFundFlows, parseMarginLoans, parseMarketFunds, preserveFinerKofiaAmounts } from "@/lib/sources/market-liquidity-kofia";
+import { kofiaPublishedAmountUnit, kofiaReleaseWindow, parseFundFlows, parseMarginLoans, parseMarketFunds, preserveFinerKofiaAmounts } from "@/lib/sources/market-liquidity-kofia";
+import { selectPublishedSeries } from "@/lib/sources/market-liquidity-publication";
 import { parsePutCallRatio } from "@/lib/sources/market-liquidity-krx";
 
 const from = "2026-11-18", through = "2026-11-20";
 
 describe("시장 유동성 원본 검증", () => {
+  it("저녁 수집 시각이 지나기 전까지 직전 공표 회차를 확인한다", () => {
+    expect(kofiaReleaseWindow(new Date("2026-12-01T18:29:00+09:00"))?.expected).toBe("2026-11-27");
+    expect(kofiaReleaseWindow(new Date("2026-12-01T18:30:00+09:00"))?.expected).toBe("2026-11-30");
+    expect(kofiaReleaseWindow(new Date("2026-11-29T21:20:00+09:00"))?.expected).toBe("2026-11-26");
+  });
+
+  it("금투협 수집 실패를 표시하면서 직전 검증값과 수집 시각을 보존한다", () => {
+    const value = [{ date: through, value: 100 }], collectedAt = "2026-11-23T09:30:00.000Z";
+    const check = { at: "2026-11-24T09:30:00.000Z", error: "FreeSIS 응답 시간 초과 (12초)" };
+    expect(selectPublishedSeries({ value, collectedAt, check }, "2026-11-24"))
+      .toEqual({ value, collectedAt, checkedAt: check.at, error: check.error });
+  });
   it("별도 파생예수금을 예탁금에 더하거나 빼지 않고 공표 비중을 보존한다", () => {
     const payload = { ds1: [{ TMPV1: "20261120", TMPV2: 82_984_549_312_154, TMPV3: 31_801_259_825_789,
       TMPV5: 901_495_111_886, TMPV6: 5_307_024_728, TMPV7: 0.5 }, { TMPV1: "합계" }] };

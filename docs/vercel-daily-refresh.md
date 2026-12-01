@@ -5,6 +5,8 @@
 | NASDAQ·S&P 500 이격도와 VIX·SOX·미국 장단기 금리차 | 매일 오전 9시. 미반영 지표만 오전 10시와 11시 재시도 | GitHub Actions `market-indicators-us.yml` (`0 0 * * *`, `0 1,2 * * *`, UTC) |
 | 미국 ADR·환율 | 정규장 마감 25분 후 (통상 서머타임 05:25, 표준시 06:25). 미반영 시 1시간 후와 09:00 재시도 | GitHub Actions `proxy-us-close.yml` (뉴욕 13:25·16:25·17:25, 평일), `market-indicators-us.yml` (09:00) |
 | 한국 프록시 종가·섹터·미너비니·시가총액 | 평일 오후 4시 | GitHub Actions `sector-daily.yml` (`0 7 * * 1-5`, UTC) |
+| 증시자금·신용융자·국내 주식형 펀드 | 평일 18:30. 미반영 지표는 19:30·20:30과 21:20에 재시도 | Windows 작업 `Dashboard FreeSIS Market Liquidity`, GitHub Actions `market-liquidity-kofia.yml` (21:20) |
+| 코스피·코스닥 지수와 주간 파생 통계 | 평일 18:30 | GitHub Actions `market-liquidity-daily.yml` |
 | CNN 공포·탐욕 지수 | 매일 오전 10시 | Vercel Cron `/api/cron/fear-greed` (`0 1 * * *`, UTC) |
 
 프록시 작업은 `data/proxy-close/board.json`을 검증 후 커밋해 Vercel에 배포합니다. 한국 종가는 KRX Open API와 네이버 KRX 정규장 이력을 대조합니다. Open API 접속 실패·미발표 시 네이버 KRX 정규장 종가를 사용하고 화면에 출처를 표시합니다. 통상 가격 기준은 **KRX 15:30**이고 수집 시각은 별도로 표시합니다. 국내 배치는 저장된 ADR·환율을 유지합니다.
@@ -22,5 +24,7 @@ CNN 예약에는 Vercel Production 환경의 `CRON_SECRET`이 필요합니다. H
 개별종목 밸류에이션과 현금·재무건전성의 시총은 KRX 웹 통계 공통 저장 파일을 사용합니다. GitHub Secrets에 `KRX_ID`, `KRX_PW`가 필요합니다. 종가·상장주식수·시총과 상위 종목의 정규장 종가를 검증하며, 소수 종목의 불일치는 해당 종목만 결측으로 두고 대량 결측이나 전체 조회 오류 시 이전 파일을 유지합니다. 재무 공시와 QuantiWise 원본은 별도 갱신합니다.
 
 수급은 IP 허용 정책 때문에 이 PC의 Windows 작업 스케줄러에서 16:00 이후 실행합니다. KRX 시세와 지수는 KRX 웹 통계로 수집하고 상위 10종목의 종가는 네이버 KRX 정규장 종가와 대조합니다. `C:\dashboard\.env`에 `KRX_ID`, `KRX_PW` 및 토스 인증정보가 필요합니다. 실패 화면만 1시간마다 재시도하며 PC가 켜져 있고 로그인 상태여야 합니다.
+
+금융투자협회 FreeSIS는 로그인 없이 조회합니다. Windows 수집기는 예탁금·신용융자, ETF 포함·제외 순설정액, 설정원본, 순자산을 별도로 확인하고 `data/market-liquidity/kofia.json`만 커밋합니다. 협회가 공표한 각 지표의 기준일을 유지하며, 실패하면 마지막 정상 수치와 실패 상태를 게시합니다. Windows 작업은 PC가 켜져 있고 사용자가 로그인한 상태에서 실행합니다. 설치는 배포 후 `jobs/market-liquidity-kofia-install.ps1`을 실행하고, 로그는 `C:\dashboard\tmp\market-liquidity-kofia-scheduled.log`에서 확인합니다. GitHub 보완 실행은 저녁 회차가 확인된 지표를 건너뜁니다.
 
 ADR 일봉의 최신 종가가 비어 있으면 Yahoo의 `regularMarketPrice`만 검토합니다. 미국 동부 거래일·정규장 시작/종료 시각·실제 거래 시각·USD 통화를 확인하고 장이 완료된 경우에만 종가로 사용합니다. 프리마켓·애프터마켓 가격은 사용하지 않습니다. 검증이 실패하면 저장본을 보존합니다.
