@@ -54,8 +54,9 @@ export function MarketLiveProvider({ children }: { children: ReactNode }) {
 
     async function load() {
       window.clearTimeout(timer);
-      if (!active || document.hidden || pending) return;
-      if (!onMarketPageRef.current && resolveMarketLiveSession(Date.now()).state !== "open") {
+      if (!active || pending) return;
+      const background = document.hidden || !onMarketPageRef.current;
+      if (background && resolveMarketLiveSession(Date.now()).state !== "open") {
         timer = window.setTimeout(load, idlePollMs);
         return;
       }
@@ -80,14 +81,13 @@ export function MarketLiveProvider({ children }: { children: ReactNode }) {
         pending = null;
         if (active) {
           setRefreshing(false);
-          if (!document.hidden) timer = window.setTimeout(load, delay);
+          timer = window.setTimeout(load, delay);
         }
       }
     }
 
     function onVisibility() {
-      if (document.hidden) window.clearTimeout(timer);
-      else void load();
+      if (!document.hidden) void load();
     }
 
     refresh.current = () => void load();
