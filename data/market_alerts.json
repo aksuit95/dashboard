@@ -2,7 +2,7 @@
   "schema_version": "market-alerts.v2",
   "source": "네이버페이 증권 관리·거래정지·시장경보 목록",
   "source_url": "https://stock.naver.com/market/stock/kr/management/investmentAlert",
-  "observed_at": "2026-12-02T10:26:39.486676+09:00",
+  "observed_at": "2026-12-02T17:55:16.483960+09:00",
   "alerts": {
     "056730": [
       "투자주의",
@@ -875,6 +875,9 @@
       "거래정지"
     ],
     "265690": [
+      "거래정지"
+    ],
+    "046120": [
       "거래정지"
     ]
   },
@@ -1910,6 +1913,10 @@
     "265690": {
       "name": "ACE 러시아MSCI(합성)",
       "market": "KOSPI"
+    },
+    "046120": {
+      "name": "오르비텍",
+      "market": "KOSDAQ"
     }
   }
 }
