@@ -44,14 +44,14 @@ async function datedSecurities(asOf: string): Promise<Security[]> {
   return groups.flat();
 }
 
-function liveClose(row: unknown, security: Security, date: string) {
+function listedShares(row: unknown, security: Security, date: string): number | null {
   const quote = row as Row | null;
   const timestamp = quote?.localTradedAt;
-  if (quote?.itemCode !== security.code || quote.stockExchangeType !== security.market || quote.marketStatus !== "CLOSE" ||
+  if (quote?.itemCode !== security.code || quote.stockEndType !== "stock" || quote.stockExchangeType !== security.market || quote.marketStatus !== "CLOSE" ||
       quote.currencyType !== "KRW" || typeof timestamp !== "string" || !timestamp.startsWith(date + "T") ||
       !timestamp.endsWith("+09:00") || !(Date.parse(timestamp) >= Date.parse(date + "T" + marketCapCloseTime(date).slice(0, 5) + ":00+09:00"))) return null;
   const close = positive(quote.currentPrice), shares = positive(quote.countOfListedStock), cap = positive(quote.marketValue);
-  return close && shares && cap === close * shares ? { close, cap } : null;
+  return close && shares && cap === close * shares ? shares : null;
 }
 
 export async function fetchNaverValuationMarketCaps(asOf: string, dated = false): Promise<ValuationMarketCaps> {
@@ -67,33 +67,31 @@ export async function fetchNaverValuationMarketCaps(asOf: string, dated = false)
     values[code] = result?.cap ?? null;
     closes[code] = result?.close ?? null;
   };
-  if (dated) {
-    // A later quote's shares cannot be used for an earlier date. The archived
-    // market file supplies dated shares only; every closing price is from Naver.
-    for (let i = 0; i < members.length; i += 32) {
-      await Promise.all(members.slice(i, i + 32).map(async security => {
-        const close = (await fetchKrxDailyCloses(security.code, asOf, fetch, 1).catch(() => [])).at(-1)?.close;
-        const cap = close == null ? null : close * security.shares!;
-        save(security, close != null && Number.isSafeInteger(cap) ? { close, cap: cap! } : null);
-      }));
-    }
-  } else {
+  if (!dated) {
     for (let i = 0; i < members.length; i += 400) {
       const chunk = members.slice(i, i + 400);
       await Promise.all(Array.from({ length: Math.ceil(chunk.length / 100) }, async (_, index) => {
         const batch = chunk.slice(index * 100, (index + 1) * 100);
         const quotes = await fetchNaverKrxStockBatch(batch.map(row => row.code));
-        for (const security of batch) save(security, liveClose(quotes[security.code], security, asOf));
+        for (const security of batch) security.shares = listedShares(quotes[security.code], security, asOf) ?? undefined;
       }));
     }
-    for (const market of markets) {
-      const top = members.filter(row => row.market === market && values[row.code]).sort((a, b) => values[b.code]! - values[a.code]!).slice(0, 10);
-      if (top.length !== 10) throw new Error(asOf + " " + market + " 네이버 당일 KRX 시총 없음");
-      await Promise.all(top.map(async ({ code }) => {
-        if ((await fetchKrxDailyCloses(code, asOf, fetch, 1)).at(-1)?.close !== closes[code]) {
-          throw new Error(code + " " + asOf + " 네이버 KRX 종가 대조 실패");
-        }
-      }));
+  }
+  // A bulk quote can carry a later session's price even in the domestic KRX group.
+  // Only use the quote to validate same-date shares; take the regular close from the daily feed.
+  for (let i = 0; i < members.length; i += 24) {
+    await Promise.all(members.slice(i, i + 24).map(async security => {
+      if (security.shares == null) { save(security, null); return; }
+      const close = (await fetchKrxDailyCloses(security.code, asOf, fetch, 1).catch(() => [])).at(-1)?.close;
+      const cap = close == null ? null : close * security.shares;
+      save(security, close != null && Number.isSafeInteger(cap) ? { close, cap: cap! } : null);
+    }));
+  }
+  for (const market of markets) {
+    const marketMembers = members.filter(row => row.market === market);
+    const verified = marketMembers.filter(row => values[row.code] !== null).length;
+    if (verified < Math.ceil(marketMembers.length * 0.99)) {
+      throw new Error(`${asOf} ${market} 네이버 KRX 종가·상장주식수 확인 부족 (${verified}/${marketMembers.length})`);
     }
   }
   return validateMarketCaps({ version: 1, source: "NAVER_KRX_CLOSE", asOf, fetchedAt: new Date().toISOString(),
