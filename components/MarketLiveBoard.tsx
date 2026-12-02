@@ -6,17 +6,16 @@ import { DataFreshness, krxCloseDetail, latestDataTime } from "@/components/Data
 import { ColorType, createChart, type AreaData, type IChartApi, type ISeriesApi, type Time, type UTCTimestamp, type WhitespaceData } from "lightweight-charts";
 import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";
 import { MarketLiveGlobalQuotes } from "@/components/MarketLiveGlobalQuotes";
+import { useMarketLiveBoard } from "@/components/MarketLiveProvider";
 import { MarketLiveSectorPanels } from "@/components/MarketLiveSectorReplay";
 import { MarketLiveSectorStocks, MarketLiveSectorToggle } from "@/components/MarketLiveSectorStocks";
 import { formatCompact, formatNumber, formatSigned } from "@/lib/format";
 import { marketLiveTradingWindow } from "@/lib/market/market-live-session";
 import {
   MARKET_LIVE_SURGE_PCT, MARKET_LIVE_SURGE_TURNOVER_MULTIPLE,
-  readMarketLiveSurgeHistory, saveMarketLiveSurgeHistory, updateMarketLiveSurge,
   type MarketLiveSurge, type MarketLiveSurgeRow,
 } from "@/lib/market/market-live-surge";
 import {
-  MARKET_LIVE_POLL_MS,
   MARKET_LIVE_LEADER_LIMIT,
   marketLiveSymbols,
   type MarketLiveBoardData,
@@ -55,68 +54,6 @@ function direction(value: number | null) {
 
 function percent(value: number | null): string {
   return value == null ? "—" : `${formatSigned(value)}%`;
-}
-
-function useMarketLiveBoard() {
-  const [board, setBoard] = useState<MarketLiveResponse | null>(null);
-  const [nowSurge, setNowSurge] = useState<MarketLiveSurge | null>(null);
-  const [failed, setFailed] = useState(false);
-  const [refreshing, setRefreshing] = useState(true);
-  const refresh = useRef<() => void>(() => undefined);
-
-  useEffect(() => {
-    let active = true;
-    let timer: number | undefined;
-    let pending: AbortController | null = null;
-    let delay = MARKET_LIVE_POLL_MS;
-    const history = readMarketLiveSurgeHistory();
-
-    async function load() {
-      window.clearTimeout(timer);
-      if (!active || document.hidden || pending) return;
-      const controller = new AbortController();
-      pending = controller;
-      setRefreshing(true);
-      try {
-        const response = await fetch("/api/market-live", { signal: controller.signal });
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        const value: MarketLiveResponse = await response.json();
-        if (!active) return;
-        setBoard(value);
-        const previousCollection = history.collectedAt;
-        setNowSurge(updateMarketLiveSurge(history, value));
-        if (history.collectedAt !== previousCollection) saveMarketLiveSurgeHistory(history);
-        setFailed(false);
-        delay = value.state === "open" || value.state === "auction" ? MARKET_LIVE_POLL_MS : 60_000;
-      } catch {
-        if (active) setFailed(true);
-      } finally {
-        pending = null;
-        if (active) {
-          setRefreshing(false);
-          if (!document.hidden) timer = window.setTimeout(load, delay);
-        }
-      }
-    }
-
-    function onVisibility() {
-      if (document.hidden) window.clearTimeout(timer);
-      else void load();
-    }
-
-    refresh.current = () => void load();
-    document.addEventListener("visibilitychange", onVisibility);
-    void load();
-    return () => {
-      active = false;
-      window.clearTimeout(timer);
-      pending?.abort();
-      document.removeEventListener("visibilitychange", onVisibility);
-      refresh.current = () => undefined;
-    };
-  }, []);
-
-  return { board, nowSurge, failed, refreshing, refresh: () => refresh.current() };
 }
 
 export function MarketLiveBoard() {

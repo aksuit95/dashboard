@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { MarketLiveProvider } from "@/components/MarketLiveProvider";
 import { Shell } from "@/components/Shell";
 import { StockChartProvider } from "@/components/StockChartProvider";
 import "./globals.css";
@@ -14,7 +15,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="ko">
       <body>
-        <StockChartProvider><Shell>{children}</Shell></StockChartProvider>
+        <MarketLiveProvider>
+          <StockChartProvider><Shell>{children}</Shell></StockChartProvider>
+        </MarketLiveProvider>
       </body>
     </html>
   );
