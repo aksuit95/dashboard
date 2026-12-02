@@ -1,84 +1,9 @@
 {
   "feeds": {
     "show": {
-      "updatedAt": "2026-12-02T08:21:36.002Z",
+      "updatedAt": "2026-12-02T23:05:21.396Z",
       "error": null,
       "events": [
-        {
-          "id": "smt-usd-gdp-annualized.20261125T1330",
-          "date": "2026-11-25",
-          "time": "22:30",
-          "country": "US",
-          "category": "매크로",
-          "title": "Gross Domestic Product Annualized",
-          "detail": "대상 기간 2026-07",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "forecast": "3.4%",
-          "actual": "4.3%",
-          "previous": "3.4%"
-        },
-        {
-          "id": "smt-usd-durable-goods-orders.20261125T1330",
-          "date": "2026-11-25",
-          "time": "22:30",
-          "country": "US",
-          "category": "매크로",
-          "title": "Durable Goods Orders",
-          "detail": "대상 기간 2026-10",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "forecast": "0.4%",
-          "actual": "0.2%",
-          "previous": "1.8%"
-        },
-        {
-          "id": "smt-usd-durable-goods-orders-ex-transportation.20261125T1330",
-          "date": "2026-11-25",
-          "time": "22:30",
-          "country": "US",
-          "category": "매크로",
-          "title": "Durable Goods Orders ex Transportation",
-          "detail": "대상 기간 2026-10",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "forecast": "0.5%",
-          "actual": "0.5%",
-          "previous": "0.5%"
-        },
-        {
-          "id": "smt-usd-core-pce-yoy.20261127T1330",
-          "date": "2026-11-25",
-          "time": "22:30",
-          "country": "US",
-          "category": "매크로",
-          "title": "Core Personal Consumption Expenditure - Price Index  YoY",
-          "detail": "대상 기간 2026-10",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "forecast": "3.2%",
-          "actual": "3.3%",
-          "previous": "3.1%"
-        },
-        {
-          "id": "smt-usd-core-pce-mom.20261127T1330",
-          "date": "2026-11-25",
-          "time": "22:30",
-          "country": "US",
-          "category": "매크로",
-          "title": "Core Personal Consumption Expenditure - Price Index  MoM",
-          "detail": "대상 기간 2026-10",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "forecast": "0.3%",
-          "actual": "0.3%",
-          "previous": "0.3%"
-        },
         {
           "id": "smt-usd-chicago-pmi.20261130T1445",
           "date": "2026-11-30",
@@ -190,19 +115,6 @@
           "previous": "51.4"
         },
         {
-          "id": "smt-usd-ism-services-prices-paid.20261203T1500",
-          "date": "2026-12-04",
-          "time": "00:00",
-          "country": "US",
-          "category": "매크로",
-          "title": "ISM Services Prices Paid",
-          "detail": "대상 기간 2026-11",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "previous": "73"
-        },
-        {
           "id": "smt-usd-ism-services-new-orders-index.20261203T1500",
           "date": "2026-12-04",
           "time": "00:00",
@@ -226,8 +138,21 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
-          "forecast": "54.6",
+          "forecast": "54.5",
           "previous": "54.5"
+        },
+        {
+          "id": "smt-usd-ism-services-prices-paid.20261203T1500",
+          "date": "2026-12-04",
+          "time": "00:00",
+          "country": "US",
+          "category": "매크로",
+          "title": "ISM Services Prices Paid",
+          "detail": "대상 기간 2026-11",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "previous": "73"
         },
         {
           "id": "smt-usd-average-hourly-earnings-mom.20261204T1330",
@@ -282,8 +207,72 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
-          "forecast": "52.5",
+          "forecast": "53",
           "previous": "51.5"
+        },
+        {
+          "id": "smt-usd-fed-rate-decision.20261209T1900",
+          "date": "2026-12-10",
+          "time": "04:00",
+          "country": "US",
+          "category": "매크로",
+          "title": "Fed Interest Rate Decision",
+          "detail": "시장 영향도 높음",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "forecast": "4.25%",
+          "previous": "4%"
+        },
+        {
+          "id": "smt-usd-fomc-projections.20261209T1900",
+          "date": "2026-12-10",
+          "time": "04:00",
+          "country": "US",
+          "category": "매크로",
+          "title": "FOMC Economic Projections",
+          "detail": "시장 영향도 높음",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false
+        },
+        {
+          "id": "smt-usd-fomc-statement.20261209T1900",
+          "date": "2026-12-10",
+          "time": "04:00",
+          "country": "US",
+          "category": "매크로",
+          "title": "Fed's Monetary Policy Statement",
+          "detail": "시장 영향도 높음",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false
+        },
+        {
+          "id": "smt-usd-interest-rate-projections-1st-year.20261209T1900",
+          "date": "2026-12-10",
+          "time": "04:00",
+          "country": "US",
+          "category": "매크로",
+          "title": "Interest Rate Projections - 1st year",
+          "detail": "시장 영향도 높음",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "previous": "4.1%"
+        },
+        {
+          "id": "smt-usd-interest-rate-projections-2nd-year.20261209T1900",
+          "date": "2026-12-10",
+          "time": "04:00",
+          "country": "US",
+          "category": "매크로",
+          "title": "Interest Rate Projections - 2nd year",
+          "detail": "시장 영향도 높음",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "previous": "3.9%"
         },
         {
           "id": "smt-usd-interest-rate-projections-3rd-year.20261209T1900",
@@ -299,24 +288,12 @@
           "previous": "3.6%"
         },
         {
-          "id": "smt-usd-fomc-projections.20261209T1900",
+          "id": "smt-usd-interest-rate-projections-current.20261209T1900",
           "date": "2026-12-10",
           "time": "04:00",
           "country": "US",
           "category": "매크로",
-          "title": "FOMC Economic Projections",
-          "detail": "시장 영향도 높음",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false
-        },
-        {
-          "id": "smt-usd-interest-rate-projections-1st-year.20261209T1900",
-          "date": "2026-12-10",
-          "time": "04:00",
-          "country": "US",
-          "category": "매크로",
-          "title": "Interest Rate Projections - 1st year",
+          "title": "Interest Rate Projections - Current",
           "detail": "시장 영향도 높음",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
@@ -337,57 +314,6 @@
           "previous": "3.2%"
         },
         {
-          "id": "smt-usd-fomc-statement.20261209T1900",
-          "date": "2026-12-10",
-          "time": "04:00",
-          "country": "US",
-          "category": "매크로",
-          "title": "Fed's Monetary Policy Statement",
-          "detail": "시장 영향도 높음",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false
-        },
-        {
-          "id": "smt-usd-interest-rate-projections-2nd-year.20261209T1900",
-          "date": "2026-12-10",
-          "time": "04:00",
-          "country": "US",
-          "category": "매크로",
-          "title": "Interest Rate Projections - 2nd year",
-          "detail": "시장 영향도 높음",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "previous": "3.9%"
-        },
-        {
-          "id": "smt-usd-interest-rate-projections-current.20261209T1900",
-          "date": "2026-12-10",
-          "time": "04:00",
-          "country": "US",
-          "category": "매크로",
-          "title": "Interest Rate Projections - Current",
-          "detail": "시장 영향도 높음",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "previous": "4.1%"
-        },
-        {
-          "id": "smt-usd-fed-rate-decision.20261209T1900",
-          "date": "2026-12-10",
-          "time": "04:00",
-          "country": "US",
-          "category": "매크로",
-          "title": "Fed Interest Rate Decision",
-          "detail": "시장 영향도 높음",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "previous": "4%"
-        },
-        {
           "id": "smt-usd-fomc-press-conference.20261209T1930",
           "date": "2026-12-10",
           "time": "04:30",
@@ -398,19 +324,6 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false
-        },
-        {
-          "id": "smt-usd-cpi-mom.20261210T1330",
-          "date": "2026-12-10",
-          "time": "22:30",
-          "country": "US",
-          "category": "매크로",
-          "title": "Consumer Price Index MoM",
-          "detail": "대상 기간 2026-11",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "previous": "0.4%"
         },
         {
           "id": "smt-usd-core-cpi-mom.20261210T1330",
@@ -426,19 +339,6 @@
           "previous": "0.3%"
         },
         {
-          "id": "smt-usd-cpi-yoy.20261210T1330",
-          "date": "2026-12-10",
-          "time": "22:30",
-          "country": "US",
-          "category": "매크로",
-          "title": "Consumer Price Index YoY",
-          "detail": "대상 기간 2026-11",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "previous": "3.7%"
-        },
-        {
           "id": "smt-usd-core-cpi-yoy.20261210T1330",
           "date": "2026-12-10",
           "time": "22:30",
@@ -450,6 +350,32 @@
           "sourceName": "ShowMyTrades",
           "tentative": false,
           "previous": "2.6%"
+        },
+        {
+          "id": "smt-usd-cpi-mom.20261210T1330",
+          "date": "2026-12-10",
+          "time": "22:30",
+          "country": "US",
+          "category": "매크로",
+          "title": "Consumer Price Index MoM",
+          "detail": "대상 기간 2026-11",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "previous": "0.4%"
+        },
+        {
+          "id": "smt-usd-cpi-yoy.20261210T1330",
+          "date": "2026-12-10",
+          "time": "22:30",
+          "country": "US",
+          "category": "매크로",
+          "title": "Consumer Price Index YoY",
+          "detail": "대상 기간 2026-11",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "previous": "3.7%"
         },
         {
           "id": "smt-usd-retail-sales-control-group.20261211T1330",
@@ -504,18 +430,6 @@
           "previous": "0.3%"
         },
         {
-          "id": "smt-usd-services-pmi.20261218T1445",
-          "date": "2026-12-18",
-          "time": "23:45",
-          "country": "US",
-          "category": "매크로",
-          "title": "S&P Global Services PMI",
-          "detail": "대상 기간 2026-12 · 제공처 일정 미확정 · 원문 확인 필요",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": true
-        },
-        {
           "id": "smt-usd-manufacturing-pmi.20261218T1445",
           "date": "2026-12-18",
           "time": "23:45",
@@ -529,17 +443,16 @@
           "previous": "53.8"
         },
         {
-          "id": "smt-usd-durable-goods-orders.20261222T1330",
-          "date": "2026-12-22",
-          "time": "22:30",
+          "id": "smt-usd-services-pmi.20261218T1445",
+          "date": "2026-12-18",
+          "time": "23:45",
           "country": "US",
           "category": "매크로",
-          "title": "Durable Goods Orders",
-          "detail": "대상 기간 2026-11",
+          "title": "S&P Global Services PMI",
+          "detail": "대상 기간 2026-12 · 제공처 일정 미확정 · 원문 확인 필요",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "previous": "0.2%"
+          "tentative": true
         },
         {
           "id": "smt-usd-durable-goods-orders-ex-transportation.20261222T1330",
@@ -553,6 +466,19 @@
           "sourceName": "ShowMyTrades",
           "tentative": false,
           "previous": "0.5%"
+        },
+        {
+          "id": "smt-usd-durable-goods-orders.20261222T1330",
+          "date": "2026-12-22",
+          "time": "22:30",
+          "country": "US",
+          "category": "매크로",
+          "title": "Durable Goods Orders",
+          "detail": "대상 기간 2026-11",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "previous": "0.2%"
         },
         {
           "id": "smt-usd-core-pce-mom.20261218T1330",
@@ -605,12 +531,48 @@
           "sourceName": "ShowMyTrades",
           "tentative": false,
           "previous": "57.4"
+        },
+        {
+          "id": "smt-usd-average-hourly-earnings-mom.20270101T1330",
+          "date": "2027-01-01",
+          "time": "22:30",
+          "country": "US",
+          "category": "매크로",
+          "title": "Average Hourly Earnings MoM",
+          "detail": "대상 기간 2026-12",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false
+        },
+        {
+          "id": "smt-usd-nonfarm-payrolls.20270101T1330",
+          "date": "2027-01-01",
+          "time": "22:30",
+          "country": "US",
+          "category": "매크로",
+          "title": "Nonfarm Payrolls",
+          "detail": "대상 기간 2026-12",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false
+        },
+        {
+          "id": "smt-usd-unemployment-rate.20270101T1330",
+          "date": "2027-01-01",
+          "time": "22:30",
+          "country": "US",
+          "category": "매크로",
+          "title": "Unemployment Rate",
+          "detail": "대상 기간 2026-12",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false
         }
       ],
-      "generatedAt": "2026-12-02T08:20:10Z"
+      "generatedAt": "2026-12-02T23:05:21Z"
     },
     "ism": {
-      "updatedAt": "2026-12-02T08:21:36.002Z",
+      "updatedAt": "2026-12-02T23:05:21.396Z",
       "error": null,
       "events": [
         {
@@ -638,50 +600,50 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
-          "forecast": "54.6",
+          "forecast": "54.5",
           "previous": "54.5"
         }
       ],
-      "generatedAt": "2026-12-02T08:20:10Z"
+      "generatedAt": "2026-12-02T23:05:21Z"
     },
     "dart": {
-      "updatedAt": "2026-12-02T01:43:29.487Z",
-      "error": "코스피 정규장 시총 확인 실패: 2026-12-02 KOSPI 네이버 당일 KRX 시총 없음",
-      "capAsOf": "2026-12-01",
+      "updatedAt": "2026-12-02T23:05:21.396Z",
+      "error": null,
+      "capAsOf": "2026-12-02",
       "companies": [
         {
           "code": "005930",
           "corpCode": "00126380",
           "name": "삼성전자",
-          "marketCap": 1129501027065600,
+          "marketCap": 1142947467864000,
           "status": "발표완료"
         },
         {
           "code": "000660",
           "corpCode": "00164779",
           "name": "SK하이닉스",
-          "marketCap": 890566857180000,
+          "marketCap": 912477629063000,
           "status": "발표완료"
         },
         {
           "code": "402340",
           "corpCode": "01596425",
           "name": "SK스퀘어",
-          "marketCap": 106198818390000,
+          "marketCap": 110288462328000,
           "status": "확인되지 않음"
         },
         {
           "code": "373220",
           "corpCode": "01515323",
           "name": "LG에너지솔루션",
-          "marketCap": 75465000000000,
+          "marketCap": 74763000000000,
           "status": "발표완료"
         },
         {
           "code": "009150",
           "corpCode": "00126371",
           "name": "삼성전기",
-          "marketCap": 70286767936000,
+          "marketCap": 74320227520000,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261012800250"
         },
@@ -689,29 +651,29 @@
           "code": "207940",
           "corpCode": "00877059",
           "name": "삼성바이오로직스",
-          "marketCap": 63129236300000,
+          "marketCap": 63372041055000,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261007800351"
-        },
-        {
-          "code": "005380",
-          "corpCode": "00164742",
-          "name": "현대차",
-          "marketCap": 56970617760000,
-          "status": "발표완료"
         },
         {
           "code": "032830",
           "corpCode": "00126256",
           "name": "삼성생명",
-          "marketCap": 54900000000000,
+          "marketCap": 56000000000000,
+          "status": "발표완료"
+        },
+        {
+          "code": "005380",
+          "corpCode": "00164742",
+          "name": "현대차",
+          "marketCap": 55648085562000,
           "status": "발표완료"
         },
         {
           "code": "105560",
           "corpCode": "00688996",
           "name": "KB금융",
-          "marketCap": 53238628873400,
+          "marketCap": 52600190952200,
           "status": "발표완료"
         },
         {
@@ -725,7 +687,7 @@
           "code": "028260",
           "corpCode": "00149655",
           "name": "삼성물산",
-          "marketCap": 46055593004000,
+          "marketCap": 46947514699500,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261014800572"
         },
@@ -740,28 +702,28 @@
           "code": "034730",
           "corpCode": "00181712",
           "name": "SK",
-          "marketCap": 39803983947000,
+          "marketCap": 40166497462000,
           "status": "확인되지 않음"
         },
         {
           "code": "000270",
           "corpCode": "00106641",
           "name": "기아",
-          "marketCap": 38533762902600,
+          "marketCap": 38338556403600,
           "status": "발표완료"
         },
         {
           "code": "006400",
           "corpCode": "00126362",
           "name": "삼성SDI",
-          "marketCap": 38237833985000,
+          "marketCap": 37431978685000,
           "status": "발표완료"
         },
         {
           "code": "012450",
           "corpCode": "00126566",
           "name": "한화에어로스페이스",
-          "marketCap": 35527183289000,
+          "marketCap": 35836563695000,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008800483"
         },
@@ -769,14 +731,14 @@
           "code": "086790",
           "corpCode": "00547583",
           "name": "하나금융지주",
-          "marketCap": 32586097104400,
+          "marketCap": 32505371843200,
           "status": "발표완료"
         },
         {
           "code": "034020",
           "corpCode": "00159616",
           "name": "두산에너빌리티",
-          "marketCap": 31067215581000,
+          "marketCap": 31195327810200,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022800612"
         },
@@ -784,114 +746,97 @@
           "code": "012330",
           "corpCode": "00164788",
           "name": "현대모비스",
-          "marketCap": 30808460655000,
+          "marketCap": 30179716560000,
           "status": "발표완료"
         },
         {
           "code": "329180",
           "corpCode": "01390344",
           "name": "HD현대중공업",
-          "marketCap": 27237437887500,
+          "marketCap": 27447360337500,
           "status": "발표완료"
         },
         {
           "code": "035420",
           "corpCode": "00266961",
           "name": "NAVER",
-          "marketCap": 26119547543400,
+          "marketCap": 26373443509800,
           "status": "발표완료"
         },
         {
           "code": "000810",
           "corpCode": "00139214",
           "name": "삼성화재",
-          "marketCap": 25270469718000,
+          "marketCap": 25449059610000,
           "status": "발표완료"
         },
         {
           "code": "066570",
           "corpCode": "00401731",
           "name": "LG전자",
-          "marketCap": 24872484222600,
+          "marketCap": 24709599584600,
           "status": "발표완료"
         },
         {
           "code": "316140",
           "corpCode": "01350869",
           "name": "우리금융지주",
-          "marketCap": 23059623584400,
+          "marketCap": 23206969422000,
           "status": "발표완료"
+        },
+        {
+          "code": "010120",
+          "corpCode": "00105855",
+          "name": "LS ELECTRIC",
+          "marketCap": 22755000000000,
+          "status": "발표완료",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261016800208"
         },
         {
           "code": "138040",
           "corpCode": "00860332",
           "name": "메리츠금융지주",
-          "marketCap": 22307391490900,
+          "marketCap": 22742494400700,
           "status": "발표완료"
         },
         {
           "code": "011200",
           "corpCode": "00164645",
           "name": "HMM",
-          "marketCap": 21647311411500,
+          "marketCap": 21977444701000,
           "status": "확인되지 않음"
-        },
-        {
-          "code": "010120",
-          "corpCode": "00105855",
-          "name": "LS ELECTRIC",
-          "marketCap": 21195000000000,
-          "status": "발표완료",
-          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261016800208"
         },
         {
           "code": "005490",
           "corpCode": "00155319",
           "name": "POSCO홀딩스",
-          "marketCap": 20682038547000,
+          "marketCap": 20523555493000,
           "status": "발표완료"
         },
         {
           "code": "298040",
           "corpCode": "01316245",
           "name": "효성중공업",
-          "marketCap": 18509227780000,
+          "marketCap": 19730743568000,
           "status": "발표완료"
         },
         {
           "code": "180640",
           "corpCode": "00983040",
           "name": "한진칼",
-          "marketCap": 17959051975000,
+          "marketCap": 18292863350000,
           "status": "확인되지 않음"
         }
       ],
       "events": []
     },
     "krRate": {
-      "updatedAt": "2026-12-02T04:05:41.433Z",
+      "updatedAt": "2026-12-02T23:05:21.396Z",
       "error": null,
-      "events": [
-        {
-          "id": "krRate-2026-11-26",
-          "date": "2026-11-26",
-          "time": null,
-          "country": "KR",
-          "category": "매크로",
-          "title": "한국은행 기준금리",
-          "source": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=11067084",
-          "sourceName": "한국은행",
-          "detail": "통화정책방향 결정회의",
-          "forecast": "3.25%",
-          "forecastSource": "https://www.myfxbook.com/forex-economic-calendar/south-korea",
-          "forecastLabel": "Myfxbook 컨센서스",
-          "actual": "3.25%",
-          "previous": "3.00%"
-        }
-      ]
+      "events": []
     },
     "krCpi": {
-      "updatedAt": "2026-12-02T04:05:41.433Z",
+      "updatedAt": "2026-12-02T23:05:21.396Z",
       "error": null,
       "events": [
         {
@@ -912,7 +857,7 @@
       ]
     },
     "krJobs": {
-      "updatedAt": "2026-12-02T04:05:41.433Z",
+      "updatedAt": "2026-12-02T23:05:21.396Z",
       "error": null,
       "events": [
         {
@@ -933,7 +878,7 @@
       ]
     },
     "krIndustry": {
-      "updatedAt": "2026-12-02T04:05:41.433Z",
+      "updatedAt": "2026-12-02T23:05:21.396Z",
       "error": null,
       "events": [
         {
@@ -947,11 +892,22 @@
           "sourceName": "국가데이터처",
           "detail": "대상 기간 2026-10 · 전산업생산 전월 대비",
           "previous": "3.0%"
+        },
+        {
+          "id": "krIndustry-2026-11",
+          "date": "2026-12-30",
+          "time": "08:00",
+          "country": "KR",
+          "category": "매크로",
+          "title": "산업활동",
+          "source": "https://www.kostat.go.kr/newsPln.es?mid=a10305000000&oa_yr=2026&oa_mm=12",
+          "sourceName": "국가데이터처",
+          "detail": "대상 기간 2026-11 · 전산업생산 전월 대비"
         }
       ]
     },
     "krGdp": {
-      "updatedAt": "2026-12-02T04:05:41.433Z",
+      "updatedAt": "2026-12-02T23:05:21.396Z",
       "error": null,
       "events": [
         {
@@ -972,7 +928,7 @@
       ]
     },
     "krExports": {
-      "updatedAt": "2026-12-02T04:05:41.433Z",
+      "updatedAt": "2026-12-02T23:05:21.396Z",
       "error": null,
       "events": [
         {
@@ -994,7 +950,7 @@
       ]
     },
     "krConsensus": {
-      "updatedAt": "2026-12-02T04:05:41.433Z",
+      "updatedAt": "2026-12-02T23:05:21.396Z",
       "error": null,
       "events": []
     }
