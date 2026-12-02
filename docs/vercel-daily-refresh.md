@@ -4,10 +4,12 @@
 | --- | --- | --- |
 | NASDAQ·S&P 500 이격도와 VIX·SOX·미국 장단기 금리차 | 매일 오전 9시. 미반영 지표만 오전 10시와 11시 재시도 | GitHub Actions `market-indicators-us.yml` (`0 0 * * *`, `0 1,2 * * *`, UTC) |
 | 미국 ADR·환율 | 정규장 마감 25분 후 (통상 서머타임 05:25, 표준시 06:25). 미반영 시 1시간 후와 09:00 재시도 | GitHub Actions `proxy-us-close.yml` (뉴욕 13:25·16:25·17:25, 평일), `market-indicators-us.yml` (09:00) |
-| 한국 프록시 종가·섹터·미너비니·시가총액 | 평일 오후 4시 | GitHub Actions `sector-daily.yml` (`0 7 * * 1-5`, UTC) |
+| 한국 프록시 종가·섹터·미너비니·시가총액 | 평일 16:00 · Worker 설치 시 16:20 보완 확인 | GitHub Actions `sector-daily.yml` · Cloudflare Worker `dashboard-sector-close-backup` |
 | 증시자금·신용융자·국내 주식형 펀드 | 평일 18:30. 미반영 지표는 19:30·20:30과 21:20에 재시도 | Windows 작업 `Dashboard FreeSIS Market Liquidity`, GitHub Actions `market-liquidity-kofia.yml` (21:20) |
 | 코스피·코스닥 지수와 주간 파생 통계 | 평일 18:30 | GitHub Actions `market-liquidity-daily.yml` |
 | CNN 공포·탐욕 지수 | 매일 오전 10시 | Vercel Cron `/api/cron/fear-greed` (`0 1 * * *`, UTC) |
+
+국내 종가 보완 Worker는 저장소 운영 브랜치의 `data/sectors/board.json` 기준일과 국내 종가 워크플로의 대기·실행 상태를 확인합니다. 당일 섹터 자료가 이미 커밋되어 있거나 해당 워크플로가 진행 중이면 건너뜁니다. 휴장일, 16:20까지 정규장이 끝나지 않은 날, 상태를 확인할 수 없는 경우도 건너뜁니다. 배포 설정은 `workers/sector-close-backup/wrangler.toml`에 있습니다. GitHub의 해당 저장소에만 적용되는 Actions 읽기·쓰기 토큰을 Worker secret `GITHUB_WORKFLOW_TOKEN`으로 추가합니다. 연도별 KRX 캘린더를 갱신할 때 Worker도 다시 배포합니다.
 
 프록시 작업은 `data/proxy-close/board.json`을 검증 후 커밋해 Vercel에 배포합니다. 한국 종가는 KRX Open API와 네이버 KRX 정규장 이력을 대조합니다. Open API 접속 실패·미발표 시 네이버 KRX 정규장 종가를 사용하고 화면에 출처를 표시합니다. 통상 가격 기준은 **KRX 15:30**이고 수집 시각은 별도로 표시합니다. 국내 배치는 저장된 ADR·환율을 유지합니다.
 
