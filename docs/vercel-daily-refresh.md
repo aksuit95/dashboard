@@ -30,3 +30,25 @@ CNN 예약에는 Vercel Production 환경의 `CRON_SECRET`이 필요합니다. H
 금융투자협회 FreeSIS는 로그인 없이 조회합니다. Windows 수집기는 예탁금·신용융자, ETF 포함·제외 순설정액, 설정원본, 순자산을 별도로 확인하고 `data/market-liquidity/kofia.json`만 커밋합니다. 협회가 공표한 각 지표의 기준일을 유지하며, 실패하면 마지막 정상 수치와 실패 상태를 게시합니다. Windows 작업은 PC가 켜져 있고 사용자가 로그인한 상태에서 실행합니다. 설치는 배포 후 `jobs/market-liquidity-kofia-install.ps1`을 실행하고, 로그는 `C:\dashboard\tmp\market-liquidity-kofia-scheduled.log`에서 확인합니다. GitHub 보완 실행은 저녁 회차가 확인된 지표를 건너뜁니다.
 
 ADR 일봉의 최신 종가가 비어 있으면 Yahoo의 `regularMarketPrice`만 검토합니다. 미국 동부 거래일·정규장 시작/종료 시각·실제 거래 시각·USD 통화를 확인하고 장이 완료된 경우에만 종가로 사용합니다. 프리마켓·애프터마켓 가격은 사용하지 않습니다. 검증이 실패하면 저장본을 보존합니다.
+
+## Cloudflare의 추가 GitHub Actions 보완 예약
+
+`dashboard-actions-backup`은 기존 GitHub 예약이 지나면 아래 시각부터 5분 간격으로 상태만 확인합니다. 표의 시작 시각부터 25분 동안 확인하며, 공매도는 같은 동시 실행 그룹을 사용하는 두 작업이 순서대로 처리될 수 있도록 자정 전까지 확인합니다. 같은 회차에서 이미 API로 실행을 요청한 작업은 다시 호출하지 않습니다.
+
+| 워크플로 | 보완 확인 시작(KST) | 자료 확인 기준 |
+| --- | --- | --- |
+| `stock-radar-daily.yml` | 평일 18:20·08:40 | KRX 종가 레이더와 시장 폭 저장 파일의 완료 거래일 |
+| `market-liquidity-daily.yml` | 평일 18:50 | KOSPI·KOSDAQ 종가와 주간 파생 통계의 거래일 |
+| `market-liquidity-kofia.yml` | 평일 21:40 | 직전 완료 거래일의 FreeSIS 여섯 지표와 정상 조회 시각 |
+| `short-selling-daily.yml`, `short-selling-kosdaq150-daily.yml` | 평일 각각 20:20·20:30 | 각 시장의 공매도 거래 기준일 |
+| `market-alerts.yml` | 평일 21:30 | 20:10 이후 시장경보 스냅샷 |
+| `etf-holdings-daily.yml` | 매일 20:20 | 완료 KRX 거래일의 정상 수집 기록 |
+| `pension-disclosures.yml` | 매일 18:50 | 해당 월 DART 공시 조회 완료 시각 |
+| `events-daily.yml` | 매일 00:20·04:20·08:20·12:20·16:20·20:20 | 회차별 피드 갱신 시각과 수집 오류. 16:20만 전체 회차 |
+| `proxy-us-close.yml` | 뉴욕 16:45·17:45, 조기 폐장일은 13:45도 확인 | ADR·환율의 뉴욕 거래일 |
+| `us-sector-daily.yml` | 화~토 07:00 | 미국 섹터 종가 저장 파일의 뉴욕 거래일 |
+| `market-indicators-us.yml` | 매일 09:20·10:20·11:20 | 네 지수와 두 국채 금리의 자료 기준일. 09:20은 ADR·환율도 확인 |
+
+보완 Worker는 위 작업을 직접 수집하지 않습니다. 운영 브랜치의 자료가 빠져 있고 해당 워크플로와 동시 실행 그룹이 비어 있을 때 GitHub API로 기존 작업을 호출합니다. 조회 오류나 확인되지 않은 거래소 달력이 있으면 해당 호출을 건너뜁니다. Vercel 배포와 Windows 작업은 각 배치가 원래 사용하는 경로에서 운영합니다.
+
+`workers/actions-backup/wrangler.toml`의 단일 Cron이 위 회차를 처리합니다. Worker secret은 국내 종가 보완 Worker와 같은 저장소의 `GITHUB_WORKFLOW_TOKEN`을 사용합니다. `config/market-calendar.ts`에서 거래소 달력을 갱신한 뒤 두 Worker를 다시 배포합니다.

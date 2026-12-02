@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '0 11 * * *' # 20:00 KST daily
   workflow_dispatch:
+    inputs:
+      scheduled_backup:
+        description: Use scheduled collection mode and reuse verified holdings
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -27,7 +32,7 @@ jobs:
         env:
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
-          ETF_VERIFY_SOURCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+          ETF_VERIFY_SOURCE: ${{ github.event_name == 'workflow_dispatch' && inputs.scheduled_backup != true && '1' || '0' }}
         run: npm run etf-holdings:export
       - name: Publish snapshots and collection status
         env:

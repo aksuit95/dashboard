@@ -5,6 +5,11 @@ on:
     - cron: '10 11 * * 1-5' # 20:10 KST
     - cron: '10 12 * * 1-5' # 21:10 KST, only if the evening snapshot is missing
   workflow_dispatch:
+    inputs:
+      skip_if_fresh:
+        description: Reuse a verified evening snapshot
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -29,7 +34,7 @@ jobs:
         run: python -m unittest discover -s scripts/short_selling/tests -p 'test_market_alerts.py' -v
       - name: Collect complete market-alert snapshot
         env:
-          RETRY: ${{ github.event.schedule == '10 12 * * 1-5' }}
+          RETRY: ${{ github.event.schedule == '10 12 * * 1-5' || inputs.skip_if_fresh == true }}
         run: |
           args=()
           if [[ "$RETRY" == "true" ]]; then args+=(--skip-if-fresh); fi

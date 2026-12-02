@@ -6,6 +6,11 @@ on:
     # Additional US macro refreshes: 00:00, 04:00, 08:00, 12:00 and 20:00 KST.
     - cron: '0 3,11,15,19,23 * * *'
   workflow_dispatch:
+    inputs:
+      macro_only:
+        description: Collect the US macro refresh scope
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -31,9 +36,9 @@ jobs:
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
-          SCHEDULE: ${{ github.event.schedule }}
+          MACRO_ONLY: ${{ github.event.schedule == '0 3,11,15,19,23 * * *' || inputs.macro_only == true }}
         run: |
-          if [ "$SCHEDULE" = '0 3,11,15,19,23 * * *' ]; then
+          if [ "$MACRO_ONLY" = 'true' ]; then
             npm run events:export -- --macro-only
           else
             npm run events:export
