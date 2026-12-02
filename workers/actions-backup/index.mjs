@@ -7,7 +7,7 @@ const repoApi = `https://api.github.com/repos/${repository}`;
 const branchApi = `${repoApi}/git/ref/heads/${branch}`;
 const activeStatuses = ["queued", "in_progress", "requested", "waiting", "pending"];
 
-const requestOptions = () => ({ redirect: "error", cache: "no-store", signal: AbortSignal.timeout(12_000) });
+const requestOptions = () => ({ redirect: "manual", cache: "no-store", signal: AbortSignal.timeout(12_000) });
 
 function gitHubClient(fetcher, token) {
   return async (url, { missing = false, ...operation } = {}) => {

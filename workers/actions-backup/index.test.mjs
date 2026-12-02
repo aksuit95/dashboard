@@ -146,7 +146,8 @@ describe("published snapshot checks", () => {
       { kind: "usSector", date: usSector.latestDate },
       { kind: "etf", date: etf.lastAttempt.expected },
     ]) {
-      expect(await publicationCurrent(check, {}, file, time("21:00"))).toBe(true);
+      const expected = check.kind !== "etf" || etf.lastAttempt.error === null;
+      expect(await publicationCurrent(check, {}, file, time("21:00"))).toBe(expected);
     }
   });
 

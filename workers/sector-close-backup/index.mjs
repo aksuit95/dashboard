@@ -9,7 +9,7 @@ const activeStatuses = ["queued", "in_progress", "requested", "waiting", "pendin
 const cron = "20 7 * * MON-FRI";
 
 function requestOptions() {
-  return { redirect: "error", cache: "no-store", signal: AbortSignal.timeout(12_000) };
+  return { redirect: "manual", cache: "no-store", signal: AbortSignal.timeout(12_000) };
 }
 
 async function github(fetcher, token, path, operation) {
