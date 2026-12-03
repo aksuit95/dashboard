@@ -2,6 +2,7 @@ import { readFile, mkdir, writeFile, rename } from "node:fs/promises";
 import { addDays, seoulDate } from "@/lib/events/calendar";
 import { refreshFeed, shouldRefreshDart, type Feed, type Snapshot } from "@/lib/events/refresh";
 import { loadEnv } from "@/lib/env";
+import { calendarCollectionRound, calendarCurrent } from "@/config/calendar-collection";
 import { collectDartEarnings } from "@/lib/events/dart-earnings";
 import { headlineIsm, mergeRecentEvents, parseShowMyTrades, SHOWMYTRADES_URL } from "@/lib/events/showmytrades";
 import { refreshKoreanMacroFeeds } from "@/lib/events/korean-macro";
@@ -20,6 +21,10 @@ async function main() {
   const current = new Date(), now = current.toISOString(), today = seoulDate(current);
   const macroOnly = process.argv.includes("--macro-only");
   const koreanMacroOnly = process.argv.includes("--kr-macro-only");
+  if (process.argv.includes("--skip-if-current") && calendarCurrent(prior.feeds, calendarCollectionRound(current.getTime()), current.getTime())) {
+    console.log(`${today} 한국·미국 캘린더 수집 완료본 유지`);
+    return;
+  }
   async function refreshKoreanMacro() {
     let quotes: KoreanConsensusQuote[] | null = null;
     const krConsensus = await refreshFeed(prior.feeds.krConsensus, async () => {

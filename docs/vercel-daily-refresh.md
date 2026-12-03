@@ -44,7 +44,7 @@ ADR 일봉의 최신 종가가 비어 있으면 Yahoo의 `regularMarketPrice`만
 | `market-alerts.yml` | 평일 21:30 | 20:10 이후 시장경보 스냅샷 |
 | `etf-holdings-daily.yml` | 매일 20:20 | 완료 KRX 거래일의 정상 수집 기록 |
 | `pension-disclosures.yml` | 매일 18:50 | 해당 월 DART 공시 조회 완료 시각 |
-| `events-daily.yml` | 매일 00:20·04:20·08:20·12:20·16:20·20:20 | 회차별 피드 갱신 시각과 수집 오류. 16:20만 전체 회차 |
+| `events-daily.yml` | 매일 02:50 | 한국·미국 전체 피드의 당일 회차 갱신 시각과 수집 오류 |
 | `proxy-us-close.yml` | 뉴욕 16:45·17:45, 조기 폐장일은 13:45도 확인 | ADR·환율의 뉴욕 거래일 |
 | `us-sector-daily.yml` | 화~토 07:00 | 미국 섹터 종가 저장 파일의 뉴욕 거래일 |
 | `market-indicators-us.yml` | 매일 09:20·10:20·11:20 | 네 지수와 두 국채 금리의 자료 기준일. 09:20은 ADR·환율도 확인 |

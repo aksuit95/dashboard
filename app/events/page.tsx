@@ -4,7 +4,7 @@ import { DataFreshness, latestDataTime } from "@/components/DataFreshness";
 import { readFile } from "node:fs/promises";
 import { addDays, events, isKoreanEarningsSeason, reviewedAt, seoulDate, upcomingEvents } from "@/lib/events/calendar";
 import type { Feed, Snapshot } from "@/lib/events/refresh";
-import { koreanEventTitle, mergeRecentEvents, parseShowMyTrades, SHOWMYTRADES_URL } from "@/lib/events/showmytrades";
+import { koreanEventTitle } from "@/lib/events/showmytrades";
 import { KOREAN_MACRO_FEEDS } from "@/lib/events/korean-macro";
 import type { MarketEvent } from "@/lib/events/calendar";
 
@@ -40,25 +40,18 @@ function title(event:MarketEvent) {
 export default async function EventsPage({searchParams}:{searchParams:Promise<{country?:string}>}) {
   const country=(await searchParams).country === "kr" ? "KR" : "US";
   const now=new Date(), today=seoulDate(now), end=addDays(today,27), snapshot=await loadSnapshot(), feeds=snapshot?.feeds ?? {};
-  let live:MarketEvent[] | null=null;
-  if(country === "US") {
-    try {
-      const response=await fetch(SHOWMYTRADES_URL,{next:{revalidate:900},signal:AbortSignal.timeout(5000)});
-      if(response.ok) live=parseShowMyTrades(await response.json(),now).events;
-    } catch { /* Use the last persisted snapshot when the provider is unavailable. */ }
-  }
   const krMacroFeeds = Object.entries(KOREAN_MACRO_FEEDS).map(([key, label]) => ({ label, feed: feeds[key] }));
   const krMacro = krMacroFeeds.flatMap(({feed}) => feed?.events ?? []);
   const manual=events.filter(e => !(e.country === "US" && e.category === "매크로" && feeds.show?.updatedAt) &&
     !(e.sourceName === "ISM" && feeds.ism?.updatedAt) && !(e.id === "bok-nov" && feeds.krRate?.updatedAt));
-  const mergedShow=live ? mergeRecentEvents(feeds.show?.events ?? [],live,now) : feeds.show?.events ?? [];
-  const ism=live ? [] : feeds.ism?.events ?? [];
-  const show=mergedShow.filter(e=>!ism.some(i=>i.id===e.id));
+  const savedShow=feeds.show?.events ?? [];
+  const ism=feeds.ism?.events ?? [];
+  const show=savedShow.filter(e=>!ism.some(i=>i.id===e.id));
   const all=upcomingEvents(today,[...manual,...show,...ism,...krMacro.filter(e=>!e.actual),...(feeds.dart?.events ?? [])]).filter(e=>e.country===country);
   const items=all.filter(e=>!e.tentative), tentative=all.filter(e=>e.tentative);
   const recent=(country === "KR"
     ? krMacro.filter(e=>e.actual && e.date>=addDays(today,-6) && e.date<=today)
-    : mergedShow.filter(e=>e.time && e.date>=addDays(today,-7) && Date.parse(`${e.date}T${e.time}:00+09:00`)<=now.getTime() && !e.tentative))
+    : savedShow.filter(e=>e.time && e.date>=addDays(today,-7) && Date.parse(`${e.date}T${e.time}:00+09:00`)<=now.getTime() && !e.tentative))
     .sort((a,b)=>`${b.date}${b.time ?? ""}`.localeCompare(`${a.date}${a.time ?? ""}`));
   const unknown=(feeds.dart?.companies ?? []).filter(c=>c.status==="확인되지 않음" || c.status==="공시 확인 필요");
   const showUndatedEarnings = country === "KR" && isKoreanEarningsSeason(today);
@@ -110,16 +103,16 @@ export default async function EventsPage({searchParams}:{searchParams:Promise<{c
     </section>}
     <div className="mt-8 rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-zinc-300">
       {country==="KR" ? <>
-        <p className="mt-2 text-xs leading-5 text-zinc-400">코스피 보통주 시총 상위 30개 기업의 DART 실적 공시예고와 실적 설명회를 매일 16:00 KST 수집합니다. 시총 기준: {feeds.dart?.capAsOf ? `${feeds.dart.capAsOf} KRX 정규장 ${feeds.dart.capAsOf === "2026-11-19" ? "16:30" : "15:30"} 종가` : "확인되지 않음"}.</p>
+        <p className="mt-2 text-xs leading-5 text-zinc-400">코스피 보통주 시총 상위 30개 기업의 DART 실적 공시예고와 실적 설명회를 매일 02:30 KST에 수집합니다. 시총 기준: {feeds.dart?.capAsOf ? `${feeds.dart.capAsOf} KRX 정규장 ${feeds.dart.capAsOf === "2026-11-19" ? "16:30" : "15:30"} 종가` : "확인되지 않음"}.</p>
         {feedStatus("DART · KRX",feeds.dart)}
-        <p className="mt-2 text-xs leading-5 text-zinc-400">국내 매크로와 컨센서스는 매일 16:00 KST에 갱신합니다. 일정과 발표값은 한국은행·국가데이터처·관세청에서 수집하며, 이전치는 같은 지표의 직전 기간 발표값입니다.</p>
+        <p className="mt-2 text-xs leading-5 text-zinc-400">국내 매크로와 컨센서스는 매일 02:30 KST에 갱신합니다. 일정과 발표값은 한국은행·국가데이터처·관세청에서 수집하며, 이전치는 같은 지표의 직전 기간 발표값입니다.</p>
         {krMacroFeeds.map(({label,feed}) => <div key={label}>{feedStatus(label,feed)}</div>)}
         {feedStatus("컨센서스 · Myfxbook",feeds.krConsensus)}
         <p className="mt-2 text-xs leading-5 text-zinc-400">공시예고가 없으면 날짜를 추측하지 않습니다. 공시와 IR 설명회는 별개이며 정정·취소될 수 있습니다. 발표일이 4주 밖인 일정은 목록에 표시되지 않습니다.</p>
       </> : <>
-        <p className="mt-2 text-xs leading-5 text-zinc-400">미국 주요 매크로와 ISM은 ShowMyTrades에서 4시간마다 수집하며, 화면을 열 때도 최신값을 확인합니다. 기업 실적은 수동 확인 ({reviewedAt}) 자료이며 실적 예상치·실제치는 아직 자동 제공하지 않습니다.</p>
+        <p className="mt-2 text-xs leading-5 text-zinc-400">미국 주요 매크로와 ISM은 ShowMyTrades에서 매일 02:30 KST에 수집합니다. 기업 실적은 수동 확인 ({reviewedAt}) 자료이며 실적 예상치·실제치는 아직 자동 제공하지 않습니다.</p>
         {feedStatus("ShowMyTrades",feeds.show)}{feedStatus("ISM · ShowMyTrades",feeds.ism)}
-        <p className="mt-2 text-xs text-zinc-400">예상치는 제공처의 컨센서스입니다. 실제치는 발표 후 갱신되며 일부 값은 제공되지 않을 수 있습니다. 최근 7일 결과는 수집 성공분만 보관합니다. <a className="underline" href="https://showmytrades.com/tools/economic-calendar" target="_blank" rel="noreferrer">Economic calendar by ShowMyTrades ↗</a></p>
+        <p className="mt-2 text-xs text-zinc-400">예상치는 제공처의 컨센서스입니다. 실제치는 수집 시점에 제공된 값을 표시합니다. 최근 7일 결과에는 저장된 발표만 표시하며, 제공처의 조회 범위를 벗어난 실제치는 비어 있을 수 있습니다. <a className="underline" href="https://showmytrades.com/tools/economic-calendar" target="_blank" rel="noreferrer">Economic calendar by ShowMyTrades ↗</a></p>
       </>}
       <p className="mt-2 text-xs text-amber-300">모든 일정이 포함되는 것은 아니며, 원문을 확인해 주세요.</p>
     </div>

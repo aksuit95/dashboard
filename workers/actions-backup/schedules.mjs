@@ -1,4 +1,5 @@
 import { CALENDAR_YEAR, KR_HOLIDAYS, KR_UNCONFIRMED, US_EARLY_CLOSE, US_HOLIDAYS, US_TREASURY_HOLIDAYS, krxCloseTime } from "../../config/market-calendar.ts";
+import { calendarCollectionTime } from "../../config/calendar-collection.ts";
 
 export const cron = "*/5 * * * *";
 const minuteMs = 60_000;
@@ -21,8 +22,6 @@ function lastTradingDay(date, isHoliday, reviewed) {
   while (!businessDay(date) || isHoliday(date)) date = dayBefore(date);
   return reviewed(date) ? date : null;
 }
-
-const feeds = ["show", "ism", "dart", "krRate", "krCpi", "krJobs", "krIndustry", "krGdp", "krExports", "krConsensus"];
 
 export function dueChecks(scheduledTime) {
   const seoul = new Date(scheduledTime + 9 * 3_600_000);
@@ -67,12 +66,7 @@ export function dueChecks(scheduledTime) {
     });
   }
   add("pension-disclosures", "pension-disclosures-production", at(18, 30), { kind: "pension", month: date.slice(0, 7) });
-  for (const hour of [0, 4, 8, 12, 16, 20]) {
-    const macroOnly = hour !== 16;
-    add("events-daily", "events-daily-production", at(hour), { kind: "events", feeds: macroOnly ? feeds.slice(0, 2) : feeds }, {
-      inputs: { macro_only: macroOnly },
-    });
-  }
+  add("events-daily", "events-daily-production", at(calendarCollectionTime.hour, calendarCollectionTime.minute), { kind: "events" });
 
   if (minute >= at(3, 30) && minute < at(12)) {
     const parts = Object.fromEntries(newYork.formatToParts(scheduledTime).map(part => [part.type, part.value]));

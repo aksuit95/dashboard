@@ -1,16 +1,8 @@
 name: Publish macro and earnings calendar
 on:
   schedule:
-    # Korean macro and the daily calendar refresh at 16:00 KST (07:00 UTC).
-    - cron: '0 7 * * *'
-    # Additional US macro refreshes: 00:00, 04:00, 08:00, 12:00 and 20:00 KST.
-    - cron: '0 3,11,15,19,23 * * *'
+    - cron: '30 17 * * *' # 02:30 KST, full calendar
   workflow_dispatch:
-    inputs:
-      macro_only:
-        description: Collect the US macro refresh scope
-        type: boolean
-        default: false
 permissions:
   contents: write
 concurrency:
@@ -36,13 +28,7 @@ jobs:
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
-          MACRO_ONLY: ${{ github.event.schedule == '0 3,11,15,19,23 * * *' || inputs.macro_only == true }}
-        run: |
-          if [ "$MACRO_ONLY" = 'true' ]; then
-            npm run events:export -- --macro-only
-          else
-            npm run events:export
-          fi
+        run: npm run events:export -- --skip-if-current
       - name: Publish available data and source status
         shell: bash
         env:

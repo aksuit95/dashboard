@@ -61,8 +61,13 @@ describe("Cloudflare workflow calendars", () => {
   });
 
   it("selects only the intended calendar and retry scopes", () => {
-    expect(dueChecks(time("12:20")).find(x => x.check.kind === "events").inputs.macro_only).toBe(true);
-    expect(dueChecks(time("16:20")).find(x => x.check.kind === "events").inputs.macro_only).toBe(false);
+    const calendar = Array.from({ length: 288 }, (_, index) => dueChecks(time("00:00") + index * 300_000))
+      .flat().filter(round => round.check.kind === "events");
+    expect(calendar).toHaveLength(5);
+    expect(new Set(calendar.map(round => round.original))).toEqual(new Set([time("02:30")]));
+    expect(calendar[0]).toMatchObject({ workflow: "events-daily.yml", fallbackStart: time("02:50") });
+    expect(calendar[0].inputs).toBeUndefined();
+    expect(dueChecks(time("02:50", "2026-12-06")).some(round => round.check.kind === "events")).toBe(true);
     expect(dueChecks(time("09:20")).find(x => x.check.kind === "indicators").inputs.indexes_only).toBe(false);
     expect(dueChecks(time("11:20")).find(x => x.check.kind === "indicators").inputs.indexes_only).toBe(true);
     expect(dueChecks(time("18:20", "2026-12-25")).some(x => x.check.kind === "radar")).toBe(false);
@@ -80,6 +85,13 @@ describe("Cloudflare workflow calendars", () => {
 });
 
 describe("backup dispatch safety", () => {
+  it("dispatches the same full calendar workflow only during its backup window", async () => {
+    const github = stub();
+    expect(await run(github, "02:45")).toEqual([]);
+    expect((await run(github, "02:50")).map(round => round.result)).toEqual(["dispatch_accepted"]);
+    expect(github.posts).toEqual([{ workflow: "events-daily.yml", body: { ref: "cursor/personal-dashboard-readme" } }]);
+  });
+
   it("dispatches only one short-selling job in a shared group for each tick", async () => {
     const github = stub();
     const runs = await run(github);

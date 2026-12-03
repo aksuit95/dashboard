@@ -1,3 +1,5 @@
+import { calendarCurrent } from "../../config/calendar-collection.ts";
+
 const cashTickers = ["nasdaq", "sp500", "vix", "sox"];
 const treasuryTickers = ["us10y", "us2y"];
 const kofiaFields = ["balance", "loans", "including", "excluding", "principal", "nav"];
@@ -128,10 +130,7 @@ export async function publicationCurrent(check, round, file, now) {
       const data = await json("data/events/board.json");
       if (!data) return false;
       if (!data.feeds || typeof data.feeds !== "object") throw new Error("Unexpected events snapshot");
-      return check.feeds.every(key => {
-        const feed = data.feeds[key];
-        return feed?.error === null && recent(feed.updatedAt, round.original, now);
-      });
+      return calendarCurrent(data.feeds, round.original, now);
     }
     case "pension": {
       const data = await json("data/pension/board.json");
