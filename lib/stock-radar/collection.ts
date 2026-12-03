@@ -1,7 +1,6 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { atomicJson } from "@/lib/financials/source";
-import { localDate } from "@/lib/market/market-hours";
 import { createInvestorKrxWebQuery } from "@/lib/sources/investor-flow-krx-web";
 import { krxClient } from "@/lib/sources/krx-client";
 import { fetchKrxDailyCloses } from "@/lib/sources/krx-daily-prices";
@@ -166,8 +165,8 @@ export async function collectDatedRadarUniverse(date: string, benchmarks: Benchm
     }));
     return groups.flat();
   } catch (error) {
-    if (date !== localDate(Date.now())) throw error;
-    // The web master has no date parameter. Only use it on the same date and verify its codes against that session.
+    // The web master is current. Join it to the full, verified daily quote list for the requested session.
+    // Keep the saved universe if the current master cannot account for all dated listings.
     console.log(`${date} KRX 날짜별 종목 목록 확인 보류 · ${(error as Error).message}`);
     return collectWebUniverse(await collectWebQuotes(date, benchmarks));
   }

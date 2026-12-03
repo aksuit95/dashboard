@@ -76,7 +76,15 @@ export async function collectNaverStockRadar(asOf: string, previous: RadarSnapsh
     KOSPI: new Map(kospi.map(point => [point.date, point.close])),
     KOSDAQ: new Map(kosdaq.map(point => [point.date, point.close])),
   });
-  if (refreshUniverseOnly && asOf === previous.asOf && !refreshed) return previous;
+  if (refreshUniverseOnly && asOf === previous.asOf) {
+    if (!refreshed) return previous;
+    const savedRows = new Map(previous.rows.map(row => [row.code, row]));
+    const sameListings = refreshed.length === savedRows.size && refreshed.every(({ code, name, market }) => {
+      const row = savedRows.get(code);
+      return row?.name === name && row.market === market;
+    });
+    if (sameListings) return { ...previous, universeAsOf: asOf };
+  }
   const universe = refreshed ?? previous.rows;
   const storedCaps = await readMarketCaps().catch(() => null);
   const series: RadarSnapshot["series"] = {};
