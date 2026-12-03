@@ -1,7 +1,7 @@
 {
   "feeds": {
     "show": {
-      "updatedAt": "2026-12-03T00:18:15.473Z",
+      "updatedAt": "2026-12-03T17:50:46.226Z",
       "error": null,
       "events": [
         {
@@ -112,6 +112,7 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "actual": "48.9",
           "previous": "51.4"
         },
         {
@@ -125,6 +126,7 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "actual": "61.9",
           "previous": "55.9"
         },
         {
@@ -139,6 +141,7 @@
           "sourceName": "ShowMyTrades",
           "tentative": false,
           "forecast": "54.5",
+          "actual": "55.8",
           "previous": "54.5"
         },
         {
@@ -152,6 +155,7 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "actual": "68.5",
           "previous": "73"
         },
         {
@@ -336,6 +340,7 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "forecast": "0.2%",
           "previous": "0.3%"
         },
         {
@@ -362,6 +367,7 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "forecast": "0%",
           "previous": "0.4%"
         },
         {
@@ -376,32 +382,6 @@
           "sourceName": "ShowMyTrades",
           "tentative": false,
           "previous": "3.7%"
-        },
-        {
-          "id": "smt-usd-retail-sales-control-group.20261211T1330",
-          "date": "2026-12-11",
-          "time": "22:30",
-          "country": "US",
-          "category": "매크로",
-          "title": "Retail Sales Control Group",
-          "detail": "대상 기간 2026-11 · 제공처 일정 미확정 · 원문 확인 필요",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": true,
-          "previous": "0.6%"
-        },
-        {
-          "id": "smt-usd-retail-sales-mom.20261211T1330",
-          "date": "2026-12-11",
-          "time": "22:30",
-          "country": "US",
-          "category": "매크로",
-          "title": "Retail Sales MoM",
-          "detail": "대상 기간 2026-11 · 제공처 일정 미확정 · 원문 확인 필요",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": true,
-          "previous": "0.2%"
         },
         {
           "id": "smt-usd-core-ppi-mom.20261215T1330",
@@ -430,29 +410,56 @@
           "previous": "0.3%"
         },
         {
+          "id": "smt-usd-retail-sales-control-group.20261211T1330",
+          "date": "2026-12-16",
+          "time": "22:30",
+          "country": "US",
+          "category": "매크로",
+          "title": "Retail Sales Control Group",
+          "detail": "일정 변경됨 · 대상 기간 2026-11",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "previous": "0.6%"
+        },
+        {
+          "id": "smt-usd-retail-sales-mom.20261211T1330",
+          "date": "2026-12-16",
+          "time": "22:30",
+          "country": "US",
+          "category": "매크로",
+          "title": "Retail Sales MoM",
+          "detail": "일정 변경됨 · 대상 기간 2026-11",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "previous": "0.2%"
+        },
+        {
           "id": "smt-usd-manufacturing-pmi.20261218T1445",
-          "date": "2026-12-18",
+          "date": "2026-12-16",
           "time": "23:45",
           "country": "US",
           "category": "매크로",
           "title": "S&P Global Manufacturing PMI",
-          "detail": "대상 기간 2026-12 · 제공처 일정 미확정 · 원문 확인 필요",
+          "detail": "일정 변경됨 · 대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": true,
+          "tentative": false,
           "previous": "53.8"
         },
         {
           "id": "smt-usd-services-pmi.20261218T1445",
-          "date": "2026-12-18",
+          "date": "2026-12-16",
           "time": "23:45",
           "country": "US",
           "category": "매크로",
           "title": "S&P Global Services PMI",
-          "detail": "대상 기간 2026-12 · 제공처 일정 미확정 · 원문 확인 필요",
+          "detail": "일정 변경됨 · 대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": true
+          "tentative": false,
+          "previous": "53.8"
         },
         {
           "id": "smt-usd-durable-goods-orders-ex-transportation.20261222T1330",
@@ -569,10 +576,10 @@
           "tentative": false
         }
       ],
-      "generatedAt": "2026-12-03T00:15:41Z"
+      "generatedAt": "2026-12-03T17:50:12Z"
     },
     "ism": {
-      "updatedAt": "2026-12-03T00:18:15.473Z",
+      "updatedAt": "2026-12-03T17:50:46.226Z",
       "error": null,
       "events": [
         {
@@ -601,14 +608,15 @@
           "sourceName": "ShowMyTrades",
           "tentative": false,
           "forecast": "54.5",
+          "actual": "55.8",
           "previous": "54.5"
         }
       ],
-      "generatedAt": "2026-12-03T00:15:41Z"
+      "generatedAt": "2026-12-03T17:50:12Z"
     },
     "dart": {
       "updatedAt": "2026-12-03T00:18:15.473Z",
-      "error": null,
+      "error": "DART 기업 목록 수집 실패: DART 네트워크 연결 실패 (TimeoutError) · 3회 시도",
       "capAsOf": "2026-12-02",
       "companies": [
         {
@@ -831,12 +839,12 @@
       "events": []
     },
     "krRate": {
-      "updatedAt": "2026-12-03T00:18:15.473Z",
+      "updatedAt": "2026-12-03T17:50:46.226Z",
       "error": null,
       "events": []
     },
     "krCpi": {
-      "updatedAt": "2026-12-03T00:18:15.473Z",
+      "updatedAt": "2026-12-03T17:50:46.226Z",
       "error": null,
       "events": [
         {
@@ -853,11 +861,22 @@
           "forecastSource": "https://www.myfxbook.com/forex-economic-calendar/south-korea",
           "forecastLabel": "Myfxbook 컨센서스",
           "previous": "2.8%"
+        },
+        {
+          "id": "krCpi-2026-12",
+          "date": "2026-12-31",
+          "time": "08:00",
+          "country": "KR",
+          "category": "매크로",
+          "title": "소비자물가",
+          "source": "https://www.kostat.go.kr/newsPln.es?mid=a10305000000&oa_yr=2026&oa_mm=12",
+          "sourceName": "국가데이터처",
+          "detail": "대상 기간 2026-12 · 전년 동월 대비"
         }
       ]
     },
     "krJobs": {
-      "updatedAt": "2026-12-03T00:18:15.473Z",
+      "updatedAt": "2026-12-03T17:50:46.226Z",
       "error": null,
       "events": [
         {
@@ -878,7 +897,7 @@
       ]
     },
     "krIndustry": {
-      "updatedAt": "2026-12-03T00:18:15.473Z",
+      "updatedAt": "2026-12-03T17:50:46.226Z",
       "error": null,
       "events": [
         {
@@ -907,7 +926,7 @@
       ]
     },
     "krGdp": {
-      "updatedAt": "2026-12-03T00:18:15.473Z",
+      "updatedAt": "2026-12-03T17:50:46.226Z",
       "error": null,
       "events": [
         {
@@ -928,7 +947,7 @@
       ]
     },
     "krExports": {
-      "updatedAt": "2026-12-03T00:18:15.473Z",
+      "updatedAt": "2026-12-03T17:50:46.226Z",
       "error": null,
       "events": [
         {
@@ -950,7 +969,7 @@
       ]
     },
     "krConsensus": {
-      "updatedAt": "2026-12-03T00:18:15.473Z",
+      "updatedAt": "2026-12-03T17:50:46.226Z",
       "error": null,
       "events": []
     }
