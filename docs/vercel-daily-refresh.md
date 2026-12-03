@@ -2,7 +2,8 @@
 
 | 항목 | 한국시간 | 실행 위치 |
 | --- | --- | --- |
-| NASDAQ·S&P 500 이격도와 VIX·SOX·미국 장단기 금리차 | 매일 오전 9시. 미반영 지표만 오전 10시와 11시 재시도 | GitHub Actions `market-indicators-us.yml` (`0 0 * * *`, `0 1,2 * * *`, UTC) |
+| NASDAQ·S&P 500 이격도와 VIX·SOX | 매일 09:00 최초 조회, 10:00·11:00 미반영 지수 재시도 | GitHub Actions `market-indicators-us.yml` |
+| 미국 장단기 금리차 | 매일 11:00 최초 조회, 12:00·13:00 미반영 만기 재시도 | GitHub Actions `market-indicators-us.yml` |
 | 미국 ADR·환율 | 정규장 마감 25분 후 (통상 서머타임 05:25, 표준시 06:25). 미반영 시 1시간 후와 09:00 재시도 | GitHub Actions `proxy-us-close.yml` (뉴욕 13:25·16:25·17:25, 평일), `market-indicators-us.yml` (09:00) |
 | 한국 프록시 종가·섹터·미너비니·시가총액 | 평일 16:00 · Worker 설치 시 16:20 보완 확인 | GitHub Actions `sector-daily.yml` · Cloudflare Worker `dashboard-sector-close-backup` |
 | 증시자금·신용융자·국내 주식형 펀드 | 평일 18:30. 미반영 지표는 19:30·20:30과 21:20에 재시도 | Windows 작업 `Dashboard FreeSIS Market Liquidity`, GitHub Actions `market-liquidity-kofia.yml` (21:20) |
@@ -47,7 +48,7 @@ ADR 일봉의 최신 종가가 비어 있으면 Yahoo의 `regularMarketPrice`만
 | `events-daily.yml` | 매일 02:50 | 한국·미국 전체 피드의 당일 회차 갱신 시각과 수집 오류 |
 | `proxy-us-close.yml` | 뉴욕 16:45·17:45, 조기 폐장일은 13:45도 확인 | ADR·환율의 뉴욕 거래일 |
 | `us-sector-daily.yml` | 화~토 07:00 | 미국 섹터 종가 저장 파일의 뉴욕 거래일 |
-| `market-indicators-us.yml` | 매일 09:20·10:20·11:20 | 네 지수와 두 국채 금리의 자료 기준일. 09:20은 ADR·환율도 확인 |
+| `market-indicators-us.yml` | 지수 09:20·10:20·11:20, 금리 11:20·12:20·13:20 | 해당 회차의 지수 또는 미국 국채 금리 기준일과 성공 상태. 09:20은 ADR·환율도 확인 |
 
 보완 Worker는 위 작업을 직접 수집하지 않습니다. 운영 브랜치의 자료가 빠져 있고 해당 워크플로와 동시 실행 그룹이 비어 있을 때 GitHub API로 기존 작업을 호출합니다. 조회 오류나 확인되지 않은 거래소 달력이 있으면 해당 호출을 건너뜁니다. Vercel 배포와 Windows 작업은 각 배치가 원래 사용하는 경로에서 운영합니다.
 

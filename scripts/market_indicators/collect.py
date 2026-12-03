@@ -45,7 +45,7 @@ def run(end=None, now=None, only=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     us_end = us.eastern_time(now.timestamp()).date()
     us_only = only is not None and only <= US_INDEXES | US_TREASURY
-    us_indexes_ready = now.astimezone(session.KST).hour >= 9
+    kst_hour = now.astimezone(session.KST).hour
     if us_only:
         if end is not None: raise ValueError('미국 지표에는 --through를 사용할 수 없습니다')
         end = us_end
@@ -77,8 +77,11 @@ def run(end=None, now=None, only=None):
     for name,(source,basis,collect) in sources.items():
         if only is not None and name not in only: continue
         # A delayed schedule or manual dispatch can reach this step before the morning round.
-        if name in US_INDEXES and not us_indexes_ready:
+        if name in US_INDEXES and kst_hour < 9:
             print(f'{name}: 09:00 KST 이후 첫 수집 예정')
+            continue
+        if name in US_TREASURY and kst_hour < 11:
+            print(f'{name}: 11:00 KST 이후 첫 수집 예정')
             continue
         query_start = start
         datafile = DEST / f'{name}.json'; metafile = DEST / f'{name}.meta.json'

@@ -95,7 +95,7 @@ export async function publicationCurrent(check, round, file, now) {
       ];
       const ready = await Promise.all(targets.map(async ([ticker, date]) => {
         const data = await json(`public/data/market-indicators-live/${ticker}.meta.json`);
-        return !!data?.asOf && currentDate(data.asOf, date);
+        return data?.status === "ok" && currentDate(data.asOf, date);
       }));
       return ready.every(Boolean) && (!check.proxy || await proxy(check.cashDate));
     }

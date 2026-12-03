@@ -160,6 +160,16 @@ class TestMarketIndicators(unittest.TestCase):
                         self.assertEqual(meta['asOf'], '2026-11-27' if name in failures else '2026-11-30')
                         self.assertEqual(meta['status'], 'error' if name in failures else 'ok')
 
+    def test_treasury_waits_until_eleven_kst(self):
+        with tempfile.TemporaryDirectory() as temp:
+            target = Path(temp)
+            with patch.object(collect, 'DEST', target), patch.object(us, 'collect_treasury') as fetch:
+                for hour, minute in ((0, 0), (1, 0), (1, 59)):
+                    now = dt.datetime(2026, 12, 3, hour, minute, tzinfo=dt.timezone.utc)
+                    self.assertEqual(collect.run(now=now, only=collect.US_TREASURY), [])
+                fetch.assert_not_called()
+                self.assertEqual(list(target.iterdir()), [])
+
     def test_treasury_waits_for_new_rows_and_skips_published_maturities(self):
         with tempfile.TemporaryDirectory() as temp:
             target = Path(temp)
@@ -170,7 +180,7 @@ class TestMarketIndicators(unittest.TestCase):
                     'status':'ok','source':'미국 재무부',
                     'basis':f'{years}년 만기 국채 파 수익률(%) · 뉴욕 약 15:30 호가 기준','asOf':'2026-11-27',
                 }),encoding='utf-8')
-            now = dt.datetime(2026,12,1,0,tzinfo=dt.timezone.utc)
+            now = dt.datetime(2026,12,1,2,tzinfo=dt.timezone.utc)
             latest = {'date':'2026-11-30','value':4.74}
             with patch.object(collect,'DEST',target), patch.object(us,'collect_treasury') as fetch:
                 fetch.side_effect = lambda _, __, maturity: previous + ([latest] if maturity == '2' else [])
@@ -178,8 +188,12 @@ class TestMarketIndicators(unittest.TestCase):
                 self.assertEqual(json.loads((target/'us10y.json').read_text(encoding='utf-8')), previous)
                 fetch.reset_mock()
                 fetch.side_effect = None
+                fetch.return_value = previous
+                self.assertEqual(collect.run(now=now+dt.timedelta(hours=1),only={'us2y','us10y'}), ['us10y'])
+                fetch.assert_called_once_with(dt.date(2026,11,27),dt.date(2026,11,30),'10')
+                fetch.reset_mock()
                 fetch.return_value = previous + [latest]
-                self.assertEqual(collect.run(now=now+dt.timedelta(hours=1),only={'us2y','us10y'}), [])
+                self.assertEqual(collect.run(now=now+dt.timedelta(hours=2),only={'us2y','us10y'}), [])
                 fetch.assert_called_once_with(dt.date(2026,11,27),dt.date(2026,11,30),'10')
 
     def test_treasury_calendar_uses_federal_holidays(self):

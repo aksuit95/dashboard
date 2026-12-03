@@ -3,11 +3,22 @@ name: Collect US market indicators
 on:
   schedule:
     - cron: '0 0 * * *' # 09:00 KST: regular run
-    - cron: '0 1,2 * * *' # 10:00 and 11:00 KST: retry unpublished US indexes and Treasury yields
+    - cron: '0 1 * * *' # 10:00 KST: retry unpublished US indexes
+    - cron: '0 2 * * *' # 11:00 KST: first Treasury yield check and last US index retry
+    - cron: '0 3,4 * * *' # 12:00 and 13:00 KST: retry unpublished Treasury yields
   workflow_dispatch:
     inputs:
+      scope:
+        description: US data to collect
+        type: choice
+        default: indexes-and-proxy
+        options:
+          - indexes-and-proxy
+          - indexes
+          - indexes-and-treasury
+          - treasury
       indexes_only:
-        description: Collect US indexes and Treasury yields only
+        description: Collect US indexes only (legacy input)
         type: boolean
         default: false
 
@@ -23,7 +34,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      MARKET_ONLY: ${{ github.event.schedule == '0 1,2 * * *' || inputs.indexes_only == true }}
+      COLLECTION_SCOPE: >-
+        ${{ inputs.indexes_only == true && 'indexes'
+            || (github.event_name == 'workflow_dispatch' && inputs.scope)
+            || github.event.schedule == '0 0 * * *' && 'indexes-and-proxy'
+            || github.event.schedule == '0 2 * * *' && 'indexes-and-treasury'
+            || github.event.schedule == '0 3,4 * * *' && 'treasury'
+            || 'indexes' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -32,21 +49,29 @@ jobs:
         with:
           python-version: '3.12'
       - uses: actions/setup-node@v4
-        if: env.MARKET_ONLY != 'true'
+        if: env.COLLECTION_SCOPE == 'indexes-and-proxy'
         with:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-        if: env.MARKET_ONLY != 'true'
+        if: env.COLLECTION_SCOPE == 'indexes-and-proxy'
       - name: Collect US ADR and exchange rate using saved KRX closes
-        if: env.MARKET_ONLY != 'true'
+        if: env.COLLECTION_SCOPE == 'indexes-and-proxy'
         id: proxy-close
         continue-on-error: true
         run: npm run proxy-close:export -- --us-only
       - name: Collect independent US series
         id: indicators
         continue-on-error: true
-        run: python scripts/market_indicators/collect.py --only nasdaq sp500 vix sox us10y us2y
+        shell: bash
+        run: |
+          case "$COLLECTION_SCOPE" in
+            indexes|indexes-and-proxy) targets=(nasdaq sp500 vix sox) ;;
+            indexes-and-treasury) targets=(nasdaq sp500 vix sox us10y us2y) ;;
+            treasury) targets=(us10y us2y) ;;
+            *) echo "Unknown US indicator scope"; exit 1 ;;
+          esac
+          python scripts/market_indicators/collect.py --only "${targets[@]}"
       - name: Publish available results and trigger Vercel deployment
         shell: bash
         env:
@@ -55,7 +80,7 @@ jobs:
           BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           git add -- public/data/market-indicators-live/{nasdaq,sp500,vix,sox,us10y,us2y}{,.meta}.json
-          if [[ "$MARKET_ONLY" != 'true' ]]; then
+          if [[ "$COLLECTION_SCOPE" == 'indexes-and-proxy' ]]; then
             git add -- data/proxy-close/board.json
           fi
           if git diff --cached --quiet; then

@@ -74,7 +74,6 @@ export function dueChecks(scheduledTime) {
     const usMinute = at(Number(parts.hour), Number(parts.minute));
     if (!usReviewed(usDate) || !businessDay(usDate)) return results;
     const cash = !cashHoliday(usDate);
-    const treasury = !treasuryHoliday(usDate);
     if (cash) {
       const early = US_EARLY_CLOSE.has(usDate);
       for (const hour of early ? [13, 16, 17] : [16, 17]) {
@@ -82,12 +81,22 @@ export function dueChecks(scheduledTime) {
       }
       add("us-sector-daily", "us-sector-publication", at(6, 40), { kind: "usSector", date: usDate }, { inputs: { skip_if_current: true } });
     }
-    if (cash || treasury) {
-      for (const hour of [9, 10, 11]) {
-        add("market-indicators-us", "sector-daily-production", at(hour), {
-          kind: "indicators", cashDate: cash ? usDate : null, treasuryDate: treasury ? usDate : null, proxy: hour === 9 && cash,
-        }, { inputs: { indexes_only: hour !== 9 } });
-      }
+  }
+
+  // From 09:00 through the final 13:00 KST round, the prior KST date is
+  // the latest possible completed New York session, even after midnight ET in summer.
+  const completedUsDate = dayBefore(date);
+  if (minute >= at(9) && minute < at(14) && usReviewed(completedUsDate) && businessDay(completedUsDate)) {
+    for (const hour of [9, 10, 11, 12, 13]) {
+      const cashDate = hour <= 11 && !cashHoliday(completedUsDate) ? completedUsDate : null;
+      const treasuryDate = hour >= 11 && !treasuryHoliday(completedUsDate) ? completedUsDate : null;
+      if (!cashDate && !treasuryDate) continue;
+      const proxy = hour === 9 && !!cashDate;
+      let scope = proxy ? "indexes-and-proxy" : "indexes";
+      if (treasuryDate) scope = cashDate ? "indexes-and-treasury" : "treasury";
+      add("market-indicators-us", "sector-daily-production", at(hour), {
+        kind: "indicators", cashDate, treasuryDate, proxy,
+      }, { inputs: { scope } });
     }
   }
   return results;

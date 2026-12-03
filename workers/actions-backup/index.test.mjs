@@ -68,11 +68,28 @@ describe("Cloudflare workflow calendars", () => {
     expect(calendar[0]).toMatchObject({ workflow: "events-daily.yml", fallbackStart: time("02:50") });
     expect(calendar[0].inputs).toBeUndefined();
     expect(dueChecks(time("02:50", "2026-12-06")).some(round => round.check.kind === "events")).toBe(true);
-    expect(dueChecks(time("09:20")).find(x => x.check.kind === "indicators").inputs.indexes_only).toBe(false);
-    expect(dueChecks(time("11:20")).find(x => x.check.kind === "indicators").inputs.indexes_only).toBe(true);
+    expect(dueChecks(time("09:20")).find(x => x.check.kind === "indicators").inputs.scope).toBe("indexes-and-proxy");
     expect(dueChecks(time("18:20", "2026-12-25")).some(x => x.check.kind === "radar")).toBe(false);
     expect(dueChecks(time("20:20", "2026-12-06")).find(x => x.check.kind === "etf").check.date).toBe("2026-12-04");
     expect(dueChecks(time("20:20", "2027-01-04")).some(x => x.check.kind === "short")).toBe(false);
+  });
+
+  it("checks Treasury first at 11:20 KST and reuses the same US date after midnight ET", () => {
+    const indicator = (clock, day) => dueChecks(time(clock, day)).find(round => round.check.kind === "indicators");
+    expect(indicator("09:20").check.treasuryDate).toBeNull();
+    expect(indicator("10:20")).toMatchObject({ check: { treasuryDate: null }, inputs: { scope: "indexes" } });
+    expect(indicator("11:20")).toMatchObject({
+      check: { cashDate: "2026-12-01", treasuryDate: "2026-12-01" },
+      inputs: { scope: "indexes-and-treasury" },
+    });
+    for (const clock of ["12:20", "13:20"]) {
+      expect(indicator(clock, "2026-07-11")).toMatchObject({
+        check: { cashDate: null, treasuryDate: "2026-07-10", proxy: false },
+        inputs: { scope: "treasury" },
+      });
+    }
+    expect(indicator("12:20", "2026-11-12")).toBeUndefined();
+    expect(indicator("14:20")).toBeUndefined();
   });
 
   it("handles New York DST, Thanksgiving and the following early close", () => {
@@ -165,7 +182,10 @@ describe("published snapshot checks", () => {
 
   it("detects an incomplete market-indicator refresh", async () => {
     const check = { kind: "indicators", cashDate: date, treasuryDate: date, proxy: false };
-    const file = async path => Response.json({ asOf: path.includes("us2y") ? "2026-12-01" : date });
+    const file = async path => Response.json({ asOf: path.includes("us2y") ? "2026-12-01" : date, status: "ok" });
     expect(await publicationCurrent(check, {}, file, time("21:00"))).toBe(false);
+    const failed = async path => Response.json({ asOf: date, status: path.includes("us2y") ? "error" : "ok" });
+    expect(await publicationCurrent(check, {}, failed, time("21:00"))).toBe(false);
+    expect(await publicationCurrent(check, {}, async () => Response.json({ asOf: date, status: "ok" }), time("21:00"))).toBe(true);
   });
 });
