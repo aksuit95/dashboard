@@ -6,7 +6,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ColorType, createChart } from "lightweight-charts";
 import { minerviniUniverses, type MinerviniUniverse } from "@/config/minervini";
-import { alignFlows, buyingStreak, cumulativeFlows, investorColors, investorNames, investors, rollingFlows, windowSum, type FlowPeriod, type Investor, type InvestorPoint } from "@/lib/market/investor-flow";
+import { alignFlows, buyingStreak, cumulativeFlows, investorColors, investorNames, investors, rankNetBuyers, rollingFlows, windowSum, type FlowPeriod, type Investor, type InvestorPoint, type NetBuyGroup } from "@/lib/market/investor-flow";
 import type { InvestorBoard } from "@/lib/sources/investor-flow";
 import type { TossMarketFlow as MarketFlowData, TossStockFlow } from "@/lib/sources/toss-investor-flow";
 import { PageHeader } from "./PageHeader";
@@ -138,6 +138,53 @@ const flowDirections = { all: "전체", buy: "순매수", sell: "순매도", fla
 type FlowDirection = keyof typeof flowDirections;
 const stockFilterField = "mt-1 block w-full rounded-md border border-white/10 bg-[#10141b] px-3 py-2 text-sm text-zinc-100";
 
+function NetBuyScreener({ rows }: { rows: { code: string; name: string; points: InvestorPoint[] }[] }) {
+  const [group, setGroup] = useState<NetBuyGroup>("foreign");
+  const [period, setPeriod] = useState<FlowPeriod>(5);
+  const [limit, setLimit] = useState(20);
+  const ranked = useMemo(() => rankNetBuyers(rows, group, period, limit), [rows, group, period, limit]);
+
+  return <details className="rounded-lg border border-white/10 bg-[#10141b] px-4 py-3">
+    <summary className="cursor-pointer text-sm font-semibold text-zinc-100">외국인·기관 순매수 스크리너</summary>
+    <div className="mt-4 space-y-3">
+      <div className="flex flex-wrap items-end gap-3">
+        <label className="text-xs text-zinc-400">순매수 주체
+          <select className={stockFilterField} value={group} onChange={event => setGroup(event.target.value as NetBuyGroup)}>
+            <option value="foreign">외국인</option><option value="institution">기관</option><option value="both">외국인·기관 동반 순매수</option>
+          </select>
+        </label>
+        <label className="text-xs text-zinc-400">누적 기간
+          <select className={stockFilterField} value={period} onChange={event => setPeriod(Number(event.target.value) as FlowPeriod)}>
+            {periods.map(days => <option key={days} value={days}>{days}거래일</option>)}
+          </select>
+        </label>
+        <label className="text-xs text-zinc-400">표시 종목 수
+          <select className={stockFilterField} value={limit} onChange={event => setLimit(Number(event.target.value))}>
+            {[10, 20, 50].map(count => <option key={count} value={count}>상위 {count}개</option>)}
+          </select>
+        </label>
+      </div>
+      <p className="text-xs text-zinc-400">{group === "both" ? "두 주체가 각각 순매수한 종목을 합산 수량이 큰 순서로 표시합니다." : "선택한 주체의 누적 순매수 수량이 큰 순서로 표시합니다."} 순위 계산에 필요한 수급이 빠진 종목은 제외합니다.</p>
+      {ranked.length ? <div className="max-h-96 overflow-auto" tabIndex={0} role="region" aria-label="순매수 상위 종목">
+        <table className="w-full whitespace-nowrap text-right text-sm tabular-nums">
+          <thead className="sticky top-0 bg-[#10141b] text-xs text-zinc-400"><tr>
+            <th scope="col" className="p-2 text-left">순위</th><th scope="col" className="p-2 text-left">종목</th>
+            <th scope="col" className="p-2">외국인 (주)</th><th scope="col" className="p-2">기관 (주)</th>
+            {group === "both" && <th scope="col" className="p-2">합계 (주)</th>}
+          </tr></thead>
+          <tbody>{ranked.map(({ stock, foreign, institution, total }, index) => <tr key={stock.code} className="border-t border-white/5">
+            <td className="p-2 text-left text-zinc-400">{index + 1}</td>
+            <td className="p-2 text-left"><StockChartButton code={stock.code} name={stock.name} /> <span className="text-xs text-zinc-500">{stock.code}</span></td>
+            <td className={`p-2 ${tone(foreign)}`}>{number(foreign, 0)}</td>
+            <td className={`p-2 ${tone(institution)}`}>{number(institution, 0)}</td>
+            {group === "both" && <td className={`p-2 ${tone(total)}`}>{number(total, 0)}</td>}
+          </tr>)}</tbody>
+        </table>
+      </div> : <p role="status" className="text-sm text-zinc-400">조건에 맞는 순매수 종목이 없습니다.</p>}
+    </div>
+  </details>;
+}
+
 function TossFlow({ board, universe, data, failure }: {
   board: InvestorBoard; universe: MinerviniUniverse; data: TossStockFlow | null; failure: string | null;
 }) {
@@ -203,6 +250,7 @@ function TossFlow({ board, universe, data, failure }: {
     {!failure && !data && <p className="text-sm text-zinc-400">저장된 토스 수급을 불러오고 있습니다…</p>}
     {(data || failure) && rows.length > 0 && <>
       <p className="text-xs text-zinc-500">{board.asOf} 기준 · {full ? `지수 구성종목 ${rows.length}개` : `이전 수집 범위 · 시장 시가총액 상위 ${rows.length}개`} · 수급 {rows.filter(row => !row.error).length}개 수신</p>
+      {full && data && <NetBuyScreener rows={rows} />}
       <div className="flex flex-wrap items-center gap-3">
         <div className="flex gap-2" role="group" aria-label="투자자 유형">{investors.map(key => <button key={key} type="button" onClick={() => setInvestor(key)} aria-pressed={investor === key} className={`rounded px-3 py-2 text-xs ${investor === key ? "bg-white/15 text-white" : "text-zinc-500"}`}>{investorNames[key]}</button>)}</div>
         <Buttons period={period} setPeriod={setPeriod} />

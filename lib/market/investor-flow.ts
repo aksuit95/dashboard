@@ -3,6 +3,7 @@ export type Investor = typeof investors[number];
 export type FlowValues = Record<Investor, number | null>;
 export type InvestorPoint = FlowValues & { date: string };
 export type FlowPeriod = 1 | 5 | 20 | 60;
+export type NetBuyGroup = "foreign" | "institution" | "both";
 export const investorNames: Record<Investor, string> = { individual: "개인", foreign: "외국인", institution: "기관" };
 export const investorColors: Record<Investor, string> = { individual: "#fb7185", foreign: "#38bdf8", institution: "#fbbf24" };
 
@@ -11,6 +12,17 @@ export function windowSum(points: InvestorPoint[], investor: Investor, days: num
   if (points.length < days) return null;
   const values = points.slice(-days).map(p => p[investor]);
   return values.some(v => v == null) ? null : values.reduce<number>((sum, v) => sum + v!, 0);
+}
+
+export function rankNetBuyers<T extends { code: string; points: InvestorPoint[] }>(rows: T[], group: NetBuyGroup, days: FlowPeriod, limit: number) {
+  return rows.flatMap(row => {
+    const foreign = windowSum(row.points, "foreign", days);
+    const institution = windowSum(row.points, "institution", days);
+    const total = group === "both"
+      ? foreign != null && foreign > 0 && institution != null && institution > 0 ? foreign + institution : null
+      : group === "foreign" ? foreign : institution;
+    return total != null && total > 0 ? [{ stock: row, foreign, institution, total }] : [];
+  }).sort((a, b) => b.total - a.total || a.stock.code.localeCompare(b.stock.code)).slice(0, limit);
 }
 export function buyingStreak(points: InvestorPoint[], investor: Investor): { days: number; atLeast: boolean } | null {
   if (!points.length || points.at(-1)![investor] == null) return null;

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { aggregateFlows, alignFlows, buyingStreak, capRatio, cumulativeFlows, rollingFlows, windowSum, type InvestorPoint } from "./investor-flow";
+import { aggregateFlows, alignFlows, buyingStreak, capRatio, cumulativeFlows, rankNetBuyers, rollingFlows, windowSum, type InvestorPoint } from "./investor-flow";
 const point = (date: string, value: number | null): InvestorPoint => ({ date, individual: value, foreign: value, institution: value });
 describe("investor flow windows", () => {
   it("accumulates signed values per investor and never carries through missing sessions", () => {
@@ -31,6 +31,16 @@ describe("investor flow windows", () => {
   it("invalidates aggregate on any missing member", () => {
     expect(aggregateFlows([[point("d", 2)], []], ["d"])[0].foreign).toBeNull();
     expect(aggregateFlows([[point("d", 2)], [point("d", 3)]], ["d"])[0].foreign).toBe(5);
+  });
+  it("ranks only positive complete windows and requires both groups to buy in joint mode", () => {
+    const stock = (code: string, foreign: number | null, institution: number | null) => ({
+      code, points: [...Array.from({ length: 4 }, (_, i) => point(String(i), 0)), { ...point("4", 0), foreign, institution }],
+    });
+    const rows = [stock("B", 20, 15), stock("A", 10, 25), stock("C", 80, -1), stock("D", null, 40), stock("E", 0, 0)];
+    expect(rankNetBuyers(rows, "foreign", 5, 2).map(row => row.stock.code)).toEqual(["C", "B"]);
+    expect(rankNetBuyers(rows, "institution", 5, 1)[0]?.stock.code).toBe("D");
+    expect(rankNetBuyers(rows, "both", 5, 10).map(row => [row.stock.code, row.total])).toEqual([["A", 35], ["B", 35]]);
+    expect(rankNetBuyers(rows, "both", 20, 10)).toEqual([]);
   });
   it("stops buying streak on zero/sales and labels truncated streaks", () => {
     expect(buyingStreak([point("1", -1), point("2", 1), point("3", 2)], "individual")).toEqual({ days: 2, atLeast: false });
