@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import { minerviniUniverseIds, minerviniUniverses } from "@/config/minervini";
 import { valueSectors } from "@/config/value-investing";
 import { formatNumber } from "@/lib/format";
@@ -40,8 +40,8 @@ export function ValueUniverseNav({ options }: { options: ScreenOptions }) {
   </nav>;
 }
 
-export function ValueInvestingScreener({ rows, options, reportDate, expectedDate, storedDate, rate, membership }: {
-  rows: ScreenRow[]; options: ScreenOptions; reportDate: string | null; expectedDate: string | null; storedDate: string; rate: Rate | null;
+export function ValueInvestingScreener({ rows, options, reportDate, freshness, rate, membership }: {
+  rows: ScreenRow[]; options: ScreenOptions; reportDate: string | null; freshness: ReactNode; rate: Rate | null;
   membership?: ValueBoard["membership"];
 }) {
   const sectors: readonly string[] = options.universe ? [...new Set(rows.map(row => row.sector))].sort((a, b) => a.localeCompare(b, "ko")) : valueSectors;
@@ -75,12 +75,12 @@ export function ValueInvestingScreener({ rows, options, reportDate, expectedDate
           <p className="text-xs tabular-nums text-zinc-400" aria-live="polite">{visible.length}종목</p>
         </div>
         <p className="text-xs leading-snug text-zinc-400">
-          재무 {reportDate ?? "미확인"} · KRX 정규장 15:30 KST {expectedDate ?? "기준일 미확인"}
-          {storedDate !== expectedDate && <> · 저장 {storedDate}</>}
+          재무 기준 {reportDate ?? "미확인"}
           {rate && <> · 국고채 10년 {formatNumber(rate.percent, 2)}%</>}
           {membership && <> · <span title={membership.source === "KRX" ? "한국거래소 지수구성종목" : "한국거래소 보관 목록과 현재 공개 목록 일치"}>구성 {membership.date}</span></>}
         </p>
       </div>
+      {freshness}
       <div className={`${panel} flex flex-wrap items-center gap-1.5 px-2 py-2`}>
         <ValueUniverseNav options={selected} />
         <nav aria-label="종목 보기" className="flex rounded-lg border border-white/10 p-0.5">
