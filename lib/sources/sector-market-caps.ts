@@ -94,22 +94,32 @@ export async function collectSectorCaps() {
       if (old.sourceByDate?.[date]) sourceByDate[date] = old.sourceByDate[date];
       continue;
     }
-    const isLatest = date === latest;
     try {
-      const day: Record<string, CapRow> = {};
-      for (const market of ["STK", "KSQ"] as const) {
-        const universe = market === "STK" ? "kospi200" : "kosdaq150";
-        const rows = sectors.snapshots[universe][date].rows;
-        // Naver's market list is a current snapshot. Historical gaps need a dated KRX query.
-        const caps = isLatest
-          ? await collectNaverSectorCaps(market === "STK" ? "KOSPI" : "KOSDAQ", date, rows)
-          : parseSectorCaps(await krxClient.query("MDCSTAT01501", { trdDd: date.replaceAll("-", ""), mktId: market }), market);
-        const matched = Object.keys(matchingCaps(rows, caps)).length;
-        if (matched < Math.ceil(rows.length * 0.9)) throw new Error([market, "정규장 종가·시총 대조 부족", matched + "/" + rows.length].join(" "));
-        Object.assign(day, caps);
-      }
-      collected[date] = day;
-      sourceByDate[date] = isLatest ? "NAVER_KRX_CLOSE" : "KRX_WEB";
+      const readDay = async (source: CapSource, load: (market: "STK" | "KSQ", rows: { code: string; price: number | null }[]) => Promise<Record<string, CapRow>>) => {
+        const day: Record<string, CapRow> = {};
+        for (const market of ["STK", "KSQ"] as const) {
+          const universe = market === "STK" ? "kospi200" : "kosdaq150";
+          const rows = sectors.snapshots[universe][date].rows;
+          const caps = await load(market, rows);
+          const matching = matchingCaps(rows, caps);
+          const matched = Object.keys(matching).length;
+          if (matched < Math.ceil(rows.length * 0.9)) throw new Error(`${market} 정규장 종가·시총 대조 부족 ${matched}/${rows.length}`);
+          for (const code of Object.keys(matching)) day[code] = caps[code];
+        }
+        return { day, source };
+      };
+      const fromKrx = () => readDay("KRX_WEB", async (market) => parseSectorCaps(
+        await krxClient.query("MDCSTAT01501", { trdDd: date.replaceAll("-", ""), mktId: market }), market,
+      ));
+      const result = date === latest
+        ? await readDay("NAVER_KRX_CLOSE", (market, rows) => collectNaverSectorCaps(market === "STK" ? "KOSPI" : "KOSDAQ", date, rows))
+          .catch(error => {
+            console.warn(date, "네이버 시총 확인 실패 · KRX 기준일 자료로 재조회", (error as Error).message);
+            return fromKrx();
+          })
+        : await fromKrx();
+      collected[date] = result.day;
+      sourceByDate[date] = result.source;
       changed = true;
       console.log(date, sourceByDate[date], "KRX 정규장 시총 확인");
     } catch (error) {

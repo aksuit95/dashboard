@@ -38,6 +38,8 @@ jobs:
         continue-on-error: true
         env:
           KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
+          KRX_ID: ${{ secrets.KRX_ID }}
+          KRX_PW: ${{ secrets.KRX_PW }}
         run: npm run valuation:market-caps:export
       - name: Collect KRX closes for investment risk outlook
         id: investment-risk

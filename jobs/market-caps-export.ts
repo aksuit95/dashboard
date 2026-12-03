@@ -1,6 +1,6 @@
 import { loadEnv } from "@/lib/env";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
-import { marketCapsPath, readMarketCaps } from "@/lib/valuation/market-caps";
+import { fetchValuationMarketCaps, marketCapsPath, readMarketCaps } from "@/lib/valuation/market-caps";
 import { fetchNaverValuationMarketCaps } from "@/lib/valuation/naver-market-caps";
 import { atomicJson } from "@/lib/financials/source";
 async function main() {
@@ -11,9 +11,13 @@ async function main() {
   let data;
   try { data = await fetchNaverValuationMarketCaps(asOf); }
   catch (error) {
-    if (asOf === new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul" }).format(new Date())) throw error;
-    console.warn("당일 네이버 시총 응답 종료 · 기준일 상장주식수로 보완", (error as Error).message);
-    data = await fetchNaverValuationMarketCaps(asOf, true);
+    console.warn("네이버 시총 확인 실패 · KRX 웹 통계로 재조회", (error as Error).message);
+    try { data = await fetchValuationMarketCaps(asOf); }
+    catch (webError) {
+      if (asOf === new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul" }).format(new Date())) throw webError;
+      console.warn("KRX 웹 통계 확인 실패 · 기준일 상장주식수로 재조회", (webError as Error).message);
+      data = await fetchNaverValuationMarketCaps(asOf, true);
+    }
   }
   await atomicJson(marketCapsPath, data);
   console.log(`${asOf} KRX 시총 ${Object.keys(data.values).length}종목 저장`);
