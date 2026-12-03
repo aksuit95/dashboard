@@ -17,7 +17,7 @@
 
 GitHub 예약 및 Vercel 배포는 지연될 수 있습니다. `KRX_API_KEY`는 GitHub Actions Secrets에 필요합니다. `npm run proxy-close:export`로 로컬에서 수동 수집할 수 있습니다. 화면 조회는 배포된 파일만 읽습니다. 데이터 수집 전에 가격·과거 이력을 KRX 정규장 기준으로 확인하며 기존 Yahoo 국내 가격이나 통합 종가 캐시는 사용하지 않습니다.
 
-NASDAQ·S&P 500은 해당 뉴욕 거래일의 정규장 종료 이후 발행된 시세와 일봉 종가가 일치하면 게시합니다. 각 지수는 최신 완료 거래일의 정상 저장본이 있으면 원본을 다시 요청하지 않습니다.
+NASDAQ·S&P 500·VIX·SOX의 첫 수집은 모두 09:00 KST 이후입니다. 예약·수동 실행이 09:00 전에 시작되면 네 지수는 다음 회차까지 수집을 보류합니다. NASDAQ·S&P 500은 해당 뉴욕 거래일의 정규장 종료 이후 발행된 시세와 일봉 종가가 일치해야 게시합니다. 각 지수는 최신 완료 거래일의 정상 저장본이 있으면 원본을 다시 요청하지 않습니다.
 
 VIX·SOX는 `public/data/market-indicators-live/{vix,sox}.json`과 대응하는 `.meta.json`을 사용합니다. 페이지 조회 중 Yahoo를 직접 호출하던 `risk-history-us-v1` 캐시는 사용하지 않습니다. 수집기는 요청한 심볼·USD 통화·지수 유형·거래소 시간대(VIX Chicago, SOX New York), 완료 거래일과 최신성까지 확인합니다. 뉴욕 17시 전의 당일 일봉은 제외합니다. 원본 응답이 최신 완료 거래일보다 뒤처지면 기존 파일을 유지하고 실패를 기록합니다. 화면은 수집 실패나 게시본 지연을 경고하고 마지막 유효 종가와 실제 수집 시각을 표시합니다. 수동 복구는 `python scripts/market_indicators/collect.py --only vix sox`입니다.
 

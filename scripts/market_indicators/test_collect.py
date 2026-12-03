@@ -111,6 +111,22 @@ class TestMarketIndicators(unittest.TestCase):
             now=dt.datetime.fromisoformat(moment).replace(tzinfo=dt.timezone.utc)
             self.assertEqual(us.latest_index_session(now,cash_close=True).isoformat(),expected)
 
+    def test_four_indexes_wait_until_nine_kst_in_winter_and_summer(self):
+        with tempfile.TemporaryDirectory() as temp:
+            target = Path(temp)
+            saved = {'asOf': '2026-12-01', 'status': 'ok'}
+            for name in collect.US_INDEXES:
+                (target/f'{name}.meta.json').write_text(json.dumps(saved),encoding='utf-8')
+            before = {f.name: f.read_bytes() for f in target.iterdir()}
+            with patch.object(collect, 'DEST', target), patch.object(us, 'collect_index') as fetch, patch.object(collect, 'atomic') as write:
+                for moment in ('2026-12-02T21:17:42+00:00', '2026-12-02T22:22:35+00:00',
+                               '2026-12-02T23:59:59+00:00', '2026-07-08T23:59:59+00:00'):
+                    with self.subTest(moment=moment):
+                        self.assertEqual(collect.run(now=dt.datetime.fromisoformat(moment), only=collect.US_INDEXES), [])
+                fetch.assert_not_called()
+                write.assert_not_called()
+                self.assertEqual({f.name: f.read_bytes() for f in target.iterdir()}, before)
+
     def test_hourly_retries_fetch_only_unpublished_index_closes(self):
         with tempfile.TemporaryDirectory() as temp:
             target = Path(temp)

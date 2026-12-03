@@ -14,6 +14,7 @@ import us
 
 ROOT = Path(__file__).resolve().parents[2]
 DEST = ROOT / 'public/data/market-indicators-live'
+US_INDEXES = {'nasdaq', 'sp500', 'vix', 'sox'}
 US_DISPARITY = {'nasdaq', 'sp500'}
 US_TREASURY = {'us10y', 'us2y'}
 
@@ -43,8 +44,8 @@ def atomic(file, value):
 def run(end=None, now=None, only=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     us_end = us.eastern_time(now.timestamp()).date()
-    us_indexes = {'nasdaq','sp500','vix','sox'}
-    us_only = only is not None and only <= us_indexes | US_TREASURY
+    us_only = only is not None and only <= US_INDEXES | US_TREASURY
+    us_indexes_ready = now.astimezone(session.KST).hour >= 9
     if us_only:
         if end is not None: raise ValueError('미국 지표에는 --through를 사용할 수 없습니다')
         end = us_end
@@ -75,12 +76,16 @@ def run(end=None, now=None, only=None):
     failures = []
     for name,(source,basis,collect) in sources.items():
         if only is not None and name not in only: continue
+        # A delayed schedule or manual dispatch can reach this step before the morning round.
+        if name in US_INDEXES and not us_indexes_ready:
+            print(f'{name}: 09:00 KST 이후 첫 수집 예정')
+            continue
         query_start = start
         datafile = DEST / f'{name}.json'; metafile = DEST / f'{name}.meta.json'
         try:
             treasury = name in US_TREASURY
-            target = us.latest_treasury_session(now) if treasury else us_end if name in us_indexes else end
-            incremental = name in ('kospi','kosdaq') or name in us_indexes or treasury
+            target = us.latest_treasury_session(now) if treasury else us_end if name in US_INDEXES else end
+            incremental = name in ('kospi','kosdaq') or name in US_INDEXES or treasury
             if (name in ('vix','sox') or treasury) and not datafile.exists() and not metafile.exists(): incremental = False
             old_points, old_meta = None, {}
             if incremental:
@@ -94,7 +99,7 @@ def run(end=None, now=None, only=None):
                 query_start = dt.date.fromisoformat(old_points[-1]['date'])
                 if old_meta.get('status') == 'ok' and (
                     ((name in ('kospi','kosdaq') or treasury) and query_start == target)
-                    or (name in us_indexes and query_start == us.latest_index_session(now, cash_close=name in US_DISPARITY))
+                    or (name in US_INDEXES and query_start == us.latest_index_session(now, cash_close=name in US_DISPARITY))
                 ):
                     print(f'{name}: 변경 없음')
                     continue
