@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "6a91a1688de1da9a0fa8",
-  "as_of": "2026-12-02",
-  "collected_at": "2026-12-02T17:44:04.112804+09:00",
+  "dataset_id": "84efd51c8dc73ad5454e",
+  "as_of": "2026-12-03",
+  "collected_at": "2026-12-03T20:23:37.632005+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-02",
+  "period_start": "2025-12-03",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kospi200",
   "membership_basis": "point_in_time",
@@ -21,20 +21,6 @@
     "ratio": "percent_0_100"
   },
   "rows": [
-    {
-      "date": "2025-12-02",
-      "session_status": "trading",
-      "index_close": 565.72,
-      "short_value": 644670151574,
-      "trading_value": 12972631068392,
-      "short_volume": 7689560,
-      "volume": 159268838,
-      "short_value_ratio_pct": 4.969463389310038,
-      "short_volume_ratio_pct": 4.8280379869412995,
-      "expected_count": 200,
-      "observed_count": 200,
-      "coverage": "complete"
-    },
     {
       "date": "2025-12-03",
       "session_status": "trading",
@@ -5135,12 +5121,26 @@
       "date": "2026-12-02",
       "session_status": "trading",
       "index_close": 831.29,
-      "short_value": 983020276210,
-      "trading_value": 21038848224369,
-      "short_volume": 8178219,
-      "volume": 145257240,
-      "short_value_ratio_pct": 4.672405379451246,
-      "short_volume_ratio_pct": 5.630162737499349,
+      "short_value": 985621110655,
+      "trading_value": 22949040753489,
+      "short_volume": 8205613,
+      "volume": 155801944,
+      "short_value_ratio_pct": 4.2948248741296675,
+      "short_volume_ratio_pct": 5.2666948751294145,
+      "expected_count": 201,
+      "observed_count": 201,
+      "coverage": "complete"
+    },
+    {
+      "date": "2026-12-03",
+      "session_status": "trading",
+      "index_close": 857.73,
+      "short_value": 991761928635,
+      "trading_value": 24936960360995,
+      "short_volume": 8169190,
+      "volume": 177479915,
+      "short_value_ratio_pct": 3.9770762525903463,
+      "short_volume_ratio_pct": 4.602881402101191,
       "expected_count": 201,
       "observed_count": 201,
       "coverage": "complete"
