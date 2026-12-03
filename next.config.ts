@@ -22,6 +22,8 @@ const nextConfig: NextConfig = {
     "/api/investment-risk/outlook": ["./data/investment-risk/closes.json", "./data/financials/board.json", "./data/financials/kosdaq150.json"],
     "/api/financials": ["./data/financials/board.json", "./data/financials/kosdaq150.json", "./data/valuation/market-caps.json"],
     "/api/financials/[code]": ["./data/financials/board.json", "./data/financials/kosdaq150.json"],
+    "/value-investing": ["./data/value-investing/*.json"],
+    "/value-investing/[code]": ["./data/value-investing/*.json"],
     "/api/valuation/stocks/market-caps": ["./data/valuation/market-caps.json"] },
 };
 

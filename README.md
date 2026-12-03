@@ -20,7 +20,7 @@
 | 신고가·신저가 레이더 / MDD | `/stock-radar` | 코스피·코스닥 보통주의 종가 돌파·이탈, 현재 낙폭과 최대낙폭 |
 | 시장 심리 | `/adr`, `/risk` | 등락비율, 시장 지표 장기 비교, 공포·탐욕과 이격도 |
 | 수급·ETF | `/investor-flow/kospi200`, `/market-liquidity`, `/short-selling`, `/etf-holdings` | 외국인·기관·개인 수급, 증시자금·펀드·지수 매물대·파생 포지션, 공매도, ETF 보유종목 |
-| 기업 분석 | `/valuation`, `/valuation/stocks`, `/financials`, `/investment-risk`, `/minervini` | 밸류에이션, 재무건전성, 투자위험, 기술적 분석 |
+| 기업 분석 | `/valuation`, `/valuation/stocks`, `/financials`, `/value-investing`, `/investment-risk`, `/minervini` | 밸류에이션, 재무건전성, [가치투자 스크리너](docs/value-investing.md), 투자위험, 기술적 분석 |
 | 글로벌·야간 시장 | `/proxy`, `/futures`, `/single-stock`, `/market-hours` | ADR·GDR·야간선물·ETF 프록시와 장 운영시간 |
 
 ## 장중 시장과 자동 기록

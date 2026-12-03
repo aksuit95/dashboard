@@ -33,6 +33,7 @@ const groups: { icon: IconName; title: { ko: string; en: string }; items: { href
       { href: "/valuation", ko: "지수 밸류에이션", en: "Index valuation" },
       { href: "/valuation/stocks", ko: "개별종목 밸류에이션", en: "Stock valuation" },
       { href: "/financials", ko: "현금 · 재무건전성", en: "Cash & financial health" },
+      { href: "/value-investing", ko: "가치투자", en: "Value investing" },
       { href: "/investment-risk", ko: "투자위험", en: "Investment risk" },
       { href: "/minervini", ko: "미너비니 기술적 분석", en: "Minervini analysis" },
       { href: "/index-technical", ko: "지수 기술적 분석", en: "Index technical analysis" },
@@ -64,11 +65,13 @@ function SectionIcon({ name }: { name: IconName }) {
 }
 
 function isActive(pathname: string, href: string) {
-  return pathname === href || (href === "/investor-flow/kospi200" && pathname.startsWith("/investor-flow/"));
+  return pathname === href || (href === "/investor-flow/kospi200" && pathname.startsWith("/investor-flow/")) ||
+    (href === "/value-investing" && pathname.startsWith("/value-investing/"));
 }
 
 export function Shell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  const compactValuePage = isActive(pathname, "/value-investing");
   const [lang, setLang] = useState<"ko" | "en">("ko");
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -87,7 +90,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen md:grid md:grid-cols-[250px_minmax(0,1fr)]">
       <aside className="border-b border-white/[0.08] bg-[#10151c] md:sticky md:top-0 md:h-screen md:overflow-y-auto md:border-b-0 md:border-r">
-        <div className="flex items-center gap-3 px-4 py-4 md:px-5 md:py-3">
+        <div className={`flex items-center gap-3 px-4 md:px-5 md:py-3 ${compactValuePage ? "py-2" : "py-4"}`}>
           <Link href="/" onClick={() => setMenuOpen(false)} className="flex min-w-0 flex-1 items-center gap-3" aria-label={lang === "ko" ? "mk리서치 홈" : "MK Research home"}>
             <span aria-hidden="true" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-400 text-[11px] font-extrabold tracking-[-0.06em] text-[#092019]">mk</span>
             <span className="min-w-0"><span className="block text-[15px] font-bold tracking-tight text-zinc-100">{lang === "ko" ? "mk리서치" : "MK Research"}</span><span className="mt-0.5 block text-[10px] tracking-wide text-zinc-500">MARKET RESEARCH</span></span>
@@ -97,7 +100,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
             <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true">{menuOpen ? <path d="m4 4 10 10M14 4 4 14" /> : <path d="M3 5h12M3 9h12M3 13h12" />}</svg>
           </button>
         </div>
-        <div className="flex items-center justify-between border-t border-white/[0.06] px-5 py-2.5 text-xs text-zinc-500 md:hidden"><span>{lang === "ko" ? "현재 화면" : "Current page"}</span><span className="font-medium text-zinc-300">{pathname === "/health" && lang === "ko" ? "수집 상태" : current?.[lang] ?? "mk리서치"}</span></div>
+        {!compactValuePage && <div className="flex items-center justify-between border-t border-white/[0.06] px-5 py-2.5 text-xs text-zinc-500 md:hidden"><span>{lang === "ko" ? "현재 화면" : "Current page"}</span><span className="font-medium text-zinc-300">{pathname === "/health" && lang === "ko" ? "수집 상태" : current?.[lang] ?? "mk리서치"}</span></div>}
         <nav id="main-navigation" aria-label={lang === "ko" ? "주요 메뉴" : "Main navigation"} className={`${menuOpen ? "block" : "hidden"} border-t border-white/[0.06] px-3 pb-5 pt-2 md:block md:border-t-0 md:px-3 md:pb-2 md:pt-0`}>
           {groups.map((group) => (
             <section key={group.icon} className="mb-4 md:mb-1">
@@ -121,8 +124,8 @@ export function Shell({ children }: { children: React.ReactNode }) {
         </nav>
       </aside>
       <div className="min-w-0">
-        <main className="mx-auto max-w-6xl px-4 py-6 md:px-8">{children}</main>
-        <footer className="px-4 pb-8 text-xs text-zinc-500 md:px-8">정보 제공용이며 투자 권유나 매매 신호가 아닙니다. 시세는 개인 화면용으로만 사용합니다.</footer>
+        <main className={`mx-auto max-w-6xl px-4 md:px-8 md:py-6 ${compactValuePage ? "py-2" : "py-6"}`}>{children}</main>
+        <footer className={`px-4 text-xs text-zinc-500 md:px-8 md:pb-8 ${compactValuePage ? "pb-3" : "pb-8"}`}>정보 제공용이며 투자 권유나 매매 신호가 아닙니다. 시세는 개인 화면용으로만 사용합니다.</footer>
       </div>
     </div>
   );

@@ -74,7 +74,7 @@ export function parseNearContract(data: Row, asOf: string): FuturesFlow["contrac
 }
 function since(asOf: string) { const d = new Date(asOf); d.setUTCDate(d.getUTCDate() - 240); return d.toISOString().slice(0, 10).replaceAll("-", ""); }
 const message = (e: unknown) => e instanceof Error ? e.message : "수급 수집 실패";
-function parseMemberCodes(data: Row, universe: MinerviniUniverse) {
+export function parseMemberCodes(data: Row, universe: MinerviniUniverse) {
   const members = rows(data);
   const codes = new Set(members.map(row => String(row.ISU_SRT_CD)));
   const spec = minerviniUniverses[universe];

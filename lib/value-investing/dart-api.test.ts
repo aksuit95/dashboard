@@ -1,0 +1,109 @@
+import { describe, expect, it } from "vitest";
+import { needsOperatingReceiptOriginal, normalizeApiReport, type ApiAccount } from "./dart-api";
+import { detailedPeerCashAdjustments, peerCashOutflows, peerFinancialProducts } from "./dart";
+
+const now = new Date("2026-12-02T04:00:00Z");
+const corpCode = "01234567";
+function account(statement: string, id: string, name: string, current: string, prior: string): ApiAccount {
+  return { rcept_no: "20260318001170", reprt_code: "11011", bsns_year: "2025", corp_code: corpCode, sj_div: statement,
+    account_id: "ifrs-full_" + id, account_nm: name, thstrm_amount: current, frmtrm_amount: prior, currency: "KRW", fs_div: "OFS" };
+}
+
+const api = [
+  account("CIS", "ProfitLoss", "당기순손익", "20000", "15000"),
+  account("CF", "CashFlowsFromUsedInOperatingActivities", "Ⅰ.영업활동현금흐름", "13000", "18000"),
+  account("CF", "InterestReceivedClassifiedAsOperatingActivities", "2.이자의 수취", "-2000", "-1000"),
+  account("CF", "DividendsReceivedClassifiedAsOperatingActivities", "4.배당금수취", "-7000", "-3000"),
+];
+
+const xml = `<TITLE>4-4. 현금흐름표</TITLE><TABLE>
+  <TR><TD>제1기 2025.01.01 부터 2025.12.31 까지</TD></TR>
+  <TR><TD>제0기 2024.01.01 부터 2024.12.31 까지</TD></TR>
+  <TR><TD>(단위 : 원)</TD></TR>
+  <TR><TD>Ⅰ.영업활동현금흐름</TD><TD>13,000</TD><TD>18,000</TD></TR>
+  <TR><TD>2.이자의 수취</TD><TD>2,000</TD><TD>1,000</TD></TR>
+  <TR><TD>5.배당금의 수취</TD><TD>7,000</TD><TD>(3,000)</TD></TR>
+  <TR><TD>Ⅱ.투자활동현금흐름</TD><TD>500</TD><TD>800</TD></TR>
+  </TABLE><TITLE>5. 재무제표 주석</TITLE>`;
+
+describe("DART 영업활동 이자·배당 수취", () => {
+  it("번호 표기가 다른 계정도 원문의 실제 부호로 매핑하고 전기 음수 수취를 유지한다", () => {
+    expect(needsOperatingReceiptOriginal(api)).toBe(true);
+    const report = normalizeApiReport(api, corpCode, 2025, 4, "OFS", now, { xml });
+    expect(report.current.flows).toMatchObject({ cfo: 13000, interestReceived: 2000, dividendReceived: 7000 });
+    expect(report.prior?.flows).toMatchObject({ interestReceived: 1000, dividendReceived: -3000 });
+  });
+
+  it("보고기간이 다르거나 원문 확인이 안 된 음수 수취와 다른 활동의 수취를 구분한다", () => {
+    const investing = { ...api[3], account_id: "ifrs-full_DividendsReceivedClassifiedAsInvestingActivities" };
+    const report = normalizeApiReport([...api.slice(0, 3), investing], corpCode, 2025, 4, "OFS", now, { xml: xml.replace("2025.12.31", "2026.12.31") });
+    expect(report.current.flows).toMatchObject({ cfo: 13000, interestReceived: null, dividendReceived: 0 });
+    expect(report.prior?.flows.interestReceived).toBeNull();
+  });
+
+  it("원문 수취 부호가 합계와 충돌하면 대사가 맞는 유일한 부호를 확인한다", () => {
+    const withOperatingSubtotals = xml
+      .replace("<TR><TD>2.이자의 수취", "<TR><TD>영업에서 창출된 현금</TD><TD>5,000</TD><TD>26,000</TD></TR><TR><TD>2.이자의 수취")
+      .replace("<TD>7,000</TD>", "<TD>(7,000)</TD>")
+      .replace("<TR><TD>Ⅱ.투자활동현금흐름", "<TR><TD>이자의 지급</TD><TD>(500)</TD><TD>(3,000)</TD></TR><TR><TD>법인세의 납부</TD><TD>(500)</TD><TD>(3,000)</TD></TR><TR><TD>Ⅱ.투자활동현금흐름");
+    const report = normalizeApiReport(api, corpCode, 2025, 4, "OFS", now, { xml: withOperatingSubtotals });
+    expect(report.current.flows.dividendReceived).toBe(7000);
+    expect(report.prior?.flows.dividendReceived).toBe(-3000);
+  });
+
+  it("분리 공시한 유형·무형 취득 계정을 합하고 투자부동산은 제외한다", () => {
+    const report = normalizeApiReport([...api,
+      account("CF", "PurchaseOfLand", "토지의 취득", "-700", "0"),
+      account("CF", "PurchaseOfMachinery", "기계장치의 취득", "100", "0"),
+      account("CF", "PurchaseOfConstructionInProgress", "건설중인자산의 취득", "200", "0"),
+      account("CF", "PurchaseOfInvestmentProperty", "투자부동산의 취득", "9000", "0"),
+      account("CF", "PurchaseOfComputerSoftware", "컴퓨터소프트웨어의 취득", "300", "0"),
+      account("CF", "PurchaseOfOtherIntangibleAssets", "기타무형자산의 취득", "80", "0"),
+    ], corpCode, 2025, 4, "OFS", now);
+    expect(report.current.flows).toMatchObject({ ppe: 1000, intangible: 380 });
+  });
+
+  it("재무상태표와 현금 대사가 모두 일치하는 경우 기초 현금과 환율효과의 뒤바뀐 값을 복구한다", () => {
+    const report = normalizeApiReport([...api,
+      account("BS", "CashAndCashEquivalents", "현금및현금성자산", "12602", "100"),
+      account("CF", "CashAndCashEquivalentsAtBeginningOfPeriodCf", "기초현금및현금성자산", "2", "0"),
+      account("CF", "CashAndCashEquivalentsAtEndOfPeriodCf", "기말현금및현금성자산", "12602", "100"),
+      account("CF", "EffectOfExchangeRateChangesOnCashAndCashEquivalents", "현금및현금성자산에 대한 환율변동효과", "100", "0"),
+      account("CF", "CashFlowsFromUsedInInvestingActivities", "투자활동현금흐름", "-200", "0"),
+      account("CF", "CashFlowsFromUsedInFinancingActivities", "재무활동현금흐름", "-100", "0"),
+      account("CF", "custom", "매각예정자산에 포함된 현금및현금성자산", "-200", "0"),
+    ], corpCode, 2025, 4, "OFS", now);
+    expect(report.current).toMatchObject({ openingCash: 100, closingCash: 12602, heldForSaleCash: -200, flows: { fx: 2 } });
+  });
+});
+
+describe("DART 결측 보완", () => {
+  it("당기·전기 주석을 구분하고 대사로 검증한 비현금 조정과 운전자본만 사용한다", () => {
+    const notes = [{
+      context: "영업활동현금흐름 당기 (단위 : 원)",
+      rows: [["당기순이익", "20"], ["조정항목:", ""], ["감가상각비", "15"], ["이자비용", "3"], ["기타 조정", "2"],
+        ["순운전자본의 변동:", ""], ["매출채권 변동", "-5"], ["합계", "35"]],
+    }];
+    const bridge = { profit: 20, pretax: null, generated: 35, noncash: null, working: null, cfo: 34 };
+    expect(detailedPeerCashAdjustments(notes, undefined, "OFS", "2025-12-31", false, bridge))
+      .toMatchObject({ depreciation: 15, other: 2, workingCapital: -5 });
+    expect(detailedPeerCashAdjustments(notes, undefined, "OFS", "2025-12-31", true, bridge)).toBeNull();
+    expect(detailedPeerCashAdjustments(notes, undefined, "OFS", "2025-12-31", false, { ...bridge, generated: 70 })).toBeNull();
+  });
+
+  it("재무활동 금액이 맞고 취득을 숨길 합산 계정이 없을 때 현금 매입 부재를 확인한다", () => {
+    const statement = xml.replace("</TABLE>", `<TR><TD>Ⅲ.재무활동현금흐름</TD><TD>(10)</TD><TD>(15)</TD></TR>
+      <TR><TD>차입금의 상환</TD><TD>(10)</TD><TD>(15)</TD></TR>
+      <TR><TD>현금및현금성자산의 환율변동효과</TD><TD>30</TD><TD>50</TD></TR></TABLE>`);
+    expect(peerCashOutflows(statement, "OFS", "2025-12-31")?.("buybacks", false, -10, false)).toBe(0);
+    expect(peerCashOutflows(statement.replace("차입금의 상환", "기타재무활동으로 인한 현금유출"), "OFS", "2025-12-31")
+      ?.("buybacks", false, -10, false)).toBeNull();
+  });
+
+  it("기타금융자산에 포함된 예금만 추출하고 대여금은 제외한다", () => {
+    const notes = [{ context: "(단위 : 천원)", rows: [
+      ["구분", "당분기말", "전기말"], ["단기금융상품", "50", "60"], ["장기금융상품", "23", "27"], ["대여금", "100", "120"],
+    ] }];
+    expect(peerFinancialProducts(notes)).toEqual({ short: 50000, long: 23000 });
+  });
+});

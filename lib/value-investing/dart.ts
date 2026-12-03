@@ -1,0 +1,555 @@
+import { parseFinancialReport, type DartAccount } from "@/lib/financials/parse";
+import type { Metric } from "@/lib/financials/types";
+import { flowLabels, shiftUp, type AuditLine, type CashAdjustments, type FlowKey, type Scope, type SourceLine, type StatementFlow, type ValueReport } from "./model";
+
+type ApiAccount = DartAccount & { frmtrm_amount?: string; frmtrm_add_amount?: string };
+type Statement = AuditLine["statement"];
+type Rows = string[][];
+type Statements = Record<Statement, Rows>;
+const clean = (value: string) => value.replace(/<[^>]*>/g, "").replace(/&nbsp;|&#160;/gi, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+const nameOf = (value: string) => value.replace(/\s*\(주\s*[\d,\s]+\)\s*$/, "").replace(/\s/g, "");
+
+function rows(body: string): Rows {
+  return Array.from(body.matchAll(/<TR\b[^>]*>([\s\S]*?)<\/TR>/gi), row =>
+    Array.from(row[1].matchAll(/<(?:TD|TH|TE|TU)\b[^>]*>([\s\S]*?)<\/(?:TD|TH|TE|TU)>/gi), cell => clean(cell[1])));
+}
+
+function amount(raw?: string): number | null {
+  const value = raw?.trim().replaceAll(",", "").replace(/^\((\d+)\)$/, "-$1");
+  if (!value || !/^-?\d+$/.test(value)) return null;
+  const n = Number(value);
+  return Number.isSafeInteger(n) ? n : null;
+}
+
+const cashRowName = (value: string) => nameOf(value).replace(/^[\dIVXⅠ-Ⅻ().]+[.)]/i, "");
+const noteAmount = (value?: string) => value === "-" || value === "—" ? 0 : amount(value);
+const unitScale = (text: string) => {
+  const unit = text.match(/단위\s*:\s*(백만원|천원|원)(?=\s|\)|$)/)?.[1];
+  return unit === "백만원" ? 1_000_000 : unit === "천원" ? 1000 : unit === "원" ? 1 : null;
+};
+
+function cashReceiptName(value: string) {
+  const name = cashRowName(value).replace(/^영업활동으로분류된/, "");
+  if (/^이자(?:의)?수취(?:액)?$/.test(name)) return "이자수취";
+  if (/^배당(?:금)?(?:의)?수취(?:액)?$/.test(name)) return "배당수취";
+  return name;
+}
+
+function reconciledReceiptSign(operatingRows: Rows, total: number | null, column: number, receipt: string, printed: number, scale: number) {
+  const cashNames = ["이자수취", "배당수취", "이자지급", "법인세납부"];
+  const canonical = (row: string[]) => cashReceiptName(row[0] ?? "").replace(/^(이자|법인세)의(?=지급|납부)/, "$1");
+  const generated = operatingRows.find(row => /^영업(?:활동)?(?:에서|으로부터)(?:창출된|발생한)현금(?:흐름)?$/.test(canonical(row)));
+  const first = operatingRows.findIndex(row => cashNames.includes(canonical(row)));
+  const direct = first < 0 ? [] : operatingRows.slice(first);
+  const names = direct.map(canonical);
+  const values = direct.map(row => amount(row[column]));
+  const fromOperations = amount(generated?.[column]);
+  if (total == null || fromOperations == null || names.length !== 4 || !cashNames.every(name => names.includes(name)) ||
+      !values.every((n): n is number => n != null)) return Math.sign(printed);
+  const tolerance = scale > 1 ? 3 : 0;
+  const gap = total - fromOperations - values.reduce((sum, value) => sum + value, 0);
+  if (Math.abs(gap) <= tolerance) return Math.sign(printed);
+  const reversals = names.filter((name, i) => (name === "이자수취" || name === "배당수취") && values[i] !== 0 &&
+    Math.abs(gap + 2 * values[i]) <= tolerance);
+  return reversals.length === 1 ? Math.sign(printed) * (reversals[0] === receipt ? -1 : 1) : null;
+}
+
+function peerCashStatement(xml: string, scope: Scope, end: string) {
+  const titles = Array.from(xml.matchAll(/<TITLE\b[^>]*>([^<]+)<\/TITLE>/g));
+  const pattern = scope === "CFS" ? /^\d+-\d+\.\s*연결\s*현금흐름표$/ : /^\d+-\d+\.\s*(?:별도\s*)?현금흐름표$/;
+  const index = titles.findIndex(title => pattern.test(title[1].trim()));
+  if (index < 0) return null;
+  const table = rows(xml.slice(titles[index].index, titles[index + 1]?.index));
+  const header = table.slice(0, 7).flat().join(" ");
+  const dates = Array.from(header.matchAll(/(\d{4})[./-]\s*(\d{1,2})[./-]\s*(\d{1,2})/g),
+    ([, year, month, day]) => [year, month.padStart(2, "0"), day.padStart(2, "0")].join("-"));
+  if (!dates.includes(end)) return null;
+  const scale = unitScale(header);
+  return scale ? { table, dates, scale } : null;
+}
+
+/** Match OpenDART magnitudes to the printed operating cash-flow signs. */
+export function peerOperatingCashRows(xml: string, scope: Scope, end: string) {
+  const statement = peerCashStatement(xml, scope, end);
+  if (!statement) return null;
+  const { table, dates, scale } = statement;
+  const start = table.findIndex(row => /^영업활동.*현금흐름$/.test(cashRowName(row[0] ?? "")));
+  const stop = table.findIndex((row, i) => i > start && /^(?:재무|투자)활동.*현금흐름$/.test(cashRowName(row[0] ?? "")));
+  if (start < 0 || stop < 0) return null;
+  const operatingRows = table.slice(start + 1, stop);
+  const priorEnd = String(Number(end.slice(0, 4)) - 1) + end.slice(4);
+  return (label: string, api: number, prior: boolean) => {
+    if (prior && !dates.includes(priorEnd)) return null;
+    const column = prior ? 2 : 1;
+    const receipt = cashReceiptName(label);
+    const matches = operatingRows.filter(row => cashReceiptName(row[0] ?? "") === receipt)
+      .map(row => amount(row[column]))
+      .filter((n): n is number => n != null && Math.abs(Math.abs(n * scale) - Math.abs(api)) <= scale / 2);
+    const signs = new Set(matches.map(Math.sign));
+    if (signs.size !== 1 || matches[0] === 0) return null;
+    const sign = reconciledReceiptSign(operatingRows, amount(table[start][column]), column, receipt, matches[0], scale);
+    return sign == null ? null : sign * Math.abs(api);
+  };
+}
+
+export function peerCashOutflows(xml: string, scope: Scope, end: string) {
+  const statement = peerCashStatement(xml, scope, end);
+  if (!statement) return null;
+  const { table, dates, scale } = statement;
+  const sections = table.map((row, i) => /^(?:재무|투자|영업)활동(?:으로인한|에서발생한)?현금흐름$/.test(cashRowName(row[0] ?? "")) ? i : -1).filter(i => i >= 0);
+  const financing = sections.find(i => /^재무/.test(cashRowName(table[i][0])));
+  if (financing == null || sections.length !== 3) return null;
+  const ending = sections.find(i => i > financing) ?? table.findIndex((row, i) =>
+    i > financing && /^(?:현금(?:및현금성자산)?에대한|외화|환율|현금(?:및현금성자산)?의(?:순|증감|증가|감소|환율))/.test(cashRowName(row[0] ?? "")));
+  if (ending <= financing + 1) return null;
+  const financingRows = table.slice(financing + 1, ending).map(row => ({ row, name: cashRowName(row[0] ?? "") }));
+  const treasury = /^(?:자기주식|자사주)(?:의)?취득(?:으로인한현금(?:의)?유출|액)?$/;
+  const dividend = /^(?:(?:연차|중간|분기)?배당금?(?:의)?지급(?:액)?|지배기업(?:의)?소유주에대한배당금)$/;
+  return (kind: "buybacks" | "dividends", prior: boolean, total: number | null, otherDividend: boolean) => {
+    if (prior && !dates.includes(String(Number(end.slice(0, 4)) - 1) + end.slice(4))) return null;
+    const column = prior ? 2 : 1;
+    const own = kind === "buybacks" ? treasury : dividend;
+    const exact = financingRows.filter(({name}) => own.test(name));
+    if (exact.length === 1 && noteAmount(exact[0].row[column]) === 0) return 0;
+    if (exact.length || total == null || (kind === "dividends" && otherDividend)) return null;
+    const printed = noteAmount(table[financing][column]);
+    if (printed == null || Math.abs(printed * scale - total) > scale / 2) return null;
+    const lines = financingRows.filter(({name, row}) => name && row.length > 1 &&
+      !/^재무활동(?:으로부터의|으로인한|으로부터발생한)?현금(?:유입|유출)(?:액)?$/.test(name));
+    const values = lines.map(({row}) => noteAmount(row[column]));
+    if (!values.every((value): value is number => value != null)) return null;
+    const other = (name: string) => /기타.*(?:재무활동|현금유출)/.test(name) && !(/현금유입액?$/.test(name) && !name.includes("유출"));
+    const ambiguous = kind === "buybacks" ? /자기주식|자사주|주식(?:의)?상환|상환우선주(?:의)?상환|신탁계약/ : /배당|이익분배/;
+    if (lines.some(({name}, i) => values[i] !== 0 &&
+      (other(name) || (ambiguous.test(name) && !(kind === "dividends" && /비지배/.test(name)))))) return null;
+    if (kind === "dividends" && table.some(row => dividend.test(cashRowName(row[0] ?? "")) && !financingRows.some(line => line.row === row))) return null;
+    const sum = values.reduce((a, b) => a + b, 0);
+    return Math.abs(sum - printed) <= (scale === 1 ? 0 : (values.length + 1) / 2) ? 0 : null;
+  };
+}
+
+export function peerNoteTables(xml: string, scope: Scope) {
+  const titles = Array.from(xml.matchAll(/<TITLE\b[^>]*>([^<]+)<\/TITLE>/g));
+  const start = titles.find(title => (scope === "CFS" ? /^\d+\.\s*연결\s*재무제표\s*주석$/ : /^\d+\.\s*(?:별도\s*)?재무제표\s*주석$/).test(title[1].trim()));
+  if (!start) return [];
+  const end = titles.find(title => title.index! > start.index! &&
+    (scope === "CFS" ? /^4\.\s*(?:별도\s*)?재무제표$/ : /^6\.\s*배당에 관한 사항/).test(title[1].trim()));
+  if (!end) return [];
+  const notes = xml.slice(start.index, end.index);
+  return Array.from(notes.matchAll(/<TABLE\b[^>]*>[\s\S]*?<\/TABLE>/gi), table => ({
+    rows: rows(table[0]), context: clean(notes.slice(Math.max(0, table.index! - 400), table.index)).slice(-150),
+  }));
+}
+
+export function reportsZeroCashDividends(xml: string) {
+  return rows(xml).some(row => /^현금배당금총액/.test(nameOf(row[0] ?? "")) && row.length === 4 &&
+    row.slice(1).every(cell => cell === "-" || amount(cell) === 0));
+}
+
+export function intangibleOnlyAmortized(tables: ReturnType<typeof peerNoteTables>, prior: boolean, annual: boolean) {
+  const period = prior ? (annual ? "전기" : "전분기|전반기") : (annual ? "당기" : "당분기|당반기");
+  const samePeriod = new RegExp(`(?:${period})\\s*\\(단위\\s*:\\s*(?:천원|원)\\)\\s*$`);
+  return tables.some(table => {
+    if (!samePeriod.test(table.context)) return false;
+    const amounts = table.rows.flatMap(([label, ...cells]) => {
+      const total = amount(cells.at(-1));
+      return total == null ? [] : [{ label: nameOf(label), total }];
+    });
+    if (amounts.length !== 3) return false;
+    const [opening, amortization, closing] = amounts;
+    return /^기초(?:의)?영업권이외의무형자산$/.test(opening.label) &&
+      /^(?:기타)?(?:무형자산)?상각비,영업권이외의무형자산$/.test(amortization.label) &&
+      /^기말(?:의)?영업권이외의무형자[산신]$/.test(closing.label) &&
+      amortization.total <= 0 && opening.total + amortization.total === closing.total;
+  });
+}
+
+/** The accumulated profit and operating cash subtotal must independently match the filing API. */
+export function peerCashAdjustments(tables: ReturnType<typeof peerNoteTables>, profit: number | null, generated: number | null): CashAdjustments | null {
+  if (profit == null || generated == null) return null;
+  const found: CashAdjustments[] = [];
+  for (const table of tables) {
+    const unit = table.context.match(/단위\s*:\s*(백만원|천원|원)\s*\)?$/)?.[1];
+    if (!unit) continue;
+    const scale = unit === "백만원" ? 1_000_000 : unit === "천원" ? 1000 : 1;
+    const lines = table.rows.flatMap(row => {
+      const won = amount(row.at(-1));
+      const label = row.length >= 2 ? row.at(-2) : undefined;
+      return won == null || !label ? [] : [{ label, won: won * scale }];
+    });
+    const from = lines.findIndex(row => /^(?:당기|당분기|분기|반기)?순(?:이익(?:\(손실\))?|손익|손실)$/.test(nameOf(row.label)) &&
+      Math.abs(row.won - profit) <= scale / 2);
+    const to = lines.findIndex((row, i) => i > from && /^영업(?:활동)?(?:에서|으로부터)(?:창출된|발생한)현금(?:흐름)?$/.test(nameOf(row.label)) &&
+      Math.abs(row.won - generated) <= scale / 2);
+    if (from < 0 || to <= from) continue;
+    const entries = lines.slice(from + 1, to);
+    const n = (row: SourceLine) => nameOf(row.label).replace(/[·ㆍ]/g, "");
+    const subtotal = entries.findIndex(row => /순(?:이익|손익|손실)(?:조정을위한|에대한조정).*가감|^(?:비현금항목|손익|수익비용)조정(?:합계)?$/.test(n(row)));
+    const working = entries.findIndex(row => /^(?:영업활동으로인한)?(?:영업)?(?:자산및?부채|자산부채|운전자본)의?(?:변동|증감)(?:합계)?$/.test(n(row)));
+    const change = working >= 0 ? working : entries.findIndex(row => /(?:채권|채무|재고|미수금|미지급금)의(?:감소|증가)/.test(n(row)));
+    if (change < 0) continue;
+    const adjustment = entries.slice(subtotal < 0 ? 0 : subtotal + 1, change);
+    const workingLines = entries.slice(change + Number(working >= 0));
+    const sum = (items: SourceLine[]) => items.reduce((total, item) => total + item.won, 0);
+    const tolerance = Math.max(1, scale * (entries.length + 2) / 2);
+    const depreciation = adjustment.filter(row => /감가상각|무형자산(?:의)?상각/.test(n(row)));
+    if (!depreciation.length || (subtotal >= 0 && Math.abs(sum(adjustment) - entries[subtotal].won) > tolerance) ||
+      (working >= 0 && Math.abs(sum(workingLines) - entries[working].won) > tolerance) ||
+      Math.abs(profit + sum(adjustment) + sum(workingLines) - generated) > tolerance) continue;
+    found.push({ depreciation: sum(depreciation),
+      other: sum(adjustment.filter(row => !/감가상각|무형자산(?:의)?상각|법인세|이자수익|이자비용|배당수익/.test(n(row)))),
+      workingCapital: working >= 0 ? entries[working].won : sum(workingLines.filter(row => /증가|감소|퇴직금.*지급/.test(n(row)))),
+      rows: [...adjustment, ...workingLines],
+    });
+  }
+  return found.length === 1 ? found[0] : null;
+}
+
+
+type CashBridge = {
+  profit: number | null; pretax: number | null; generated: number | null;
+  noncash: number | null; working: number | null; cfo: number | null;
+};
+const netIncome = /^(?:(?:당기|당분기|당반기|분기|반기))?순(?:이익(?:\(손실\))?|손익|손실)$/;
+const pretaxIncome = /^(?:법인세(?:비용|차감전|비용차감전)?차감전|세전)(?:계속영업)?(?:순)?(?:이익(?:\(손실\))?|손익|손실)$/;
+const generatedCash = /^(?:영업(?:활동)?(?:에서|으로부터)(?:창출된|발생한)현금(?:흐름)?|영업활동현금창출액)(?:\([\d+]+\))?$/;
+const reconciliation = /^(?:(?:당기|당분기|분기|반기)?순(?:이익|손익|손실)(?:\(손실\))?.*(?:위한가감|대한조정)|(?:(?:손익|수익비용|비현금항목)(?:의)?)?조정(?:항목|사항|합계)?|조정항목합계)$/;
+const workingCapital = /^(?:영업활동(?:으로인한|관련된)?|영업)?(?:순)?(?:운전자본|자산(?:및|과|·)?부채)(?:의)?(?:변동|증감)(?:합계)?$|^영업활동으로인한자산부채의변동$/;
+const excludedAdjustments = /법인세|이자수익|이자비용|배당(?:금)?수익/;
+const depreciationLine = /감가상각|무형자산(?:의)?상각|^상각비/;
+const n = (label: string) => cashRowName(label).replace(/[·ㆍ,:：]/g, "").replace(/\(\d+\)$/, "");
+const sumLines = (lines: SourceLine[]) => lines.reduce((total, item) => total + item.won, 0);
+const otherOperatingCash = /^(?:영업활동으로분류된기타(?:의)?현금유입|영업활동으로발생한현금)/;
+const directCash = /^(?:배당(?:금)?수취|이자(?:수취|지급)|법인세(?:납부|지급))|^(?:이자|법인세)의(?:지급|납부)/;
+
+function operatingParts(xml: string, scope: Scope, end: string, prior: boolean) {
+  const statement = peerCashStatement(xml, scope, end);
+  if (!statement || (prior && !statement.dates.includes(String(Number(end.slice(0, 4)) - 1) + end.slice(4)))) return null;
+  const { table, scale } = statement;
+  const start = table.findIndex(row => /^영업활동.*현금흐름$/.test(cashRowName(row[0] ?? "")));
+  const stop = table.findIndex((row, index) => index > start && /^(?:재무|투자)활동.*현금흐름$/.test(cashRowName(row[0] ?? "")));
+  if (start < 0 || stop <= start) return null;
+  const column = prior ? 2 : 1;
+  return { scale, rows: table.slice(start + 1, stop).map(row => [row[0], row[column] ?? ""]) };
+}
+
+function reconcileNote(lines: { label: string; won: number | null }[], scale: number, cash: CashBridge, inline = false): CashAdjustments | null {
+  if (cash.profit == null) return null;
+  const known = lines.flatMap(({label,won}) => won == null ? [] : [{label,won}]);
+  const tolerance = scale === 1 ? 0 : scale * Math.max(2, (known.length + 2) / 2);
+  const equal = (a: number | null | undefined, b: number | null | undefined, margin = tolerance) =>
+    a != null && b != null && Math.abs(a - b) <= margin;
+  const basePosition = lines.findIndex(line => (netIncome.test(n(line.label)) && equal(line.won, cash.profit, scale)) ||
+    (pretaxIncome.test(n(line.label)) && equal(line.won, cash.pretax, scale)));
+  const base = basePosition >= 0 ? (pretaxIncome.test(n(lines[basePosition].label)) ? cash.pretax! : cash.profit) : cash.profit;
+  const adjustmentPosition = lines.findIndex(line => reconciliation.test(n(line.label)));
+  const wcPosition = lines.findIndex(line => workingCapital.test(n(line.label)));
+  if (adjustmentPosition < 0 || wcPosition <= adjustmentPosition) return null;
+  const last = lines.at(-1);
+  const closingTotal = last && /^합계$/.test(n(last.label)) ? last : undefined;
+  const generated = lines.find(line => generatedCash.test(n(line.label)))?.won ?? closingTotal?.won;
+  const bridge = cash.generated ?? generated ?? (cash.noncash == null || cash.working == null ? null : base + cash.noncash + cash.working);
+  if (bridge == null || (generated != null && !equal(generated, bridge, scale))) return null;
+  if (basePosition < 0 && (cash.noncash == null || cash.working == null)) return null;
+  if (inline && cash.generated == null && generated != null && cash.noncash == null && cash.cfo != null) return null;
+  const unrelated = (line: {label: string}) => line === closingTotal || netIncome.test(n(line.label)) ||
+    pretaxIncome.test(n(line.label)) || generatedCash.test(n(line.label));
+  const adjustments = lines.slice(adjustmentPosition + 1, wcPosition).filter(line => !unrelated(line) && line.won != null) as SourceLine[];
+  const workingLines = lines.slice(wcPosition + 1).filter(line => !unrelated(line) && line.won != null &&
+    !directCash.test(cashReceiptName(line.label))) as SourceLine[];
+  const adjustTotal = sumLines(adjustments);
+  const printedAdjust = lines[adjustmentPosition].won, printedWorking = lines[wcPosition].won;
+  const noncash = cash.noncash ?? printedAdjust ?? adjustTotal;
+  const wc = cash.working ?? printedWorking ?? bridge - base - noncash;
+  const working = equal(sumLines(workingLines), wc) ? workingLines :
+    workingLines.filter(line => !otherOperatingCash.test(n(line.label)));
+  const depreciation = adjustments.filter(line => depreciationLine.test(n(line.label)));
+  if (!depreciation.length || !equal(adjustTotal, noncash) || !equal(sumLines(working), wc) || !equal(base + noncash + wc, bridge)) return null;
+  const da = sumLines(depreciation);
+  return { depreciation: da, other: noncash - da - sumLines(adjustments.filter(line => excludedAdjustments.test(n(line.label)))),
+    workingCapital: wc, rows: [...adjustments, ...working] };
+}
+
+function reconcileNoncash(known: SourceLine[], scale: number, cash: CashBridge): CashAdjustments | null {
+  if (cash.profit == null || cash.noncash == null || cash.working == null || cash.generated == null ||
+    Math.abs(cash.profit + cash.noncash + cash.working - cash.generated) > scale * 2) return null;
+  const last = known.at(-1);
+  if (!last || !/^(?:합계|조정합계|수익비용조정내역|순(?:이익|손익)조정|비현금항목의조정)$/.test(n(last.label)) ||
+    Math.abs(last.won - cash.noncash) > scale * 3) return null;
+  const lines = known.slice(0, -1);
+  if (!lines.some(line => depreciationLine.test(n(line.label))) ||
+    Math.abs(sumLines(lines) - last.won) > (scale === 1 ? 0 : scale * (lines.length + 1) / 2)) return null;
+  const depreciation = sumLines(lines.filter(line => depreciationLine.test(n(line.label))));
+  return { depreciation, other: cash.noncash - depreciation - sumLines(lines.filter(line => excludedAdjustments.test(n(line.label)))),
+    workingCapital: cash.working, rows: lines };
+}
+
+function reconcileOperatingGroups(raw: Rows, scale: number, cash: CashBridge): CashAdjustments | null {
+  const lines = raw.flatMap(([label, text]) => {
+    const won = noteAmount(text);
+    return label && won != null ? [{ label, won: won * scale }] : [];
+  });
+  const base = lines.find(line => netIncome.test(n(line.label)));
+  if (base == null || cash.profit == null || cash.cfo == null || Math.abs(base.won - cash.profit) > scale / 2) return null;
+  const first = lines.findIndex(line => /^현금의유출이없는비용등의가산$/.test(n(line.label)));
+  const second = lines.findIndex(line => /^현금의유입이없는수익등의차감$/.test(n(line.label)));
+  const wc = lines.findIndex(line => workingCapital.test(n(line.label)));
+  if (first < 0 || second < 0 || wc <= Math.max(first, second)) return null;
+  const boundaries = [Math.min(first, second), Math.max(first, second), wc];
+  const adjustments = [];
+  for (let i = 0; i < 2; i++) {
+    const details = lines.slice(boundaries[i] + 1, boundaries[i + 1]);
+    if (Math.abs(sumLines(details) - lines[boundaries[i]].won) > (scale === 1 ? 0 : scale * (details.length + 1) / 2)) return null;
+    adjustments.push(...details);
+  }
+  const working = lines.slice(wc + 1).filter(line => !directCash.test(cashReceiptName(line.label)) && !otherOperatingCash.test(n(line.label)));
+  const receipts = lines.slice(wc + 1).filter(line => directCash.test(cashReceiptName(line.label)));
+  const noncash = lines[first].won + lines[second].won;
+  if (Math.abs(sumLines(working) - lines[wc].won) > (scale === 1 ? 0 : scale * (working.length + 1) / 2) ||
+    Math.abs(base.won + noncash + lines[wc].won + sumLines(receipts) - cash.cfo) > (scale === 1 ? 0 : scale * (receipts.length + 4) / 2)) return null;
+  const depreciation = sumLines(adjustments.filter(line => depreciationLine.test(n(line.label))));
+  return { depreciation, other: noncash - depreciation - sumLines(adjustments.filter(line => excludedAdjustments.test(n(line.label)))),
+    workingCapital: lines[wc].won, rows: [...adjustments, ...working] };
+}
+
+export function detailedPeerCashAdjustments(tables: ReturnType<typeof peerNoteTables>, original: string | undefined,
+  scope: Scope, end: string, prior: boolean, cash: CashBridge): CashAdjustments | null {
+  const found: CashAdjustments[] = [];
+  const splitNotes: CashAdjustments[] = [];
+  const statement = original && operatingParts(original, scope, end, prior);
+  if (statement) {
+    const signed = (pattern: RegExp, api: number | null) => {
+      const rows = statement.rows.filter(([label]) => pattern.test(n(label)));
+      const printed = rows.length === 1 ? noteAmount(rows[0][1]) : null;
+      return printed == null || (api != null && Math.abs(Math.abs(printed * statement.scale) - Math.abs(api)) > statement.scale / 2)
+        ? api : printed * statement.scale;
+    };
+    cash = { ...cash, noncash: signed(reconciliation, cash.noncash), working: signed(workingCapital, cash.working) };
+  }
+  const tryRows = (raw: Rows, scale: number, columnFromEnd: number, inline = false) => {
+    const lines = raw.flatMap(row => {
+      const position = row.length - columnFromEnd;
+      const label = row[position - 1];
+      if (label) {
+        const shown = noteAmount(row[position]);
+        return [{ label, won: shown == null ? null : shown * scale }];
+      }
+      return row.length === 1 && row[0] ? [{ label: row[0], won: null }] : [];
+    });
+    const result = reconcileNote(lines, scale, cash, inline);
+    if (result) found.push(result);
+    else if (!inline) {
+      const split = reconcileNoncash(lines.filter((line): line is SourceLine => line.won != null), scale, cash);
+      if (split) splitNotes.push(split);
+    }
+  };
+  for (const table of tables) {
+    if (!table.rows.some(row => row.some(cell => cell.length <= 50 && depreciationLine.test(n(cell))))) continue;
+    const opening = table.rows.slice(0, 3).flat().join(" ");
+    const scale = unitScale(opening) ?? unitScale(table.context);
+    if (!scale) continue;
+    const currentPeriod = /당(?:분기|반기|기)(?!말)/.test(opening);
+    const comparablePeriod = /전(?:분기|반기|기)(?!말)/.test(opening);
+    if (currentPeriod && comparablePeriod) tryRows(table.rows, scale, prior ? 1 : 2);
+    else {
+      const period = table.context.match(/(당분기|당반기|당기|전분기|전반기|전기)\s*\(단위[^)]*\)\s*$/)?.[1];
+      if (period && period.startsWith("전") !== prior) continue;
+      tryRows(table.rows, scale, 1);
+    }
+  }
+  if (statement) {
+    tryRows(statement.rows, statement.scale, 1, true);
+    const groups = reconcileOperatingGroups(statement.rows, statement.scale, cash);
+    if (groups) found.push(groups);
+  }
+  const groups = new Map((found.length ? found : splitNotes).map(item => [[item.depreciation, item.other, item.workingCapital].join(":"), item]));
+  return groups.size === 1 ? groups.values().next().value ?? null : null;
+}
+
+/** Deposit carrying amounts only. Do not include loans, hedges or a broad other-assets total. */
+export function peerFinancialProducts(tables: ReturnType<typeof peerNoteTables>) {
+  const values = { short: new Set<number>(), long: new Set<number>() };
+  const productNames = {
+    short: /^(?:단기금융(?:상품|자산|예치금)|단기성?(?:정기)?예금|금융기관예치금\(유동\))$/,
+    long: /^(?:장기금융(?:상품|자산|예치금)|장기성?(?:정기)?예금|금융기관예치금\(비유동\))$/,
+  };
+  for (const { rows: raw, context } of tables) {
+    const headers = raw.slice(0, 4);
+    const headerText = headers.flat().filter(cell => cell.length < 120).join(" ");
+    const scale = unitScale(headerText) ?? unitScale(context);
+    if (!scale || /전(?:기|분기|반기)말\s*\(단위[^)]*\)\s*$/.test(context)) continue;
+    if (!/당(?:기|분기|반기)말/.test(headerText + " " + context) ||
+      /사용이제한|담보로제공|공정가치측정에사용/.test(nameOf(context))) continue;
+    const periods = headers.find(row => row.some(c => /^당(?:기|분기|반기)말$/.test(nameOf(c))) &&
+      row.some(c => /^전(?:기|분기|반기)말$/.test(nameOf(c))));
+    const classes = headers.find(row => row.some(c => /^(?:상각후원가(?:로)?측정(?:하는)?금융자산|상각후원가측정금융자산|장부금액합계|장부금액)$/.test(n(c))));
+    if (!periods && !classes && !/기타금융자산의(?:내용|내역|공시)|금융기관예치금의(?:내용|내역|공시)/.test(nameOf(context))) continue;
+    const heading = periods ?? classes;
+    const col = heading?.findIndex(cell => periods ? /^당(?:기|분기|반기)말$/.test(n(cell))
+      : /^(?:상각후원가(?:로)?측정(?:하는)?금융자산|장부금액합계|장부금액)$/.test(n(cell))) ?? -1;
+    const width = heading ? heading.slice(col).length : 1;
+    for (const row of raw) {
+      for (const name of ["short", "long"] as const) {
+        const position = row.findIndex(cell => productNames[name].test(n(cell)));
+        const valueColumn = row.length - width;
+        if (position < 0 || valueColumn <= position) continue;
+        let shown = noteAmount(row[valueColumn]);
+        // The detailed gross/impairment grid may leave the net column blank for deposits with no impairment.
+        if (shown == null && col >= 0 && /장부금액합계/.test(n(heading![col])) && valueColumn - position === 3 &&
+          /^총장부금액$/.test(n(heading![col - 2] ?? "")) &&
+          (!row[valueColumn - 1] || noteAmount(row[valueColumn - 1]) === 0)) shown = noteAmount(row[valueColumn - 2]);
+        if (shown != null && shown >= 0) values[name].add(shown * scale);
+      }
+    }
+  }
+  return { short: values.short.size === 1 ? values.short.values().next().value ?? null : null,
+    long: values.long.size === 1 ? values.long.values().next().value ?? null : null };
+}
+
+function readOriginal(xml: string, scope: Scope, end: string) {
+  const titles = Array.from(xml.matchAll(/<TITLE\b[^>]*>([^<]+)<\/TITLE>/g));
+  const prefix = scope === "CFS" ? "연결" : "";
+  const statements = {} as Statements;
+  for (const [id, title] of [["BS", "재무상태표"], ["CF", "현금흐름표"], ["IS", "(?:포괄)?손익계산서"]] as const) {
+    const pattern = new RegExp(`^\\d+-\\d+\\.\\s*${prefix}\\s*${title}$`);
+    const i = titles.findIndex(t => pattern.test(t[1].trim()));
+    statements[id] = i < 0 ? [] : rows(xml.slice(titles[i].index, titles[i + 1]?.index));
+  }
+  if (Object.values(statements).some(table => !table.slice(0, 6).flat().some(cell => cell.includes(end.replaceAll("-", "."))) ||
+    !table.slice(0, 6).flat().some(cell => /^\(단위\s*:\s*원\)$/.test(cell)))) {
+    throw new Error(`${end} ${scope} DART 원문의 재무기간·단위 확인 실패`);
+  }
+  const noteStart = titles.find(t => t[1].trim().replace(/\s/g, "") === (scope === "CFS" ? "3.연결재무제표주석" : "5.재무제표주석"));
+  const noteEnd = titles.find(t => noteStart && t.index! > noteStart.index! &&
+    (scope === "CFS" ? /^4\.\s*재무제표$/.test(t[1].trim()) : /^6\.\s*배당에 관한 사항/.test(t[1].trim())));
+  const notes = noteStart && noteEnd ? xml.slice(noteStart.index, noteEnd.index) : "";
+  const tables = Array.from(notes.matchAll(/<TABLE\b[^>]*>[\s\S]*?<\/TABLE>/gi), table => ({
+    rows: rows(table[0]), context: clean(notes.slice(Math.max(0, table.index! - 350), table.index)).slice(-120),
+  }));
+  return { statements, tables, verifiedZeroDividend: reportsZeroCashDividends(xml) };
+}
+
+const baseFlows: Partial<Record<FlowKey, Metric>> = {
+  cfo: "ocf", ppe: "ppe", intangible: "intangible", profit: "profit", operatingProfit: "operatingProfit",
+  dividends: "dividends", buybacks: "buybacks", investing: "icf", financing: "financing", fx: "fx",
+};
+const required = ["cfo", "profit", "operatingProfit", "investing", "financing"] satisfies FlowKey[];
+const idOf = (value: string) => value.replace(/^(ifrs-full|ifrs|dart)_/, "");
+const supplemental: Partial<Record<FlowKey, RegExp>> = {
+  ownerProfit: /^ProfitLossAttributableToOwnersOfParent$/,
+  pretaxProfit: /^ProfitLossBeforeTax$/,
+  interestPaid: /^InterestPaidClassifiedAs(?:Operating|Financing)Activities$/,
+  taxPaid: /^IncomeTaxesPaidRefundClassifiedAsOperatingActivities$/,
+  financialPurchases: /^PurchaseOfFinancialAssets(?:Measured)?AtAmortisedCostClassifiedAsInvestingActivities$/,
+  financialDisposals: /^ProceedsFromSales(?:OrMaturity)?OfFinancialAssets(?:Measured)?AtAmortisedCostClassifiedAsInvestingActivities$/,
+  acquisitions: /^CashFlows(?:UsedInObtaining|FromLosing)ControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities$/,
+  leasePaid: /^PaymentsOf(?:FinanceLease|Lease)LiabilitiesClassifiedAsFinancingActivities$/,
+};
+
+function reportedAdjustments(tables: ReturnType<typeof readOriginal>["tables"], profit: number | null, generated: number | null): CashAdjustments | null {
+  if (profit == null || generated == null) return null;
+  const candidates = tables.filter(t => /단위\s*:\s*천원/.test(t.context) &&
+    t.rows.some(([label]) => /감가상각비/.test(label ?? "")) &&
+    t.rows.some(([label, value]) => /순이익|순손실/.test(label ?? "") && Math.abs((amount(value) ?? Infinity) * 1000 - profit) <= 500) &&
+    t.rows.some(([label, value]) => /^영업(?:에서|으로부터)창출된현금흐름$/.test(nameOf(label ?? "")) &&
+      Math.abs((amount(value) ?? Infinity) * 1000 - generated) <= 500));
+  if (candidates.length !== 1) return null;
+  const table = candidates[0].rows;
+  const start = table.findIndex(([label]) => /순이익|순손실/.test(label ?? ""));
+  const end = table.findIndex(([label]) => /^영업(?:에서|으로부터)창출된현금흐름$/.test(nameOf(label ?? "")));
+  const entries = table.slice(start + 1, end).map(([label, raw]) => ({ label, n: amount(raw) }));
+  if (end <= start || entries.some(r => r.n == null)) return null;
+  const changeStart = entries.findIndex(r => /^매출채권의(?:감소|증가)/.test(nameOf(r.label)));
+  if (changeStart < 0) return null;
+  const lines = entries.map(r => ({ label: r.label, won: r.n! * 1000 }));
+  const sum = (list: typeof lines) => list.reduce((total, row) => total + row.won, 0);
+  if (Math.abs(profit + sum(lines) - generated) > (lines.length + 2) * 500) return null;
+  const pre = lines.slice(0, changeStart);
+  const depreciation = sum(pre.filter(r => /감가상각|무형자산상각/.test(r.label)));
+  const other = sum(pre.filter(r => !/감가상각|무형자산상각|법인세|이자수익|이자비용|배당수익/.test(r.label)));
+  const workingCapital = sum(lines.slice(changeStart).filter(r => /증가|감소|퇴직금.*지급/.test(r.label)));
+  return { depreciation, other, workingCapital, rows: lines };
+}
+
+export function normalizeDartReport(raw: ApiAccount[], xml: string, year: number, quarter: ValueReport["quarter"], scope: Scope, now: Date): ValueReport {
+  const base = parseFinancialReport(raw, { corpCode: shiftUp.corpCode, year, quarter, scope, now });
+  const { statements, tables, verifiedZeroDividend } = readOriginal(xml, scope, base.periodEnd);
+  const audit: AuditLine[] = [];
+  function fromOriginal(statement: Statement, label: string, column: number) {
+    const found = statements[statement].filter(r => nameOf(r[0] ?? "") === nameOf(label))
+      .map(r => amount(r[column])).filter((n): n is number => n != null);
+    return [...new Set(found)];
+  }
+  function audited(account: ApiAccount | undefined, prior: boolean): number | null {
+    if (!account) return null;
+    const statement = account.sj_div === "CIS" ? "IS" : account.sj_div as Statement;
+    if (prior && statement === "BS") return null;
+    const interimIncome = statement === "IS" && quarter !== 4;
+    const column = interimIncome ? (prior ? 4 : 2) : (prior ? 2 : 1);
+    const api = amount(prior ? (interimIncome ? account.frmtrm_add_amount : account.frmtrm_amount) :
+      (interimIncome ? account.thstrm_add_amount : account.thstrm_amount));
+    if (api == null) return null;
+    const matched = fromOriginal(statement, account.account_nm, column);
+    const original = matched.find(n => n === api) ?? (statement === "CF" ? matched.find(n => n === -api) : undefined);
+    if (original === undefined) return null;
+    if (!prior) audit.push({ statement, label: account.account_nm, api, original });
+    return original;
+  }
+  function baseAccount(metric: Metric) {
+    const evidence = base.evidence[metric]?.[0];
+    return evidence && raw.find(a => a.account_id === evidence.id && a.account_nm === evidence.name && a.sj_div === evidence.statement);
+  }
+  function account(pattern: RegExp, ...statement: string[]) {
+    const matched = raw.filter(a => statement.includes(a.sj_div) && pattern.test(idOf(a.account_id)));
+    return matched.length === 1 ? matched[0] : undefined;
+  }
+  const allCf = statements.CF.map(row => nameOf(row[0] ?? ""));
+  const op = allCf.findIndex(label => /^영업활동.*현금흐름$/.test(label));
+  const endOp = allCf.findIndex((label, i) => i > op && /^(투자|재무)활동.*현금흐름$/.test(label));
+  function operatingReceipt(kind: "Interest" | "Dividends", prior: boolean) {
+    const operating = account(new RegExp(`^${kind}ReceivedClassifiedAsOperatingActivities$`), "CF");
+    const alternatives = account(new RegExp(`^${kind}ReceivedClassifiedAs(?:Investing|Financing)Activities$`), "CF");
+    if (operating && op >= 0 && endOp > op && allCf.slice(op + 1, endOp).includes(nameOf(operating.account_nm))) return audited(operating, prior);
+    if (alternatives && audited(alternatives, prior) != null) return 0;
+    return null;
+  }
+  function flow(prior: boolean): StatementFlow | null {
+    const get = (metric: Metric) => audited(baseAccount(metric), prior);
+    const getSupplemental = (key: FlowKey) => {
+      const pattern = supplemental[key];
+      if (!pattern) return null;
+      return audited(account(pattern, ...(key === "ownerProfit" || key === "pretaxProfit" ? ["CIS", "IS"] : ["CF"])), prior);
+    };
+    const flows = Object.fromEntries((Object.keys(flowLabels) as FlowKey[]).map(key => {
+      const metric = baseFlows[key];
+      return [key, metric ? get(metric) : getSupplemental(key)];
+    })) as StatementFlow["flows"];
+    if (flows.cfo == null && prior) return null;
+    for (const key of required) if (flows[key] == null) throw new Error(`${base.periodEnd} ${scope} ${flowLabels[key]} 원문 대조 실패`);
+    if (scope === "OFS") flows.ownerProfit = flows.profit;
+    flows.interestReceived = operatingReceipt("Interest", prior);
+    flows.dividendReceived = operatingReceipt("Dividends", prior);
+    if (flows.dividends == null && verifiedZeroDividend) flows.dividends = 0;
+    for (const key of ["ppe", "intangible", "dividends", "buybacks", "financialPurchases", "leasePaid", "interestPaid", "taxPaid"] as const) {
+      if (flows[key] != null) flows[key] = Math.abs(flows[key]);
+    }
+    const openingCash = get("openingCash"), closingCash = get("endingCash");
+    if (openingCash == null || closingCash == null) throw new Error(`${base.periodEnd} ${scope} 기초·기말 현금 원문 대조 실패`);
+    const generated = audited(account(/^CashFlowsFromUsedInOperations$/, "CF"), prior);
+    return { flows, openingCash, closingCash, adjustments: reportedAdjustments(tables, flows.profit, generated) };
+  }
+  const current = flow(false)!;
+  const prior = flow(true);
+  const cash = audited(baseAccount("cash"), false);
+  if (cash == null) throw new Error(`${base.periodEnd} ${scope} 현금성자산 원문 대조 실패`);
+  const shortProducts = audited(account(/^CurrentFinancialAssetsAtAmortisedCost$/, "BS") ?? baseAccount("shortInvestments"), false);
+  const longProducts = audited(account(/^NoncurrentFinancialAssetsAtAmortisedCost$|^LongtermDepositsNotClassifiedAsCashEquivalents$/, "BS"), false);
+  const debtRows = tables.flatMap(table => table.rows.filter(r => nameOf(r[0] ?? "") === "차입금(사채포함)"));
+  const loansAndBonds = debtRows.length === 1 && amount(debtRows[0][1]) === 0 &&
+    !["shortDebt", "currentLongDebt", "longDebt", "bonds", "currentBonds"].some(k => (base.values[k as Metric] ?? 0) > 0) ? 0 : null;
+  const leaseShort = audited(baseAccount("currentLeases"), false);
+  const leaseLong = audited(baseAccount("longLeases"), false);
+  const leases = leaseShort != null && leaseLong != null ? leaseShort + leaseLong : null;
+  return { year, quarter, end: base.periodEnd, scope, receipt: base.receipt, filedAt: base.filedAt, fetchedAt: base.fetchedAt,
+    current, prior, cash, shortProducts, longProducts, loansAndBonds, leases, audit };
+}

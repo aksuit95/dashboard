@@ -113,7 +113,7 @@ async function cached<T>(name: string, days: number, refresh: boolean, work: () 
   }
   const data = await work(); await atomicJson(file, { at: Date.now(), data }); return data;
 }
-async function corpCodes(refresh: boolean): Promise<Record<string, string>> {
+export async function corpCodes(refresh: boolean): Promise<Record<string, string>> {
   return cached("corp-codes", 7, refresh, async () => {
     const key = process.env.DART_API_KEY?.trim(); if (!key) throw new Error("DART_API_KEY 설정이 필요합니다.");
     let response: Response;
