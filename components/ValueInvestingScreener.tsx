@@ -9,7 +9,7 @@ import {
   compareScreenRows, filterScreenRows, minimumCashConversion, minimumRetentionTest, passesValueScreen, screenMetrics,
   selectionStrength, valueHref, type ScreenMetric, type ScreenOptions, type ScreenRow,
 } from "@/lib/value-investing/screen";
-import type { Rate, ValueBoard } from "@/lib/value-investing/model";
+import { dartReportUrl, type Rate, type ValueBoard } from "@/lib/value-investing/model";
 
 const panel = "rounded-xl border border-white/10 bg-[#111722]";
 const input = "h-8 min-w-0 rounded-md border border-white/15 bg-slate-950/80 px-2 text-xs text-slate-100";
@@ -31,16 +31,17 @@ function SelectionCommentary({ row, peers, ratePercent }: { row: ScreenRow; peer
   const strength = selectionStrength(row, peers, ratePercent);
   if (!strength) return null;
   const { key, value } = strength;
-  const explanation = {
-    fcfYield: "설비와 무형자산에 쓴 돈을 빼고도 시가총액 대비 현금이 많이 남았어요.",
-    cashConversion: `순이익 100원당 영업활동에서 약 ${formatNumber(value, 0)}원이 들어왔어요. 장부상 이익이 현금으로 뒷받침됐어요.`,
-    retentionTest: "시가총액 증가분과 배당·자사주 매입액을 합친 규모가 회사에 남긴 이익에 비해 컸어요.",
-    incrementalRoe: `회사에 남긴 이익 100원당 지배주주 순이익이 직전 12개월보다 약 ${formatNumber(value, 0)}원 늘었어요.`,
-  }[key];
+  const evidence = row.strengthEvidence?.[key];
   const labels = {
     fcfYield: "FCF 수익률", cashConversion: "현금전환율", retentionTest: "유보이익 테스트", incrementalRoe: "증분 ROE",
   };
-  return <><strong className="mr-1.5 font-semibold text-slate-100">{labels[key]} {showNumber(value, key === "retentionTest" ? "multiple" : "pct")}</strong>{explanation}</>;
+  return <>
+    <strong className="font-semibold text-slate-100">{labels[key]} {showNumber(value, key === "retentionTest" ? "multiple" : "pct")}</strong>{" "}
+    {evidence?.text ?? "세부 공시 근거 미확인"}
+    {evidence?.filings.map(({ receipt, end }) => <a key={receipt} href={dartReportUrl(receipt)} target="_blank" rel="noreferrer"
+      className="ml-1.5 whitespace-nowrap text-cyan-300 underline decoration-cyan-300/30"
+      aria-label={`${row.name} ${end} DART 원문`}>{end.slice(2, 7).replace("-", ".")} 공시</a>)}
+  </>;
 }
 
 function Choice({ label, active, options }: { label: string; active: boolean; options: ScreenOptions }) {

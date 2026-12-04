@@ -134,7 +134,8 @@ export function analyzeValue(publication: ValuePublication, scope: Scope, basis:
   const amountRetained = subtract(ownerProfit, dividends);
   const startQuote = publication.periodQuotes[start], endQuote = publication.periodQuotes[report.end];
   const marketCapChange = subtract(endQuote?.marketCap ?? null, startQuote?.marketCap ?? null);
-  const shareholderReturn = completeSum(dividends, payout("buybacks"));
+  const buybacks = payout("buybacks");
+  const shareholderReturn = completeSum(dividends, buybacks);
   const retentionTest = ratio(completeSum(marketCapChange, shareholderReturn), amountRetained);
   const previousProfit = report.quarter === 4 && report.prior ? report.prior.flows.ownerProfit :
     previousReport ? measure(windowInputs(previousReport, reports), s => s.flows.ownerProfit) : null;
@@ -153,9 +154,9 @@ export function analyzeValue(publication: ValuePublication, scope: Scope, basis:
   if (ownerEarnings != null && profit != null && ownerEarnings < profit) warnings.push("추정 오너 이익이 같은 기간 순이익보다 낮습니다.");
   const exactCashRatio = ratio(cashProducts, market?.marketCap ?? null, 100);
   const minimumCashRatio = ratio(cashProductsMinimum, market?.marketCap ?? null, 100);
-  return { report, inputs, market, rate, cfo, profit, capex, capexMismatch, fcf, fcfYield, cashConversion: ratio(cfo, profit, 100),
+  return { report, inputs, market, rate, cfo, profit, ownerProfit, capex, capexMismatch, fcf, fcfYield, cashConversion: ratio(cfo, profit, 100),
     interestDividendAdjusted, ownerEarnings, depreciation, other, workingCapital, retentionTest, amountRetained,
-    shareholderReturn, start, startQuote, endQuote, marketCapChange, previousProfit, incrementalRoe, cashProducts, cashProductsMinimum,
+    dividends, buybacks, shareholderReturn, start, startQuote, endQuote, marketCapChange, previousProfit, incrementalRoe, cashProducts, cashProductsMinimum,
     cashRatio: exactCashRatio ?? (minimumCashRatio == null ? null : Math.floor(minimumCashRatio * 100) / 100),
     cashRatioIsMinimum: exactCashRatio == null && minimumCashRatio != null, debt, ev, evMultiple: ratio(ev, cfo),
     evMultipleMaximum: upperMultiple(evCeiling, cfo),

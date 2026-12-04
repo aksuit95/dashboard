@@ -1,6 +1,7 @@
 import { valueCompanyAliases, valueSectors, type ValueUniverse } from "@/config/value-investing";
 import { isMinerviniUniverse } from "@/config/minervini";
 import { analyzeValue } from "./analyze";
+import { selectionEvidence, type StrengthEvidence, type StrengthMetric } from "./selection-evidence";
 import { type Basis, type Scope, type ValueBoard, type ValueCompany } from "./model";
 
 export type ScreenParams = { scope?: string; basis?: string; sector?: string; view?: string; universe?: string };
@@ -40,6 +41,7 @@ export type ScreenRow = ValueCompany & {
   cashRatioIsMinimum: boolean;
   evMultipleMaximum?: number | null;
   evDebtStatus?: string;
+  strengthEvidence?: Partial<Record<StrengthMetric, StrengthEvidence>>;
   metrics: Record<ScreenMetric, number | null>;
   excludedMetrics?: Partial<Record<ScreenMetric, string>>;
 };
@@ -83,6 +85,7 @@ export function buildValueScreen(board: ValueBoard, options: ScreenOptions, mark
   const analyzed = board.stocks.map(({ company, data }) => ({ company, data,
     analysis: company.valuationExcluded ? null : analyzeValue(data, options.scope, options.basis, marketDate ?? "") }));
   const period = analyzed.map(({ analysis }) => analysis?.report.end ?? "").sort().at(-1) || null;
+  const rate = board.rate?.date === marketDate ? board.rate : null;
   const rows: ScreenRow[] = analyzed.map(({ company, data, analysis }) => {
     const close = data.market?.date === marketDate ? data.market.close : null;
     const reportDate = analysis?.report.end ?? null;
@@ -109,10 +112,14 @@ export function buildValueScreen(board: ValueBoard, options: ScreenOptions, mark
       }
       if (analysis.cfo != null && analysis.cfo <= 0) excludedMetrics.evMultiple = "영업활동 현금흐름이 0 이하";
     }
-    return { ...company, reportDate, issues, metrics, excludedMetrics, cashRatioIsMinimum: Boolean(samePeriod && analysis.cashRatioIsMinimum),
+    const row = { ...company, reportDate, issues, metrics, excludedMetrics, cashRatioIsMinimum: Boolean(samePeriod && analysis.cashRatioIsMinimum),
       evMultipleMaximum: samePeriod ? analysis.evMultipleMaximum : null, ...(evDebtStatus && {evDebtStatus}) };
+    if (options.view === "selected" && samePeriod && marketDate && passesValueScreen(row, rate?.percent ?? null)) {
+      return { ...row, strengthEvidence: selectionEvidence(data, analysis, marketDate) };
+    }
+    return row;
   });
-  return { period, rows, rate: board.rate?.date === marketDate ? board.rate : null };
+  return { period, rows, rate };
 }
 
 export function compareScreenRows(a: ScreenRow, b: ScreenRow, key: ScreenMetric | "name", descending: boolean) {
