@@ -42,6 +42,14 @@ describe("가치투자 스크리너", () => {
     expect(compareScreenRows(rows[1], rows[0], "fcf", false)).toBeGreaterThan(0);
   });
 
+  it("IT서비스 업종을 선택하고 공백 없이 입력한 회사 약칭으로 검색한다", () => {
+    const [row] = buildValueScreen(board, screenOptions({ basis: "annual" }), date).rows;
+    const company = { ...row, code: "064400", name: "LG씨엔에스", sector: "IT서비스" };
+    const options = screenOptions({ sector: "IT서비스" });
+    expect(options.sector).toBe("IT서비스");
+    expect(filterScreenRows([company], options.sector, "lgcns")).toEqual([company]);
+  });
+
   it("연간 화면은 연간 부호를 비교하고 4분기 단독 부호는 상세에서 확인한다", () => {
     const [first, second] = board.stocks;
     const fullYear = first.data.reports[0];

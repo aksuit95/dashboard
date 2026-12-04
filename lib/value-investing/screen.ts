@@ -1,4 +1,4 @@
-import { valueSectors, type ValueUniverse } from "@/config/value-investing";
+import { valueCompanyAliases, valueSectors, type ValueUniverse } from "@/config/value-investing";
 import { isMinerviniUniverse } from "@/config/minervini";
 import { analyzeValue } from "./analyze";
 import { type Basis, type Scope, type ValueBoard, type ValueCompany } from "./model";
@@ -88,7 +88,9 @@ export function compareScreenRows(a: ScreenRow, b: ScreenRow, key: ScreenMetric 
 }
 
 export function filterScreenRows(rows: ScreenRow[], sector: string, search: string) {
-  const term = search.trim().toLocaleLowerCase("ko");
+  const normalize = (name: string) => name.replace(/\s+/g, "").toLocaleLowerCase("ko");
+  const term = normalize(search);
   return rows.filter(row => (!sector || row.sector === sector) && (!term ||
-    row.name.toLocaleLowerCase("ko").includes(term) || row.code.includes(term.toUpperCase())));
+    row.code.includes(term.toUpperCase()) ||
+    [row.name, ...(valueCompanyAliases[row.code] ?? [])].some(name => normalize(name).includes(term))));
 }
