@@ -71,6 +71,9 @@ jobs:
           git add -- data/financials/board.json data/financials/kosdaq150.json \
             data/value-investing/board.json data/value-investing/kospi200.json \
             data/value-investing/kosdaq150.json data/value-investing/shift-up.json
+          for snapshot in data/value-investing/*-completed.json; do
+            if [ -f "$snapshot" ]; then git add -- "$snapshot"; fi
+          done
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

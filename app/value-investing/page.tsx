@@ -1,6 +1,6 @@
 import { DataFreshness } from "@/components/DataFreshness";
 import { ValueInvestingScreener, ValueUniverseNav } from "@/components/ValueInvestingScreener";
-import { readValueBoard } from "@/lib/value-investing/board";
+import { readValueScreenBoard } from "@/lib/value-investing/board";
 import { buildValueScreen, screenOptions, type ScreenParams } from "@/lib/value-investing/screen";
 import { valueMarketDate } from "@/lib/value-investing/source";
 
@@ -9,13 +9,15 @@ export const dynamic = "force-dynamic";
 export default async function ValueInvestingPage({ searchParams }: { searchParams: Promise<ScreenParams> }) {
   const parsed = screenOptions(await searchParams);
   const options = parsed.view ? { ...parsed, basis: "ttm" as const } : parsed;
-  const marketDate = (() => { try { return valueMarketDate(); } catch { return null; } })();
-  const board = await readValueBoard(options.universe).catch(() => null);
+  const latestDate = (() => { try { return valueMarketDate(); } catch { return null; } })();
+  const { board, marketDate, previousSelection } = await readValueScreenBoard(options.universe, latestDate, options.view === "selected");
   const screen = board && buildValueScreen(board, options, marketDate);
   const priceDate = board?.stocks.some(({ data }) => data.market?.date === board.marketDate) ? board.marketDate : null;
-  const basisDetail = `KRX 정규장 15:30 KST 종가${marketDate && priceDate !== marketDate ? ` · ${marketDate} 종가 미반영` : ""}`;
+  const basisDetail = `KRX 정규장 15:30 KST 종가${previousSelection ? " · 직전 선별 결과" :
+    marketDate && priceDate !== marketDate ? ` · ${marketDate} 종가 미반영` : ""}`;
   const freshness = <DataFreshness basis={priceDate} updatedAt={board?.publishedAt}
-    basisDetail={basisDetail} updateDetail={board ? "스크리너 저장본 갱신" : undefined} />;
+    basisDetail={basisDetail} updateDetail={previousSelection ? `국고채 10년 수익률 기준 ${marketDate}` :
+      board ? "스크리너 저장본 갱신" : undefined} />;
   return board && screen
       ? <ValueInvestingScreener key={`${options.universe ?? "research"}:${options.sector}`} rows={screen.rows} options={options} reportDate={screen.period}
           freshness={freshness} rate={screen.rate} membership={board.membership} />

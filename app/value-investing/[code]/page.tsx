@@ -4,7 +4,7 @@ import { minerviniUniverses } from "@/config/minervini";
 import { ValueInvestingDetail } from "@/components/ValueInvestingDetail";
 import { formatNumber } from "@/lib/format";
 import { analyzeValue } from "@/lib/value-investing/analyze";
-import { readValueBoard } from "@/lib/value-investing/board";
+import { readValueScreenBoard } from "@/lib/value-investing/board";
 import { shiftUp } from "@/lib/value-investing/model";
 import { screenOptions, valueHref, type ScreenParams } from "@/lib/value-investing/screen";
 import { readValuePublication, valueMarketDate } from "@/lib/value-investing/source";
@@ -18,14 +18,14 @@ export default async function ValueDetailPage({ params, searchParams }: {
   const [{ code }, query] = await Promise.all([params, searchParams]);
   if (!/^[0-9A-Z]{6}$/.test(code)) notFound();
   const options = screenOptions(query);
-  const board = await readValueBoard(options.universe).catch(() => null);
+  const latestDate = (() => { try { return valueMarketDate(); } catch { return null; } })();
+  const { board, marketDate } = await readValueScreenBoard(options.universe, latestDate, options.view === "selected");
   let stock = board?.stocks.find(item => item.company.code === code);
   if (!stock && !options.universe && code === shiftUp.code) {
     const data = await readValuePublication().catch(() => null);
     if (data) stock = { company: { code: shiftUp.code, name: shiftUp.name, listedOn: shiftUp.listedOn, market: "KOSPI", sector: "게임" }, data };
   }
   if (!stock) notFound();
-  const marketDate = (() => { try { return valueMarketDate(); } catch { return null; } })();
   const { company, data } = stock;
   if (company.valuationExcluded) {
     const close = data.market?.date === marketDate ? `${formatNumber(data.market.close, 0)}원` : "결측";

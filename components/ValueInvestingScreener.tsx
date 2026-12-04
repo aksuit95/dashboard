@@ -175,7 +175,7 @@ export function ValueInvestingScreener({ rows, options, reportDate, freshness, r
             </td>)}
           </tr>)}
           {!visible.length && <tr role="row" className="block @min-[46rem]:table-row"><td role="cell" colSpan={screenMetrics.length + (selectedOnly ? 2 : 1)} className="block px-3 py-5 text-center text-xs text-zinc-400 @min-[46rem]:table-cell">
-            {selectedOnly && !rate ? "같은 거래일의 국고채 10년 수익률이 없어 선별할 수 없습니다."
+            {selectedOnly && !rate ? "선별 결과를 준비 중입니다."
               : selectedOnly && !sector && !search.trim() ? "6개 조건을 모두 충족한 종목이 없습니다."
               : "조건에 맞는 종목이 없습니다."}
           </td></tr>}

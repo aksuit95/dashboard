@@ -147,6 +147,9 @@ jobs:
             git add -- data/valuation/market-caps.json
           fi
           git add -- data/value-investing/{board,kospi200,kosdaq150}.json
+          for snapshot in data/value-investing/*-completed.json; do
+            if [ -f "$snapshot" ]; then git add -- "$snapshot"; fi
+          done
           if [ -f data/investment-risk/closes.json ]; then
             git add -- data/investment-risk/closes.json
           fi

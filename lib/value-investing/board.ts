@@ -15,12 +15,13 @@ import { loadPeerOriginal, readSavedPeerOriginal } from "./peer-original";
 import { supplementSameValueFiling } from "./report-data";
 import { collectRate, collectValuePublication, readValuePublication, validateValuePublication, valueMarketDate, verifiedQuote } from "./source";
 
-const file = (universe?: ValueUniverse) => path.join(process.cwd(), "data", "value-investing", universe ? `${universe}.json` : "board.json");
+const file = (universe?: ValueUniverse, completed = false) =>
+  path.join(process.cwd(), "data", "value-investing", `${universe ?? "board"}${completed ? "-completed" : ""}.json`);
 const missingClose = "요청 기준일의 KRX 15:30 종가를 확인하지 못했습니다.";
 
-export async function readValueBoard(index?: ValueUniverse): Promise<ValueBoard | null> {
+export async function readValueBoard(index?: ValueUniverse, completed = false): Promise<ValueBoard | null> {
   let board: ValueBoard;
-  try { board = JSON.parse(await fs.readFile(file(index), "utf8")); }
+  try { board = JSON.parse(await fs.readFile(file(index, completed), "utf8")); }
   catch (error) { if ((error as NodeJS.ErrnoException).code === "ENOENT") return null; throw error; }
   const universe = new Map(valueUniverse.map(item => [item.code, item.sector]));
   const hasMembership = index ? board.membership?.universe === index && /^\d{4}-\d{2}-\d{2}$/.test(board.membership.date) &&
@@ -37,6 +38,58 @@ export async function readValueBoard(index?: ValueUniverse): Promise<ValueBoard 
     (board.rate && (board.rate.date !== board.marketDate || !Number.isFinite(board.rate.percent)))) throw new Error("가치투자 스크리너 저장 자료 검증 실패");
   for (const { company, data } of board.stocks) validateValuePublication(data, company.code);
   return board;
+}
+
+function isCompleted(board: ValueBoard | null): board is ValueBoard & { rate: NonNullable<ValueBoard["rate"]> } {
+  return Boolean(board && board.rate?.date === board.marketDate &&
+    board.stocks.some(({ data }) => data.market?.date === board.marketDate));
+}
+
+export async function readValueScreenBoard(index: ValueUniverse | undefined, marketDate: string | null, selected: boolean) {
+  const current = await readValueBoard(index).catch(() => null);
+  if (!selected || !marketDate || (isCompleted(current) && current.marketDate === marketDate)) {
+    return { board: current, marketDate, previousSelection: false };
+  }
+  const saved = await readValueBoard(index, true).catch(() => null);
+  const completed = [current, saved].filter(isCompleted).filter(board => board.marketDate <= marketDate)
+    .sort((a, b) => b.marketDate.localeCompare(a.marketDate) || b.publishedAt.localeCompare(a.publishedAt))[0];
+  return completed
+    ? { board: completed, marketDate: completed.marketDate, previousSelection: true }
+    : { board: current, marketDate, previousSelection: false };
+}
+
+async function saveValueBoard(index: ValueUniverse | undefined, board: ValueBoard, previous: ValueBoard | null) {
+  // Keep the exact inputs to the most recent selection before replacing the live board.
+  if (isCompleted(previous) && (previous.marketDate < board.marketDate || !isCompleted(board))) {
+    const saved = await readValueBoard(index, true).catch(() => null);
+    if (!isCompleted(saved) || saved.marketDate < previous.marketDate ||
+        (saved.marketDate === previous.marketDate && saved.publishedAt < previous.publishedAt)) {
+      await atomicJson(file(index, true), previous);
+    }
+  }
+  await atomicJson(file(index), board);
+}
+
+export async function refreshValueBoardRates(now = new Date()) {
+  const through = valueMarketDate(now);
+  const rates = new Map<string, ReturnType<typeof collectRate>>();
+  for (const index of [undefined, ...minerviniUniverseIds]) {
+    const board = await readValueBoard(index);
+    if (!board || board.rate || board.marketDate > through || !board.stocks.some(({ data }) => data.market)) continue;
+    const date = board.marketDate;
+    const requested = rates.get(date) ?? collectRate(date);
+    rates.set(date, requested);
+    const rate = await requested.catch(() => null);
+    if (!rate) {
+      console.log(index ?? "담당 업종", date, "국고채 수익률 갱신 대기");
+      continue;
+    }
+    const publishedAt = new Date().toISOString();
+    const stocks = board.stocks.map(({ company, data }) => ({ company,
+      data: validateValuePublication({ ...data, rate, publishedAt }, company.code) }));
+    await saveValueBoard(index, { ...board, rate, publishedAt, stocks }, board);
+    console.log(index ?? "담당 업종", date, "국고채 수익률 반영", rate.percent);
+  }
 }
 
 export async function refreshValueBoardPrices(now = new Date(), index?: ValueUniverse): Promise<ValueBoard> {
@@ -58,7 +111,7 @@ export async function refreshValueBoardPrices(now = new Date(), index?: ValueUni
     })));
   }
   const board = { ...previous, publishedAt, marketDate, rate, stocks };
-  await atomicJson(file(index), board);
+  await saveValueBoard(index, board, previous);
   return board;
 }
 
@@ -97,10 +150,10 @@ export async function refreshValueBoardsFromMarketCaps(now = new Date()) {
       return { company, data: validateValuePublication({ ...data, market, marketDate, rate, publishedAt, warnings }, company.code) };
     });
     if (!verified) throw new Error((index ?? "담당 업종") + " KRX 정규장 종가·시총 확인 실패");
-    return { index, changed, verified, board: { ...board, stocks, marketDate, rate, publishedAt } };
+    return { index, changed, verified, previous: board, board: { ...board, stocks, marketDate, rate, publishedAt } };
   });
   for (const update of updates) {
-    if (update.changed) await atomicJson(file(update.index), update.board);
+    if (update.changed) await saveValueBoard(update.index, update.board, update.previous);
     console.log(update.index ?? "담당 업종", marketDate, update.verified + "/" + update.board.stocks.length, update.changed ? "종가·시총 저장" : "저장본 유지");
   }
 }
@@ -206,6 +259,6 @@ export async function collectValueBoard(now = new Date(), onProgress: (message: 
   if (!stocks.some(({ data }) => data.reports.length)) throw new Error("게시 가능한 DART 재무제표가 없습니다.");
   const board: ValueBoard = { version: 1, publishedAt: new Date().toISOString(), marketDate, rate, stocks,
     ...(indexData && { membership: indexData.membership }) };
-  await atomicJson(file(index), board);
+  await saveValueBoard(index, board, previous);
   return board;
 }
