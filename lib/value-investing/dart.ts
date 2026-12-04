@@ -21,7 +21,7 @@ function amount(raw?: string): number | null {
   return Number.isSafeInteger(n) ? n : null;
 }
 
-const cashRowName = (value: string) => nameOf(value).replace(/^[\dIVXⅠ-Ⅻ().]+[.)]/i, "");
+const cashRowName = (value: string) => nameOf(value).replace(/^[\dIVXⅠ-Ⅻ().]+[.)]/i, "").replace(/\((?:주|주석)[\d,]+\)$/, "");
 const noteAmount = (value?: string) => value === "-" || value === "—" ? 0 : amount(value);
 const unitScale = (text: string) => {
   const unit = text.match(/단위\s*:\s*(백만원|천원|원)(?=\s|\)|$)/)?.[1];
@@ -30,8 +30,8 @@ const unitScale = (text: string) => {
 
 function cashReceiptName(value: string) {
   const name = cashRowName(value).replace(/^영업활동으로분류된/, "");
-  if (/^이자(?:의)?수취(?:액)?$/.test(name)) return "이자수취";
-  if (/^배당(?:금)?(?:의)?수취(?:액)?$/.test(name)) return "배당수취";
+  if (/^이자(?:수익)?(?:의)?(?:수취|수입)(?:액)?(?:\(영업\))?$/.test(name)) return "이자수취";
+  if (/^배당(?:금|수익)?(?:의)?(?:수취|수입)(?:액)?(?:\(영업\))?$/.test(name)) return "배당수취";
   return name;
 }
 
@@ -100,32 +100,90 @@ export function peerCashOutflows(xml: string, scope: Scope, end: string) {
   const financing = sections.find(i => /^재무/.test(cashRowName(table[i][0])));
   if (financing == null || sections.length !== 3) return null;
   const ending = sections.find(i => i > financing) ?? table.findIndex((row, i) =>
-    i > financing && /^(?:현금(?:및현금성자산)?에대한|외화|환율|현금(?:및현금성자산)?의(?:순|증감|증가|감소|환율))/.test(cashRowName(row[0] ?? "")));
+    i > financing && /^(?:현금(?:및현금성자산)?에대한|외화|환율|현금(?:및현금성자산)?(?:의)?(?:순|증감|증가|감소|환율))/.test(cashRowName(row[0] ?? "")));
   if (ending <= financing + 1) return null;
   const financingRows = table.slice(financing + 1, ending).map(row => ({ row, name: cashRowName(row[0] ?? "") }));
   const treasury = /^(?:자기주식|자사주)(?:의)?취득(?:으로인한현금(?:의)?유출|액)?$/;
-  const dividend = /^(?:(?:연차|중간|분기)?배당금?(?:의)?지급(?:액)?|지배기업(?:의)?소유주에대한배당금)$/;
+  const dividend = /^(?:(?:연차|중간|분기)?배당금?(?:의)?지급(?:액)?|지배기업(?:의)?소유주(?:에대한배당금|에게지급된배당금,?재무활동))$/;
   return (kind: "buybacks" | "dividends", prior: boolean, total: number | null, otherDividend: boolean) => {
     if (prior && !dates.includes(String(Number(end.slice(0, 4)) - 1) + end.slice(4))) return null;
     const column = prior ? 2 : 1;
     const own = kind === "buybacks" ? treasury : dividend;
     const exact = financingRows.filter(({name}) => own.test(name));
     if (exact.length === 1 && noteAmount(exact[0].row[column]) === 0) return 0;
-    if (exact.length || total == null || (kind === "dividends" && otherDividend)) return null;
+    if (exact.length > 1 || total == null || (kind === "dividends" && otherDividend)) return null;
     const printed = noteAmount(table[financing][column]);
     if (printed == null || Math.abs(printed * scale - total) > scale / 2) return null;
     const lines = financingRows.filter(({name, row}) => name && row.length > 1 &&
       !/^재무활동(?:으로부터의|으로인한|으로부터발생한)?현금(?:유입|유출)(?:액)?$/.test(name));
-    const values = lines.map(({row}) => noteAmount(row[column]));
+    const values = lines.map(({row}) => noteAmount(row[column]) ?? (row[column] === "" && amount(row[prior ? 1 : 2]) != null ? 0 : null));
     if (!values.every((value): value is number => value != null)) return null;
     const other = (name: string) => /기타.*(?:재무활동|현금유출)/.test(name) && !(/현금유입액?$/.test(name) && !name.includes("유출"));
-    const ambiguous = kind === "buybacks" ? /자기주식|자사주|주식(?:의)?상환|상환우선주(?:의)?상환|신탁계약/ : /배당|이익분배/;
-    if (lines.some(({name}, i) => values[i] !== 0 &&
+    const ambiguous = kind === "buybacks" ? /(?:자기주식|자사주)(?!의?처분)|주식(?:의)?상환|상환우선주(?:의)?상환|신탁계약|연결자본거래/ : /배당|이익분배/;
+    if (lines.some(({name}, i) => values[i] !== 0 && !own.test(name) &&
       (other(name) || (ambiguous.test(name) && !(kind === "dividends" && /비지배/.test(name)))))) return null;
     if (kind === "dividends" && table.some(row => dividend.test(cashRowName(row[0] ?? "")) && !financingRows.some(line => line.row === row))) return null;
-    const sum = values.reduce((a, b) => a + b, 0);
-    return Math.abs(sum - printed) <= (scale === 1 ? 0 : (values.length + 1) / 2) ? 0 : null;
+    const subtotal = lines.findIndex(({name}) => /^리스부채(?:의)?상환$/.test(name));
+    const splitLease = subtotal >= 0 && /^유동성리스부채(?:의)?상환$/.test(lines[subtotal + 1]?.name ?? "") &&
+      /^리스부채(?:의)?상환$/.test(lines[subtotal + 2]?.name ?? "") &&
+      Math.abs(values[subtotal] - values[subtotal + 1] - values[subtotal + 2]) <= (scale === 1 ? 0 : 1);
+    const sum = values.reduce((a, b, i) => a + (splitLease && i === subtotal ? 0 : b), 0);
+    if (Math.abs(sum - printed) > (scale === 1 ? 0 : (values.length + 1) / 2)) return null;
+    const paid = exact.length ? noteAmount(exact[0].row[column]) : 0;
+    return paid != null && paid <= 0 ? Math.abs(paid) * scale : null;
   };
+}
+
+export function peerOperatingReceipts(xml: string, scope: Scope, end: string, prior: boolean, cfo: number | null) {
+  const statement = peerCashStatement(xml, scope, end);
+  if (cfo == null || !statement || (prior && !statement.dates.includes(String(Number(end.slice(0, 4)) - 1) + end.slice(4)))) return null;
+  const { table, scale } = statement;
+  const column = prior ? 2 : 1;
+  const start = table.findIndex(row => /^영업활동.*현금흐름$/.test(cashRowName(row[0] ?? "")));
+  const stop = table.findIndex((row, i) => i > start && /^(?:재무|투자)활동.*현금흐름$/.test(cashRowName(row[0] ?? "")));
+  if (start < 0 || stop < 0) return null;
+  const op = table.slice(start + 1, stop);
+  const printedCfo = amount(table[start][column]);
+  const subtotal = op.filter(row => /^영업(?:활동)?(?:에서|으로부터)(?:창출된|발생한)현금(?:흐름)?$/.test(cashRowName(row[0] ?? "")));
+  const generated = subtotal.length === 1 ? amount(subtotal[0][column]) : null;
+  if (printedCfo == null || generated == null || Math.abs(printedCfo * scale - cfo) > scale / 2) return null;
+  const first = op.findIndex(row => directCash.test(cashReceiptName(row[0] ?? "")));
+  if (first < 0) return null;
+  const values = { interestReceived: 0, dividendReceived: 0 };
+  let sum = generated;
+  for (const row of op.slice(first)) {
+    const label = cashReceiptName(row[0] ?? "");
+    const printed = noteAmount(row[column]);
+    if (printed == null || (printed !== 0 && !directCash.test(label))) return null;
+    if (label === "이자수취") values.interestReceived += printed * scale;
+    if (label === "배당수취") values.dividendReceived += printed * scale;
+    sum += printed;
+  }
+  return Math.abs(sum - printedCfo) <= (scale === 1 ? 0 : (op.length - first + 2) / 2) ? values : null;
+}
+
+export function peerIntangibleCashPurchase(xml: string, scope: Scope, end: string, prior: boolean, investing: number | null) {
+  const statement = peerCashStatement(xml, scope, end);
+  if (!statement || investing == null || (prior && !statement.dates.includes(String(Number(end.slice(0, 4)) - 1) + end.slice(4)))) return null;
+  const { table, scale } = statement;
+  const column = prior ? 2 : 1;
+  const start = table.findIndex(row => /^투자활동.*현금흐름$/.test(cashRowName(row[0] ?? "")));
+  const stop = table.findIndex((row, index) => index > start && /^(?:영업|재무)활동.*현금흐름$/.test(cashRowName(row[0] ?? "")));
+  if (start < 0 || stop <= start + 1) return null;
+  const printed = amount(table[start][column]);
+  if (printed == null || Math.abs(printed * scale - investing) > scale / 2) return null;
+  const cashPurchase = /^무형자산(?:의)?취득(?:액|으로인한현금(?:의)?유출)?$/;
+  const lines = table.slice(start + 1, stop).filter(row => row.length > 1 &&
+    !/^투자활동.*현금(?:유입|유출)(?:액)?$/.test(cashRowName(row[0] ?? "")));
+  const entries = lines.map(row => ({ name: cashRowName(row[0] ?? ""),
+    value: noteAmount(row[column]) ?? (row[column] === "" && amount(row[prior ? 1 : 2]) != null ? 0 : null) }));
+  if (entries.some(({ value }) => value == null)) return null;
+  const sum = entries.reduce((total, { value }) => total + (value ?? 0), 0);
+  if (Math.abs(sum - printed) > (scale === 1 ? 0 : (entries.length + 1) / 2)) return null;
+  const matches = entries.filter(({ name }) => cashPurchase.test(name));
+  if (matches.length === 1 && matches[0].value! <= 0) return Math.abs(matches[0].value!) * scale;
+  const ambiguous = /무형자산.*(?:선급|구입|매입|취득|증가)|(?:선급|개발비|소프트웨어).*취득|기타.*(?:투자활동|투자자산|비금융자산|비유동자산|현금.*(?:감소|유출))|유형.*무형|유무형/;
+  return !matches.length && entries.every(({ name, value }) => value! >= 0 || !ambiguous.test(name)) ? 0 : null;
 }
 
 export function peerNoteTables(xml: string, scope: Scope) {
@@ -220,7 +278,7 @@ const depreciationLine = /감가상각|무형자산(?:의)?상각|^상각비/;
 const n = (label: string) => cashRowName(label).replace(/[·ㆍ,:：]/g, "").replace(/\(\d+\)$/, "");
 const sumLines = (lines: SourceLine[]) => lines.reduce((total, item) => total + item.won, 0);
 const otherOperatingCash = /^(?:영업활동으로분류된기타(?:의)?현금유입|영업활동으로발생한현금)/;
-const directCash = /^(?:배당(?:금)?수취|이자(?:수취|지급)|법인세(?:납부|지급))|^(?:이자|법인세)의(?:지급|납부)/;
+const directCash = /^(?:배당(?:금)?수취|이자(?:수취|지급)|법인세(?:납부|지급|환급))|^(?:이자|법인세)의(?:지급|납부|환급)/;
 
 function operatingParts(xml: string, scope: Scope, end: string, prior: boolean) {
   const statement = peerCashStatement(xml, scope, end);
@@ -404,6 +462,76 @@ export function peerFinancialProducts(tables: ReturnType<typeof peerNoteTables>)
   }
   return { short: values.short.size === 1 ? values.short.values().next().value ?? null : null,
     long: values.long.size === 1 ? values.long.values().next().value ?? null : null };
+}
+
+export function peerFundingBalances(tables: ReturnType<typeof peerNoteTables>, face: { loans: number[]; leases: number[] }) {
+  const totals = new Map<string, { loans: number; leases: number }>();
+  const ending = /^(?:분기말|반기말|기말)(?:잔액)?$/;
+  const debtName = /^(?:(?:단기|장기|유동성|유동|비유동|원화|외화)*차입금(?:\(사채포함\))?|(?:유동성|단기|장기|일반|전환|교환|신주인수권부)?사채|기업어음)$/;
+  const leaseName = /^(?:유동성|유동|비유동|금융)?리스부채$/;
+  const otherName = /^(?:예수보증금|임대보증금|파생상품부채|파생상품|미지급배당금|미지급금|보증금|배당금지급채무)$/;
+  const sum = (values: number[]) => values.reduce((total, value) => total + value, 0);
+  for (const table of tables) {
+    if (!/재무활동에서(?:생기는|발생하는)부채의(?:조정|변동).*(?:당분기|당반기|당기)\(단위:/.test(nameOf(table.context))) continue;
+    const scale = unitScale(table.context);
+    if (!scale) continue;
+    const match = (a: number, b: number) => Math.abs(a - b) <= scale / 2;
+    const add = (type: "loans" | "leases", printed: number, limit: number) => {
+      const value = sum(face[type]);
+      if (face[type].length && Math.abs(value - printed) > limit) return null;
+      return face[type].length ? value : printed;
+    };
+    const closing = table.rows.find(row => ending.test(n(row[0] ?? "")));
+    if (closing && table.rows.slice(0, 4).flat().some(cell => /^재무활동에서(?:생기는|발생하는)부채합계$/.test(n(cell)))) {
+      const parts = closing.slice(1, -1).map(noteAmount).filter((value): value is number => value != null && value !== 0);
+      const printed = noteAmount(closing.at(-1));
+      const combined = [...face.loans, ...face.leases].filter(Boolean).sort((a, b) => a - b);
+      if (printed == null || parts.length !== combined.length || parts.some(value => value < 0) ||
+        !parts.sort((a, b) => a - b).every((value, i) => match(value * scale, combined[i])) ||
+        Math.abs(sum(parts) - printed) > (scale === 1 ? 0 : (parts.length + 1) / 2)) continue;
+      const loans = sum(face.loans), leases = sum(face.leases);
+      totals.set(`${loans}:${leases}`, { loans, leases });
+      continue;
+    }
+    const heading = table.rows.findIndex(row => ending.test(n(row.at(-1) ?? "")) && row.some(cell => /^기초/.test(n(cell))));
+    if (heading < 0) continue;
+    const groups: Record<"loans" | "leases" | "other", number[]> = { loans: [], leases: [], other: [] };
+    let total: number | null = null;
+    let unknown = false;
+    for (const row of table.rows.slice(heading + 1)) {
+      const end = noteAmount(row.at(-1));
+      if (end == null) continue;
+      const labels = row.slice(0, -1).map(n);
+      const group = labels.some(cell => debtName.test(cell)) ? "loans" : labels.some(cell => leaseName.test(cell)) ? "leases" :
+        labels.some(cell => otherName.test(cell)) ? "other" : null;
+      if (group) groups[group].push(end);
+      else if (labels.some(cell => /^(?:재무활동에서(?:생기는|발생하는)부채|자산부채변동의유동비유동분류|)합계$/.test(cell))) total = end;
+      else if (end !== 0) unknown = true;
+    }
+    const values = Object.values(groups).flat();
+    if (unknown || total == null || !values.length || Math.abs(sum(values) - total) > (scale === 1 ? 0 : (values.length + 1) / 2)) continue;
+    const resolve = (type: "loans" | "leases") => groups[type].some(value => value < 0) ? null :
+      add(type, sum(groups[type]) * scale, scale * groups[type].length / 2);
+    const loans = resolve("loans"), leases = resolve("leases");
+    if (loans != null && leases != null) totals.set(`${loans}:${leases}`, { loans, leases });
+  }
+  return totals.size === 1 ? totals.values().next().value ?? null : null;
+}
+
+export function peerLoansAndBonds(tables: ReturnType<typeof peerNoteTables>, face: number[]) {
+  const balance = face.reduce((total, value) => total + value, 0);
+  const withBonds = /^차입금\(사채포함\)(?:합계)?$|^차입금(?:및|과)사채(?:합계)?$/;
+  const matches = tables.some(table => {
+    if (!/(?:차입금내역|차입금의구성|차입금및사채|차입금과사채).*(?:당분기말|당반기말|당기말)\(단위:/.test(nameOf(table.context))) return false;
+    const scale = unitScale(table.context);
+    return scale != null && table.rows.some(row => {
+      const value = noteAmount(row.at(-1));
+      return value != null && Math.abs(balance - value * scale) <= scale / 2 &&
+        row.slice(0, -1).filter(cell => cell && noteAmount(cell) == null).map(nameOf).some(cell => withBonds.test(cell)) &&
+        !row.slice(0, -1).some(cell => /^(?:비?유동|단기|장기)차입금/.test(nameOf(cell)));
+    });
+  });
+  return matches ? balance : null;
 }
 
 function readOriginal(xml: string, scope: Scope, end: string) {

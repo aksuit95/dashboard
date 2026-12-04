@@ -39,6 +39,7 @@ export type ScreenRow = ValueCompany & {
   issues: string[];
   cashRatioIsMinimum: boolean;
   metrics: Record<ScreenMetric, number | null>;
+  excludedMetrics?: Partial<Record<ScreenMetric, string>>;
 };
 
 export const minimumCashConversion = 90;
@@ -74,7 +75,16 @@ export function buildValueScreen(board: ValueBoard, options: ScreenOptions, mark
     if (samePeriod && (analysis.selectedQuarter.openingMismatch || (analysis.selectedQuarter.residual ?? 0) !== 0)) issues.push("현금 증감 대사 확인 필요");
     if (data.warnings.some(message => message.includes("DART") || message.includes("정규화"))) issues.push("공시 수집 상태 확인 필요");
     const metrics = Object.fromEntries(screenMetrics.map(({ key }) => [key, key === "close" ? close : samePeriod ? analysis[key] : null])) as ScreenRow["metrics"];
-    return { ...company, reportDate, issues, metrics, cashRatioIsMinimum: Boolean(samePeriod && analysis.cashRatioIsMinimum) };
+    const excludedMetrics: ScreenRow["excludedMetrics"] = {};
+    if (samePeriod) {
+      if (analysis.profit != null && analysis.profit <= 0) excludedMetrics.cashConversion = "순이익이 0 이하";
+      if (analysis.amountRetained != null && analysis.amountRetained <= 0) {
+        excludedMetrics.retentionTest = "유보이익이 0 이하";
+        excludedMetrics.incrementalRoe = "유보이익이 0 이하";
+      }
+      if (analysis.cfo != null && analysis.cfo <= 0) excludedMetrics.evMultiple = "영업활동 현금흐름이 0 이하";
+    }
+    return { ...company, reportDate, issues, metrics, excludedMetrics, cashRatioIsMinimum: Boolean(samePeriod && analysis.cashRatioIsMinimum) };
   });
   return { period, rows, rate: board.rate?.date === marketDate ? board.rate : null };
 }

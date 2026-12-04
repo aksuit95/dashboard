@@ -138,9 +138,11 @@ export function ValueInvestingScreener({ rows, options, reportDate, freshness, r
               <span className="text-[10px] leading-[1.05] text-zinc-400 @min-[46rem]:hidden" title={label}>
                 {compactLabels[key] ?? label}{unit === "eok" && " (억)"}
               </span>
-              <span title={key === "cashRatio" && row.cashRatioIsMinimum ? "공시로 확인한 현금과 금융상품으로 계산한 최소 비중" : undefined}
+              <span title={key === "cashRatio" && row.cashRatioIsMinimum ? "공시로 확인한 현금과 금융상품으로 계산한 최소 비중"
+                : row.metrics[key] == null ? (key !== "close" ? row.valuationExcluded ?? row.excludedMetrics?.[key] : undefined) ?? "자료 미확인" : undefined}
                 className="whitespace-nowrap text-[11px] @min-[46rem]:whitespace-normal @min-[46rem]:text-xs">
-                {key === "cashRatio" && row.cashRatioIsMinimum && "≥"}{showNumber(row.metrics[key], unit)}
+                {key === "cashRatio" && row.cashRatioIsMinimum && "≥"}
+                {row.metrics[key] == null && key !== "close" && (row.valuationExcluded || row.excludedMetrics?.[key]) ? "제외" : showNumber(row.metrics[key], unit)}
               </span>
             </td>)}
           </tr>)}
@@ -152,6 +154,6 @@ export function ValueInvestingScreener({ rows, options, reportDate, freshness, r
         </tbody>
       </table>
     </div>
-    <p className="px-1 text-xs text-zinc-400">— 자료 결측{visible.some(row => row.cashRatioIsMinimum) && " · ≥ 공시로 확인한 현금·금융자산 비중의 하한"}</p>
+    <p className="px-1 text-xs text-zinc-400">— 자료 미확인 · 제외 산식 적용 대상 아님{visible.some(row => row.cashRatioIsMinimum) && " · ≥ 공시로 확인한 현금·금융자산 비중의 하한"}</p>
   </section>;
 }

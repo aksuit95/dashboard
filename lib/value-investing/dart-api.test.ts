@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { needsOperatingReceiptOriginal, normalizeApiReport, type ApiAccount } from "./dart-api";
-import { detailedPeerCashAdjustments, peerCashOutflows, peerFinancialProducts } from "./dart";
+import { detailedPeerCashAdjustments, peerCashOutflows, peerFinancialProducts, peerFundingBalances, peerIntangibleCashPurchase, peerOperatingReceipts } from "./dart";
 
 const now = new Date("2026-12-02T04:00:00Z");
 const corpCode = "01234567";
@@ -105,5 +105,29 @@ describe("DART 결측 보완", () => {
       ["구분", "당분기말", "전기말"], ["단기금융상품", "50", "60"], ["장기금융상품", "23", "27"], ["대여금", "100", "120"],
     ] }];
     expect(peerFinancialProducts(notes)).toEqual({ short: 50000, long: 23000 });
+  });
+
+  it("조달부채 조정표의 합계와 재무상태표가 맞을 때 차입금과 리스부채를 확인한다", () => {
+    const table = { context: "재무활동에서 생기는 부채의 조정에 관한 공시 당분기 (단위 : 천원)", rows: [
+      ["", "재무활동에서 생기는 부채 합계"], ["", "장기차입금", "리스부채"], ["분기말", "100", "60", "30", "190"],
+    ] };
+    const face = { loans: [100000, 60000], leases: [30000] };
+    expect(peerFundingBalances([table], face)).toEqual({ loans: 160000, leases: 30000 });
+    expect(peerFundingBalances([table], { ...face, loans: [150000] })).toBeNull();
+    expect(peerFundingBalances([{ ...table, context: table.context.replace("당분기", "전분기") }], face)).toBeNull();
+  });
+
+  it("원문에 있는 영업활동 세부 항목 또는 투자활동 합계가 맞을 때만 빠진 수치를 보완한다", () => {
+    const statement = xml.replace(/<TR><TD>2\.이자의 수취[\s\S]*?<\/TABLE>/, `
+      <TR><TD>영업으로부터 창출된 현금</TD><TD>10,000</TD><TD>12,000</TD></TR>
+      <TR><TD>이자수취</TD><TD>4,000</TD><TD>7,000</TD></TR>
+      <TR><TD>법인세 납부</TD><TD>(1,000)</TD><TD>(1,000)</TD></TR>
+      <TR><TD>투자활동현금흐름</TD><TD>(500)</TD><TD>(800)</TD></TR>
+      <TR><TD>유형자산의 취득</TD><TD>(500)</TD><TD>(800)</TD></TR>
+      <TR><TD>재무활동현금흐름</TD><TD>0</TD><TD>0</TD></TR></TABLE>`);
+    expect(peerOperatingReceipts(statement, "OFS", "2025-12-31", false, 13000)).toEqual({ interestReceived: 4000, dividendReceived: 0 });
+    expect(peerOperatingReceipts(statement, "OFS", "2025-12-31", false, 13001)).toBeNull();
+    expect(peerIntangibleCashPurchase(statement, "OFS", "2025-12-31", false, -500)).toBe(0);
+    expect(peerIntangibleCashPurchase(statement.replace("유형자산의 취득", "기타투자활동 현금유출"), "OFS", "2025-12-31", false, -500)).toBeNull();
   });
 });
