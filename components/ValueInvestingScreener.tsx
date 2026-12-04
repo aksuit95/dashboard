@@ -7,7 +7,7 @@ import { valueSectors } from "@/config/value-investing";
 import { formatNumber } from "@/lib/format";
 import {
   compareScreenRows, filterScreenRows, minimumCashConversion, minimumRetentionTest, passesValueScreen, screenMetrics,
-  valueHref, type ScreenMetric, type ScreenOptions, type ScreenRow,
+  selectionStrength, valueHref, type ScreenMetric, type ScreenOptions, type ScreenRow,
 } from "@/lib/value-investing/screen";
 import type { Rate, ValueBoard } from "@/lib/value-investing/model";
 
@@ -27,9 +27,20 @@ function showNumber(value: number | null, unit: Metric["unit"]) {
   return formatNumber(value, 2) + (unit === "pct" ? "%" : "배");
 }
 
-function selectionCommentary({ metrics }: ScreenRow, ratePercent: number) {
-  const { cashConversion, fcfYield, incrementalRoe, retentionTest } = metrics;
-  return `이자·배당 수취를 빼도 영업현금이 남았고, 현금전환율은 ${showNumber(cashConversion, "pct")}였어요. 투자비를 뺀 뒤의 FCF 수익률 ${showNumber(fcfYield, "pct")}와 증분 ROE ${showNumber(incrementalRoe, "pct")}는 10년 국고채 금리 ${showNumber(ratePercent, "pct")} 이상이었어요. 시가총액 증가와 주주환원을 합치면 유보이익의 ${showNumber(retentionTest, "multiple")}였어요.`;
+function SelectionCommentary({ row, peers, ratePercent }: { row: ScreenRow; peers: readonly ScreenRow[]; ratePercent: number }) {
+  const strength = selectionStrength(row, peers, ratePercent);
+  if (!strength) return null;
+  const { key, value } = strength;
+  const explanation = {
+    fcfYield: "설비와 무형자산에 쓴 돈을 빼고도 시가총액 대비 현금이 많이 남았어요.",
+    cashConversion: `순이익 100원당 영업활동에서 약 ${formatNumber(value, 0)}원이 들어왔어요. 장부상 이익이 현금으로 뒷받침됐어요.`,
+    retentionTest: "시가총액 증가분과 배당·자사주 매입액을 합친 규모가 회사에 남긴 이익에 비해 컸어요.",
+    incrementalRoe: `회사에 남긴 이익 100원당 지배주주 순이익이 직전 12개월보다 약 ${formatNumber(value, 0)}원 늘었어요.`,
+  }[key];
+  const labels = {
+    fcfYield: "FCF 수익률", cashConversion: "현금전환율", retentionTest: "유보이익 테스트", incrementalRoe: "증분 ROE",
+  };
+  return <><strong className="mr-1.5 font-semibold text-slate-100">{labels[key]} {showNumber(value, key === "retentionTest" ? "multiple" : "pct")}</strong>{explanation}</>;
 }
 
 function Choice({ label, active, options }: { label: string; active: boolean; options: ScreenOptions }) {
@@ -57,9 +68,10 @@ export function ValueInvestingScreener({ rows, options, reportDate, freshness, r
   const selectedOnly = options.view === "selected";
   const ratePercent = rate?.percent ?? null;
 
-  const visible = useMemo(() => filterScreenRows(rows, sector, search)
-    .filter(row => !selectedOnly || passesValueScreen(row, ratePercent))
-    .sort((a, b) => compareScreenRows(a, b, sort.key, sort.descending)), [rows, sector, search, selectedOnly, ratePercent, sort]);
+  const selectionPool = useMemo(() => selectedOnly ? rows.filter(row => passesValueScreen(row, ratePercent)) : rows,
+    [rows, selectedOnly, ratePercent]);
+  const visible = useMemo(() => filterScreenRows(selectionPool, sector, search)
+    .sort((a, b) => compareScreenRows(a, b, sort.key, sort.descending)), [selectionPool, sector, search, sort]);
 
   function heading(key: SortKey, label: string, fullLabel?: string) {
     const active = sort.key === key;
@@ -143,7 +155,7 @@ export function ValueInvestingScreener({ rows, options, reportDate, freshness, r
             </th>
             {selectedOnly && ratePercent != null && <td role="cell" className="col-span-5 px-1.5 pb-2 text-left text-[11px] leading-relaxed text-slate-300 @min-[46rem]:table-cell @min-[46rem]:px-2 @min-[46rem]:py-2">
               <span className="mr-1.5 font-medium text-slate-100 @min-[46rem]:sr-only">선정 이유</span>
-              {selectionCommentary(row, ratePercent)}
+              <SelectionCommentary row={row} peers={selectionPool} ratePercent={ratePercent} />
             </td>}
             {screenMetrics.map(({ key, label, unit }) => <td key={key} role="cell"
               className={`flex min-w-0 flex-col justify-end gap-0.5 px-0.5 pb-1.5 leading-tight @min-[46rem]:table-cell @min-[46rem]:break-all @min-[46rem]:px-1.5 @min-[46rem]:pb-0 @min-[46rem]:text-right ${(row.metrics[key] ?? 0) < 0 ? "text-rose-300" : row.metrics[key] == null ? "text-zinc-500" : "text-slate-100"}`}>

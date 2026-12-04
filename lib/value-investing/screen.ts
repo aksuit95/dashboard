@@ -60,6 +60,25 @@ export function passesValueScreen({ metrics }: ScreenRow, ratePercent: number | 
     Number.isFinite(value) && Number.isFinite(minimum) && (strict ? value > minimum : value >= minimum));
 }
 
+export function selectionStrength(row: ScreenRow, peers: readonly ScreenRow[], ratePercent: number) {
+  const criteria = [
+    ["fcfYield", ratePercent],
+    ["cashConversion", minimumCashConversion],
+    ["retentionTest", minimumRetentionTest],
+    ["incrementalRoe", ratePercent],
+  ] as const;
+  const strengths = criteria.flatMap(([key, minimum]) => {
+    const value = row.metrics[key];
+    if (value == null || !Number.isFinite(value) || value <= 0) return [];
+    const values = peers.map(peer => peer.metrics[key]).filter((other): other is number => other != null && Number.isFinite(other))
+      .sort((a, b) => a - b);
+    const middle = Math.floor(values.length / 2);
+    const reference = values.length > 1 ? (values[middle] + values[Math.floor((values.length - 1) / 2)]) / 2 : minimum;
+    return [{ key, value, ahead: values.filter(other => other < value).length, margin: (value - reference) / (Math.abs(reference) || 1) }];
+  });
+  return strengths.sort((a, b) => b.ahead - a.ahead || b.margin - a.margin)[0];
+}
+
 export function buildValueScreen(board: ValueBoard, options: ScreenOptions, marketDate: string | null) {
   const analyzed = board.stocks.map(({ company, data }) => ({ company, data,
     analysis: company.valuationExcluded ? null : analyzeValue(data, options.scope, options.basis, marketDate ?? "") }));

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { flowLabels, type Flows, type ValueBoard, type ValuePublication, type ValueReport } from "./model";
-import { buildValueScreen, compareScreenRows, filterScreenRows, passesValueScreen, screenOptions, valueHref } from "./screen";
+import { buildValueScreen, compareScreenRows, filterScreenRows, passesValueScreen, screenOptions, selectionStrength, valueHref } from "./screen";
 
 const date = "2026-12-01";
 const now = "2026-12-02T04:00:00Z";
@@ -93,5 +93,15 @@ describe("가치투자 스크리너", () => {
     for (const [key, value] of Object.entries(excluded)) {
       expect(passesValueScreen({ ...passing, metrics: { ...passing.metrics, [key]: value } }, 3.86)).toBe(false);
     }
+  });
+
+  it("종목마다 비교군에서 가장 앞서는 지표를 고르고 단독 선별 종목은 기준 대비 여유를 쓴다", () => {
+    const [base] = buildValueScreen(board, screenOptions({ basis: "annual" }), date).rows;
+    const cash = { ...base, code: "000001", metrics: { ...base.metrics, fcfYield: 5, cashConversion: 190, retentionTest: 1.1, incrementalRoe: 12 } };
+    const reinvestment = { ...base, code: "000002", metrics: { ...cash.metrics, cashConversion: 145, incrementalRoe: 40 } };
+    const peers = [cash, reinvestment];
+    expect(selectionStrength(cash, peers, 4)).toMatchObject({ key: "cashConversion", value: 190 });
+    expect(selectionStrength(reinvestment, peers, 4)).toMatchObject({ key: "incrementalRoe", value: 40 });
+    expect(selectionStrength(cash, [cash], 4)).toMatchObject({ key: "incrementalRoe", value: 12 });
   });
 });
