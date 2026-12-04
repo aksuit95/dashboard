@@ -1,7 +1,7 @@
 import { completeSum } from "@/lib/financials/analyze";
 import { parseAmount, parseFinancialReport, type DartAccount } from "@/lib/financials/parse";
 import type { FinancialReport, Metric } from "@/lib/financials/types";
-import { detailedPeerCashAdjustments, intangibleOnlyAmortized, peerCashAdjustments, peerCashOutflows, peerFinancialProducts, peerFundingBalances, peerIntangibleCashPurchase, peerLeaseBalance, peerLiabilityCategories, peerLoansAndBonds, peerNoteTables, peerOperatingCashRows, peerOperatingReceipts, reportsZeroCashDividends } from "./dart";
+import { detailedPeerCashAdjustments, intangibleOnlyAmortized, peerCashAdjustments, peerCashOutflows, peerDebtCarryingBalances, peerFinancialProducts, peerFundingBalances, peerIntangibleCashPurchase, peerLeaseBalance, peerLiabilityCategories, peerLoansAndBonds, peerNoteTables, peerOperatingCashRows, peerOperatingReceipts, reportsZeroCashDividends } from "./dart";
 import { flowLabels, type FlowKey, type Scope, type StatementFlow, type ValueReport } from "./model";
 
 export type ApiAccount = DartAccount & { frmtrm_amount?: string; frmtrm_add_amount?: string; fs_div?: Scope };
@@ -181,9 +181,10 @@ export function normalizeApiReport(raw: ApiAccount[], corpCode: string, year: nu
   }
   const funding = peerFundingBalances(notes, face);
   const categories = peerLiabilityCategories(notes, face);
+  const carrying = peerDebtCarryingBalances(notes, face);
   const loansAndBonds = funding?.loans ?? peerLoansAndBonds(notes, face.loans) ?? categories.loans ??
-    (extraDebt ? null : bs(["차입금및사채", "차입금과사채"]) ?? completeSum(short, long, longBonds, currentDue));
-  const leases = funding?.leases ?? completeSum(base.values.currentLeases, base.values.longLeases) ?? categories.leases ?? peerLeaseBalance(notes, face.leases);
+    (extraDebt ? null : bs(["차입금및사채", "차입금과사채"]) ?? completeSum(short, long, longBonds, currentDue)) ?? carrying.loans;
+  const leases = funding?.leases ?? completeSum(base.values.currentLeases, base.values.longLeases) ?? categories.leases ?? peerLeaseBalance(notes, face.leases) ?? carrying.leases;
   return { year, quarter, end: base.periodEnd, scope, receipt: base.receipt, filedAt: base.filedAt, fetchedAt: base.fetchedAt,
     current, prior, cash: base.values.cash, shortProducts, longProducts, loansAndBonds, leases, audit: [], source: "DART_API" };
 }

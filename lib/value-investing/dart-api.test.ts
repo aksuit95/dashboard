@@ -1,10 +1,41 @@
 import { describe, expect, it } from "vitest";
 import { needsOperatingReceiptOriginal, normalizeApiReport, type ApiAccount } from "./dart-api";
-import { detailedPeerCashAdjustments, peerCashOutflows, peerFinancialProducts, peerFundingBalances, peerIntangibleCashPurchase, peerLiabilityCategories, peerOperatingReceipts } from "./dart";
+import { detailedPeerCashAdjustments, peerCashOutflows, peerDebtCarryingBalances, peerFinancialProducts, peerFundingBalances, peerIntangibleCashPurchase, peerLiabilityCategories, peerOperatingReceipts } from "./dart";
 import { supplementSameValueFiling } from "./report-data";
 
 const now = new Date("2026-12-02T04:00:00Z");
 const corpCode = "01234567";
+
+it("reconciles separate noncash cost and income subtotals without counting them twice", () => {
+  const table = {
+    context: "영업활동현금흐름 당분기 (단위 : 원)",
+    rows: [
+      ["당기순이익", "100"], ["현금의 유출 없는 비용 등의 가산", "60"],
+      ["감가상각비", "40"], ["이자비용", "20"],
+      ["현금의 유입 없는 수익 등의 차감", "(10)"], ["유형자산처분이익", "(10)"],
+      ["운전자본의 증가(감소)", "(5)"], ["매출채권 증감", "(5)"], ["영업에서 창출된 현금", "145"],
+    ],
+  };
+  const cash = { profit: 100, pretax: null, generated: 145, noncash: null, working: null, cfo: 145 };
+  expect(detailedPeerCashAdjustments([table], undefined, "CFS", "2026-09-30", false, cash))
+    .toMatchObject({ depreciation: 40, other: -10, workingCapital: -5 });
+  table.rows[3][1] = "19";
+  expect(detailedPeerCashAdjustments([table], undefined, "CFS", "2026-09-30", false, cash)).toBeNull();
+});
+
+it("uses carrying balances from the current notes and rejects an inconsistent subtotal or an earlier period", () => {
+  const debt = { context:"차입금에 대한 세부 정보 당분기말 (단위 : 원)", rows: [
+    ["", "공시금액"], ["차입금(사채 포함)", "300"], ["단기차입금", "100"], ["장기사채", "200"],
+  ] };
+  const lease = { context:"리스부채의 유동 및 비유동 구분 당분기말 (단위 : 원)", rows: [
+    ["", "공시금액"], ["유동 리스부채", "20"], ["비유동 리스부채", "30"], ["리스부채 합계", "50"],
+  ] };
+  expect(peerDebtCarryingBalances([debt, lease], {loans:[100,200], leases:[20]})).toEqual({loans:300, leases:50});
+  expect(peerDebtCarryingBalances([{...debt, context:debt.context.replace("당분기말","전기말")},lease], {loans:[],leases:[51]}))
+    .toEqual({loans:null,leases:null});
+  debt.rows[1][1] = "301";
+  expect(peerDebtCarryingBalances([debt], {loans:[],leases:[]})).toEqual({loans:null,leases:null});
+});
 function account(statement: string, id: string, name: string, current: string, prior: string): ApiAccount {
   return { rcept_no: "20260318001170", reprt_code: "11011", bsns_year: "2025", corp_code: corpCode, sj_div: statement,
     account_id: "ifrs-full_" + id, account_nm: name, thstrm_amount: current, frmtrm_amount: prior, currency: "KRW", fs_div: "OFS" };

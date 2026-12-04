@@ -12,7 +12,7 @@ type Company = Omit<EarningsCompany, "status">;
 const API = "https://opendart.fss.or.kr/api/";
 
 /** ZIP members are read in memory, with bounded sizes and verified CRC. */
-export function extractDocuments(zip: Buffer): string[] {
+export function extractDocuments(zip: Buffer, maxUnpackedBytes = 30_000_000): string[] {
   if (zip.length > 20_000_000 || zip.length < 22) throw new Error("DART 원문 ZIP 크기 오류");
   let end = -1;
   for (let i=zip.length-22; i>=Math.max(0,zip.length-65557); i--) if (zip.readUInt32LE(i) === 0x06054b50) { end=i; break; }
@@ -25,11 +25,11 @@ export function extractDocuments(zip: Buffer): string[] {
     const method=zip.readUInt16LE(offset+10), packed=zip.readUInt32LE(offset+20), size=zip.readUInt32LE(offset+24), local=zip.readUInt32LE(offset+42), crc=zip.readUInt32LE(offset+16);
     if (/\.xml$/i.test(name)) {
       total+=size;
-      if (total>30_000_000 || (zip.readUInt16LE(offset+8)&1) || local+30>zip.length || zip.readUInt32LE(local)!==0x04034b50) throw new Error("DART ZIP 항목 검증 오류");
+      if (total>maxUnpackedBytes || (zip.readUInt16LE(offset+8)&1) || local+30>zip.length || zip.readUInt32LE(local)!==0x04034b50) throw new Error("DART ZIP 항목 검증 오류");
       const start=local+30+zip.readUInt16LE(local+26)+zip.readUInt16LE(local+28);
       if (start+packed>zip.length) throw new Error("DART ZIP 범위 오류");
       const bytes=zip.subarray(start,start+packed);
-      const output=method===0 ? bytes : method===8 ? inflateRawSync(bytes,{maxOutputLength:30_000_000}) : null;
+      const output=method===0 ? bytes : method===8 ? inflateRawSync(bytes,{maxOutputLength:maxUnpackedBytes}) : null;
       if (!output || output.length!==size || crc32(output)!==crc) throw new Error("DART ZIP 무결성 오류");
       const head=output.subarray(0,250).toString("ascii");
       docs.push(new TextDecoder(/encoding\s*=\s*["'](?:euc-kr|ks_c_5601-1987)/i.test(head) ? "euc-kr" : "utf-8").decode(output));

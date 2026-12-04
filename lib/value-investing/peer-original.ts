@@ -30,7 +30,7 @@ export async function loadPeerOriginal(receipt: string, key: string): Promise<st
 }
 
 function mainDocument(bytes: Buffer) {
-  const xml = extractDocuments(bytes).find(doc => /<DOCUMENT-NAME\b[^>]*>(?:사업|반기|분기)보고서<\/DOCUMENT-NAME>/.test(doc));
+  const xml = extractDocuments(bytes, 40_000_000).find(doc => /<DOCUMENT-NAME\b[^>]*>(?:사업|반기|분기)보고서<\/DOCUMENT-NAME>/.test(doc));
   if (!xml) throw new Error("DART 정기보고서 원문 미확인");
   return xml;
 }
