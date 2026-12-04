@@ -154,7 +154,8 @@ export function analyzeValue(publication: ValuePublication, scope: Scope, basis:
   if (ownerEarnings != null && profit != null && ownerEarnings < profit) warnings.push("추정 오너 이익이 같은 기간 순이익보다 낮습니다.");
   const exactCashRatio = ratio(cashProducts, market?.marketCap ?? null, 100);
   const minimumCashRatio = ratio(cashProductsMinimum, market?.marketCap ?? null, 100);
-  return { report, inputs, market, rate, cfo, profit, ownerProfit, capex, capexMismatch, fcf, fcfYield, cashConversion: ratio(cfo, profit, 100),
+  return { report, inputs, market, rate, cfo, profit, ownerProfit, operatingProfit: value("operatingProfit"), pretaxProfit: value("pretaxProfit"),
+    capex, capexMismatch, fcf, fcfYield, cashConversion: ratio(cfo, profit, 100),
     interestDividendAdjusted, ownerEarnings, depreciation, other, workingCapital, retentionTest, amountRetained,
     dividends, buybacks, shareholderReturn, start, startQuote, endQuote, marketCapChange, previousProfit, incrementalRoe, cashProducts, cashProductsMinimum,
     cashRatio: exactCashRatio ?? (minimumCashRatio == null ? null : Math.floor(minimumCashRatio * 100) / 100),

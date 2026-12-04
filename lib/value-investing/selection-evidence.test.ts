@@ -31,4 +31,21 @@ describe("선별 종목 공시 근거", () => {
       filings: [{ receipt: "20260318001673", end: "2025-12-31" }],
     });
   });
+
+  it("증분 ROE의 순이익 증가를 설명할 때 영업이익과 영업외손익을 비교한다", () => {
+    const date = "2026-12-03";
+    const reports: ValueReport[] = [2025, 2024].map((year, i) => ({
+      year, quarter: 4, end: `${year}-12-31`, scope: "OFS", receipt: i ? "20250318001672" : "20260318001672",
+      filedAt: `${year + 1}-03-18`, fetchedAt: date,
+      current: { flows: { ...Object.fromEntries(Object.keys(flowLabels).map(key => [key, null])),
+        ownerProfit: i ? 4e10 : 12e10, operatingProfit: 5e10, pretaxProfit: i ? 4e10 : 13e10, dividends: 0 } as Flows,
+        adjustments: null, openingCash: null, closingCash: null },
+      prior: null, cash: null, shortProducts: null, longProducts: null, loansAndBonds: null, leases: null, audit: [],
+    }));
+    const data: ValuePublication = { version: 1, code: "111111", publishedAt: date, marketDate: date,
+      reports, rate: null, market: null, periodQuotes: {}, warnings: [] };
+    const value = selectionEvidence(data, analyzeValue(data, "OFS", "ttm", date)!, date).incrementalRoe;
+    expect(value?.text).toContain("100억원 손실에서 800억원 이익으로 돌아서 별도 순이익이 800억원 늘었어요");
+    expect(value?.filings.map(filing => filing.receipt)).toEqual(["20260318001672", "20250318001672"]);
+  });
 });
