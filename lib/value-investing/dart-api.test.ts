@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { needsOperatingReceiptOriginal, normalizeApiReport, type ApiAccount } from "./dart-api";
 import { detailedPeerCashAdjustments, peerCashOutflows, peerFinancialProducts, peerFundingBalances, peerIntangibleCashPurchase, peerLiabilityCategories, peerOperatingReceipts } from "./dart";
+import { supplementSameValueFiling } from "./report-data";
 
 const now = new Date("2026-12-02T04:00:00Z");
 const corpCode = "01234567";
@@ -78,6 +79,18 @@ describe("DART 영업활동 이자·배당 수취", () => {
 });
 
 describe("DART 결측 보완", () => {
+  it("같은 접수번호와 보고 범위에서 확인한 값을 보존하고 정정 공시의 숫자를 섞지 않는다", () => {
+    const report = normalizeApiReport(api, corpCode, 2025, 4, "OFS", now);
+    const prior = normalizeApiReport(api, corpCode, 2025, 4, "OFS", now, { xml });
+    const evidence = { ...prior, longProducts: 1000 };
+    expect(supplementSameValueFiling(report, evidence)).toMatchObject({
+      longProducts: 1000, current: { flows: { cfo: 13000, interestReceived: 2000 } },
+    });
+    expect(supplementSameValueFiling(report, { ...evidence, scope: "CFS" })).toBe(report);
+    expect(supplementSameValueFiling(report, { ...evidence, receipt: "20260319001170" })).toBe(report);
+    expect(supplementSameValueFiling(report, { ...evidence, current: { ...evidence.current,
+      flows: { ...evidence.current.flows, cfo: 13001 } } })).toBe(report);
+  });
   it("당기·전기 주석을 구분하고 대사로 검증한 비현금 조정과 운전자본만 사용한다", () => {
     const notes = [{
       context: "영업활동현금흐름 당기 (단위 : 원)",

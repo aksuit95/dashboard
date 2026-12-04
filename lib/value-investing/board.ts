@@ -12,6 +12,7 @@ import { collectIndexCompanies } from "./index-board";
 import { collectCompanies, createValueMarketCollector } from "./market";
 import { shiftUp, type ValueBoard, type ValuePublication, type ValueReport } from "./model";
 import { loadPeerOriginal, readSavedPeerOriginal } from "./peer-original";
+import { supplementSameValueFiling } from "./report-data";
 import { collectRate, collectValuePublication, readValuePublication, validateValuePublication, valueMarketDate, verifiedQuote } from "./source";
 
 const file = (universe?: ValueUniverse) => path.join(process.cwd(), "data", "value-investing", universe ? `${universe}.json` : "board.json");
@@ -177,6 +178,19 @@ export async function collectValueBoard(now = new Date(), onProgress: (message: 
           try {
             reports.push(normalizeArchivedReport(saved, archive.corpCode, now, await readSavedPeerOriginal(saved.receipt)));
           } catch { /* A saved filing with unusable evidence remains missing. */ }
+        }
+      }
+      if (index && existing && !company.valuationExcluded && company.code !== shiftUp.code) {
+        const saved = new Map(existing.reports.map(report => [`${report.scope}:${report.end}`, report]));
+        reports = reports.map(report => {
+          const evidence = saved.get(`${report.scope}:${report.end}`);
+          saved.delete(`${report.scope}:${report.end}`);
+          return evidence ? supplementSameValueFiling(report, evidence) : report;
+        });
+        for (const report of saved.values()) {
+          const filing = source?.filings.find(item => item.year === report.year && item.quarter === report.quarter);
+          if (filing && filing.receipt !== report.receipt) continue;
+          reports.push(report);
         }
       }
       if (!reports.length && !company.valuationExcluded) warnings.push("비교할 DART 재무제표를 확인하지 못했습니다.");
