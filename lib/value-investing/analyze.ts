@@ -8,6 +8,13 @@ function grossCapex(ppe: number | null, intangible: number | null) {
   const total = completeSum(ppe, intangible);
   return total != null && total >= 0 ? total : null;
 }
+function upperMultiple(value: number | null, divisor: number | null) {
+  if (value == null || divisor == null || divisor <= 0 || !Number.isSafeInteger(value) || !Number.isSafeInteger(divisor)) return null;
+  const dividend = BigInt(value) * BigInt(100);
+  const denominator = BigInt(divisor);
+  const roundUp = dividend % denominator > BigInt(0) ? BigInt(1) : BigInt(0);
+  return Number(dividend / denominator + roundUp) / 100;
+}
 const endDate = (year: number, quarter: number) => `${year}-${["03-31", "06-30", "09-30", "12-31"][quarter - 1]}`;
 const period = (r: ValueReport) => `${r.year}년 ${r.quarter}분기`;
 
@@ -111,6 +118,7 @@ export function analyzeValue(publication: ValuePublication, scope: Scope, basis:
   const rate = publication.rate?.date === marketDate ? publication.rate : null;
   const fcfYield = ratio(fcf, market?.marketCap ?? null, 100);
   const ev = subtract(completeSum(market?.marketCap ?? null, debt), cashProducts);
+  const evCeiling = cashProducts == null ? subtract(completeSum(market?.marketCap ?? null, debt), cashProductsMinimum) : null;
   const payout = (key: "dividends" | "buybacks") => {
     // A verified zero full-year gross cash payment also bounds its year-to-date subset at zero.
     const fullYear = inputs.length === 3 ? inputs[0].statement.flows[key] : null;
@@ -148,5 +156,6 @@ export function analyzeValue(publication: ValuePublication, scope: Scope, basis:
     shareholderReturn, start, startQuote, endQuote, marketCapChange, previousProfit, incrementalRoe, cashProducts, cashProductsMinimum,
     cashRatio: exactCashRatio ?? (minimumCashRatio == null ? null : Math.floor(minimumCashRatio * 100) / 100),
     cashRatioIsMinimum: exactCashRatio == null && minimumCashRatio != null, debt, ev, evMultiple: ratio(ev, cfo),
+    evMultipleMaximum: upperMultiple(evCeiling, cfo),
     trend, selectedQuarter, periodSignsDiffer, warnings };
 }

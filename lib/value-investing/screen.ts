@@ -38,6 +38,7 @@ export type ScreenRow = ValueCompany & {
   reportDate: string | null;
   issues: string[];
   cashRatioIsMinimum: boolean;
+  evMultipleMaximum?: number | null;
   metrics: Record<ScreenMetric, number | null>;
   excludedMetrics?: Partial<Record<ScreenMetric, string>>;
 };
@@ -84,7 +85,8 @@ export function buildValueScreen(board: ValueBoard, options: ScreenOptions, mark
       }
       if (analysis.cfo != null && analysis.cfo <= 0) excludedMetrics.evMultiple = "영업활동 현금흐름이 0 이하";
     }
-    return { ...company, reportDate, issues, metrics, excludedMetrics, cashRatioIsMinimum: Boolean(samePeriod && analysis.cashRatioIsMinimum) };
+    return { ...company, reportDate, issues, metrics, excludedMetrics, cashRatioIsMinimum: Boolean(samePeriod && analysis.cashRatioIsMinimum),
+      evMultipleMaximum: samePeriod ? analysis.evMultipleMaximum : null };
   });
   return { period, rows, rate: board.rate?.date === marketDate ? board.rate : null };
 }

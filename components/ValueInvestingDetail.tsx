@@ -171,9 +171,9 @@ export function ValueInvestingDetail({ company, data, analysis: a, options, mark
         : a.capex == null ? fcfNote : "같은 기간의 비현금 조정 또는 운전자본 변동을 공시에서 확인하지 못함"} negative={(a.ownerEarnings ?? 0) < 0} />
       <Stat label="유보이익 1달러 테스트" value={unit(a.retentionTest, "배")} detail={retentionNote} negative={(a.retentionTest ?? 0) < 0} />
       <Stat label="증분 ROE" value={unit(a.incrementalRoe, "%")} detail={a.previousProfit == null ? "직전 동등 기간 지배주주 이익 결측" : "지배주주 이익 증가분 ÷ 누적 유보이익"} negative={(a.incrementalRoe ?? 0) < 0} />
-      <Stat label="현금·금융자산 비중 / EV·영업CF" value={`${a.cashRatioIsMinimum ? "≥" : ""}${unit(a.cashRatio, "%")} / ${unit(a.evMultiple, "배")}`}
+      <Stat label="현금·금융자산 비중 / EV·영업CF" value={`${a.cashRatioIsMinimum ? "≥" : ""}${unit(a.cashRatio, "%")} / ${a.evMultipleMaximum == null ? "" : "≤"}${unit(a.evMultipleMaximum ?? a.evMultiple, "배")}`}
         detail={a.cashProducts == null && a.cashProductsMinimum != null
-          ? `공시로 확인한 현금·금융상품 ${stockMoney(a.cashProductsMinimum)} · 비중 하한`
+          ? `공시로 확인한 현금·금융상품 ${stockMoney(a.cashProductsMinimum)} · 비중 하한${a.evMultipleMaximum == null ? "" : " · EV 배수 상한"}`
           : `현금·상각후원가 금융자산 ${stockMoney(a.cashProducts)} · 리스 포함`} />
     </dl> },
 

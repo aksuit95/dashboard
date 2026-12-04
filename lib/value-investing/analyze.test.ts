@@ -53,13 +53,15 @@ describe("시프트업 가치투자", () => {
     expect(analyzeValue(inconsistent, "CFS", "ttm", marketDate)).toMatchObject({ capexMismatch: true, fcf: null });
   });
 
-  it("금융상품 일부만 확인되면 현금 비중의 하한만 표시하고 EV에는 사용하지 않는다", () => {
+  it("금융상품 일부만 확인되면 현금 비중의 하한과 EV 배수 상한을 구분한다", () => {
     const data = { ...saved, reports: [{ ...annual, cash: 12345, shortProducts: 1, longProducts: null }],
       market: { ...saved.market!, marketCap: 1_000_000 } };
     expect(analyzeValue(data, "CFS", "annual", marketDate)).toMatchObject({
       cashProducts: null, cashProductsMinimum: 12346, cashRatio: 1.23, cashRatioIsMinimum: true, ev: null,
+      evMultiple: null, evMultipleMaximum: 9876.54,
     });
     expect(analyzeValue(data, "CFS", "annual", "2026-12-02")).toMatchObject({ cashRatio: null, cashRatioIsMinimum: false });
+    expect(analyzeValue({ ...data, reports: [{ ...data.reports[0], leases: null }] }, "CFS", "annual", marketDate)?.evMultipleMaximum).toBeNull();
   });
 
   it("전년 연간 자사주 현금 취득액이 0이면 비교 누적 결측을 0으로 판정한다", () => {

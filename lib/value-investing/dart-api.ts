@@ -1,7 +1,7 @@
 import { completeSum } from "@/lib/financials/analyze";
 import { parseAmount, parseFinancialReport, type DartAccount } from "@/lib/financials/parse";
 import type { FinancialReport, Metric } from "@/lib/financials/types";
-import { detailedPeerCashAdjustments, intangibleOnlyAmortized, peerCashAdjustments, peerCashOutflows, peerFinancialProducts, peerFundingBalances, peerIntangibleCashPurchase, peerLoansAndBonds, peerNoteTables, peerOperatingCashRows, peerOperatingReceipts, reportsZeroCashDividends } from "./dart";
+import { detailedPeerCashAdjustments, intangibleOnlyAmortized, peerCashAdjustments, peerCashOutflows, peerFinancialProducts, peerFundingBalances, peerIntangibleCashPurchase, peerLeaseBalance, peerLiabilityCategories, peerLoansAndBonds, peerNoteTables, peerOperatingCashRows, peerOperatingReceipts, reportsZeroCashDividends } from "./dart";
 import { flowLabels, type FlowKey, type Scope, type StatementFlow, type ValueReport } from "./model";
 
 export type ApiAccount = DartAccount & { frmtrm_amount?: string; frmtrm_add_amount?: string; fs_div?: Scope };
@@ -116,11 +116,9 @@ export function normalizeApiReport(raw: ApiAccount[], corpCode: string, year: nu
     })) as StatementFlow["flows"];
     flows.interestReceived = operatingReceipt("Interest", prior);
     flows.dividendReceived = operatingReceipt("Dividends", prior);
-    if (original?.enrichNotes && (flows.interestReceived == null || flows.dividendReceived == null)) {
-      const verified = peerOperatingReceipts(original.xml, scope, base.periodEnd, prior, flows.cfo);
-      flows.interestReceived ??= verified?.interestReceived ?? null;
-      flows.dividendReceived ??= verified?.dividendReceived ?? null;
-    }
+    const verifiedOperating = original?.enrichNotes ? peerOperatingReceipts(original.xml, scope, base.periodEnd, prior, flows.cfo) : null;
+    flows.interestReceived ??= verifiedOperating?.interestReceived ?? null;
+    flows.dividendReceived ??= verifiedOperating?.dividendReceived ?? null;
     // A combined PPE and investment-property line does not identify comparable PPE cash purchases.
     if (!raw.some(row => row.sj_div === "CF" && /^유형자산및투자부동산의취득$/.test(label(row.account_nm)))) {
       flows.ppe ??= assetParts("ppe", prior);
@@ -136,7 +134,7 @@ export function normalizeApiReport(raw: ApiAccount[], corpCode: string, year: nu
     flows.dividends ??= originalOutflows?.("dividends", prior, flows.financing,
       raw.some(row => row.sj_div === "CF" && /^DividendsPaidClassifiedAsOperatingActivities$/.test(idOf(row.account_id)))) ?? null;
     const generated = pick({ statement: "CF", ids: /^(?:Net)?Cash[Ff]lowsFromUsedInOperations$/,
-      names: ["영업으로부터창출된현금흐름", "영업활동으로부터창출된현금흐름", "영업에서창출된현금흐름", "영업에서창출된현금", "영업으로부터창출된현금"] }, prior);
+      names: ["영업으로부터창출된현금흐름", "영업활동으로부터창출된현금흐름", "영업에서창출된현금흐름", "영업에서창출된현금", "영업으로부터창출된현금"] }, prior) ?? verifiedOperating?.generated ?? null;
     const noncash = pick({ statement: "CF", ids: /^AdjustmentsForReconcileProfitLoss$/ }, prior);
     const working = pick({ statement: "CF", ids: /^(?:AdjustmentsForAssetsLiabilitiesOfOperatingActivities|IncreaseDecreaseInWorkingCapital)$/ }, prior);
     const heldForSaleCash = pick({ statement: "CF", names: ["매각예정의일부로분류된현금및현금성자산", "매각예정자산에포함된현금및현금성자산"] }, prior);
@@ -179,12 +177,13 @@ export function normalizeApiReport(raw: ApiAccount[], corpCode: string, year: nu
     if (amount == null || amount < 0) continue;
     if (/^(?:Current|Noncurrent)LeaseLiabilities$/.test(idOf(row.account_id))) face.leases.push(amount);
     else if (/^(?:(?:Current|Noncurrent)?(?:PortionOf)?(?:Noncurrent)?(?:Shortterm|Longterm)?(?:LoansReceived|Borrowings|BondsIssued)\w*|ConvertibleBondsNet)$/i.test(idOf(row.account_id)) ||
-      /^(?:(?:단기|장기|유동성|유동|비유동)*차입금(?:\(사채포함\))?|(?:유동성|단기|장기|전환|교환|신주인수권부)?사채|기업어음)$/.test(label(row.account_nm))) face.loans.push(amount);
+      /^(?:(?:단기|장기|유동성|유동|비유동)*(?:차입금|차입부채)(?:\(사채포함\))?|(?:유동성|단기|장기|전환|교환|신주인수권부|전자단기)?사채|사채및차입금|차입금및사채|기업어음)$/.test(label(row.account_nm))) face.loans.push(amount);
   }
   const funding = peerFundingBalances(notes, face);
-  const loansAndBonds = funding?.loans ?? peerLoansAndBonds(notes, face.loans) ??
+  const categories = peerLiabilityCategories(notes, face);
+  const loansAndBonds = funding?.loans ?? peerLoansAndBonds(notes, face.loans) ?? categories.loans ??
     (extraDebt ? null : bs(["차입금및사채", "차입금과사채"]) ?? completeSum(short, long, longBonds, currentDue));
-  const leases = funding?.leases ?? completeSum(base.values.currentLeases, base.values.longLeases);
+  const leases = funding?.leases ?? completeSum(base.values.currentLeases, base.values.longLeases) ?? categories.leases ?? peerLeaseBalance(notes, face.leases);
   return { year, quarter, end: base.periodEnd, scope, receipt: base.receipt, filedAt: base.filedAt, fetchedAt: base.fetchedAt,
     current, prior, cash: base.values.cash, shortProducts, longProducts, loansAndBonds, leases, audit: [], source: "DART_API" };
 }

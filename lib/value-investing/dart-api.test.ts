@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { needsOperatingReceiptOriginal, normalizeApiReport, type ApiAccount } from "./dart-api";
-import { detailedPeerCashAdjustments, peerCashOutflows, peerFinancialProducts, peerFundingBalances, peerIntangibleCashPurchase, peerOperatingReceipts } from "./dart";
+import { detailedPeerCashAdjustments, peerCashOutflows, peerFinancialProducts, peerFundingBalances, peerIntangibleCashPurchase, peerLiabilityCategories, peerOperatingReceipts } from "./dart";
 
 const now = new Date("2026-12-02T04:00:00Z");
 const corpCode = "01234567";
@@ -117,6 +117,30 @@ describe("DART 결측 보완", () => {
     expect(peerFundingBalances([{ ...table, context: table.context.replace("당분기", "전분기") }], face)).toBeNull();
   });
 
+  it("금융부채 범주별 장부금액에서 매입채무를 제외하고 차입금과 리스만 취한다", () => {
+    const notes = [{ context: "금융부채의 범주별 공시 당분기말 (단위 : 천원)", rows: [
+      ["", "상각후원가측정금융부채", "금융부채의 범주 합계"],
+      ["매입채무", "50", "50"], ["장기차입금", "35", "35"], ["리스부채", "15", "15"], ["금융부채", "100", "100"],
+    ] }];
+    expect(peerLiabilityCategories(notes, { loans: [35000], leases: [15000] })).toEqual({ loans: 35000, leases: 15000 });
+    expect(peerLiabilityCategories(notes, { loans: [45000], leases: [15000] })).toEqual({ loans: null, leases: 15000 });
+    expect(peerLiabilityCategories([{...notes[0],rows:notes[0].rows.slice(1)}], { loans: [35000], leases: [15000] }))
+      .toEqual({ loans: null, leases: null });
+  });
+
+  it("재무활동 유출을 양수로 표시한 경우 원문 소계와 대조한 뒤 부호를 정한다", () => {
+    const statement = xml.replace("</TABLE>", `
+      <TR><TD>재무활동현금흐름</TD><TD>(10)</TD><TD>(15)</TD></TR>
+      <TR><TD>재무활동으로 인한 현금유입액</TD><TD>2</TD><TD>5</TD></TR>
+      <TR><TD>단기차입금의 차입</TD><TD>2</TD><TD>5</TD></TR>
+      <TR><TD>재무활동으로 인한 현금유출액</TD><TD>(12)</TD><TD>(20)</TD></TR>
+      <TR><TD>자기주식의 취득</TD><TD>8</TD><TD>0</TD></TR>
+      <TR><TD>단기차입금의 상환</TD><TD>4</TD><TD>20</TD></TR>
+      <TR><TD>현금및현금성자산의 증가</TD><TD>10</TD><TD>0</TD></TR></TABLE>`);
+    expect(peerCashOutflows(statement,"OFS","2025-12-31")?.("buybacks",false,-10,false)).toBe(8);
+    expect(peerCashOutflows(statement.replace("<TD>8</TD>","<TD>9</TD>"),"OFS","2025-12-31")?.("buybacks",false,-10,false)).toBeNull();
+  });
+
   it("원문에 있는 영업활동 세부 항목 또는 투자활동 합계가 맞을 때만 빠진 수치를 보완한다", () => {
     const statement = xml.replace(/<TR><TD>2\.이자의 수취[\s\S]*?<\/TABLE>/, `
       <TR><TD>영업으로부터 창출된 현금</TD><TD>10,000</TD><TD>12,000</TD></TR>
@@ -125,7 +149,7 @@ describe("DART 결측 보완", () => {
       <TR><TD>투자활동현금흐름</TD><TD>(500)</TD><TD>(800)</TD></TR>
       <TR><TD>유형자산의 취득</TD><TD>(500)</TD><TD>(800)</TD></TR>
       <TR><TD>재무활동현금흐름</TD><TD>0</TD><TD>0</TD></TR></TABLE>`);
-    expect(peerOperatingReceipts(statement, "OFS", "2025-12-31", false, 13000)).toEqual({ interestReceived: 4000, dividendReceived: 0 });
+    expect(peerOperatingReceipts(statement, "OFS", "2025-12-31", false, 13000)).toEqual({ interestReceived: 4000, dividendReceived: 0, generated: 10000 });
     expect(peerOperatingReceipts(statement, "OFS", "2025-12-31", false, 13001)).toBeNull();
     expect(peerIntangibleCashPurchase(statement, "OFS", "2025-12-31", false, -500)).toBe(0);
     expect(peerIntangibleCashPurchase(statement.replace("유형자산의 취득", "기타투자활동 현금유출"), "OFS", "2025-12-31", false, -500)).toBeNull();
