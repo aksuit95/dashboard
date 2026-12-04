@@ -1,7 +1,7 @@
 import { completeSum } from "@/lib/financials/analyze";
 import { parseAmount, parseFinancialReport, type DartAccount } from "@/lib/financials/parse";
 import type { FinancialReport, Metric } from "@/lib/financials/types";
-import { detailedPeerCashAdjustments, intangibleOnlyAmortized, peerCashAdjustments, peerCashOutflows, peerDebtCarryingBalances, peerFinancialProducts, peerFundingBalances, peerFundingNoteBalances, peerIntangibleCashPurchase, peerLeaseBalance, peerLiabilityCategories, peerLoansAndBonds, peerNoteTables, peerOperatingCashRows, peerOperatingReceipts, peerSeparateLoanAndBondNotes, peerTaggedDebtNotes, peerZeroFundingBalances, reportsZeroCashDividends } from "./dart";
+import { detailedPeerCashAdjustments, intangibleOnlyAmortized, peerCashAdjustments, peerCashOutflows, peerDebtCarryingBalances, peerFinancialProducts, peerFundingBalances, peerFundingNoteBalances, peerIntangibleCashPurchase, peerLeaseBalance, peerLiabilityCategories, peerLoansAndBonds, peerNoteTables, peerOperatingCashRows, peerOperatingReceipts, peerReconciledDebtAmounts, peerSeparateLoanAndBondNotes, peerTaggedDebtNotes, peerZeroFundingBalances, reportsZeroCashDividends } from "./dart";
 import { flowLabels, type FlowKey, type Scope, type StatementFlow, type ValueReport } from "./model";
 
 export type ApiAccount = DartAccount & { frmtrm_amount?: string; frmtrm_add_amount?: string; fs_div?: Scope };
@@ -185,6 +185,10 @@ export function normalizeApiReport(raw: ApiAccount[], corpCode: string, year: nu
   const financingNote = peerFundingNoteBalances(notes, face);
   const tagged = original?.enrichNotes ? peerTaggedDebtNotes(original.xml,scope,year,quarter,face) : null;
   const balanceRows = raw.filter(row=>row.sj_div==="BS");
+  const reconciled = notes.length ? peerReconciledDebtAmounts(notes,balanceRows.flatMap(row=>{
+    const won=value(row,false);
+    return won==null||won<0?[]:[{label:row.account_nm,id:idOf(row.account_id),won}];
+  })) : null;
   const splitFace={loans:[] as number[],bonds:[] as number[]};
   for(const row of balanceRows){
     const amount=value(row,false);
@@ -207,10 +211,10 @@ export function normalizeApiReport(raw: ApiAccount[], corpCode: string, year: nu
     bs(["차입금(사채포함)","사채및차입금","차입금및사채합계","차입금과사채합계"])===0);
   const missingLeaseZero = !positiveLease && (zeros?.leases || bs(["리스부채합계","리스부채총계"])===0);
   const loansAndBonds = funding?.loans ?? peerLoansAndBonds(notes, face.loans) ?? categories.loans ??
-    (extraDebt ? null : bs(["차입금및사채", "차입금과사채"]) ?? completeSum(short, long, longBonds, currentDue)) ?? carrying.loans ?? financingNote.loans ?? split ?? tagged?.loans ??
+    (extraDebt ? null : bs(["차입금및사채", "차입금과사채"]) ?? completeSum(short, long, longBonds, currentDue)) ?? carrying.loans ?? financingNote.loans ?? split ?? tagged?.loans ?? reconciled?.loans ??
     (missingLoanZero ? 0 : null);
   const leases = funding?.leases ?? completeSum(base.values.currentLeases, base.values.longLeases) ?? categories.leases ??
-    peerLeaseBalance(notes, face.leases) ?? carrying.leases ?? financingNote.leases ?? tagged?.leases ?? (missingLeaseZero ? 0 : null);
+    peerLeaseBalance(notes, face.leases) ?? carrying.leases ?? financingNote.leases ?? tagged?.leases ?? reconciled?.leases ?? (missingLeaseZero ? 0 : null);
   const financingDebtMaximum = (loansAndBonds==null||leases==null) && financingNote.maximum!=null &&
     financingNote.maximum>=(loansAndBonds??0)+(leases??0) ? financingNote.maximum : null;
   return { year, quarter, end: base.periodEnd, scope, receipt: base.receipt, filedAt: base.filedAt, fetchedAt: base.fetchedAt,

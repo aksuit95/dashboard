@@ -1,10 +1,23 @@
 import { describe, expect, it } from "vitest";
 import { needsOperatingReceiptOriginal, normalizeApiReport, type ApiAccount } from "./dart-api";
-import { detailedPeerCashAdjustments, peerCashOutflows, peerDebtCarryingBalances, peerFinancialProducts, peerFundingBalances, peerFundingNoteBalances, peerIntangibleCashPurchase, peerLiabilityCategories, peerOperatingReceipts, peerZeroFundingBalances } from "./dart";
+import { detailedPeerCashAdjustments, peerCashOutflows, peerDebtCarryingBalances, peerFinancialProducts, peerFundingBalances, peerFundingNoteBalances, peerIntangibleCashPurchase, peerLiabilityCategories, peerOperatingReceipts, peerReconciledDebtAmounts, peerZeroFundingBalances } from "./dart";
 import { supplementSameValueFiling } from "./report-data";
 
 const now = new Date("2026-12-02T04:00:00Z");
 const corpCode = "01234567";
+
+it("reconciles the current carrying amount without using fair value or the prior-year lease columns", () => {
+  const note={context:"부채의 공정가치측정에 대한 공시 당분기말 (단위 : 원)",rows:[
+    ["구분","장부금액","공정가치"],["차입금(사채 포함)","110","120"],
+  ]};
+  const lease={context:"보고기간 종료일 현재 연결재무상태표에 인식된 리스부채 금액은 다음과 같습니다. (단위 : 원)",rows:[
+    ["구분","전기말","당분기말"],["유동리스부채","9","4"],["비유동리스부채","11","6"],
+  ]};
+  const face=[{label:"단기차입금",id:"ShorttermBorrowings",won:50},{label:"장기차입금",id:"LongtermBorrowings",won:60}];
+  expect(peerReconciledDebtAmounts([note,lease],face)).toEqual({loans:110,leases:10});
+  note.rows[1][1]="109";
+  expect(peerReconciledDebtAmounts([note],face).loans).toBeNull();
+});
 
 it("reconciles current financing liabilities but keeps unclassified debt out of exact borrowing", () => {
   const note = { context: "재무활동에서 생기는 부채의 조정에 관한 공시 당분기 (단위 : 천원)", rows: [

@@ -690,23 +690,23 @@ export function peerFundingBalances(tables: ReturnType<typeof peerNoteTables>, f
 export function peerFundingNoteBalances(tables: ReturnType<typeof peerNoteTables>, face: { loans:number[]; leases:number[] }) {
   const found = { loans:new Set<number>(),leases:new Set<number>(),maximum:new Set<number>() };
   const totalName = /^재무활동에서(?:생기는|발생하는)부채합계$/;
-  const nonDebt = /^(?:예수보증금|임대보증금|보증금|파생상품부채|파생상품|미지급배당금|배당금지급채무|비지배지분부채)$/;
+  const nonDebt = /^(?:유동|비유동|단기|장기)?(?:예수보증금|임대보증금|보증금|파생상품부채|파생상품|미지급배당금|배당금지급채무|비지배지분부채)$/;
   const sum = (values:number[]) => values.reduce((total,n)=>total+n,0);
   for(const {context,rows:source} of tables){
     const title = nameOf(context.slice(context.lastIndexOf(">")+1));
     const scale = unitScale(context);
     if(!scale||!/^재무활동에서(?:생기는|발생하는)부채의(?:조정|변동).*당(?:분기|반기|기)\(단위:/.test(title))continue;
-    const opening=source.findIndex(row=>/^(?:재무활동에서(?:생기는|발생하는))?기초(?:부채|잔액)?$/.test(n(row[0]??"")));
+    const opening=source.findIndex(row=>/^(?:재무활동에서(?:생기는|발생하는))?(?:기초|분기초|반기초)(?:부채|잔액)?$/.test(n(row[0]??"")));
     const closing=source.findIndex(row=>/^(?:재무활동에서(?:생기는|발생하는))?(?:기말|분기말|반기말)(?:부채|잔액)?$/.test(n(row[0]??"")));
     const columns=source[opening-1];
     const rows=columns&&closing>opening+1&&columns.slice(1).some(cell=>totalName.test(n(cell)))&&
       source.slice(opening,closing+1).every(row=>row.length===columns.length) ?
       [["","기초",...source.slice(opening+1,closing).map(row=>row[0]),"기말"],
         ...columns.slice(1).map((cell,i)=>[cell,...source.slice(opening,closing+1).map(row=>row[i+1])])] : source;
-    const header=rows.findIndex(row=>/^(?:기말|분기말|반기말)(?:부채|잔액)?$/.test(n(row.at(-1)??"")) &&
-      row.some(cell=>/^기초(?:부채|잔액)?$/.test(n(cell))));
+    const header=rows.findIndex(row=>/^(?:재무활동에서(?:생기는|발생하는))?(?:기말|분기말|반기말)(?:부채|잔액)?$/.test(n(row.at(-1)??"")) &&
+      row.some(cell=>/^(?:재무활동에서(?:생기는|발생하는))?(?:기초|분기초|반기초)(?:부채|잔액)?$/.test(n(cell))));
     if(header<0)continue;
-    const first=rows[header].findIndex(cell=>/^기초(?:부채|잔액)?$/.test(n(cell)));
+    const first=rows[header].findIndex(cell=>/^(?:재무활동에서(?:생기는|발생하는))?(?:기초|분기초|반기초)(?:부채|잔액)?$/.test(n(cell)));
     const width=rows[header].length-first;
     const positions=rows.slice(header+1).flatMap(row=>{
       const label=n(row.slice(0,-width).filter(Boolean).at(-1)??"");
@@ -904,7 +904,7 @@ export function peerTaggedDebtNotes(xml:string, scope:Scope, year:number, quarte
     current:[] as {won:number;scale:number}[],noncurrent:[] as {won:number;scale:number}[]};
   for(const row of notes.matchAll(/<TR\b[^>]*>([\s\S]*?)<\/TR>/gi)){
     if(!/(?:Borrowings|LeaseLiabilities)"/.test(row[1]))continue;
-    const labels=[...row[1].matchAll(/<(?:TH|TD)\b[^>]*>([\s\S]*?)<\/(?:TH|TD)>/gi)].map(cell=>n(clean(cell[1])));
+    const labels=[...row[1].matchAll(/<(TH|TD|TE)\b[^>]*>([\s\S]*?)<\/\1>/gi)].map(cell=>n(clean(cell[2])));
     const kindByCode:Record<string,keyof typeof values>={LeaseLiabilities:"lease",CurrentLeaseLiabilities:"current",
       NoncurrentLeaseLiabilities:"noncurrent",Borrowings:"loan"};
     for(const cell of row[1].matchAll(/<TE\b([^>]*)>([^<>]+)<\/TE>/gi)){
@@ -934,7 +934,152 @@ export function peerTaggedDebtNotes(xml:string, scope:Scope, year:number, quarte
   const lease=consistent(values.lease,face.leases);
   const classified=current!=null&&noncurrent!=null ? current+noncurrent : null;
   const joined=classified!=null&&classified>=sum(face.leases)?classified:null;
-  return {loans:consistent(values.loan,face.loans),leases:lease??joined};
+  const borrowing=consistent(values.loan,face.loans);
+  return {loans:borrowing===sum(face.loans)?borrowing:null,leases:lease??joined};
+}
+
+type FundingStatementLine = { label:string; id:string; won:number };
+
+/** Reconcile the carrying column across statement and note layouts with maturity subtotals. */
+export function peerReconciledDebtAmounts(tables:ReturnType<typeof peerNoteTables>, statement:FundingStatementLine[]) {
+  const loanLabel=/^(?:(?:(?:비유동성?|유동성?|장단기|단기|장기|원화|외화|금융기관))*차입(?:금|부채)(?:\((?:사채(?:포함|제외)|원화|외화)\))?(?:의(?:비)?유동성(?:대체)?부분)?|(?:유동성?|비유동성?|장기|단기)?(?:(?:차입금(?:및|과)(?:장기)?사채)|(?:사채(?:및|과)(?:장기)?차입금))|(?:유동성?|비유동성?|단기|장기|일반|전환|교환|신주인수권부|전자단기)*사채|기업어음)$/;
+  const combined=(prefix:string)=>new RegExp(`^${prefix}(?:차입금(?:및|과)사채|사채(?:및|과)차입금|차입금\\(사채포함\\))$`);
+  const fullCurrent=combined("(?:단기|유동성?)");
+  const fullNoncurrent=combined("(?:장기|비유동성?)");
+  const leaseLabel=/^(?:유동|비유동|유동성|금융|단기|장기)?리스(?:부채|채무)$/;
+  const nonDebt=/^(?:(?:유동|비유동|단기|장기|기타|장단기))*?(?:매입채무(?:및기타(?:유동|비유동)?채무)?|매입채무와기타채무|미지급금(?:및기타채무)?|미지급비용|예수금|보증금|임대보증금|금융보증부채|파생상품부채|파생금융부채|기타채무|미지급배당금|기타지급채무)$/;
+  const debtRows=statement.filter(row=>loanLabel.test(n(row.label))||
+    /^(?:Current|Noncurrent)?(?:PortionOf)?(?:Noncurrent)?(?:Shortterm|Longterm)?(?:LoansReceived|Borrowings|BondsIssued)\w*$/i.test(row.id));
+  const leaseRows=statement.filter(row=>leaseLabel.test(n(row.label))||/^(?:Current|Noncurrent)LeaseLiabilities$/.test(row.id));
+  const sum=(values:number[])=>values.reduce((total,next)=>total+next,0);
+  const result={loans:new Set<number>(),leases:new Set<number>()};
+  const currentTotal=debtRows.filter(r=>fullCurrent.test(n(r.label)));
+  const noncurrentTotal=debtRows.filter(r=>fullNoncurrent.test(n(r.label)));
+  const known={loans:sum(debtRows.map(row=>row.won)),leases:sum(leaseRows.map(row=>row.won))};
+  for (const {context,rows} of tables) {
+    const title=nameOf(context.slice(context.lastIndexOf(">")+1));
+    const headerText=rows.slice(0,4).flat().filter(x=>x.length<90).join(" ");
+    const scale=unitScale(title)??unitScale(headerText);
+    if(!scale||(/^전(?:분기|기|반기)말\(단위:/.test(title)))continue;
+    const currentTitle=/당(?:분기|반기)말\(단위:/.test(title);
+    const currentTable=/당\s*(?:분기|반기)\s*말/.test(headerText);
+    if(/리스부채/.test(title)&&!/(?:전분기말만|특수관계자|만기분석|현금유출|비용의내역)/.test(title)){
+      const periodRow=rows.find(row=>row.some(cell=>/^당(?:분기|반기)말$/.test(n(cell)))&&row.some(cell=>/^전(?:기|분기|반기)말$/.test(n(cell))));
+      const position=periodRow?.findIndex(cell=>/^당(?:분기|반기)말$/.test(n(cell)))??-1;
+      if(position>=0&&/(?:리스부채금액|리스부채의내역|리스부채의유동및비유동구분|리스부채장부금액)/.test(title)){
+        const offset=periodRow!.length-position;
+        const pair=rows.flatMap(row=>{
+          const label=n(row[0]??"");
+          const amount=noteAmount(row[row.length-offset]);
+          return amount==null||amount<0?[]:[{label,amount}];
+        });
+        const current=pair.filter(row=>/^유동성?리스부채$/.test(row.label));
+        const noncurrent=pair.filter(row=>/^비유동리스부채$/.test(row.label));
+        if(current.length===1&&noncurrent.length===1){
+          const value=(current[0].amount+noncurrent[0].amount)*scale;
+          const recorded=known.leases;
+          if(recorded<=value+(scale===1?0:scale))result.leases.add(recorded&&Math.abs(recorded-value)<=(scale===1?0:scale)?recorded:value);
+        }
+      }
+      if(/당분기.{0,65}리스부채의변동내역/.test(title)||/리스부채의변동내역.*\(단위:[^)]+\)(?:1\)|①)?당분기$/.test(title)){
+        const headings=rows.find(row=>row.some(cell=>/^기초(?:금액)?$/.test(n(cell)))&&
+          /^(?:당분기말|기말|합계)$/.test(n(row.at(-1)??"")));
+        const current=rows.find(row=>/^리스부채$/.test(n(row[0]??"")));
+        if(headings&&current&&headings.length===current.length){
+          const money=current.slice(1).map(noteAmount);
+          if(money.length>=4&&money.every((value):value is number=>value!=null)){
+            const closing=money.at(-1)!;
+            const value=closing*scale;
+            if(closing>=0&&Math.abs(sum(money.slice(0,-1))-closing)<=(scale===1?0:money.length/2)&&
+              known.leases<=value+(scale===1?0:scale/2))result.leases.add(known.leases&&Math.abs(known.leases-value)<=(scale===1?0:scale/2)?known.leases:value);
+          }
+        }
+      }
+    }
+    if(!currentTitle&&!currentTable)continue;
+    const names=/(?:차입금|금융부채|리스부채|자본(?:으로관리|구조|위험|관리)|부채의공정가치측정|범주별금융상품)/.test(title+nameOf(headerText));
+    if(!names||/만기분석|채권자별만기|특수관계자|담보|약정|공정가치측정에사용/.test(title))continue;
+    const fits=(won:number,shown:number,count=1)=>Math.abs(won-shown*scale)<=(scale===1?0:scale*count/2);
+    if(currentTotal.length===1&&noncurrentTotal.length===1&&debtRows.filter(row=>row.won>0).length===2){
+      const [a]=currentTotal,[b]=noncurrentTotal;
+      const printed=rows.filter(row=>row.length<=8).flat().map(noteAmount).filter((v):v is number=>v!=null);
+      if(printed.some((value,i)=>fits(a.won,Math.abs(value))&&printed.some((other,j)=>i!==j&&fits(b.won,Math.abs(other)))))
+        result.loans.add(a.won+b.won);
+    }
+    const bookHeader=rows.slice(0,5).find(row=>row.some(cell=>/^(?:순)?장부금액(?:합계)?$/.test(n(cell))));
+    const periodHeader=rows.slice(0,4).find(row=>row.some(cell=>/^당(?:분기|반기)말$/.test(n(cell)))&&
+      row.some(cell=>/^전(?:분기|반기|기)말$/.test(n(cell))));
+    const loanDetail=/(?:차입금(?:의)?(?:구성내역|장부금액|내역|에대한세부정보)|(?:연결실체의)?차입금구성내역|사채및차입금의내역|차입금과사채에대한세부정보|실행차입금내역)/.test(title);
+    const capital=/(?:자본(?:으로관리|관리|위험|조달비율)|순차입금비율)/.test(title);
+    let fromEnd:number|null=null;
+    if(currentTitle&&bookHeader){
+      const pos=bookHeader.findIndex(cell=>/^(?:순)?장부금액(?:합계)?$/.test(n(cell)));
+      if(bookHeader.filter(cell=>/^(?:순)?장부금액(?:합계)?$/.test(n(cell))).length===1)fromEnd=bookHeader.length-pos;
+    }else if(currentTable&&periodHeader&&bookHeader){
+      const columns=bookHeader.map(n);
+      if(columns.filter(cell=>/^장부금액$/.test(cell)).length===2&&
+        periodHeader.filter(cell=>/^당(?:분기|반기)말$/.test(n(cell))).length===1&&
+        periodHeader.findIndex(cell=>/^당/.test(n(cell)))<periodHeader.findIndex(cell=>/^전/.test(n(cell))))
+        fromEnd=columns.length-columns.findIndex(cell=>/^장부금액$/.test(cell));
+    }
+    if(fromEnd==null&&currentTable&&periodHeader&&!bookHeader&&(loanDetail||capital)){
+      const pos=periodHeader.findIndex(cell=>/^당(?:분기|반기)말$/.test(n(cell)));
+      if(pos>=0&&pos<periodHeader.findIndex(cell=>/^전/.test(n(cell))))fromEnd=periodHeader.length-pos;
+    }
+    if(fromEnd==null&&currentTitle&&rows.slice(0,5).flat().some(cell=>/^금융부채의(?:범주|종류)합계$/.test(n(cell))))fromEnd=1;
+    if(fromEnd==null&&currentTitle&&(capital||loanDetail||/^비파생금융부채의장부금액/.test(title))&&
+      rows.slice(0,3).some(row=>row.some(cell=>/^(?:공시금액|자본위험|총장부금액|이자율유형합계)$/.test(n(cell)))))fromEnd=1;
+    if(fromEnd==null){
+      if(currentTitle&&/^금융부채의공시/.test(title)&&rows.length<=4){
+        const horizontal=rows[0]?.slice(1).map(n);
+        const carrying=rows.find(row=>/^금융부채$/.test(n(row[0]??"")));
+        if(horizontal?.length===2&&horizontal.includes("사채")&&horizontal.includes("차입금")&&carrying?.length===3){
+          const amounts=carrying.slice(1).map(noteAmount);
+          if(known.loans>0&&amounts.every((item):item is number=>item!=null&&item>=0)&&fits(known.loans,sum(amounts),2))
+            result.loans.add(known.loans);
+        }
+      }
+      continue;
+    }
+    const parts=rows.slice(1).flatMap(row=>{
+      const position=row.length-fromEnd!;
+      const label=n(row.slice(0,position).filter(cell=>cell&&noteAmount(cell)==null).at(-1)??"");
+      const value=noteAmount(row[position]);
+      return value==null||!label?[]:[{label,value}];
+    });
+    if(parts.some(row=>row.value<0)&&parts.some(row=>row.value>0))continue;
+    for(const row of parts)row.value=Math.abs(row.value);
+    const declaredLoan=parts.filter(row=>allBorrowings.test(row.label.replace(/\([A-Z]\)$/,""))||
+      ((loanDetail||capital)&&/^(?:총차입금|차입금총계)$/.test(row.label)));
+    if(known.loans>0&&declaredLoan.length===1&&fits(known.loans,declaredLoan[0].value,1)&&
+      !rows.some(row=>/(?:총차입금|차입금총계).{0,35}리스부채.{0,8}포함/.test(n(row.join(" ")))))result.loans.add(known.loans);
+    const declaredLease=parts.filter(row=>/^리스부채합계$|^리스부채의장부금액$/.test(row.label));
+    if(known.leases>0&&declaredLease.length===1&&fits(known.leases,declaredLease[0].value,1))result.leases.add(known.leases);
+    const subtotal=(label:string)=>/^(?:유동성?|비유동성?)(?:부채|금융부채|소계|합계)$/.test(label);
+    const total=(label:string)=>/^(?:(?:장부금액|금융부채|차입금|차입부채|차입금및사채)(?:의)?)?(?:합계|총계)$/.test(label);
+    const totals=parts.filter(row=>total(row.label));
+    if(loanDetail&&known.loans>0){
+      const covered=totals.length===1?totals[0]:parts.length===1&&/^실행차입금내역/.test(title)&&parts[0].label==="차입금"?parts[0]:undefined;
+      if(covered&&fits(known.loans,covered.value)&&
+        !/^(?:단기|장기|유동|비유동)차입금/.test(title)&&
+        !parts.some(row=>/리스부채|금융리스|할인되지않은|기타금융부채/.test(row.label)&&row.value>0))result.loans.add(known.loans);
+    }
+    if(totals.length!==1)continue;
+    const leaves=parts.filter(row=>!subtotal(row.label)&&!total(row.label));
+    const sumLeaves=sum(leaves.map(row=>row.value));
+    if(!leaves.length||!fits(sumLeaves*scale,totals[0].value,leaves.length+1))continue;
+    const loan=leaves.filter(row=>loanLabel.test(row.label));
+    const lease=leaves.filter(row=>leaseLabel.test(row.label));
+    for(const [type, items] of [["loans",loan],["leases",lease]] as const){
+      if(!items.length)continue;
+      const printed=sum(items.map(row=>row.value));
+      if(known[type]>0&&fits(known[type],printed,items.length+1)&&
+        (type==="leases"||leaves.every(row=>row.value===0||loanLabel.test(row.label)||leaseLabel.test(row.label)||nonDebt.test(row.label))||
+          (loan.some(row=>/사채/.test(row.label))&&leaves.every(row=>loanLabel.test(row.label))))) result[type].add(known[type]);
+    }
+  }
+  const unique=(candidates:Set<number>)=>candidates.size===1?candidates.values().next().value??null:null;
+  return {loans:unique(result.loans),leases:unique(result.leases)};
 }
 
 /** Read carrying balances from current-period notes whose displayed components reconcile. */
