@@ -7,7 +7,7 @@ export type Basis = "ttm" | "annual";
 export type ValueCompany = { code: string; name: string; sector: string; market: "KOSPI" | "KOSDAQ"; listedOn: string;
   valuationExcluded?: "금융업" | "리츠" };
 export type ValueQuote = {
-  date: string; exchange: "KRX"; priceTime: "15:30 KST"; source: "KRX_OPEN_API" | "NAVER_KRX_CLOSE";
+  date: string; exchange: "KRX"; priceTime: "15:30 KST"; source: "KRX_OPEN_API" | "NAVER_KRX_CLOSE" | "KRX_WEB_VERIFIED";
   close: number; shares: number; marketCap: number; fetchedAt: string;
 };
 export type Rate = { date: string; percent: number; fetchedAt: string };

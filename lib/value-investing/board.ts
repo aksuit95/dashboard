@@ -1,15 +1,18 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import { isDeepStrictEqual } from "node:util";
+import { krxCloseTime } from "@/config/market-calendar";
+import { readMarketCaps } from "@/lib/valuation/market-caps";
 import { atomicJson, financialPath, readFinancialPublication } from "@/lib/financials/source";
 import { valueUniverse, type ValueUniverse } from "@/config/value-investing";
-import { minerviniUniverses } from "@/config/minervini";
+import { minerviniUniverseIds, minerviniUniverses } from "@/config/minervini";
 import { needsOperatingReceiptOriginal, normalizeApiReport, normalizeArchivedReport } from "./dart-api";
 import { collectPeerUniverse } from "./dart-peers";
 import { collectIndexCompanies } from "./index-board";
 import { collectCompanies, createValueMarketCollector } from "./market";
 import { shiftUp, type ValueBoard, type ValuePublication, type ValueReport } from "./model";
 import { loadPeerOriginal, readSavedPeerOriginal } from "./peer-original";
-import { collectRate, collectValuePublication, readValuePublication, validateValuePublication, valueMarketDate } from "./source";
+import { collectRate, collectValuePublication, readValuePublication, validateValuePublication, valueMarketDate, verifiedQuote } from "./source";
 
 const file = (universe?: ValueUniverse) => path.join(process.cwd(), "data", "value-investing", universe ? `${universe}.json` : "board.json");
 const missingClose = "요청 기준일의 KRX 15:30 종가를 확인하지 못했습니다.";
@@ -56,6 +59,49 @@ export async function refreshValueBoardPrices(now = new Date(), index?: ValueUni
   const board = { ...previous, publishedAt, marketDate, rate, stocks };
   await atomicJson(file(index), board);
   return board;
+}
+
+export async function refreshValueBoardsFromMarketCaps(now = new Date()) {
+  const marketDate = valueMarketDate(now);
+  if (krxCloseTime(marketDate) !== "15:30") {
+    console.log(marketDate + " 가치투자 15:30 정규장 종가 기준일 아님");
+    return;
+  }
+  const caps = await readMarketCaps();
+  if (caps?.asOf !== marketDate || caps.priceTime !== "15:30 KST" || !caps.securities) {
+    throw new Error(marketDate + " 검증된 정규장 시총 자료 대기");
+  }
+  const existing = await Promise.all([undefined, ...minerviniUniverseIds].map(async index => {
+    const board = await readValueBoard(index);
+    if (!board || board.marketDate > marketDate) throw new Error("가치투자 저장본 누락 또는 기준일 역행");
+    return { index, board };
+  }));
+  const rate = existing.find(({ board }) => board.rate?.date === marketDate)?.board.rate
+    ?? await collectRate(marketDate).catch(() => null);
+  const publishedAt = new Date().toISOString();
+  const updates = existing.map(({ index, board }) => {
+    let changed = board.marketDate !== marketDate || !isDeepStrictEqual(board.rate, rate);
+    let verified = 0;
+    const stocks = board.stocks.map(({ company, data }) => {
+      const close = caps.closes[company.code], marketCap = caps.values[company.code];
+      const quote = close && marketCap && caps.securities?.[company.code]?.market === company.market
+        ? { date: marketDate, exchange: caps.exchange, priceTime: "15:30 KST" as const, source: caps.source,
+            close, shares: marketCap / close, marketCap, fetchedAt: caps.fetchedAt }
+        : null;
+      const market = verifiedQuote(quote) ? quote : null;
+      if (market) verified++;
+      const warnings = data.warnings.filter(warning => warning !== missingClose);
+      if (!market) warnings.push(missingClose);
+      if (!isDeepStrictEqual(data.market, market) || !isDeepStrictEqual(data.rate, rate) || !isDeepStrictEqual(data.warnings, warnings)) changed = true;
+      return { company, data: validateValuePublication({ ...data, market, marketDate, rate, publishedAt, warnings }, company.code) };
+    });
+    if (!verified) throw new Error((index ?? "담당 업종") + " KRX 정규장 종가·시총 확인 실패");
+    return { index, changed, verified, board: { ...board, stocks, marketDate, rate, publishedAt } };
+  });
+  for (const update of updates) {
+    if (update.changed) await atomicJson(file(update.index), update.board);
+    console.log(update.index ?? "담당 업종", marketDate, update.verified + "/" + update.board.stocks.length, update.changed ? "종가·시총 저장" : "저장본 유지");
+  }
 }
 
 export async function collectValueBoard(now = new Date(), onProgress: (message: string) => void = () => {}, index?: ValueUniverse, cachedDart = false) {

@@ -1,10 +1,14 @@
 import fs from "node:fs";
 import { minerviniUniverseIds } from "@/config/minervini";
-import { collectValueBoard, refreshValueBoardPrices } from "@/lib/value-investing/board";
+import { collectValueBoard, refreshValueBoardPrices, refreshValueBoardsFromMarketCaps } from "@/lib/value-investing/board";
 import { collectValuePublication } from "@/lib/value-investing/source";
 
 for (const file of [".env.local", ".env"]) if (fs.existsSync(file)) process.loadEnvFile(file);
 async function main() {
+  if (process.argv.includes("--from-market-caps")) {
+    await refreshValueBoardsFromMarketCaps();
+    return;
+  }
   if (process.argv.includes("--shift-up")) {
     const data = await collectValuePublication(new Date(), console.log);
     console.log(`시프트업 재무 ${data.reports.length}건 · KRX ${data.market?.date ?? "결측"} · ECOS ${data.rate?.date ?? "결측"}`);

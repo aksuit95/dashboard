@@ -41,6 +41,12 @@ jobs:
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
         run: npm run valuation:market-caps:export
+      - name: Refresh value-investing prices from verified KRX market caps
+        id: value-investing
+        continue-on-error: true
+        env:
+          ECOS_API_KEY: ${{ secrets.ECOS_API_KEY }}
+        run: npm run value-investing:export -- --from-market-caps
       - name: Collect KRX closes for investment risk outlook
         id: investment-risk
         continue-on-error: true
@@ -140,6 +146,7 @@ jobs:
           if [ -f data/valuation/market-caps.json ]; then
             git add -- data/valuation/market-caps.json
           fi
+          git add -- data/value-investing/{board,kospi200,kosdaq150}.json
           if [ -f data/investment-risk/closes.json ]; then
             git add -- data/investment-risk/closes.json
           fi
@@ -166,5 +173,5 @@ jobs:
           git rebase "origin/$BRANCH"
           git push origin "HEAD:$BRANCH"
       - name: Report collection failures after publishing available results
-        if: steps.sectors.outcome == 'failure' || steps.sector-caps.outcome == 'failure' || steps.sector-index.outcome == 'failure' || steps.index-bars.outcome == 'failure' || steps.annual-estimates.outcome == 'failure' || steps.minervini.outcome == 'failure' || steps.proxy-close.outcome == 'failure' || steps.market-caps.outcome == 'failure' || steps.investment-risk.outcome == 'failure' || steps.stock-returns.outcome == 'failure' || steps.adr.outcome == 'failure' || steps.market-indicators.outcome == 'failure' || steps.cash-index.outcome == 'failure'
+        if: steps.sectors.outcome == 'failure' || steps.sector-caps.outcome == 'failure' || steps.sector-index.outcome == 'failure' || steps.index-bars.outcome == 'failure' || steps.annual-estimates.outcome == 'failure' || steps.minervini.outcome == 'failure' || steps.proxy-close.outcome == 'failure' || steps.market-caps.outcome == 'failure' || steps.value-investing.outcome == 'failure' || steps.investment-risk.outcome == 'failure' || steps.stock-returns.outcome == 'failure' || steps.adr.outcome == 'failure' || steps.market-indicators.outcome == 'failure' || steps.cash-index.outcome == 'failure'
         run: exit 1

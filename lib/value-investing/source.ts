@@ -23,7 +23,7 @@ export function valueMarketDate(now = new Date()) {
 
 export function verifiedQuote(quote: ValueQuote | null | undefined): quote is ValueQuote {
   return Boolean(quote && isoDate.test(quote.date) && krxCloseTime(quote.date) === "15:30" &&
-    (quote.source === "KRX_OPEN_API" || quote.source === "NAVER_KRX_CLOSE") && quote.exchange === "KRX" && quote.priceTime === "15:30 KST" &&
+    (quote.source === "KRX_OPEN_API" || quote.source === "NAVER_KRX_CLOSE" || quote.source === "KRX_WEB_VERIFIED") && quote.exchange === "KRX" && quote.priceTime === "15:30 KST" &&
     Number.isSafeInteger(quote.close) && quote.close > 0 && Number.isSafeInteger(quote.shares) && quote.shares > 0 &&
     Number.isSafeInteger(quote.marketCap) && quote.marketCap === quote.close * quote.shares &&
     Date.parse(quote.fetchedAt) >= Date.parse(`${quote.date}T15:30:00+09:00`));

@@ -14,6 +14,8 @@ npm run value-investing:export -- --kospi200
 npm run value-investing:export -- --kosdaq150
 ```
 
+담당 업종·코스피200·코스닥150의 종가와 시총은 평일 16:00 KST 국내 종가 GitHub Actions에서 같은 거래일의 검증된 공통 시총으로 갱신한다. 저장된 구성종목과 DART 재무제표는 수동 내보내기로 갱신하며, 공통 시총이 해당 거래일에 없으면 이전 게시본을 유지한다.
+
 수집기는 `DART_API_KEY`와 `KRX_API_KEY`를 사용합니다. 한국은행 ECOS의 일별 10년 국고채 수익률은 `ECOS_API_KEY`가 있으면 사용하고, 없으면 공식 샘플 키로 기준일 한 건을 조회합니다. 연결·별도는 OpenDART 공식 재무제표에서 각 범위를 조회합니다. 오너 이익의 조정 항목은 선택 기간의 공시 주석에서 순이익과 영업창출현금 합계가 확인되는 경우에 사용합니다. 시프트업은 공시 원문 계정 대조표를 유지합니다. 같은 접수번호는 다시 수집할 때 재사용합니다. 전체 결과는 `data/value-investing/board.json`, 시프트업 개별 자료는 `data/value-investing/shift-up.json`에 저장합니다.
 
 가격은 해당 거래일의 KRX Open API `TDD_CLSPRC`, `LIST_SHRS`, `MKTCAP`을 네이버의 `regularMarketClosingPrice`와 대조합니다. 최신 거래일 Open API에 종목 데이터가 없으면 네이버의 명시적 KRX 정규장 종가와 같은 거래일의 KRX 상장주식수를 검증해 사용합니다. 가격 기준은 **KRX 정규장 15:30 KST**입니다. 유보이익 테스트는 각 결산일의 마지막 거래일 종가와 그날 상장주식수를 사용합니다.
