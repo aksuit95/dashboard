@@ -212,14 +212,17 @@ export function peerIntangibleCashPurchase(xml: string, scope: Scope, end: strin
   return !matches.length && entries.every(({ name, value }) => value! >= 0 || !ambiguous.test(name)) ? 0 : null;
 }
 
-export function peerNoteTables(xml: string, scope: Scope) {
+function peerNoteSection(xml: string, scope: Scope) {
   const titles = Array.from(xml.matchAll(/<TITLE\b[^>]*>([^<]+)<\/TITLE>/g));
   const start = titles.find(title => (scope === "CFS" ? /^\d+\.\s*연결\s*재무제표\s*주석$/ : /^\d+\.\s*(?:별도\s*)?재무제표\s*주석$/).test(title[1].trim()));
-  if (!start) return [];
+  if (!start) return "";
   const end = titles.find(title => title.index! > start.index! &&
     (scope === "CFS" ? /^4\.\s*(?:별도\s*)?재무제표$/ : /^6\.\s*배당에 관한 사항/).test(title[1].trim()));
-  if (!end) return [];
-  const notes = xml.slice(start.index, end.index);
+  return end ? xml.slice(start.index, end.index) : "";
+}
+
+export function peerNoteTables(xml: string, scope: Scope) {
+  const notes = peerNoteSection(xml, scope);
   return Array.from(notes.matchAll(/<TABLE\b[^>]*>[\s\S]*?<\/TABLE>/gi), table => {
     const context = clean(notes.slice(Math.max(0, table.index! - 400), table.index)).slice(-150);
     const columns = /금융부채의범주별공시/.test(nameOf(context)) ? Array.from(table[0].matchAll(/<TR\b[^>]*>([\s\S]*?)<\/TR>/gi), row =>
@@ -538,6 +541,70 @@ export function peerFinancialProducts(tables: ReturnType<typeof peerNoteTables>)
 
 const debtName = /^(?:(?:단기|장기|장단기|유동성|유동|비유동|원화|외화)*(?:차입금|차입부채)(?:\(사채포함\))?(?:의유동성대체부분)?|(?:유동성|유동|비유동|단기|장기|일반|전환|교환|신주인수권부|전자단기)*사채|차입금(?:및|과)사채|사채(?:및|과)차입금|기업어음)$/;
 const leaseName = /^(?:유동성|유동|비유동|금융|단기|장기)?리스부채$/;
+
+const allBorrowings = /^(?:총)?(?:차입금\(사채포함\)|차입금(?:및|과)사채|사채(?:및|과)차입금)(?:합계|총계)?$/;
+const leaseTotalName = /^리스부채(?:의)?(?:합계|총계|장부금액)$/;
+
+/** A zero must be stated for the whole balance in the selected period and scope. */
+export function peerZeroFundingBalances(xml: string, scope: Scope, annual: boolean, tables: ReturnType<typeof peerNoteTables>) {
+  const evidence: {loans:string|null;leases:string|null} = {loans:null,leases:null};
+  const company = scope === "CFS" ? "(?:연결(?:회사|실체|기업|집단)|연결재무제표상)" : "(?:당사|회사|별도재무제표상)";
+  const current = annual ? "(?:당기말|보고기간(?:종료일|말))" : "(?:당(?:분기|반기)말|보고기간(?:종료일|말))";
+  const end = "(?:없습니다|존재하지않습니다|없음|해당사항없습니다|0원입니다)[.]?$";
+  const subject = `^(?:전(?:분기|반기|기)말(?:및|과))?${current}(?:(?:및|과)전(?:분기|반기|기)말)?현재(?:${company}(?:의|가|는)?)?(?:보유한|인식한)?`;
+  const loanStatement = new RegExp(subject + "(?:차입금(?:및사채|\\(사채포함\\))?|차입금과사채)(?:의)?(?:내역|잔액)?(?:은|는|이|가)" + end);
+  const leaseStatement = new RegExp(subject + "(?:사용권자산(?:및|과))?리스부채(?:의)?(?:잔액|장부금액)?(?:은|는|이|가)" + end);
+  for (const match of peerNoteSection(xml, scope).matchAll(/<(P|TD|TE|TU)\b[^>]*>([^<>]{4,800})<\/\1>/gi)) {
+    for (const sentence of clean(match[2]).split(/(?<=\.)\s+/)) {
+      const normalized = nameOf(sentence);
+      if (loanStatement.test(normalized)) evidence.loans ??= sentence;
+      if (leaseStatement.test(normalized)) evidence.leases ??= sentence;
+    }
+  }
+  for (const table of tables) {
+    const heading = table.context.slice(table.context.lastIndexOf(">") + 1);
+    const title = nameOf(heading);
+    const printedPeriod = annual ? /당기(?:말)?\(단위:/ : /당(?:분기|반기)말\(단위:/;
+    if (!printedPeriod.test(title) || /만기분석|약정|공정가치측정|특수관계자|종속기업|부문별/.test(title)) continue;
+    const isLoanNote = /^(?:차입금|사채및차입금|자본(?:관리|위험관리|조달비율))/.test(title);
+    const isLeaseNote = /^리스부채(?:의|에대한|내역)/.test(title);
+    const carryingTotal = (row:string[], pattern:RegExp) => row.length===2 && pattern.test(n(row[0])) && noteAmount(row[1])===0;
+    if (isLoanNote) {
+      const aggregate = table.rows.find(row => carryingTotal(row,allBorrowings));
+      if (aggregate && !table.rows.some(row=>(allBorrowings.test(n(row[0]??""))||debtName.test(n(row[0]??"")))&&
+        row.length===2&&(noteAmount(row[1])??0)>0))
+        evidence.loans ??= `${heading} · ${aggregate.join(" ")}`;
+    }
+    if (isLeaseNote) {
+      const aggregate = table.rows.find(row=>carryingTotal(row,leaseTotalName));
+      const current = table.rows.find(row=>carryingTotal(row,/^유동(?:성)?리스부채$/));
+      const noncurrent = table.rows.find(row=>carryingTotal(row,/^비유동리스부채$/));
+      const hasPositive = table.rows.some(row=>row.length===2&&(leaseName.test(n(row[0]))||leaseTotalName.test(n(row[0])))&&(noteAmount(row[1])??0)>0);
+      if (!hasPositive && (aggregate || (current && noncurrent))) {
+        evidence.leases ??= `${heading} · ${(aggregate ? [aggregate] : [current,noncurrent]).map(row=>row!.join(" ")).join(" · ")}`;
+      }
+    }
+  }
+  for (const table of tables) {
+    const heading=table.context.slice(table.context.lastIndexOf(">")+1);
+    const period=annual?"당기":"당(?:분기|반기)";
+    if (!new RegExp(`^재무활동에서(?:생기는|발생하는)부채의(?:조정|변동).*${period}\\(단위:`).test(nameOf(heading)))continue;
+    const amounts = table.rows.findIndex(row=>/^(?:분기말|반기말|기말)(?:잔액|부채)?$/.test(n(row.at(-1)??""))&&
+      row.some(cell=>/^기초(?:잔액|부채)?$/.test(n(cell))));
+    if(amounts<0)continue;
+    const closing=table.rows.slice(amounts+1).flatMap(row=>{
+      const value=noteAmount(row.at(-1));
+      const label=n(row.slice(0,-1).filter(cell=>cell&&noteAmount(cell)==null).at(-1)??"");
+      return value==null||!label?[]:[{value,label}];
+    });
+    for(const [kind,whole,members] of [["loans",allBorrowings,debtName],["leases",/^리스부채$/,leaseName]] as const){
+      const group=closing.filter(item=>members.test(item.label)||whole.test(item.label));
+      if(group.some(item=>whole.test(item.label)&&item.value===0)&&group.every(item=>item.value===0))
+        evidence[kind] ??= `${heading} · ${group.map(item=>item.label+" "+item.value).join(" · ")}`;
+    }
+  }
+  return evidence;
+}
 
 export function peerFundingBalances(tables: ReturnType<typeof peerNoteTables>, face: { loans: number[]; leases: number[] }) {
   const totals = {loans:new Set<number>(),leases:new Set<number>()};

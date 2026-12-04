@@ -1,7 +1,7 @@
 import { completeSum } from "@/lib/financials/analyze";
 import { parseAmount, parseFinancialReport, type DartAccount } from "@/lib/financials/parse";
 import type { FinancialReport, Metric } from "@/lib/financials/types";
-import { detailedPeerCashAdjustments, intangibleOnlyAmortized, peerCashAdjustments, peerCashOutflows, peerDebtCarryingBalances, peerFinancialProducts, peerFundingBalances, peerIntangibleCashPurchase, peerLeaseBalance, peerLiabilityCategories, peerLoansAndBonds, peerNoteTables, peerOperatingCashRows, peerOperatingReceipts, reportsZeroCashDividends } from "./dart";
+import { detailedPeerCashAdjustments, intangibleOnlyAmortized, peerCashAdjustments, peerCashOutflows, peerDebtCarryingBalances, peerFinancialProducts, peerFundingBalances, peerIntangibleCashPurchase, peerLeaseBalance, peerLiabilityCategories, peerLoansAndBonds, peerNoteTables, peerOperatingCashRows, peerOperatingReceipts, peerZeroFundingBalances, reportsZeroCashDividends } from "./dart";
 import { flowLabels, type FlowKey, type Scope, type StatementFlow, type ValueReport } from "./model";
 
 export type ApiAccount = DartAccount & { frmtrm_amount?: string; frmtrm_add_amount?: string; fs_div?: Scope };
@@ -182,9 +182,21 @@ export function normalizeApiReport(raw: ApiAccount[], corpCode: string, year: nu
   const funding = peerFundingBalances(notes, face);
   const categories = peerLiabilityCategories(notes, face);
   const carrying = peerDebtCarryingBalances(notes, face);
+  const balanceRows = raw.filter(row=>row.sj_div==="BS");
+  const positiveLoan = balanceRows.some(row=>/차입금|차입부채|사채|기업어음|전자단기사채/.test(row.account_nm) &&
+    (value(row,false)??0)>0) || face.loans.some(amount=>amount>0);
+  const positiveLease = balanceRows.some(row=>/리스\s*(?:부채|채무)/.test(row.account_nm) &&
+    (value(row,false)??0)>0) || face.leases.some(amount=>amount>0);
+  const zeros = original?.enrichNotes && !(positiveLoan && positiveLease)
+    ? peerZeroFundingBalances(original.xml,scope,quarter===4,notes) : null;
+  const missingLoanZero = !positiveLoan && (zeros?.loans ||
+    bs(["차입금(사채포함)","사채및차입금","차입금및사채합계","차입금과사채합계"])===0);
+  const missingLeaseZero = !positiveLease && (zeros?.leases || bs(["리스부채합계","리스부채총계"])===0);
   const loansAndBonds = funding?.loans ?? peerLoansAndBonds(notes, face.loans) ?? categories.loans ??
-    (extraDebt ? null : bs(["차입금및사채", "차입금과사채"]) ?? completeSum(short, long, longBonds, currentDue)) ?? carrying.loans;
-  const leases = funding?.leases ?? completeSum(base.values.currentLeases, base.values.longLeases) ?? categories.leases ?? peerLeaseBalance(notes, face.leases) ?? carrying.leases;
+    (extraDebt ? null : bs(["차입금및사채", "차입금과사채"]) ?? completeSum(short, long, longBonds, currentDue)) ?? carrying.loans ??
+    (missingLoanZero ? 0 : null);
+  const leases = funding?.leases ?? completeSum(base.values.currentLeases, base.values.longLeases) ?? categories.leases ??
+    peerLeaseBalance(notes, face.leases) ?? carrying.leases ?? (missingLeaseZero ? 0 : null);
   return { year, quarter, end: base.periodEnd, scope, receipt: base.receipt, filedAt: base.filedAt, fetchedAt: base.fetchedAt,
     current, prior, cash: base.values.cash, shortProducts, longProducts, loansAndBonds, leases, audit: [], source: "DART_API" };
 }

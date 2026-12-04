@@ -139,7 +139,8 @@ export function ValueInvestingScreener({ rows, options, reportDate, freshness, r
                 {compactLabels[key] ?? label}{unit === "eok" && " (억)"}
               </span>
               <span title={key === "cashRatio" && row.cashRatioIsMinimum ? "공시로 확인한 현금과 금융상품으로 계산한 최소 비중"
-                : key === "evMultiple" && row.evMultipleMaximum != null ? "검증된 차입금과 현금·금융자산 하한으로 계산한 EV 배수의 상한"
+                : key === "evMultiple" && (row.evMultipleMaximum != null || row.evDebtStatus) ?
+                  [row.excludedMetrics?.evMultiple, row.evDebtStatus, row.evMultipleMaximum != null && "EV 배수 상한"].filter(Boolean).join(" · ")
                 : row.metrics[key] == null ? (key !== "close" ? row.valuationExcluded ?? row.excludedMetrics?.[key] : undefined) ?? "자료 미확인" : undefined}
                 className="whitespace-nowrap text-[11px] @min-[46rem]:whitespace-normal @min-[46rem]:text-xs">
                 {key === "cashRatio" && row.cashRatioIsMinimum && "≥"}

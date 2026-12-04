@@ -1,10 +1,27 @@
 import { describe, expect, it } from "vitest";
 import { needsOperatingReceiptOriginal, normalizeApiReport, type ApiAccount } from "./dart-api";
-import { detailedPeerCashAdjustments, peerCashOutflows, peerDebtCarryingBalances, peerFinancialProducts, peerFundingBalances, peerIntangibleCashPurchase, peerLiabilityCategories, peerOperatingReceipts } from "./dart";
+import { detailedPeerCashAdjustments, peerCashOutflows, peerDebtCarryingBalances, peerFinancialProducts, peerFundingBalances, peerIntangibleCashPurchase, peerLiabilityCategories, peerOperatingReceipts, peerZeroFundingBalances } from "./dart";
 import { supplementSameValueFiling } from "./report-data";
 
 const now = new Date("2026-12-02T04:00:00Z");
 const corpCode = "01234567";
+
+it("accepts current, whole-balance zero disclosures in the selected scope", () => {
+  const note = `<TITLE>3. 연결재무제표 주석</TITLE>
+    <P>당기말 현재 연결회사가 보유한 차입금 내역은 없습니다.</P>
+    <TITLE>4. 재무제표</TITLE><TITLE>5. 재무제표 주석</TITLE>
+    <P>당기말 현재 회사가 인식한 사용권자산 및 리스부채는 없습니다.</P>
+    <P>당기말 현재 해당 계약상 차입금은 없습니다.</P>
+    <TITLE>6. 배당에 관한 사항</TITLE>`;
+  expect(peerZeroFundingBalances(note,"CFS",true,[])).toMatchObject({loans:expect.stringContaining("차입금"),leases:null});
+  expect(peerZeroFundingBalances(note,"OFS",true,[])).toMatchObject({loans:null,leases:expect.stringContaining("리스부채")});
+  expect(peerZeroFundingBalances(note,"OFS",false,[])).toEqual({loans:null,leases:null});
+  const rows=[["","공시금액"],["차입금(사채 포함)","0"]];
+  const table={context:"차입금에 대한 세부 정보 당분기말 (단위 : 원)",rows};
+  expect(peerZeroFundingBalances("", "OFS", false, [table]).loans).toContain("차입금");
+  expect(peerZeroFundingBalances("", "OFS", false, [{...table,context:table.context.replace("당분기말","전기말")}]).loans).toBeNull();
+  expect(peerZeroFundingBalances("", "OFS", false, [{...table,rows:[["단기차입금","0"]]}]).loans).toBeNull();
+});
 
 it("reconciles separate noncash cost and income subtotals without counting them twice", () => {
   const table = {
@@ -47,6 +64,21 @@ const api = [
   account("CF", "InterestReceivedClassifiedAsOperatingActivities", "2.이자의 수취", "-2000", "-1000"),
   account("CF", "DividendsReceivedClassifiedAsOperatingActivities", "4.배당금수취", "-7000", "-3000"),
 ];
+
+it("does not fill a claimed zero when the same filing has a positive debt or lease balance", () => {
+  const zeroNotes = `<TITLE>5. 재무제표 주석</TITLE>
+    <P>당기말 현재 당사의 차입금은 없습니다.</P>
+    <P>당기말 현재 당사의 리스부채는 없습니다.</P>
+    <TITLE>6. 배당에 관한 사항</TITLE>`;
+  const reported = normalizeApiReport(api,corpCode,2025,4,"OFS",now,{xml:zeroNotes,enrichNotes:true});
+  expect(reported).toMatchObject({loansAndBonds:0,leases:0});
+  const conflicting = normalizeApiReport([...api,
+    account("BS","CurrentBondsIssuedAndCurrentPortionOfNoncurrentBondsIssued","유동사채","100","0"),
+    account("BS","CurrentLeaseLiabilities","유동리스부채","200","0"),
+  ],corpCode,2025,4,"OFS",now,{xml:zeroNotes,enrichNotes:true});
+  expect(conflicting.loansAndBonds).toBeNull();
+  expect(conflicting.leases).toBeNull();
+});
 
 const xml = `<TITLE>4-4. 현금흐름표</TITLE><TABLE>
   <TR><TD>제1기 2025.01.01 부터 2025.12.31 까지</TD></TR>
