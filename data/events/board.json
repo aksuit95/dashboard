@@ -1,7 +1,7 @@
 {
   "feeds": {
     "show": {
-      "updatedAt": "2026-12-04T09:14:34.596Z",
+      "updatedAt": "2026-12-04T17:50:49.600Z",
       "error": null,
       "events": [
         {
@@ -170,6 +170,7 @@
           "sourceName": "ShowMyTrades",
           "tentative": false,
           "forecast": "0.3%",
+          "actual": "0.2%",
           "previous": "0.4%"
         },
         {
@@ -184,6 +185,7 @@
           "sourceName": "ShowMyTrades",
           "tentative": false,
           "forecast": "90K",
+          "actual": "-6K",
           "previous": "165K"
         },
         {
@@ -198,6 +200,7 @@
           "sourceName": "ShowMyTrades",
           "tentative": false,
           "forecast": "4.1%",
+          "actual": "4%",
           "previous": "4.1%"
         },
         {
@@ -212,6 +215,7 @@
           "sourceName": "ShowMyTrades",
           "tentative": false,
           "forecast": "53",
+          "actual": "55.7",
           "previous": "51.5"
         },
         {
@@ -354,6 +358,7 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "forecast": "2.9%",
           "previous": "2.6%"
         },
         {
@@ -381,6 +386,7 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "forecast": "3.7%",
           "previous": "3.7%"
         },
         {
@@ -549,7 +555,8 @@
           "detail": "대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": false
+          "tentative": false,
+          "previous": "0.2%"
         },
         {
           "id": "smt-usd-nonfarm-payrolls.20270101T1330",
@@ -561,7 +568,8 @@
           "detail": "대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": false
+          "tentative": false,
+          "previous": "-6K"
         },
         {
           "id": "smt-usd-unemployment-rate.20270101T1330",
@@ -573,13 +581,14 @@
           "detail": "대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": false
+          "tentative": false,
+          "previous": "4%"
         }
       ],
-      "generatedAt": "2026-12-04T09:10:14Z"
+      "generatedAt": "2026-12-04T17:50:35Z"
     },
     "ism": {
-      "updatedAt": "2026-12-04T09:14:34.596Z",
+      "updatedAt": "2026-12-04T17:50:49.600Z",
       "error": null,
       "events": [
         {
@@ -612,7 +621,7 @@
           "previous": "54.5"
         }
       ],
-      "generatedAt": "2026-12-04T09:10:14Z"
+      "generatedAt": "2026-12-04T17:50:35Z"
     },
     "dart": {
       "updatedAt": "2026-12-03T00:18:15.473Z",
@@ -839,12 +848,12 @@
       "events": []
     },
     "krRate": {
-      "updatedAt": "2026-12-04T09:14:34.596Z",
+      "updatedAt": "2026-12-04T17:50:49.600Z",
       "error": null,
       "events": []
     },
     "krCpi": {
-      "updatedAt": "2026-12-04T09:14:34.596Z",
+      "updatedAt": "2026-12-04T17:50:49.600Z",
       "error": null,
       "events": [
         {
@@ -876,7 +885,7 @@
       ]
     },
     "krJobs": {
-      "updatedAt": "2026-12-04T09:14:34.596Z",
+      "updatedAt": "2026-12-04T17:50:49.600Z",
       "error": null,
       "events": [
         {
@@ -897,7 +906,7 @@
       ]
     },
     "krIndustry": {
-      "updatedAt": "2026-12-04T09:14:34.596Z",
+      "updatedAt": "2026-12-04T17:50:49.600Z",
       "error": null,
       "events": [
         {
@@ -926,7 +935,7 @@
       ]
     },
     "krGdp": {
-      "updatedAt": "2026-12-04T09:14:34.596Z",
+      "updatedAt": "2026-12-04T17:50:49.600Z",
       "error": null,
       "events": [
         {
@@ -936,7 +945,7 @@
           "country": "KR",
           "category": "매크로",
           "title": "국내총생산",
-          "source": "https://www.bok.or.kr/portal/stats/statsPublictSchdul/listCldr.do?date=2026-12&menuNo=200775",
+          "source": "https://www.bok.or.kr/portal/stats/statsPublictSchdul/listCldr.do?date=2027-01&menuNo=200775",
           "sourceName": "한국은행",
           "detail": "대상 기간 2026-Q3 · 실질 GDP 전분기 대비 · 잠정치",
           "forecast": "1%",
@@ -947,9 +956,22 @@
       ]
     },
     "krExports": {
-      "updatedAt": "2026-12-04T09:14:34.596Z",
+      "updatedAt": "2026-12-04T17:50:49.600Z",
       "error": null,
       "events": [
+        {
+          "id": "krExports-2026-12-잠정",
+          "date": "2027-01-01",
+          "time": null,
+          "country": "KR",
+          "category": "매크로",
+          "title": "월간 수출",
+          "source": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=2280&mi=10600&nttSn=10141577",
+          "sourceName": "관세청",
+          "tentative": true,
+          "detail": "대상 기간 2026-12 · 총수출 전년 동월 대비 · 잠정치 · 매월 1일 정례 공표 예정",
+          "previous": "100.2%"
+        },
         {
           "id": "krExports-2026-11-잠정",
           "date": "2026-12-01",
@@ -969,7 +991,7 @@
       ]
     },
     "krConsensus": {
-      "updatedAt": "2026-12-04T09:14:34.596Z",
+      "updatedAt": "2026-12-04T17:50:49.600Z",
       "error": null,
       "events": []
     }
