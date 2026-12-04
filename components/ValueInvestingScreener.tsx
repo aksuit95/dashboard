@@ -27,6 +27,11 @@ function showNumber(value: number | null, unit: Metric["unit"]) {
   return formatNumber(value, 2) + (unit === "pct" ? "%" : "배");
 }
 
+function selectionCommentary({ metrics }: ScreenRow, ratePercent: number) {
+  const { cashConversion, fcfYield, incrementalRoe, retentionTest } = metrics;
+  return `이자·배당 수취를 빼도 영업현금이 남았고, 현금전환율은 ${showNumber(cashConversion, "pct")}였어요. 투자비를 뺀 뒤의 FCF 수익률 ${showNumber(fcfYield, "pct")}와 증분 ROE ${showNumber(incrementalRoe, "pct")}는 10년 국고채 금리 ${showNumber(ratePercent, "pct")} 이상이었어요. 시가총액 증가와 주주환원을 합치면 유보이익의 ${showNumber(retentionTest, "multiple")}였어요.`;
+}
+
 function Choice({ label, active, options }: { label: string; active: boolean; options: ScreenOptions }) {
   return <Link href={valueHref(options)} scroll={false} aria-current={active ? "true" : undefined}
     className={`whitespace-nowrap rounded-md px-2.5 py-1.5 text-xs ${active ? "bg-cyan-300/15 font-semibold text-cyan-100" : "text-zinc-400 hover:text-slate-100"}`}>{label}</Link>;
@@ -119,12 +124,15 @@ export function ValueInvestingScreener({ rows, options, reportDate, freshness, r
     <div className={panel}>
       <table role="table" className="block w-full table-fixed text-xs tabular-nums @min-[46rem]:table" aria-label={selectedOnly ? "가치투자 선별 종목" : "업종별 가치투자 비교표"}>
         <thead role="rowgroup" className="sticky top-0 z-10 hidden border-b border-white/10 bg-[#111722] @min-[46rem]:table-header-group">
-          <tr role="row">{heading("name", "종목")}{screenMetrics.map(({ key, label, unit }) => heading(key,
+          <tr role="row">{heading("name", "종목")}{selectedOnly && <th scope="col" role="columnheader"
+            className="w-[25%] px-2 py-2 text-left align-bottom font-medium text-zinc-300">선정 이유</th>}
+            {screenMetrics.map(({ key, label, unit }) => heading(key,
             (compactLabels[key] ?? label) + (unit === "eok" ? " (억)" : ""), label))}</tr>
         </thead>
         <tbody role="rowgroup" className="block divide-y divide-white/5 @min-[46rem]:table-row-group">
           {visible.map(row => <tr key={row.code} role="row"
-            className="grid h-[116px] grid-cols-5 grid-rows-[2rem_2.625rem_2.625rem] px-1 hover:bg-white/[.035] @min-[46rem]:table-row @min-[46rem]:h-11">
+            className={`grid grid-cols-5 px-1 hover:bg-white/[.035] @min-[46rem]:table-row ${selectedOnly
+              ? "grid-rows-[2rem_auto_2.625rem_2.625rem]" : "h-[116px] grid-rows-[2rem_2.625rem_2.625rem] @min-[46rem]:h-11"}`}>
             <th scope="row" role="rowheader" className="col-span-5 flex min-w-0 items-center gap-2 px-1.5 text-left @min-[46rem]:table-cell">
               <Link href={valueHref(selected, row.code)} title={row.name} className="block truncate font-semibold leading-4 text-cyan-200 hover:underline">{row.name}</Link>
               <span title={[row.code, row.sector, row.reportDate, ...row.issues].filter(Boolean).join(" · ")}
@@ -133,6 +141,10 @@ export function ValueInvestingScreener({ rows, options, reportDate, freshness, r
                 {row.issues.length ? row.issues.join(" · ") : `${row.code} · ${row.sector}`}
               </span>
             </th>
+            {selectedOnly && ratePercent != null && <td role="cell" className="col-span-5 px-1.5 pb-2 text-left text-[11px] leading-relaxed text-slate-300 @min-[46rem]:table-cell @min-[46rem]:px-2 @min-[46rem]:py-2">
+              <span className="mr-1.5 font-medium text-slate-100 @min-[46rem]:sr-only">선정 이유</span>
+              {selectionCommentary(row, ratePercent)}
+            </td>}
             {screenMetrics.map(({ key, label, unit }) => <td key={key} role="cell"
               className={`flex min-w-0 flex-col justify-end gap-0.5 px-0.5 pb-1.5 leading-tight @min-[46rem]:table-cell @min-[46rem]:break-all @min-[46rem]:px-1.5 @min-[46rem]:pb-0 @min-[46rem]:text-right ${(row.metrics[key] ?? 0) < 0 ? "text-rose-300" : row.metrics[key] == null ? "text-zinc-500" : "text-slate-100"}`}>
               <span className="text-[10px] leading-[1.05] text-zinc-400 @min-[46rem]:hidden" title={label}>
@@ -149,7 +161,7 @@ export function ValueInvestingScreener({ rows, options, reportDate, freshness, r
               </span>
             </td>)}
           </tr>)}
-          {!visible.length && <tr role="row" className="block @min-[46rem]:table-row"><td role="cell" colSpan={screenMetrics.length + 1} className="block px-3 py-5 text-center text-xs text-zinc-400 @min-[46rem]:table-cell">
+          {!visible.length && <tr role="row" className="block @min-[46rem]:table-row"><td role="cell" colSpan={screenMetrics.length + (selectedOnly ? 2 : 1)} className="block px-3 py-5 text-center text-xs text-zinc-400 @min-[46rem]:table-cell">
             {selectedOnly && !rate ? "같은 거래일의 국고채 10년 수익률이 없어 선별할 수 없습니다."
               : selectedOnly && !sector && !search.trim() ? "6개 조건을 모두 충족한 종목이 없습니다."
               : "조건에 맞는 종목이 없습니다."}
