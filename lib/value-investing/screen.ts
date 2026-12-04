@@ -78,9 +78,10 @@ export function buildValueScreen(board: ValueBoard, options: ScreenOptions, mark
     if (data.warnings.some(message => message.includes("DART") || message.includes("정규화"))) issues.push("공시 수집 상태 확인 필요");
     const metrics = Object.fromEntries(screenMetrics.map(({ key }) => [key, key === "close" ? close : samePeriod ? analysis[key] : null])) as ScreenRow["metrics"];
     const excludedMetrics: ScreenRow["excludedMetrics"] = {};
-    const evDebtStatus = samePeriod ? ([
+    const evDebtStatus = samePeriod ? [...([
       ["차입금·사채", analysis.report.loansAndBonds], ["리스부채", analysis.report.leases],
-    ] as const).flatMap(([label, amount]) => amount == null ? [`${label} 미확인`] : amount === 0 ? [`${label} 0원`] : []).join(" · ") : "";
+    ] as const).flatMap(([label, amount]) => amount == null ? [`${label} 미확인`] : amount === 0 ? [`${label} 0원`] : []),
+    ...(analysis.debt==null&&analysis.evMultipleMaximum!=null?["공시 재무활동 부채 합계로 상한 계산"]:[])].join(" · ") : "";
     if (samePeriod) {
       if (analysis.profit != null && analysis.profit <= 0) excludedMetrics.cashConversion = "순이익이 0 이하";
       if (analysis.amountRetained != null && analysis.amountRetained <= 0) {

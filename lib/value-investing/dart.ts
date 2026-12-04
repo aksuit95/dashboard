@@ -539,7 +539,7 @@ export function peerFinancialProducts(tables: ReturnType<typeof peerNoteTables>)
     long: values.long.size === 1 ? values.long.values().next().value ?? null : null };
 }
 
-const debtName = /^(?:(?:단기|장기|장단기|유동성|유동|비유동|원화|외화)*(?:차입금|차입부채)(?:\(사채포함\))?(?:의유동성대체부분)?|(?:유동성|유동|비유동|단기|장기|일반|전환|교환|신주인수권부|전자단기)*사채|차입금(?:및|과)사채|사채(?:및|과)차입금|기업어음)$/;
+const debtName = /^(?:(?:단기|장기|장단기|유동성|유동|비유동|원화|외화)*(?:금융기관)?(?:차입금|차입부채)(?:\(사채(?:포함|제외)\))?(?:의(?:비)?유동성대체부분)?|(?:유동성|유동|비유동|단기|장기|일반|전환|교환|신주인수권부|전자단기)*사채|(?:유동|비유동|장기|단기)?차입금(?:및|과)사채|사채(?:및|과)차입금|기업어음)$/;
 const leaseName = /^(?:유동성|유동|비유동|금융|단기|장기)?리스부채$/;
 
 const allBorrowings = /^(?:총)?(?:차입금\(사채포함\)|차입금(?:및|과)사채|사채(?:및|과)차입금)(?:합계|총계)?$/;
@@ -686,6 +686,77 @@ export function peerFundingBalances(tables: ReturnType<typeof peerNoteTables>, f
   return loans==null&&leases==null ? null : {loans,leases};
 }
 
+/** Validate the explicitly reported total of financing liabilities and its ending components. */
+export function peerFundingNoteBalances(tables: ReturnType<typeof peerNoteTables>, face: { loans:number[]; leases:number[] }) {
+  const found = { loans:new Set<number>(),leases:new Set<number>(),maximum:new Set<number>() };
+  const totalName = /^재무활동에서(?:생기는|발생하는)부채합계$/;
+  const nonDebt = /^(?:예수보증금|임대보증금|보증금|파생상품부채|파생상품|미지급배당금|배당금지급채무|비지배지분부채)$/;
+  const sum = (values:number[]) => values.reduce((total,n)=>total+n,0);
+  for(const {context,rows:source} of tables){
+    const title = nameOf(context.slice(context.lastIndexOf(">")+1));
+    const scale = unitScale(context);
+    if(!scale||!/^재무활동에서(?:생기는|발생하는)부채의(?:조정|변동).*당(?:분기|반기|기)\(단위:/.test(title))continue;
+    const opening=source.findIndex(row=>/^(?:재무활동에서(?:생기는|발생하는))?기초(?:부채|잔액)?$/.test(n(row[0]??"")));
+    const closing=source.findIndex(row=>/^(?:재무활동에서(?:생기는|발생하는))?(?:기말|분기말|반기말)(?:부채|잔액)?$/.test(n(row[0]??"")));
+    const columns=source[opening-1];
+    const rows=columns&&closing>opening+1&&columns.slice(1).some(cell=>totalName.test(n(cell)))&&
+      source.slice(opening,closing+1).every(row=>row.length===columns.length) ?
+      [["","기초",...source.slice(opening+1,closing).map(row=>row[0]),"기말"],
+        ...columns.slice(1).map((cell,i)=>[cell,...source.slice(opening,closing+1).map(row=>row[i+1])])] : source;
+    const header=rows.findIndex(row=>/^(?:기말|분기말|반기말)(?:부채|잔액)?$/.test(n(row.at(-1)??"")) &&
+      row.some(cell=>/^기초(?:부채|잔액)?$/.test(n(cell))));
+    if(header<0)continue;
+    const first=rows[header].findIndex(cell=>/^기초(?:부채|잔액)?$/.test(n(cell)));
+    const width=rows[header].length-first;
+    const positions=rows.slice(header+1).flatMap(row=>{
+      const label=n(row.slice(0,-width).filter(Boolean).at(-1)??"");
+      if(!label || noteAmount(row.at(-1))==null)return [];
+      return [{label,values:row.slice(-width).map(noteAmount)}];
+    });
+    const totals=positions.filter(row=>totalName.test(row.label));
+    const parts=positions.filter(row=>!totalName.test(row.label));
+    const numbers=(row:typeof parts[number])=>row.values as number[];
+    if(totals.length!==1 || !parts.length || positions.some(row=>row.values.length!==width||
+      row.values.some(n=>n==null)||row.values.at(-1)!<0))continue;
+    const tolerance=(count:number)=>scale===1?0:(count+1)/2;
+    if(positions.some(row=>Math.abs(sum(numbers(row).slice(0,-1))-numbers(row).at(-1)!)>tolerance(width-1)))continue;
+    const combined=numbers(totals[0]).at(-1)!;
+    if(Math.abs(sum(parts.map(row=>numbers(row).at(-1)!))-combined)>tolerance(parts.length))continue;
+    const valuesFor=(pattern:RegExp)=>parts.filter(row=>pattern.test(row.label)).map(row=>numbers(row).at(-1)!*scale);
+    const loans=valuesFor(debtName), leases=valuesFor(leaseName);
+    if(!loans.length&&!leases.length)continue;
+    const covers = (type:"loans"|"leases", parts:number[]) => {
+      const reported=face[type].filter(Boolean);
+      if(!reported.length)return true;
+      const unused=[...parts];
+      if(reported.every(value=>{
+        const index=unused.findIndex(part=>Math.abs(value-part)<= (scale===1?0:scale/2));
+        if(index<0)return false;
+        unused.splice(index,1);
+        return true;
+      }))return true;
+      return Math.abs(sum(reported)-sum(parts))<=tolerance(parts.length)*scale;
+    };
+    if(loans.length&&covers("loans",loans)&&parts.every(row=>debtName.test(row.label)||leaseName.test(row.label)||
+      nonDebt.test(row.label)||numbers(row).at(-1)===0)) {
+      const reported=sum(face.loans);
+      found.loans.add(reported&&Math.abs(reported-sum(loans))<=tolerance(loans.length)*scale?reported:sum(loans));
+    }
+    if(leases.length&&covers("leases",leases)){
+      const reported=sum(face.leases);
+      found.leases.add(reported&&Math.abs(reported-sum(leases))<=tolerance(leases.length)*scale?reported:sum(leases));
+    }
+    // Some financial notes contain an unclassified balance. Its carrying amount
+    // still belongs in the upper bound if the full roll-forward covers the face.
+    if(covers("loans",loans)&&covers("leases",leases)&&(face.loans.some(Boolean)||face.leases.some(Boolean))){
+      const total=combined*scale;
+      found.maximum.add(scale===1?total:total+Math.ceil(scale/2));
+    }
+  }
+  const unique=(values:Set<number>)=>values.size===1?values.values().next().value??null:null;
+  return {loans:unique(found.loans),leases:unique(found.leases),maximum:unique(found.maximum)};
+}
+
 export function peerLeaseBalance(tables: ReturnType<typeof peerNoteTables>, face: number[]) {
   const known = new Set<number>();
   const balance = face.reduce((sum,value) => sum + value,0);
@@ -783,22 +854,104 @@ export function peerLoansAndBonds(tables: ReturnType<typeof peerNoteTables>, fac
   return matches ? balance : null;
 }
 
+export function peerSeparateLoanAndBondNotes(tables: ReturnType<typeof peerNoteTables>, face:{loans:number[];bonds:number[]}, annual:boolean) {
+  if(!face.loans.some(Boolean)||!face.bonds.some(Boolean))return null;
+  const loans=new Set<number>(), bonds=new Set<number>();
+  const sum=(values:number[])=>values.reduce((acc,value)=>acc+value,0);
+  for(const {rows,context} of tables){
+    const title=nameOf(context.slice(context.lastIndexOf(">")+1));
+    if(!(annual?/당기(?:말)?\(단위:/:/당(?:분기|반기)말\(단위:/).test(title))continue;
+    const scale=unitScale(context);
+    if(!scale)continue;
+    const fallsWithin=(a:number,b:number,count:number)=>Math.abs(a-b)<=(scale===1?0:scale*(count+1)/2);
+    if(/^사채의(?:구성내역|내역)/.test(title)){
+      const header=rows.findIndex(row=>/^장부금액합계$/.test(n(row.at(-1)??""))&&row.some(cell=>/^총장부금액$/.test(n(cell))));
+      if(header<0)continue;
+      const parts=rows.slice(header+1).filter(row=>row.slice(0,-1).some(cell=>/^(?:유동성|비유동|유동|단기|장기|전환|교환|신주인수권부|일반)*사채$/.test(n(cell))));
+      if(!parts.length||rows.slice(header+1).some(row=>!parts.includes(row)&&noteAmount(row.at(-1))!=null&&
+        !/^(?:사채)?합계$/.test(n(row[0]??""))))continue;
+      const amounts=parts.map(row=>row.slice(-rows[header].length+1).map(noteAmount));
+      if(amounts.some(row=>row.some(n=>n==null)||row.at(-1)!<0 ||
+        !fallsWithin(sum(row.slice(0,-1) as number[])*scale,row.at(-1)!*scale,row.length-1)))continue;
+      const total=sum(amounts.map(row=>row.at(-1)!))*scale;
+      if(fallsWithin(total,sum(face.bonds),amounts.length))bonds.add(sum(face.bonds));
+    }else if(/^차입금의(?:구성내역|내역)/.test(title)){
+      const parts=rows.flatMap(row=>{
+        const kind=n(row[0]??"");
+        const value=noteAmount(row[1]);
+        return row.length===2 && value!=null && value>=0 ? [{kind,value:value*scale}] : [];
+      });
+      if(parts.length!==4)continue;
+      const [short,current,subtotal,long]=parts;
+      if(!/^단기차입금$/.test(short.kind)||!/^유동성장기차입금$/.test(current.kind)||
+        !/^유동성?합계$/.test(subtotal.kind)||!/^장기차입금$/.test(long.kind)||
+        !fallsWithin(short.value+current.value,subtotal.value,2))continue;
+      const known=face.loans.filter(Boolean);
+      if (known.length<2||!known.every(value=>[short,current,long].some(item=>fallsWithin(value,item.value,1))))continue;
+      loans.add(subtotal.value+long.value);
+    }
+  }
+  return loans.size===1&&bonds.size===1 ? loans.values().next().value!+bonds.values().next().value! : null;
+}
+
+/** Use aggregate carrying-amount tags and ignore instrument, fair-value and maturity dimensions. */
+export function peerTaggedDebtNotes(xml:string, scope:Scope, year:number, quarter:number, face:{loans:number[];leases:number[]}) {
+  const notes=peerNoteSection(xml,scope);
+  const period=quarter===4?"FY":quarter===3?"TQA":quarter===2?"HY":"FQ";
+  const base=`CFY${year}e${period}_ifrs-full_ConsolidatedAndSeparateFinancialStatementsAxis_ifrs-full_${scope==="CFS"?"Consolidated":"Separate"}Member`;
+  const carrying="_ifrs-full_CarryingAmountAccumulatedDepreciationAmortisationAndImpairmentAndGrossCarryingAmountAxis_dart_ReportedAmountMember";
+  const values={loan:[] as {won:number;scale:number}[],lease:[] as {won:number;scale:number}[],
+    current:[] as {won:number;scale:number}[],noncurrent:[] as {won:number;scale:number}[]};
+  for(const row of notes.matchAll(/<TR\b[^>]*>([\s\S]*?)<\/TR>/gi)){
+    if(!/(?:Borrowings|LeaseLiabilities)"/.test(row[1]))continue;
+    const labels=[...row[1].matchAll(/<(?:TH|TD)\b[^>]*>([\s\S]*?)<\/(?:TH|TD)>/gi)].map(cell=>n(clean(cell[1])));
+    const kindByCode:Record<string,keyof typeof values>={LeaseLiabilities:"lease",CurrentLeaseLiabilities:"current",
+      NoncurrentLeaseLiabilities:"noncurrent",Borrowings:"loan"};
+    for(const cell of row[1].matchAll(/<TE\b([^>]*)>([^<>]+)<\/TE>/gi)){
+      const code=cell[1].match(/\bACODE="ifrs-full_(\w+)"/)?.[1]??"";
+      const kind=kindByCode[code];
+      if(!kind)continue;
+      const context=cell[1].match(/\bACONTEXT="([^"]+)"/)?.[1];
+      if(context!==base&&context!==base+carrying)continue;
+      if(kind==="loan"&&!labels.some(item=>allBorrowings.test(item)))continue;
+      if(kind==="lease"&&!labels.some(item=>/^리스부채$|^리스부채의장부금액$|^리스부채합계$/.test(item)))continue;
+      const decimal=cell[1].match(/\bADECIMAL="(0|-3|-6)"/)?.[1];
+      const reported=amount(clean(cell[2]));
+      if(decimal==null||reported==null||reported<0)continue;
+      const scale=10**-Number(decimal);
+      values[kind].push({won:reported*scale,scale});
+    }
+  }
+  const sum=(values:number[])=>values.reduce((acc,value)=>acc+value,0);
+  function consistent(candidates:{won:number;scale:number}[], balances:number[]){
+    const exact=[...candidates].sort((a,b)=>a.scale-b.scale)[0];
+    if(!exact || candidates.some(item=>Math.abs(item.won-exact.won)>(item.scale===1&&exact.scale===1?0:(item.scale+exact.scale)/2)))return null;
+    const total=sum(balances);
+    if(total>exact.won+(exact.scale===1?0:exact.scale/2))return null;
+    return total>0&&Math.abs(total-exact.won)<=(exact.scale===1?0:exact.scale/2)?total:exact.won;
+  }
+  const current=consistent(values.current,[]),noncurrent=consistent(values.noncurrent,[]);
+  const lease=consistent(values.lease,face.leases);
+  const classified=current!=null&&noncurrent!=null ? current+noncurrent : null;
+  const joined=classified!=null&&classified>=sum(face.leases)?classified:null;
+  return {loans:consistent(values.loan,face.loans),leases:lease??joined};
+}
+
 /** Read carrying balances from current-period notes whose displayed components reconcile. */
-export function peerDebtCarryingBalances(tables: ReturnType<typeof peerNoteTables>, face: { loans: number[]; leases: number[] }) {
+export function peerDebtCarryingBalances(tables: ReturnType<typeof peerNoteTables>, face: { loans: number[]; leases: number[] }, annual=false) {
   const balances = { loans: [] as { value: number; tolerance: number }[], leases: [] as { value: number; tolerance: number }[] };
   const sum = (values: number[]) => values.reduce((total, value) => total + value, 0);
   const term = /^(?:유동|비유동|유동성)?(?:장기|단기)?리스부채$/;
-  const debtTotal = /^(?:차입금\(사채포함\)|차입금및사채|사채및차입금)(?:합계)?$/;
   const other = /^(?:(?:유동|비유동|단기|장기)?(?:매입채무|매입채무및기타채무|기타채무|기타지급채무|미지급금|미지급비용|보증금|임대보증금|예수보증금|파생상품금융부채|파생금융부채|파생상품부채|예수금|계약부채|선수금|선수수익))$/;
   for (const { rows, context } of tables) {
     const heading = nameOf(context.slice(context.lastIndexOf(">") + 1));
-    if (!/당(?:분기|반기|기)말\(단위:/.test(heading)) continue;
+    if (!(annual?/당기(?:말)?\(단위:/:/당(?:분기|반기)말\(단위:/).test(heading)) continue;
     const scale = unitScale(context);
     if (!scale) continue;
     const debtNote = /^(?:차입금(?:에대한세부정보|의(?:구성내역|내역)|의?구성|의?내역)|차입금및사채의?(?:내역|구성))/.test(heading);
     const leaseNote = /^리스부채의유동및비유동구분/.test(heading);
-    const category = /^(?:범주별금융부채|금융부채의범주별공시|금융부채의장부금액과공정가치)/.test(heading);
-    const capital = /^자본(?:관리|위험관리)/.test(heading);
+    const category = /^(?:범주별금융부채|금융부채의범주별공시|금융부채의장부금액과공정가치|금융부채의공시)/.test(heading);
+    const capital = /^자본(?:관리|위험관리|조달비율)/.test(heading);
     if (!debtNote && !leaseNote && !category && !capital) continue;
     if (rows.slice(0, 4).flat().some(cell => /만기합계|할인되지않은/.test(n(cell)))) continue;
     const lines = rows.flatMap(row => {
@@ -815,14 +968,19 @@ export function peerDebtCarryingBalances(tables: ReturnType<typeof peerNoteTable
         tolerance: tolerance(components.length)});
     };
     if (capital) {
-      const explicit = lines.filter(line => debtTotal.test(line.label.replace(/\([A-Z]\)$/,"")));
+      const explicit = lines.filter(line => allBorrowings.test(line.label.replace(/\([A-Z]\)$/,"")));
       const leaseIncluded = rows.some(row => /(?:총차입금|차입금\(사채포함\)).{0,35}리스부채.{0,8}포함/.test(nameOf(row.join(" "))));
       const assetsOrEquity = lines.some(line => /^(?:자본|자본총계|현금및현금성자산|현금및예치금)(?:\([A-Z]\))?$/.test(line.label));
       if (explicit.length === 1 && !leaseIncluded && assetsOrEquity) add("loans",explicit[0].value,[explicit[0].value]);
     } else if (debtNote) {
-      const explicit = lines.filter(line => debtTotal.test(line.label));
-      const parts = lines.filter(line => debtName.test(line.label) && !debtTotal.test(line.label));
+      const explicit = lines.filter(line => allBorrowings.test(line.label));
+      const parts = lines.filter(line => debtName.test(line.label) && !allBorrowings.test(line.label));
       const total = explicit.length === 1 ? explicit[0] : lines.find(line => /^(?:차입금|장부금액)?(?:총계|합계)$/.test(line.label));
+      if (explicit.length===1 && explicit[0].value>0 && face.loans.some(Boolean) &&
+        Math.abs(sum(face.loans)-explicit[0].value*scale)<=tolerance(face.loans.length)) {
+        add("loans",explicit[0].value,face.loans);
+        continue;
+      }
       if (!total || !parts.length || Math.abs(sum(parts.map(line => line.value)) - total.value) * scale > tolerance(parts.length)) continue;
       // A loans-only disclosure cannot establish that the issuer has no bonds.
       if (!explicit.length && !parts.some(line => /사채/.test(line.label)) &&
@@ -837,6 +995,21 @@ export function peerDebtCarryingBalances(tables: ReturnType<typeof peerNoteTable
         add("leases",total[0].value,[current[0].value,noncurrent[0].value]);
     } else {
       const matrix = rows[0];
+      const byKind = matrix?.length >= 3 && /^(?:금융부채의종류|금융부채의범주|금융부채|)합계$/.test(n(matrix.at(-1)??"")) &&
+        rows.slice(1).find(row => row.length===matrix.length&&/^금융부채(?:장부금액)?$/.test(n(row[0]??"")));
+      if (byKind) {
+        const parts = matrix.slice(1,-1).map((label,i)=>({label:n(label),value:noteAmount(byKind[i+1])}));
+        const total = noteAmount(byKind.at(-1));
+        if (total!=null && parts.every(part=>part.label&&part.value!=null&&part.value>=0) &&
+          Math.abs(sum(parts.map(part=>part.value!))-total)*scale<=tolerance(parts.length)) {
+          const lease = parts.filter(part=>term.test(part.label));
+          const loan = parts.filter(part=>debtName.test(part.label));
+          if(lease.length && lease.every(part=>/^리스부채$/.test(part.label)) && lease.length===1)
+            add("leases",lease[0].value!,[lease[0].value!]);
+          if(loan.length && parts.every(part=>part.value===0||term.test(part.label)||debtName.test(part.label)||other.test(part.label)))
+            add("loans",sum(loan.map(part=>part.value!)),loan.map(part=>part.value!));
+        }
+      }
       const carryingColumn = matrix?.findIndex(cell => /^상각후원가(?:로)?측정(?:하는)?금융부채(?:범주)?$/.test(n(cell))) ?? -1;
       const otherColumn = matrix?.findIndex(cell => /^(?:당기손익)?공정가치(?:로)?측정(?:하는)?금융부채$/.test(n(cell))) ?? -1;
       if (matrix?.length===3 && carryingColumn>0 && otherColumn>0 && rows.slice(1).every(row=>row.length===3)) {

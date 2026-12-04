@@ -70,6 +70,13 @@ describe("시프트업 가치투자", () => {
     expect(analyzeValue(data, "CFS", "ttm", marketDate)?.shareholderReturn).toBe(0);
   });
 
+  it("uses a reconciled financing liability limit only for an EV multiple upper bound", () => {
+    const filing={...annual,cash:100,loansAndBonds:null,leases:0,financingDebtMaximum:30};
+    const data={...saved,reports:[filing],market:{...saved.market!,marketCap:1_000}};
+    expect(analyzeValue(data,"CFS","annual",marketDate)).toMatchObject({debt:null,ev:null,evMultiple:null,evMultipleMaximum:9.3});
+    expect(analyzeValue({...data,reports:[{...filing,leases:40}]},"CFS","annual",marketDate)?.evMultipleMaximum).toBeNull();
+  });
+
   it("매각예정자산으로 분류된 현금을 분기 대사에 반영한다", () => {
     const withReclassification = { ...saved, reports: [annual, earlier, { ...latest,
       current: { ...latest.current, closingCash: 185, heldForSaleCash: -5 } }] };

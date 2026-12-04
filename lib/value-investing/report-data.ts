@@ -20,5 +20,6 @@ export function supplementSameValueFiling(report: ValueReport, evidence: ValueRe
   const prior = report.prior && evidence.prior ? supplementFlow(report.prior, evidence.prior) ?? report.prior : report.prior ?? evidence.prior;
   const result = { ...report, current, prior };
   for (const key of balanceFields) result[key] ??= evidence[key];
+  if(evidence.financingDebtMaximum!=null)result.financingDebtMaximum ??= evidence.financingDebtMaximum;
   return result;
 }

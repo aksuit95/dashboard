@@ -118,7 +118,9 @@ export function analyzeValue(publication: ValuePublication, scope: Scope, basis:
   const rate = publication.rate?.date === marketDate ? publication.rate : null;
   const fcfYield = ratio(fcf, market?.marketCap ?? null, 100);
   const ev = subtract(completeSum(market?.marketCap ?? null, debt), cashProducts);
-  const evCeiling = cashProducts == null ? subtract(completeSum(market?.marketCap ?? null, debt), cashProductsMinimum) : null;
+  const debtMaximum = report.financingDebtMaximum!=null && report.financingDebtMaximum >=
+    (report.loansAndBonds??0)+(report.leases??0) ? report.financingDebtMaximum : null;
+  const evCeiling = ev==null ? subtract(completeSum(market?.marketCap ?? null, debt ?? debtMaximum), cashProducts ?? cashProductsMinimum) : null;
   const payout = (key: "dividends" | "buybacks") => {
     // A verified zero full-year gross cash payment also bounds its year-to-date subset at zero.
     const fullYear = inputs.length === 3 ? inputs[0].statement.flows[key] : null;

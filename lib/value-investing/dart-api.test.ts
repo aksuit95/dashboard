@@ -1,10 +1,25 @@
 import { describe, expect, it } from "vitest";
 import { needsOperatingReceiptOriginal, normalizeApiReport, type ApiAccount } from "./dart-api";
-import { detailedPeerCashAdjustments, peerCashOutflows, peerDebtCarryingBalances, peerFinancialProducts, peerFundingBalances, peerIntangibleCashPurchase, peerLiabilityCategories, peerOperatingReceipts, peerZeroFundingBalances } from "./dart";
+import { detailedPeerCashAdjustments, peerCashOutflows, peerDebtCarryingBalances, peerFinancialProducts, peerFundingBalances, peerFundingNoteBalances, peerIntangibleCashPurchase, peerLiabilityCategories, peerOperatingReceipts, peerZeroFundingBalances } from "./dart";
 import { supplementSameValueFiling } from "./report-data";
 
 const now = new Date("2026-12-02T04:00:00Z");
 const corpCode = "01234567";
+
+it("reconciles current financing liabilities but keeps unclassified debt out of exact borrowing", () => {
+  const note = { context: "재무활동에서 생기는 부채의 조정에 관한 공시 당분기 (단위 : 천원)", rows: [
+    ["", "", "기초", "차입", "상환", "기말"],
+    ["재무활동에서 생기는 부채", "리스 부채", "0", "0", "0", "0"],
+    ["단기차입금", "2,000,000", "2,000,000", "(2,000,000)", "2,000,000"],
+    ["기타금융부채", "839,800", "0", "0", "839,800"],
+    ["재무활동에서 생기는 부채 합계", "2,839,800", "2,000,000", "(2,000,000)", "2,839,800"],
+  ] };
+  expect(peerFundingNoteBalances([note], {loans:[2_000_000_000],leases:[]})).toEqual({loans:null,leases:0,maximum:2_839_800_500});
+  expect(peerFundingNoteBalances([note], {loans:[2_000_000_000,10_000_000],leases:[]}).maximum).toBeNull();
+  note.rows[3][0] = "임대보증금";
+  expect(peerFundingNoteBalances([note], {loans:[2_000_000_000],leases:[]}).loans).toBe(2_000_000_000);
+  expect(peerFundingNoteBalances([{...note,context:note.context.replace("당분기","전분기")}],{loans:[2_000_000_000],leases:[]}).maximum).toBeNull();
+});
 
 it("accepts current, whole-balance zero disclosures in the selected scope", () => {
   const note = `<TITLE>3. 연결재무제표 주석</TITLE>

@@ -39,6 +39,7 @@ export type ValueReport = {
   current: StatementFlow; prior: StatementFlow | null;
   cash: number | null; shortProducts: number | null; longProducts: number | null;
   loansAndBonds: number | null; leases: number | null;
+  financingDebtMaximum?: number;
   audit: AuditLine[]; source?: "DART_API" | "DART_ARCHIVE";
 };
 export type ValuePublication = {
