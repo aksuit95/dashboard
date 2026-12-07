@@ -70,8 +70,21 @@ describe("Cloudflare workflow calendars", () => {
     expect(dueChecks(time("02:50", "2026-12-06")).some(round => round.check.kind === "events")).toBe(true);
     expect(dueChecks(time("09:20")).find(x => x.check.kind === "indicators").inputs.scope).toBe("indexes-and-proxy");
     expect(dueChecks(time("18:20", "2026-12-25")).some(x => x.check.kind === "radar")).toBe(false);
-    expect(dueChecks(time("20:20", "2026-12-06")).find(x => x.check.kind === "etf").check.date).toBe("2026-12-04");
     expect(dueChecks(time("20:20", "2027-01-04")).some(x => x.check.kind === "short")).toBe(false);
+  });
+
+  it("only backs up the morning ETF round for the preceding KRX session", () => {
+    const etf = (clock, day) => dueChecks(time(clock, day)).find(round => round.check.kind === "etf");
+    expect(etf("10:25", "2026-12-07")).toMatchObject({
+      original: time("10:05", "2026-12-07"),
+      check: { date: "2026-12-04" },
+      inputs: { scheduled_backup: true },
+    });
+    expect(etf("10:25", "2026-11-20").check.date).toBe("2026-11-19");
+    expect(etf("10:25", "2026-12-28").check.date).toBe("2026-12-24");
+    expect(etf("10:25", "2026-12-25")).toBeUndefined();
+    expect(etf("10:25", "2026-12-06")).toBeUndefined();
+    for (const clock of ["10:20", "10:50", "20:20"]) expect(etf(clock)).toBeUndefined();
   });
 
   it("checks Treasury first at 11:20 KST and reuses the same US date after midnight ET", () => {

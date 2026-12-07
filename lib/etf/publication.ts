@@ -12,8 +12,8 @@ export async function readEtfPublication(): Promise<Publication> {
   catch (e) { if ((e as NodeJS.ErrnoException).code === "ENOENT") return structuredClone(emptyPublication); throw e; }
 }
 async function save(p: Publication) { await fs.mkdir(path.dirname(publicationPath), { recursive: true }); const tmp = `${publicationPath}.${process.pid}.tmp`; try { await fs.writeFile(tmp, JSON.stringify(p, null, 2) + "\n"); await fs.rename(tmp, publicationPath); } finally { await fs.unlink(tmp).catch(() => undefined); } }
-export async function collectEtf(now = new Date()) {
-  const expected = reviewedCloseSession(now), p = await readEtfPublication(), errors: string[] = [];
+export async function collectEtf(now = new Date(), expected = reviewedCloseSession(now)) {
+  const p = await readEtfPublication(), errors: string[] = [];
   // Existing v1 snapshots were exclusively TIGER 396500.
   for (const snapshot of p.snapshots) snapshot.etfCode ??= "396500";
   p.version = 2;

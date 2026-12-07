@@ -30,7 +30,7 @@ export function SemiconductorBoard({ publication, expected }: { publication: Pub
   }
   const latestCommonDate = latestDataTime(publication.snapshots.map(snapshot => snapshot.asOf));
   const commonUpdatedAt = latestDataTime(publication.snapshots.filter(snapshot => snapshot.asOf === latestCommonDate).map(snapshot => snapshot.collectedAt));
-  return <div className="mx-auto max-w-5xl"><div className="mb-6"><p className="text-xs font-semibold tracking-[0.18em] text-emerald-400">ETF HOLDINGS LAB</p><h1 className="mt-3 text-2xl font-bold">반도체 ETF</h1><p className="mt-2 text-sm text-zinc-400">국내 반도체 ETF 6개의 구성 변화를 비교합니다.</p></div>
+  return <div className="mx-auto max-w-5xl"><div className="mb-6"><p className="text-xs font-semibold tracking-[0.18em] text-emerald-400">ETF HOLDINGS LAB</p><h1 className="mt-3 text-2xl font-bold">반도체 ETF</h1><p className="mt-2 text-sm text-zinc-400">국내 반도체 ETF 6개의 구성 변화를 비교합니다. KRX 거래일 10:05 KST에 직전 거래일 자료 수집을 시작합니다.</p></div>
     <DataFreshness basis={etf ? board.latest?.asOf : latestCommonDate} updatedAt={etf ? board.latest?.collectedAt : commonUpdatedAt}
       basisDetail="KRX ETF 구성 공시" />
     <div className="mb-5 flex flex-wrap gap-2" aria-label="ETF 선택"><button onClick={()=>setSelected("common")} aria-pressed={selected === "common"} className={`rounded-lg px-3 py-2 text-sm ${selected === "common" ? "bg-emerald-400 font-bold text-[#0c1813]" : "bg-white/5 text-zinc-300"}`}>공통 수량 변화</button>{semiconductorEtfs.map(e=><button key={e.code} onClick={()=>setSelected(e.code)} aria-pressed={selected === e.code} className={`rounded-lg px-3 py-2 text-sm ${selected === e.code ? "bg-emerald-400 font-bold text-[#0c1813]" : "bg-white/5 text-zinc-300"}`}>{e.name}</button>)}</div>

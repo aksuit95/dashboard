@@ -1,7 +1,7 @@
 name: Publish ETF holdings history
 on:
   schedule:
-    - cron: '0 11 * * *' # 20:00 KST daily
+    - cron: '5 1 * * 1-5' # Weekdays at 10:05 KST; the collector skips KRX holidays.
   workflow_dispatch:
     inputs:
       scheduled_backup:
@@ -32,6 +32,7 @@ jobs:
         env:
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
+          ETF_SCHEDULED_COLLECTION: ${{ (github.event_name == 'schedule' || inputs.scheduled_backup == true) && '1' || '0' }}
           ETF_VERIFY_SOURCE: ${{ github.event_name == 'workflow_dispatch' && inputs.scheduled_backup != true && '1' || '0' }}
         run: npm run etf-holdings:export
       - name: Publish snapshots and collection status

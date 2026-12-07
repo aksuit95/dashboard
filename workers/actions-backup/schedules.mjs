@@ -1,5 +1,6 @@
 import { CALENDAR_YEAR, KR_HOLIDAYS, KR_UNCONFIRMED, US_EARLY_CLOSE, US_HOLIDAYS, US_TREASURY_HOLIDAYS, krxCloseTime } from "../../config/market-calendar.ts";
 import { calendarCollectionTime } from "../../config/calendar-collection.ts";
+import { etfCollectionTime } from "../../config/etf-collection.ts";
 
 export const cron = "*/5 * * * *";
 const minuteMs = 60_000;
@@ -59,9 +60,11 @@ export function dueChecks(scheduledTime) {
     add("market-alerts", "market-alerts", at(21, 10), { kind: "alerts", cutoff: eveningCheck }, { inputs: { skip_if_fresh: true } });
   }
 
-  if (minute >= at(20, 20) && minute < at(20, 45)) {
-    const expected = closeCompleted ? date : krReviewed(date) ? precedingKr() : null;
-    if (expected) add("etf-holdings-daily", "etf-holdings-publication", at(20), { kind: "etf", date: expected }, {
+  const etfRound = at(etfCollectionTime.hour, etfCollectionTime.minute);
+  const etfReviewed = day => krReviewed(day) || krxCloseTime(day) === "16:30";
+  if (minute >= etfRound + 20 && minute < etfRound + 45 && businessDay(date) && !krHoliday(date) && etfReviewed(date)) {
+    const expected = lastTradingDay(dayBefore(date), krHoliday, etfReviewed);
+    if (expected) add("etf-holdings-daily", "etf-holdings-publication", etfRound, { kind: "etf", date: expected }, {
       inputs: { scheduled_backup: true },
     });
   }

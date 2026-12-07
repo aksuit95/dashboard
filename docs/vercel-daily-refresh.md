@@ -8,6 +8,7 @@
 | 한국 프록시 종가·섹터·미너비니·시가총액 | 평일 16:00 · Worker 설치 시 16:20 보완 확인 | GitHub Actions `sector-daily.yml` · Cloudflare Worker `dashboard-sector-close-backup` |
 | 증시자금·신용융자·국내 주식형 펀드 | 평일 18:30. 미반영 지표는 19:30·20:30과 21:20에 재시도 | Windows 작업 `Dashboard FreeSIS Market Liquidity`, GitHub Actions `market-liquidity-kofia.yml` (21:20) |
 | 코스피·코스닥 지수와 주간 파생 통계 | 평일 18:30 | GitHub Actions `market-liquidity-daily.yml` |
+| ETF 보유종목·발행 좌수·순자산 | KRX 거래일 10:05에 직전 거래일 자료 수집 | GitHub Actions `etf-holdings-daily.yml` |
 | CNN 공포·탐욕 지수 | 매일 오전 10시 | Vercel Cron `/api/cron/fear-greed` (`0 1 * * *`, UTC) |
 
 국내 종가 보완 Worker는 저장소 운영 브랜치의 `data/sectors/board.json` 기준일과 국내 종가 워크플로의 대기·실행 상태를 확인합니다. 당일 섹터 자료가 이미 커밋되어 있거나 해당 워크플로가 진행 중이면 건너뜁니다. 휴장일, 16:20까지 정규장이 끝나지 않은 날, 상태를 확인할 수 없는 경우도 건너뜁니다. 배포 설정은 `workers/sector-close-backup/wrangler.toml`에 있습니다. GitHub의 해당 저장소에만 적용되는 Actions 읽기·쓰기 토큰을 Worker secret `GITHUB_WORKFLOW_TOKEN`으로 추가합니다. 연도별 KRX 캘린더를 갱신할 때 Worker도 다시 배포합니다.
@@ -43,7 +44,7 @@ ADR 일봉의 최신 종가가 비어 있으면 Yahoo의 `regularMarketPrice`만
 | `market-liquidity-kofia.yml` | 평일 21:40 | 직전 완료 거래일의 FreeSIS 여섯 지표와 정상 조회 시각 |
 | `short-selling-daily.yml`, `short-selling-kosdaq150-daily.yml` | 평일 각각 20:20·20:30 | 각 시장의 공매도 거래 기준일 |
 | `market-alerts.yml` | 평일 21:30 | 20:10 이후 시장경보 스냅샷 |
-| `etf-holdings-daily.yml` | 매일 20:20 | 완료 KRX 거래일의 정상 수집 기록 |
+| `etf-holdings-daily.yml` | KRX 거래일 10:25 | 직전 KRX 거래일의 정상 수집 기록 |
 | `pension-disclosures.yml` | 매일 18:50 | 해당 월 DART 공시 조회 완료 시각 |
 | `events-daily.yml` | 매일 02:50 | 한국·미국 전체 피드의 당일 회차 갱신 시각과 수집 오류 |
 | `proxy-us-close.yml` | 뉴욕 16:45·17:45, 조기 폐장일은 13:45도 확인 | ADR·환율의 뉴욕 거래일 |
