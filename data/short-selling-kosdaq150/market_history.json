@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "0d8a14cb2a3b9eb794b5",
-  "as_of": "2026-12-04",
-  "collected_at": "2026-12-05T04:40:34.702220+09:00",
+  "dataset_id": "82d83adfd5a412cb6793",
+  "as_of": "2026-12-07",
+  "collected_at": "2026-12-07T20:32:24.806809+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-04",
+  "period_start": "2025-12-07",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -21,48 +21,6 @@
     "ratio": "percent_0_100"
   },
   "rows": [
-    {
-      "date": "2025-12-04",
-      "session_status": "trading",
-      "index_close": 1605.63,
-      "short_value": 183361391909,
-      "trading_value": 4221605010852,
-      "short_volume": 3876797,
-      "volume": 82296528,
-      "short_value_ratio_pct": 4.343404734399683,
-      "short_volume_ratio_pct": 4.710766169868066,
-      "expected_count": 150,
-      "observed_count": 150,
-      "coverage": "complete"
-    },
-    {
-      "date": "2025-12-05",
-      "session_status": "trading",
-      "index_close": 1580.75,
-      "short_value": 249235363315,
-      "trading_value": 7183055770902,
-      "short_volume": 3252575,
-      "volume": 95606372,
-      "short_value_ratio_pct": 3.4697678991249528,
-      "short_volume_ratio_pct": 3.4020483488276283,
-      "expected_count": 150,
-      "observed_count": 150,
-      "coverage": "complete"
-    },
-    {
-      "date": "2025-12-06",
-      "session_status": "no_observation",
-      "index_close": null,
-      "short_value": null,
-      "trading_value": null,
-      "short_volume": null,
-      "volume": null,
-      "short_value_ratio_pct": null,
-      "short_volume_ratio_pct": null,
-      "expected_count": null,
-      "observed_count": null,
-      "coverage": "unavailable"
-    },
     {
       "date": "2025-12-07",
       "session_status": "no_observation",
@@ -5141,6 +5099,48 @@
       "volume": 117793053,
       "short_value_ratio_pct": 5.5933755238355936,
       "short_volume_ratio_pct": 4.984585126594859,
+      "expected_count": 150,
+      "observed_count": 150,
+      "coverage": "complete"
+    },
+    {
+      "date": "2026-12-05",
+      "session_status": "no_observation",
+      "index_close": null,
+      "short_value": null,
+      "trading_value": null,
+      "short_volume": null,
+      "volume": null,
+      "short_value_ratio_pct": null,
+      "short_volume_ratio_pct": null,
+      "expected_count": null,
+      "observed_count": null,
+      "coverage": "unavailable"
+    },
+    {
+      "date": "2026-12-06",
+      "session_status": "no_observation",
+      "index_close": null,
+      "short_value": null,
+      "trading_value": null,
+      "short_volume": null,
+      "volume": null,
+      "short_value_ratio_pct": null,
+      "short_volume_ratio_pct": null,
+      "expected_count": null,
+      "observed_count": null,
+      "coverage": "unavailable"
+    },
+    {
+      "date": "2026-12-07",
+      "session_status": "trading",
+      "index_close": 1155.87,
+      "short_value": 195078706385,
+      "trading_value": 3349640665335,
+      "short_volume": 4601705,
+      "volume": 81189807,
+      "short_value_ratio_pct": 5.823869658732186,
+      "short_volume_ratio_pct": 5.667835865159773,
       "expected_count": 150,
       "observed_count": 150,
       "coverage": "complete"
