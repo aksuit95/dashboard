@@ -473,6 +473,7 @@ function NowSurgeTable({ surge, market, state, loading, failed }: {
               <th scope="col" className={`${leaderColumn} text-left`}>종목</th>
               <th scope="col" className={leaderColumn}>현재가</th>
               <th scope="col" aria-sort="descending" className={leaderColumn}>5분 상승률</th>
+              <th scope="col" className={leaderColumn} title="직전 거래일 KRX 정규장 종가 대비">당일 등락률</th>
               <th scope="col" className={leaderColumn}>5분 거래대금</th>
               <th scope="col" className={leaderColumn}>1분 흐름</th>
               <th scope="col" className={leaderColumn}>시세 시각</th>
@@ -480,7 +481,7 @@ function NowSurgeTable({ surge, market, state, loading, failed }: {
           </thead>
           <tbody role="rowgroup" className="block divide-y divide-white/[0.06] border-t border-white/[0.08] @min-[34rem]:table-row-group @min-[34rem]:border-t-0">
             {rows.map(stock => <NowSurgeRow key={stock.code} stock={stock} />)}
-            {!rows.length && <EmptyRow columns={6} text={compared
+            {!rows.length && <EmptyRow columns={7} text={compared
               ? `최근 5분간 +${MARKET_LIVE_SURGE_PCT}% 이상 상승한 종목이 없습니다.`
               : "최근 5분간 비교에 필요한 장중 시세가 쌓이면 급등 종목을 찾습니다."} />}
           </tbody>
@@ -500,10 +501,10 @@ function NowSurgeRow({ stock }: { stock: MarketLiveSurgeRow }) {
       </th>
       <LeaderValue label="현재가">
         {formatNumber(stock.price, 0)}원
-        <span className="block text-[10px] text-zinc-400">전일 {percent(stock.changePct)}</span>
         {stock.changeFromOpen != null && <span className="block text-[10px] text-zinc-400">시가 {percent(stock.changeFromOpen)}</span>}
       </LeaderValue>
       <LeaderValue label="5분 상승률" tone="font-semibold text-rose-400">{percent(stock.change5m)}</LeaderValue>
+      <LeaderValue label="당일 등락률" tone={`font-semibold ${direction(stock.changePct)}`}>{percent(stock.changePct)}</LeaderValue>
       <LeaderValue label="5분 거래대금">
         {stock.turnover5m == null ? "—" : `${formatCompact(stock.turnover5m, "")}원`}
         <span className={`block text-[10px] ${turnoverSurge ? "font-semibold text-amber-200" : "text-zinc-400"}`}>
