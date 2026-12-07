@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { krxCloseTime } from "@/config/market-calendar";
 import type { ChangeBoard } from "./board";
 import { codePattern, finite, positive, type ScoreSource } from "./rank";
-import { rankScoreChanges, type ScoreDay } from "./recommendations";
+import { rankScoreChanges, withRecommendationStreaks, type ScoreDay } from "./recommendations";
 
 export const scorePath = "data/stock-changes/scores.json";
 export type ScorePublication = { version: 1; exchange: "KRX"; priceTime: "15:30 KST"; sessions: ScoreDay[] };
@@ -89,7 +89,9 @@ export async function loadScoreChanges(board: ChangeBoard) {
     const recommendations = rankScoreChanges(current, previous);
     if (date === board.date && !recommendations.buy.length && !recommendations.sell.length &&
         !current.coverage.flow.length && !current.coverage.short.length && dates.length > 1) continue;
-    return { date, previous: previous.date, capturedAt: current.capturedAt, reconstructed: Boolean(current.reconstructedAt), recommendations };
+    return { date, previous: previous.date, capturedAt: current.capturedAt, reconstructed: Boolean(current.reconstructedAt),
+      streakAvailable: previous.previous !== null && days.has(previous.previous),
+      recommendations: withRecommendationStreaks(recommendations, current, days) };
   }
-  return { date: null, previous: null, capturedAt: null, reconstructed: false, recommendations: rankScoreChanges(null, null) };
+  return { date: null, previous: null, capturedAt: null, reconstructed: false, streakAvailable: false, recommendations: rankScoreChanges(null, null) };
 }

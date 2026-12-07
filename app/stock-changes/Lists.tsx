@@ -22,12 +22,16 @@ function Evidence({ signal }: { signal: Signal }) {
 
 function Rows({ rows }: { rows: Recommendation[] }) {
   return <ol className="divide-y divide-white/10">
-    {rows.map(({ side, stock, rank, score, previousScore, scoreChange, supportCount, reasons, opposing, trend }) => {
+    {rows.map(({ side, stock, rank, score, previousScore, scoreChange, supportCount, reasons, opposing, trend, streak }) => {
       return <li key={stock.code} value={rank} className="grid grid-cols-[1.75rem_minmax(0,1fr)] gap-x-2 px-4 py-3.5 sm:px-5">
         <span aria-label={`${rank}위`} className="text-sm font-semibold tabular-nums text-zinc-400">{rank}</span>
         <div>
           <div className="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-1">
-            <div className="flex flex-wrap items-baseline gap-x-2"><StockChartButton code={stock.code} name={stock.name} /><span className="text-xs text-zinc-400">{stock.code}</span></div>
+            <div className="flex flex-wrap items-baseline gap-x-2">
+              <StockChartButton code={stock.code} name={stock.name} /><span className="text-xs text-zinc-400">{stock.code}</span>
+              {streak && <span className={`text-xs font-medium tabular-nums ${side === "buy" ? colors.up : colors.down}`}
+                title={`${streak.since}부터 확인된 시장 전체 상위 10개 기록`}>{side === "buy" ? "매수" : "매도"} {streak.days}거래일 연속</span>}
+            </div>
             <span className={`text-sm font-semibold tabular-nums ${side === "buy" ? colors.up : colors.down}`}>{signed(scoreChange, "점")}</span>
           </div>
           <p className="mt-1 flex flex-wrap gap-x-2 text-xs tabular-nums text-zinc-300">
@@ -62,12 +66,15 @@ function Rows({ rows }: { rows: Recommendation[] }) {
   </ol>;
 }
 
-export function RecommendationList({ side, rows, onlyConfirmed }: { side: RecommendationSide; rows: Recommendation[]; onlyConfirmed: boolean }) {
+export function RecommendationList({ side, rows, onlyConfirmed, streakAvailable }: {
+  side: RecommendationSide; rows: Recommendation[]; onlyConfirmed: boolean; streakAvailable: boolean;
+}) {
   const label = side === "buy" ? "매수" : "매도";
+  const recurring = rows.filter(row => row.streak).length;
   return <section aria-labelledby={`recommendation-${side}`} className={panel}>
     <div className="flex items-baseline justify-between gap-3 border-b border-white/10 px-4 py-3.5 sm:px-5">
       <h2 id={`recommendation-${side}`} className={`text-lg font-semibold ${side === "buy" ? colors.up : colors.down}`}>{label}</h2>
-      <span className="text-xs tabular-nums text-zinc-400">{rows.length}종목</span>
+      <span className="text-xs tabular-nums text-zinc-400">{rows.length}종목 · {streakAvailable ? `연속 ${recurring}종목` : "연속 기록 대기"}</span>
     </div>
     <Rows rows={rows} />
     {!rows.length && <p className={empty}>{onlyConfirmed ? "미너비니 추세 확인을 충족한 종목이 없습니다." : "점수 변화 기준을 충족한 종목이 없습니다."}</p>}

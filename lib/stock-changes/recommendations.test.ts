@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Direction, RankedStock, Signal } from "./rank";
-import { rankScoreChanges, recommendationLimit, type ScoreDay } from "./recommendations";
+import { rankScoreChanges, recommendationLimit, withRecommendationStreaks, type ScoreDay } from "./recommendations";
 
 const yesterday = "2026-12-03";
 const today = "2026-12-04";
@@ -59,5 +59,46 @@ describe("KRX recommendation score changes", () => {
     const result = rankScoreChanges(day(today, [stock("000001", today, "up"), technical]), previous);
     expect(result.sell).toEqual([]);
     expect(result.buy.map(row => [row.stock.code, row.score, row.scoreChange, row.stock.minervini?.vcp])).toEqual([["000002", 27, 27, true]]);
+  });
+});
+
+describe("recommendation streaks", () => {
+  it("counts KRX sessions across a weekend and restarts after an absent or opposite rank", () => {
+    const codes = ["000001", "000002", "000003", "000004"];
+    const base = day("2026-12-02", [], codes);
+    const thu = day(yesterday, [
+      stock("000001", yesterday, "up"), stock("000002", yesterday, "down"),
+      stock("000003", yesterday, "down"), stock("000004", yesterday, "up"),
+    ]);
+    const fri = day(today, [
+      stock("000001", today, "up", 14), stock("000002", today, "up", 14),
+      stock("000003", today, "down", 14), stock("000004", today, "up"),
+    ]);
+    const monday = "2026-12-07";
+    const mon = { ...day(monday, [
+      stock("000001", monday, "up", 16), stock("000002", monday, "up", 16),
+      stock("000003", monday, "down", 16), stock("000004", monday, "up", 16),
+    ]), previous: today };
+    const history = new Map([base, thu, fri].map(snapshot => [snapshot.date, snapshot]));
+    const result = withRecommendationStreaks(rankScoreChanges(mon, fri), mon, history);
+    expect(Object.fromEntries(result.buy.map(row => [row.stock.code, row.streak]))).toEqual({
+      "000001": { days: 3, since: yesterday }, "000002": { days: 2, since: today }, "000004": undefined,
+    });
+    expect(result.sell[0].streak).toEqual({ days: 3, since: yesterday });
+  });
+
+  it("counts only the default top ten and stops at a missing archived session", () => {
+    const codes = Array.from({ length: 11 }, (_, i) => String(i + 1).padStart(6, "0"));
+    const candidate = codes.at(-1)!;
+    const base = day("2026-12-02", [], codes);
+    const previous = day(yesterday, codes.map(code => stock(code, yesterday, "up", code === candidate ? 12 : 18)));
+    const current = day(today, [stock(candidate, today, "up", 18), stock(codes[0], today, "up", 20)]);
+    const ranked = rankScoreChanges(current, previous);
+    const result = withRecommendationStreaks(ranked, current, new Map([[base.date, base], [previous.date, previous]]));
+    expect(result.buy.map(row => [row.stock.code, row.streak])).toEqual([
+      [candidate, undefined], [codes[0], { days: 2, since: yesterday }],
+    ]);
+    const gap = withRecommendationStreaks(ranked, current, new Map([[previous.date, previous]]));
+    expect(gap.buy.every(row => row.streak === undefined)).toBe(true);
   });
 });

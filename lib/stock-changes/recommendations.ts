@@ -14,6 +14,7 @@ export type Recommendation = {
   reasons: Signal[];
   opposing?: Signal;
   trend?: TrendConfirmation;
+  streak?: { days: number; since: string };
 };
 
 export type ScoreDay = {
@@ -124,4 +125,35 @@ export function rankScoreChanges(current: ScoreDay | null, previous: ScoreDay | 
 export function shortlistRecommendations(rows: Recommendation[], onlyConfirmed: boolean) {
   return (onlyConfirmed ? rows.filter(row => row.trend?.state === "confirmed") : rows).slice(0, recommendationLimit)
     .map((row, i) => ({ ...row, rank: i + 1 }));
+}
+
+export function withRecommendationStreaks(
+  ranked: Record<RecommendationSide, Recommendation[]>, current: ScoreDay, history: ReadonlyMap<string, ScoreDay>,
+) {
+  const sides = ["buy", "sell"] as const;
+  const active = {
+    buy: new Set(ranked.buy.slice(0, recommendationLimit).map(row => row.stock.code)),
+    sell: new Set(ranked.sell.slice(0, recommendationLimit).map(row => row.stock.code)),
+  };
+  const streaks = new Map<string, NonNullable<Recommendation["streak"]>>();
+  let day = current;
+  while (active.buy.size || active.sell.size) {
+    const past = day.previous ? history.get(day.previous) : undefined;
+    const before = past?.previous ? history.get(past.previous) : undefined;
+    if (!past || !before || past.date >= day.date || before.date >= past.date) break;
+    const previous = rankScoreChanges(past, before);
+    for (const side of sides) {
+      const codes = new Set(previous[side].slice(0, recommendationLimit).map(row => row.stock.code));
+      for (const code of active[side]) {
+        if (codes.has(code)) streaks.set(code, { days: (streaks.get(code)?.days ?? 1) + 1, since: past.date });
+        else active[side].delete(code);
+      }
+    }
+    day = past;
+  }
+  const annotate = (row: Recommendation) => {
+    const streak = streaks.get(row.stock.code);
+    return streak ? { ...row, streak } : row;
+  };
+  return { buy: ranked.buy.map(annotate), sell: ranked.sell.map(annotate) };
 }
