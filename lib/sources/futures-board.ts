@@ -1,6 +1,7 @@
 import { parseDecimal } from "@/lib/sources/proxy-board";
 import { loadNightFutures } from "@/lib/sources/night-futures";
 import { marketLiveGlobalQuotes } from "@/config/market-live-global";
+import { localDate, shiftDate, zonedTime } from "@/lib/market/market-hours";
 
 /** 글로벌 시장 카드. 해외 지표는 Yahoo, 코스피200 주간은 Naver, 야간은 PreKOSPI 수집 기록. */
 
@@ -13,6 +14,7 @@ export type MarketCard = {
   change: number | null;
   changePct: number | null;
   session: "live" | "open" | "break" | "pre" | "unknown" | "closed" | "missing";
+  openUntil?: number;
   tradedAt?: string;
   delayed?: boolean;
   sourceName?: string;
@@ -113,30 +115,56 @@ export function clockSession(tradedAtMs: number | null, nowMs: number): "live" |
 
 /** Exchange sessions and quote freshness are independent. Vendor periods guard against holidays. */
 export function asiaMarketSession(symbol: string, period: YahooChartQuote["regularSession"], now: Date): MarketCard["session"] {
+  return asiaMarketStatus(symbol, period, now).session;
+}
+
+function asiaMarketStatus(symbol: string, period: YahooChartQuote["regularSession"], now: Date): Pick<MarketCard, "session" | "openUntil"> {
   const japan = symbol === "^N225";
   const taiwan = symbol === "^TWII";
   const hongKong = symbol === "^HSI" || symbol === "HSTECH.HK";
   const india = symbol === "^NSEI";
+  const timeZone = japan ? "Asia/Tokyo" : taiwan ? "Asia/Taipei" : india ? "Asia/Kolkata" : hongKong ? "Asia/Hong_Kong" : "Asia/Shanghai";
   const parts = new Intl.DateTimeFormat("en-CA", {
-    timeZone: japan ? "Asia/Tokyo" : taiwan ? "Asia/Taipei" : india ? "Asia/Kolkata" : hongKong ? "Asia/Hong_Kong" : "Asia/Shanghai",
+    timeZone,
     weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23",
   }).formatToParts(now);
   const read = (key: string) => parts.find((part) => part.type === key)?.value;
-  if (read("weekday") === "Sat" || read("weekday") === "Sun") return "closed";
+  if (read("weekday") === "Sat" || read("weekday") === "Sun") return { session: "closed" };
   const minute = Number(read("hour")) * 60 + Number(read("minute"));
   // https://www.twse.com.tw/en/about/company/service.html
   // https://english.sse.com.cn/start/trading/schedule/
   // https://www.jpx.co.jp/english/equities/trading/domestic/01.html
   const start = taiwan || japan ? 540 : india ? 555 : 570;
   const end = japan || india ? 930 : taiwan ? 810 : hongKong ? 960 : 900;
-  if (minute >= end) return "closed";
-  // A missing or stale period cannot establish whether today is a trading day.
-  if (!period || period.endMs <= now.getTime() || period.startMs - now.getTime() > 24 * 60 * 60 * 1000) return "unknown";
-  if (minute < start) return "pre";
-  if (now.getTime() < period.startMs) return "unknown";
-  if (hongKong && minute >= 720 && minute < 780) return "break";
-  if (!taiwan && !india && !hongKong && minute >= 690 && minute < (japan ? 750 : 780)) return "break";
-  return "open";
+  if (minute >= end) return { session: "closed" };
+  const date = localDate(now.getTime(), timeZone);
+  if (!period || localDate(period.startMs, timeZone) !== date) return { session: "unknown" };
+  if (now.getTime() >= period.endMs) return { session: "closed" };
+  if (minute < start) return { session: "pre" };
+  if (now.getTime() < period.startMs) return { session: "unknown" };
+  const lunchStart = taiwan || india ? end : hongKong ? 720 : 690;
+  const lunchEnd = japan ? 750 : 780;
+  if (minute >= lunchStart && minute < lunchEnd) return { session: "break" };
+  const boundary = minute < lunchStart ? lunchStart : end;
+  return { session: "open", openUntil: Math.min(period.endMs, zonedTime(date, boundary, timeZone)) };
+}
+
+function cmeEquityStatus(tradedAt: number | null, now: number): Pick<MarketCard, "session" | "openUntil"> {
+  const zone = "America/Chicago";
+  const date = localDate(now, zone);
+  const weekday = new Date(`${date}T12:00:00Z`).getUTCDay();
+  const afternoonPause = zonedTime(date, 15 * 60 + 15, zone);
+  const afternoonResume = zonedTime(date, 15 * 60 + 30, zone);
+  const close = zonedTime(date, 16 * 60, zone);
+  const reopen = zonedTime(date, 17 * 60, zone);
+  if (weekday === 6 || (weekday === 0 && now < reopen) || (weekday === 5 && now >= close)) return { session: "closed" };
+  if (now >= afternoonPause && now < reopen && (now < afternoonResume || now >= close)) return { session: "break" };
+  const evening = now >= reopen;
+  const start = evening ? reopen : now >= afternoonResume ? afternoonResume : zonedTime(shiftDate(date, -1), 17 * 60, zone);
+  const end = evening ? zonedTime(shiftDate(date, 1), 15 * 60 + 15, zone) : now < afternoonPause ? afternoonPause : close;
+  // The vendor's futures period can start at midnight even on Sunday. Require a recent print in the actual session.
+  if (tradedAt == null || tradedAt < start || tradedAt > now || now - tradedAt >= FRESH_MS) return { session: "unknown" };
+  return { session: "open", openUntil: Math.min(end, tradedAt + FRESH_MS) };
 }
 
 /** Vendor periods include local DST and trading-day adjustments; missing periods stay unknown. */
@@ -217,13 +245,14 @@ async function yahooCard(
     const quote = parseYahooChartQuote(payload);
     if (!quote) return blank(spec, "응답에 시세가 없습니다.");
     const isAsia = asiaSpec.some((item) => item.id === spec.id);
-    const session = isAsia ? asiaMarketSession(spec.id, quote.regularSession, now)
-      : spec.session === "cash" ? vendorCashSession(quote.regularSession, now, spec.timeZone)
-      : spec.session === "us-cash" ? usCashSession(now) : clockSession(quote.tradedAtMs, now.getTime());
+    const status = isAsia ? asiaMarketStatus(spec.id, quote.regularSession, now)
+      : range === "1d" && futuresSpec.some(item => item.id === spec.id) ? cmeEquityStatus(quote.tradedAtMs, now.getTime())
+      : { session: spec.session === "cash" ? vendorCashSession(quote.regularSession, now, spec.timeZone)
+        : spec.session === "us-cash" ? usCashSession(now) : clockSession(quote.tradedAtMs, now.getTime()) };
     return {
-      ...spec, price: quote.price, change: quote.change, changePct: quote.changePct, session,
+      ...spec, price: quote.price, change: quote.change, changePct: quote.changePct, ...status,
       ...(quote.tradedAtMs == null ? {} : { tradedAt: new Date(quote.tradedAtMs).toISOString() }),
-      delayed: session === "open" && (quote.tradedAtMs == null || now.getTime() - quote.tradedAtMs > FRESH_MS),
+      delayed: status.session === "open" && (quote.tradedAtMs == null || now.getTime() - quote.tradedAtMs > FRESH_MS),
     };
   } catch {
     return blank(spec, "조회에 실패했습니다.");

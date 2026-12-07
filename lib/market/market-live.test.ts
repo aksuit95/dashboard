@@ -1,8 +1,18 @@
 import { describe, expect, it } from "vitest";
-import { summarizeMarketLiveStocks, type MarketLiveMember, type MarketLiveQuote } from "./market-live";
+import { marketLiveIndexExtremes, summarizeMarketLiveStocks, type MarketLiveMember, type MarketLiveQuote } from "./market-live";
 
 const asOf = "2026-11-20T10:00:00+09:00";
 const cutoff = Date.parse(asOf) - 90_000;
+
+it("compares both chart extremes with the same verified previous close", () => {
+  const points = [99, 103, 96, 100].map(value => ({ time: asOf, value }));
+  expect(marketLiveIndexExtremes(points, 100)).toEqual({
+    high: { value: 103, changePct: 3 },
+    low: { value: 96, changePct: -4 },
+  });
+  expect(marketLiveIndexExtremes(points, null)?.high).toEqual({ value: 103, changePct: null });
+  expect(marketLiveIndexExtremes([], 100)).toBeUndefined();
+});
 
 describe("market live buy strength", () => {
   it("keeps twenty candidates per market for each regular-session closing ranking", () => {

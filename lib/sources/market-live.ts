@@ -5,7 +5,7 @@ import { latestDataTime } from "@/lib/format";
 import { KR_CSAT_2026, krxCloseTime } from "@/config/market-calendar";
 import { hasMarketLiveClosingBasis, marketLiveTradingWindow, resolveMarketLiveSession } from "@/lib/market/market-live-session";
 import {
-  MARKET_LIVE_POLL_MS, MARKET_LIVE_STALE_MS, marketLiveChange, marketLiveSymbols, summarizeMarketLiveStocks,
+  MARKET_LIVE_POLL_MS, MARKET_LIVE_STALE_MS, marketLiveChange, marketLiveIndexExtremes, marketLiveSymbols, summarizeMarketLiveStocks,
   type MarketLiveBoardData, type MarketLiveClosingSnapshot, type MarketLiveIndex, type MarketLiveMember, type MarketLiveQuote, type MarketLiveSymbol,
 } from "@/lib/market/market-live";
 import { requestKrxOpenApi } from "@/lib/sources/krx-openapi";
@@ -257,7 +257,10 @@ async function collectBoard(session: Session): Promise<MarketLiveBoardData> {
     const changePct = marketLiveChange(price, base ?? undefined);
     const points = isClosed ? live.points.filter(point => Date.parse(point.time) < closeAt) : live.points;
     if (isClosed && price != null) points.push({ time: closedStamp, value: price });
-    return { symbol, price, asOf, changePct, turnover: isClosed ? null : live.turnover, breadth: isClosed ? null : live.breadth, points };
+    return {
+      symbol, price, asOf, changePct, turnover: isClosed ? null : live.turnover,
+      breadth: isClosed ? null : live.breadth, points, extremes: marketLiveIndexExtremes(points, base),
+    };
   });
   let regularCloses: Awaited<ReturnType<typeof loadMarketLiveRegularCloses>> | undefined;
   if (state === "closed" && standardClose && baselineDate) {

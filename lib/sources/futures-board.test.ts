@@ -79,6 +79,29 @@ describe("선물·매크로 시세", () => {
     });
   });
 
+  it("expires the compact market lights at the exchange break, and keeps them off during the break", async () => {
+    const quotesAt = (now: string) => loadMarketLiveGlobalQuotes(async input => {
+      const id = decodeURIComponent(new URL(String(input)).pathname.split("/").at(-1)!);
+      const day = "2026-11-02";
+      const start = Date.parse(day + (id === "^N225" ? "T00:00:00Z" : "T01:30:00Z")) / 1000;
+      return Response.json({ chart: { result: [{ meta: {
+        regularMarketPrice: 100, regularMarketTime: Date.parse(now) / 1000 - 60,
+        currentTradingPeriod: { regular: { start, end: Date.parse(day + "T07:00:00Z") / 1000 } },
+      } }] } });
+    }, new Date(now));
+    const beforeLunch = await quotesAt("2026-11-02T02:29:00Z");
+    expect(beforeLunch.find(quote => quote.id === "^N225")).toMatchObject({
+      session: "open", openUntil: Date.parse("2026-11-02T02:30:00Z"),
+    });
+    expect((await quotesAt("2026-11-02T02:30:00Z")).find(quote => quote.id === "^N225")).toMatchObject({ session: "break" });
+
+    const beforeCmePause = await quotesAt("2026-11-02T21:14:00Z");
+    expect(beforeCmePause[0]).toMatchObject({ session: "open", openUntil: Date.parse("2026-11-02T21:15:00Z") });
+    expect((await quotesAt("2026-11-02T21:20:00Z"))[0]).toMatchObject({ session: "break" });
+    expect((await quotesAt("2026-11-02T22:20:00Z"))[1]).toMatchObject({ session: "break" });
+    expect((await quotesAt("2026-11-07T10:00:00Z"))[1]).toMatchObject({ session: "closed" });
+  });
+
   it("네이버 선물 장마감과 등락을 읽는다", () => {
     expect(parseNaverFuturesQuote({
       closePrice: "915.10",

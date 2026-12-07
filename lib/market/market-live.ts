@@ -14,6 +14,10 @@ export type MarketLiveIndex = {
   turnover: number | null;
   breadth: { advancers: number; decliners: number; unchanged: number } | null;
   points: { time: string; value: number }[];
+  extremes?: {
+    high: { value: number; changePct: number | null };
+    low: { value: number; changePct: number | null };
+  };
 };
 export type MarketLiveSector = { name: string; changePct: number | null; up: number; compared: number; total: number; asOf: string | null };
 export type MarketLiveStock = {
@@ -86,6 +90,21 @@ export type MarketLiveResponse = Omit<MarketLiveBoardData, "rotationStocks" | "s
 
 export function marketLiveChange(price: number | null, close: number | undefined): number | null {
   return price != null && close != null && close > 0 ? (price - close) * 100 / close : null;
+}
+
+export function marketLiveIndexExtremes(points: MarketLiveIndex["points"], previousClose: number | null) {
+  let high = -Infinity;
+  let low = Infinity;
+  for (const { value } of points) {
+    if (!Number.isFinite(value) || value <= 0) continue;
+    high = Math.max(high, value);
+    low = Math.min(low, value);
+  }
+  if (low === Infinity) return undefined;
+  return {
+    high: { value: high, changePct: marketLiveChange(high, previousClose ?? undefined) },
+    low: { value: low, changePct: marketLiveChange(low, previousClose ?? undefined) },
+  };
 }
 
 export function summarizeMarketLiveStocks(

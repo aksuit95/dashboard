@@ -147,6 +147,17 @@ function IndexCard({ symbol, index, loading, closed, session }: {
             </>}
           </dl>
         )}
+        {index?.extremes && (
+          <dl aria-label="장중 차트 고점과 저점, 전 거래일 KRX 정규장 종가 대비" className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs tabular-nums">
+            {([["고점", index.extremes.high], ["저점", index.extremes.low]] as const).map(([label, point]) => (
+              <div key={label} className="flex items-baseline gap-1.5">
+                <dt className="text-zinc-400">{label}</dt>
+                <dd className="font-medium">{formatNumber(point.value)} <span className={`ml-0.5 ${direction(point.changePct)}`}>{percent(point.changePct)}</span></dd>
+              </div>
+            ))}
+            <div className="text-zinc-400"><dt className="sr-only">등락률 기준</dt><dd>전 거래일 종가 대비</dd></div>
+          </dl>
+        )}
       </div>
       {index && session && index.points.length > 0 ? (
         <IntradayChart symbol={symbol} points={index.points} change={change} closing={closing} session={session} />
