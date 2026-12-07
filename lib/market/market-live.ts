@@ -34,12 +34,14 @@ export type MarketLiveBuyStrengthStock = MarketLiveStock & {
   marketCap: number;
   buyStrengthPct: number;
 };
+export const krxCloseVerification = "KRX_1530_PRICE_VOLUME";
 export type MarketLiveClosingSnapshot = {
   date: string;
   baselineDate: string;
   basis: "KRX_REGULAR_CLOSE";
+  verification: typeof krxCloseVerification;
   collectedAt: string;
-  stocks: { code: string; price: number; turnover: number; baselineClose?: number; marketCap?: number }[];
+  stocks: { code: string; price: number; volume: number; turnover: number; baselineClose?: number; marketCap?: number }[];
 };
 export type MarketLiveMember = Pick<MarketLiveStock, "code" | "name" | "market"> & { sector: Sector };
 export type MarketLiveQuote = Pick<MarketLiveStock, "code" | "price" | "turnover" | "asOf"> & { openPrice?: number };

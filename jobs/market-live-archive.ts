@@ -2,7 +2,7 @@ import { setTimeout as sleep } from "node:timers/promises";
 import { localDate } from "@/lib/market/market-hours";
 import { recordMarketLiveArchive } from "@/lib/sources/market-live-archive";
 import { exportMarketLivePublication } from "@/lib/sources/market-live-publication";
-import { loadMarketLiveBoard, marketLiveTradingWindow } from "@/lib/sources/market-live";
+import { collectMarketLiveClosingSnapshot, marketLiveTradingWindow } from "@/lib/sources/market-live";
 import { readMarketLiveClose, saveMarketLiveClose, withinClosingCapture } from "@/lib/sources/market-live-close";
 import { MARKET_LIVE_POLL_MS, type MarketLiveClosingSnapshot } from "@/lib/market/market-live";
 
@@ -12,19 +12,24 @@ const nextCapture = (time: number) => (Math.floor((time - captureOffset) / minut
 
 async function captureClose(date: string, closeAt: number) {
   if (readMarketLiveClose(date)) return;
-  let best: MarketLiveClosingSnapshot | undefined;
-  for (const delay of [Math.max(0, closeAt + captureOffset - Date.now()), 17_000, 20_000]) {
+  const stocks = new Map<string, MarketLiveClosingSnapshot["stocks"][number]>();
+  let latest: MarketLiveClosingSnapshot | undefined;
+  for (const offset of [60_000, 105_000, 170_000, 240_000]) {
+    const delay = Math.max(0, closeAt + offset - Date.now());
     if (!withinClosingCapture(Date.now() + delay, closeAt)) break;
     if (delay) await sleep(delay);
-    const board = await loadMarketLiveBoard().catch(() => null);
-    const snapshot = board?.closingSnapshot;
+    const result = await collectMarketLiveClosingSnapshot(new Set(stocks.keys())).catch(() => null);
+    const snapshot = result?.snapshot;
     if (snapshot?.date !== date) continue;
-    if (!best || snapshot.stocks.length > best.stocks.length) best = snapshot;
-    if (snapshot.stocks.length === board?.breadth.total) break;
+    latest = snapshot;
+    for (const stock of snapshot.stocks) stocks.set(stock.code, stock);
+    if (stocks.size === result?.total) break;
   }
-  if (best) {
-    saveMarketLiveClose(best);
-    console.log(`${best.collectedAt} KRX 정규장 마감 거래대금 저장 · ${date} · ${best.stocks.length}종목`);
+  if (latest) {
+    saveMarketLiveClose({ ...latest, stocks: [...stocks.values()].sort((a, b) => a.code.localeCompare(b.code)) });
+    console.log(`${latest.collectedAt} KRX 15:30 종가·누적 거래량 교차검증 거래대금 저장 · ${date} · ${stocks.size}종목`);
+  } else {
+    console.error(`${new Date().toISOString()} KRX 15:30 검증 거래대금 없음 · ${date}`);
   }
 }
 

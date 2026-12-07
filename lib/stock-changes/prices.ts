@@ -224,6 +224,7 @@ export async function loadPrices(date: string, now: Date, savedPairs?: SavedPric
     Object.assign(stock, closingTurnovers(stock.code, stock.close, trades));
   }
   const verified = [...securities.values()].filter(stock => positive(stock.close)).length;
+  const confirmedTurnover = [...securities.values()].filter(stock => positive(stock.turnover)).length;
   const turnoverCount = [...securities.values()].filter(stock => positive(stock.turnover) && (stock.priorTurnovers?.length ?? 0) >= 2).length;
   const sources: SourceStatus[] = [
     { name: "KRX 정규장 종가", href: "/market-live", date: verified ? date : null, state: verified ? "used" : "missing",
@@ -236,8 +237,9 @@ export async function loadPrices(date: string, now: Date, savedPairs?: SavedPric
       state: exactRadar ? "used" : snapshot ? "context" : "missing", detail: exactRadar ? "당일 종가와 검증된 과거 이력" :
         snapshot ? "검증된 과거 이력과 종목 목록에 사용" : "검증된 저장 자료 없음" },
     { name: "KRX 정규장 거래대금", href: "/market-live", date: captures[0]?.date ?? null, observedAt: captures[0]?.collectedAt,
-      state: turnoverCount ? "used" : "missing", detail: turnoverCount ?
-        `당일과 직전 3거래일 중 2일 이상 확인 · ${turnoverCount.toLocaleString("ko-KR")}종목` : "당일과 과거를 함께 비교할 수 있는 마감 저장 자료 없음" },
+      state: turnoverCount ? "used" : confirmedTurnover ? "context" : "missing", detail: confirmedTurnover ?
+        `당일 15:30 확정 ${confirmedTurnover.toLocaleString("ko-KR")}종목 · 과거 거래대금과 비교 가능 ${turnoverCount.toLocaleString("ko-KR")}종목`
+        : "15:30 종가·누적 거래량과 일치하는 당일 거래대금 확인 대기" },
   ];
   return { stocks: [...securities.values()], previous, dates, sources, verified };
 }

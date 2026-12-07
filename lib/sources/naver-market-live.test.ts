@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { fetchNaverLiveIndex, fetchNaverLiveStocks } from "./naver-market-live";
+import { fetchNaverLiveIndex, fetchNaverLiveStocks, fetchNaverRegularClosingStocks } from "./naver-market-live";
 
 const date = "2026-11-18";
 const openAt = Date.parse(`${date}T09:00:00+09:00`);
@@ -43,6 +43,34 @@ describe("Naver KRX intraday stocks", () => {
     expect(result.failedBatches).toBe(1);
     expect(result.quotes.map(row => row.code)).toEqual(["000100"]);
     expect(fetcher).toHaveBeenCalledTimes(2);
+  });
+});
+
+describe("Naver KRX regular closing turnover", () => {
+  it("requires the exact 15:30 price and cumulative volume on the KRX minute chart", async () => {
+    const at = closeAt + 60_000;
+    const atClose = `${date}T15:30:00+09:00`;
+    const quote = (code: string, volume: number) => ({ ...stock(code, atClose), accumulatedTradingVolume: String(volume) });
+    const codes = ["005930", "000660", "035420", "005380", "066570"];
+    const fetcher = vi.fn<typeof fetch>().mockImplementation(async url => {
+      const match = String(url).match(/\/item\/(\d+)/);
+      if (!match) return Response.json({ domesticKrx: {
+        "005930": quote("005930", 200),
+        "000660": { ...quote("000660", 100), currentPrice: "119000" },
+        "035420": quote("035420", 100),
+        "005380": quote("005380", 200),
+      }, domesticNxt: { "066570": quote("066570", 200) } });
+      const code = match[1];
+      return Response.json({
+        code, stockExchangeType: "KRX", infoType: "item", periodType: "day", tradeBaseAt: "20261118",
+        priceInfos: [
+          { localDateTime: "20261118151900", currentPrice: 119000, accumulatedTradingVolume: 100 },
+          { localDateTime: code === "005380" ? "20261118154000" : "20261118153000", currentPrice: 120000, accumulatedTradingVolume: 200 },
+        ],
+      });
+    });
+    expect(await fetchNaverRegularClosingStocks(codes, { date, openAt, closeAt, now: at }, fetcher))
+      .toEqual([{ code: "005930", price: 120000, volume: 200, turnover: 250000000 }]);
   });
 });
 

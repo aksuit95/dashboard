@@ -6,6 +6,7 @@ const baselineDate = "2026-11-19";
 const closeStamp = `${date}T15:30:00+09:00`;
 const sources = vi.hoisted(() => ({
   fetchStocks: vi.fn(),
+  fetchClosingStocks: vi.fn(),
   readPublication: vi.fn(),
   readCaps: vi.fn(),
   requestKrx: vi.fn(),
@@ -14,6 +15,7 @@ const sources = vi.hoisted(() => ({
 
 vi.mock("./naver-market-live", () => ({
   fetchNaverLiveStocks: sources.fetchStocks,
+  fetchNaverRegularClosingStocks: sources.fetchClosingStocks,
   fetchNaverLiveIndex: async () => ({ price: null, asOf: null, points: [] }),
 }));
 vi.mock("./market-live-publication", () => ({ readMarketLivePublication: sources.readPublication }));
@@ -49,32 +51,38 @@ afterEach(() => {
 });
 
 describe("regular-session closing stock strength", () => {
-  it("uses the closing print and keeps stale, after-hours, and mismatched prices out of the ranking", async () => {
+  it("keeps a legacy unchecked capture out of closed-market prices and turnover", async () => {
     vi.setSystemTime(new Date(`${date}T15:31:00+09:00`));
-    sources.fetchStocks.mockResolvedValue({ failedBatches: 0, quotes: [
-      { code: "005930", price: 110, turnover: 5_000, asOf: closeStamp },
-      { code: "000660", price: 110, turnover: 8_000, asOf: `${date}T15:29:59+09:00` },
-      { code: "035420", price: 110, turnover: 9_000, asOf: `${date}T15:40:00+09:00` },
-      { code: "035720", price: 112, turnover: 7_000, asOf: closeStamp },
-    ] });
+    sources.readPublication.mockReturnValue({ closingSnapshot: {
+      date, baselineDate, basis: "KRX_REGULAR_CLOSE", collectedAt: `${date}T15:30:08+09:00`,
+      stocks: [{ code: "005930", price: 110, turnover: 5_000 }],
+    } });
     const { loadMarketLiveBoard } = await import("./market-live");
     const result = await loadMarketLiveBoard();
 
     expect(result.state).toBe("closed");
-    expect(result.buyStrengthLeaders).toEqual([expect.objectContaining({
-      code: "005930", price: 110, turnover: 5_000, marketCap: 100_000, buyStrengthPct: 5,
-      asOf: new Date(closeStamp).toISOString(),
-    })]);
+    expect(result.buyStrengthLeaders).toEqual([]);
     expect(result.leaders).toHaveLength(4);
-    expect(result.closingSnapshot?.stocks.map(stock => stock.code)).toEqual(["005930"]);
+    expect(result.closingSnapshot).toBeUndefined();
+    expect(sources.fetchStocks).not.toHaveBeenCalled();
+  });
+
+  it("lets the scheduled collector publish only rows returned by exact 15:30 verification", async () => {
+    vi.setSystemTime(new Date(`${date}T15:31:00+09:00`));
+    sources.fetchClosingStocks.mockResolvedValue([{ code: "005930", price: 110, volume: 50, turnover: 5_000 }]);
+    const { collectMarketLiveClosingSnapshot } = await import("./market-live");
+    const result = await collectMarketLiveClosingSnapshot(new Set(["000660"]));
+    expect(sources.fetchClosingStocks).toHaveBeenCalledWith(["005930", "035420", "035720"], expect.objectContaining({ date }));
+    expect(result).toMatchObject({ total: 4, snapshot: { date, baselineDate, verification: "KRX_1530_PRICE_VOLUME",
+      stocks: [{ code: "005930", price: 110, volume: 50, turnover: 5_000, baselineClose: 100, marketCap: 100_000 }] } });
   });
 
   it("reuses the verified snapshot and its previous-session capitalization on a non-trading day", async () => {
     vi.setSystemTime(new Date("2026-11-21T10:00:00+09:00"));
     sources.readCaps.mockResolvedValue(null);
     const closingSnapshot: MarketLiveClosingSnapshot = {
-      date, baselineDate, basis: "KRX_REGULAR_CLOSE", collectedAt: `${date}T15:31:00+09:00`,
-      stocks: [{ code: "005930", price: 110, turnover: 9_000, baselineClose: 100, marketCap: 100_000 }],
+      date, baselineDate, basis: "KRX_REGULAR_CLOSE", verification: "KRX_1530_PRICE_VOLUME", collectedAt: `${date}T15:31:00+09:00`,
+      stocks: [{ code: "005930", price: 110, volume: 90, turnover: 9_000, baselineClose: 100, marketCap: 100_000 }],
     };
     sources.readPublication.mockReturnValue({ closingSnapshot });
     const { loadMarketLiveBoard } = await import("./market-live");
@@ -98,8 +106,8 @@ describe("regular-session closing stock strength", () => {
     vi.setSystemTime(new Date(`${date}T19:00:00+09:00`));
     sources.requestKrx.mockResolvedValue([]);
     sources.readPublication.mockReturnValue({ closingSnapshot: {
-      date, baselineDate, basis: "KRX_REGULAR_CLOSE", collectedAt: `${date}T15:31:00+09:00`,
-      stocks: [{ code: "005930", price: 110, turnover: 9_000, baselineClose: 100, marketCap: 100_000 }],
+      date, baselineDate, basis: "KRX_REGULAR_CLOSE", verification: "KRX_1530_PRICE_VOLUME", collectedAt: `${date}T15:31:00+09:00`,
+      stocks: [{ code: "005930", price: 110, volume: 90, turnover: 9_000, baselineClose: 100, marketCap: 100_000 }],
     } });
     sources.fetchRegularCloses.mockResolvedValue(new Map([
       ["000660", { price: 90, fetchedAt: `${date}T18:50:00+09:00` }],

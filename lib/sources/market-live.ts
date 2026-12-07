@@ -5,12 +5,12 @@ import { latestDataTime } from "@/lib/format";
 import { KR_CSAT_2026, krxCloseTime } from "@/config/market-calendar";
 import { hasMarketLiveClosingBasis, marketLiveTradingWindow, resolveMarketLiveSession } from "@/lib/market/market-live-session";
 import {
-  MARKET_LIVE_POLL_MS, MARKET_LIVE_STALE_MS, marketLiveChange, marketLiveIndexExtremes, marketLiveSymbols, summarizeMarketLiveStocks,
+  MARKET_LIVE_POLL_MS, MARKET_LIVE_STALE_MS, krxCloseVerification, marketLiveChange, marketLiveIndexExtremes, marketLiveSymbols, summarizeMarketLiveStocks,
   type MarketLiveBoardData, type MarketLiveClosingSnapshot, type MarketLiveIndex, type MarketLiveMember, type MarketLiveQuote, type MarketLiveSymbol,
 } from "@/lib/market/market-live";
 import { requestKrxOpenApi } from "@/lib/sources/krx-openapi";
 import { fetchIndexMembers } from "@/lib/sources/minervini";
-import { fetchNaverLiveIndex, fetchNaverLiveStocks } from "@/lib/sources/naver-market-live";
+import { fetchNaverLiveIndex, fetchNaverLiveStocks, fetchNaverRegularClosingStocks } from "@/lib/sources/naver-market-live";
 import { readSectorPublication, type SectorPublication } from "@/lib/sources/sector-publication";
 import { readMarketCaps } from "@/lib/valuation/market-caps";
 import { readMarketLiveClose, validMarketLiveClose, withinClosingCapture } from "./market-live-close";
@@ -179,6 +179,29 @@ async function loadSavedClose(date: string, baselineDate: string | null) {
   return validMarketLiveClose(readMarketLivePublication(date)?.closingSnapshot, date, baselineDate);
 }
 
+export async function collectMarketLiveClosingSnapshot(verified: ReadonlySet<string>) {
+  const { state, date, baselineDate, openAt, closeAt } = resolveMarketLiveSession(Date.now());
+  if (state !== "closed" || !baselineDate || !hasMarketLiveClosingBasis(date, closeAt) || !withinClosingCapture(Date.now(), closeAt)) return null;
+  const { members } = await loadMarketLiveMembers(date, readSectorPublication().catch(() => null));
+  const codes = [...new Set(members.map(row => row.code))].filter(code => !verified.has(code));
+  const now = Date.now();
+  if (!withinClosingCapture(now, closeAt)) return null;
+  const [quotes, caps] = await Promise.all([
+    fetchNaverRegularClosingStocks(codes, { date, openAt, closeAt, now }),
+    readMarketCaps().catch(() => null),
+  ]);
+  const stocks = quotes.map(quote => {
+    if (caps?.asOf !== baselineDate) return quote;
+    const baselineClose = caps.closes[quote.code];
+    const marketCap = caps.values[quote.code];
+    return { ...quote, baselineClose: baselineClose ?? undefined, marketCap: marketCap ?? undefined };
+  });
+  const snapshot = validMarketLiveClose({
+    date, baselineDate, basis: "KRX_REGULAR_CLOSE", verification: krxCloseVerification, collectedAt: new Date().toISOString(), stocks,
+  }, date, baselineDate);
+  return { snapshot, total: new Set(members.map(row => row.code)).size };
+}
+
 async function collectBoard(session: Session): Promise<MarketLiveBoardData> {
   const { state, note, date, baselineDate, openAt, closeAt } = session;
   const frame = { state, note, date, baselineDate };
@@ -197,11 +220,10 @@ async function collectBoard(session: Session): Promise<MarketLiveBoardData> {
   const savedClose = state === "closed" && standardClose ? loadSavedClose(date, baselineDate).catch(() => null) : Promise.resolve(null);
   const stockFeed = membership.then(async ({ members }) => {
     const at = Date.now();
-    if (state === "closed" && (!standardClose || !baselineDate || !withinClosingCapture(at, closeAt) || await savedClose)) {
-      return { quotes: [] as MarketLiveQuote[], failedBatches: 0, collectedAt: null };
+    if (state === "closed") {
+      return { quotes: [] as MarketLiveQuote[], failedBatches: 0 };
     }
-    const result = await fetchNaverLiveStocks(members.map(member => member.code), date, openAt, closeAt, at);
-    return { ...result, collectedAt: new Date().toISOString() };
+    return fetchNaverLiveStocks(members.map(member => member.code), date, openAt, closeAt, at);
   });
   const [saved, liveIndexes, previous, final, { members, warnings: memberWarnings }, liveStocks, storedClose] = await Promise.all([
     publication, Promise.all(indexFeed), Promise.all(previousCloses), finalCloses, membership, stockFeed, savedClose,
@@ -225,20 +247,7 @@ async function collectBoard(session: Session): Promise<MarketLiveBoardData> {
   });
 
   const confirmedClosePrices = new Map([...savedFinal, ...final.flatMap(market => [...market.stocks])]);
-  const capturedClose = state === "closed" && baselineDate && liveStocks.collectedAt
-    ? validMarketLiveClose({
-      date, baselineDate, basis: "KRX_REGULAR_CLOSE", collectedAt: liveStocks.collectedAt,
-      stocks: liveStocks.quotes.flatMap(quote => {
-        const confirmed = confirmedClosePrices.get(quote.code);
-        if (Date.parse(quote.asOf) !== closeAt || quote.turnover == null || (confirmed != null && confirmed !== quote.price)) return [];
-        return [{
-          code: quote.code, price: quote.price, turnover: quote.turnover,
-          baselineClose: closeByCode.get(quote.code), marketCap: baselineCaps.get(quote.code),
-        }];
-      }),
-    }, date, baselineDate)
-    : null;
-  const closingSnapshot: MarketLiveClosingSnapshot | undefined = storedClose ?? capturedClose ?? undefined;
+  const closingSnapshot: MarketLiveClosingSnapshot | undefined = storedClose ?? undefined;
   const closingByCode = new Map(closingSnapshot?.stocks.map(stock => [stock.code, stock]));
   for (const stock of closingByCode.values()) {
     if (stock.baselineClose != null && !closeByCode.has(stock.code)) closeByCode.set(stock.code, stock.baselineClose);

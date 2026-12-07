@@ -117,6 +117,43 @@ export async function fetchNaverKrxStockBatch(codes: string[], fetcher: typeof f
   return krx;
 }
 
+export async function fetchNaverRegularClosingStocks(codes: string[], session: Session, fetcher: typeof fetch = fetch) {
+  if (session.now < session.closeAt || krxCloseTime(session.date) !== "15:30") return [];
+  const batches = [];
+  for (let start = 0; start < codes.length; start += STOCK_BATCH_SIZE) {
+    const batch = codes.slice(start, start + STOCK_BATCH_SIZE);
+    batches.push(fetchNaverKrxStockBatch(batch, fetcher).then(rows => batch.flatMap(code => {
+      const row = record(rows[code]);
+      const stamp = typeof row.localTradedAt === "string" ? Date.parse(row.localTradedAt) : NaN;
+      if (row.itemCode !== code || row.stockEndType !== "stock" || row.currencyType !== "KRW" ||
+          (row.stockExchangeType !== "KOSPI" && row.stockExchangeType !== "KOSDAQ") ||
+          !Number.isFinite(stamp) || stamp < session.closeAt || stamp > Date.now()) return [];
+      const price = positive(row.currentPrice), volume = positive(row.accumulatedTradingVolume);
+      const turnover = positive(row.accumulatedTradingValue);
+      return price !== null && volume !== null && turnover !== null && [price, volume, turnover].every(Number.isSafeInteger)
+        ? [{ code, price, volume, turnover }] : [];
+    })));
+  }
+  const candidates = (await Promise.allSettled(batches)).flatMap(batch => batch.status === "fulfilled" ? batch.value : []);
+  const deadline = AbortSignal.timeout(45_000);
+  const stamp = session.date.replaceAll("-", "") + "153000";
+  const verified: typeof candidates = [];
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.min(20, candidates.length) }, async () => {
+    while (next < candidates.length && !deadline.aborted) {
+      const candidate = candidates[next++];
+      try {
+        const chart = await fetchNaverStockMinuteChart(candidate.code, session, deadline, fetcher);
+        const print = Array.isArray(chart.priceInfos) ? chart.priceInfos.find(row => record(row).localDateTime === stamp) : undefined;
+        // A 15:30 quote timestamp can still carry the 15:19 price and volume.
+        if (positive(record(print).currentPrice) === candidate.price &&
+            positive(record(print).accumulatedTradingVolume) === candidate.volume) verified.push(candidate);
+      } catch { /* No exact KRX closing print verified for this candidate. */ }
+    }
+  }));
+  return verified;
+}
+
 async function stockBatch(codes: string[], session: Session, fetcher: typeof fetch): Promise<StockQuote[]> {
   const krx = await fetchNaverKrxStockBatch(codes, fetcher);
   const quotes: StockQuote[] = [];

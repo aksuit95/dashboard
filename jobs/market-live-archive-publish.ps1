@@ -47,9 +47,10 @@ const assert = require("node:assert/strict");
 const [destination, incoming] = process.argv.slice(2);
 const existing = JSON.parse(fs.readFileSync(destination, "utf8"));
 const next = JSON.parse(fs.readFileSync(incoming, "utf8"));
-assert(next.closingSnapshot && existing.version === next.version && existing.market === "KRX" && next.market === "KRX");
+assert(next.closingSnapshot?.verification === "KRX_1530_PRICE_VOLUME" &&
+  existing.version === next.version && existing.market === "KRX" && next.market === "KRX");
 assert(existing.day.date === next.closingSnapshot.date && existing.day.baselineDate === next.closingSnapshot.baselineDate);
-if (existing.closingSnapshot) {
+if (existing.closingSnapshot?.verification === "KRX_1530_PRICE_VOLUME") {
   assert.deepEqual(existing.closingSnapshot, next.closingSnapshot);
 } else {
   const staged = destination + "." + process.pid + ".tmp";

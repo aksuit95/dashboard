@@ -2,10 +2,10 @@ import { existsSync, mkdirSync } from "node:fs";
 import path from "node:path";
 import { DatabaseSync } from "node:sqlite";
 import { hasMarketLiveClosingBasis, marketLiveTradingWindow } from "@/lib/market/market-live-session";
-import type { MarketLiveClosingSnapshot } from "@/lib/market/market-live";
+import { krxCloseVerification, type MarketLiveClosingSnapshot } from "@/lib/market/market-live";
 
 export const marketLiveArchivePath = path.join(process.cwd(), "data", "market-live-archive.sqlite");
-const table = "market_live_close_v1";
+const table = "market_live_close_v2";
 
 export function withinClosingCapture(now: number, closeAt: number) {
   // KRX post-close trading starts no earlier than ten minutes after the regular close.
@@ -14,12 +14,12 @@ export function withinClosingCapture(now: number, closeAt: number) {
 
 export function validMarketLiveClose(value: MarketLiveClosingSnapshot | undefined, date: string, baselineDate: string | null) {
   const window = marketLiveTradingWindow(date);
-  if (!value || value.date !== date || value.baselineDate !== baselineDate || value.basis !== "KRX_REGULAR_CLOSE" ||
+  if (!value || value.date !== date || value.baselineDate !== baselineDate || value.basis !== "KRX_REGULAR_CLOSE" || value.verification !== krxCloseVerification ||
       !window || !hasMarketLiveClosingBasis(date, window.closeAt) || !withinClosingCapture(Date.parse(value.collectedAt), window.closeAt) ||
       !Array.isArray(value.stocks) || !value.stocks.length) return null;
   if (new Set(value.stocks.map(stock => stock?.code)).size !== value.stocks.length ||
       value.stocks.some(stock => !stock || !/^[0-9A-Z]{6}$/.test(stock.code) || !Number.isSafeInteger(stock.price) || stock.price <= 0 ||
-        !Number.isSafeInteger(stock.turnover) || stock.turnover < 0 ||
+        !Number.isSafeInteger(stock.volume) || stock.volume <= 0 || !Number.isSafeInteger(stock.turnover) || stock.turnover <= 0 ||
         (stock.baselineClose !== undefined && (!Number.isSafeInteger(stock.baselineClose) || stock.baselineClose <= 0)) ||
         (stock.marketCap !== undefined && (!Number.isSafeInteger(stock.marketCap) || stock.marketCap <= 0)))) return null;
   return value;

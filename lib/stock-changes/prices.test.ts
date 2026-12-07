@@ -54,8 +54,9 @@ describe("premarket close selection", () => {
     vi.stubEnv("KRX_API_KEY", "");
     vi.mocked(closingActivity).mockImplementation((date, baselineDate) => {
       const price = { "2026-12-02": 97, "2026-12-03": 100, "2026-12-04": 95 }[date as "2026-12-02"];
-      return price ? { date, baselineDate: baselineDate!, collectedAt: `${date}T15:30:08+09:00`, basis: "KRX_REGULAR_CLOSE",
-        stocks: [{ code: "005930", price, turnover: date === "2026-12-04" ? 3e9 : 1e9 }] } : null;
+      return price ? { date, baselineDate: baselineDate!, collectedAt: `${date}T15:31:00+09:00`, basis: "KRX_REGULAR_CLOSE",
+        verification: "KRX_1530_PRICE_VOLUME",
+        stocks: [{ code: "005930", price, volume: 20_000, turnover: date === "2026-12-04" ? 3e9 : 1e9 }] } : null;
     });
     const board = await loadPrices("2026-12-04", new Date("2026-12-07T08:45:00+09:00"));
     expect(board.stocks.find(stock => stock.code === "005930")).toMatchObject({

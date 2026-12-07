@@ -1,5 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { krxCloseTime } from "@/config/market-calendar";
+import { krxCloseVerification } from "@/lib/market/market-live";
+import { readMarketLivePublication } from "@/lib/sources/market-live-publication";
 import type { ChangeBoard } from "./board";
 import { closingActivity, closingTurnovers } from "./closing-activity";
 import { recentSessions } from "./prices";
@@ -27,7 +29,8 @@ export function captureScoreDay(board: ChangeBoard): ScoreDay | null {
   }
   const rows = board.rows.filter(row => prices[row.code] && row.signals.some(signal => signal.scoreSource))
     .map(row => ({ ...row, signals: row.signals.filter(signal => signal.scoreSource) }));
-  return { date: board.date, previous: board.previous, capturedAt: board.generatedAt, rows, prices, coverage: board.coverage, available, trends: board.trends };
+  return { date: board.date, previous: board.previous, capturedAt: board.generatedAt, rows, prices, coverage: board.coverage,
+    activityVerification: krxCloseVerification, available, trends: board.trends };
 }
 
 export async function readScorePublication(): Promise<ScorePublication> {
@@ -58,6 +61,22 @@ export async function readScorePublication(): Promise<ScorePublication> {
         !Object.hasOwn(session.prices, code) || !trend || (trend.market !== "KOSPI" && trend.market !== "KOSDAQ") ||
         !finite(trend.momentum) || typeof trend.above50 !== "boolean" || typeof trend.below50 !== "boolean" || typeof trend.trendTemplate !== "boolean")) {
         throw new Error("KRX 추세 저장 기준 검증 실패");
+      }
+      if (session.activityVerification !== krxCloseVerification && session.coverage.activity) {
+        delete session.coverage.activity;
+        // The old score capture could also use the unchecked archive quote as its close.
+        let legacy;
+        try { legacy = readMarketLivePublication(session.date)?.closingSnapshot; } catch { /* No archive to compare. */ }
+        const excluded = new Set<string>();
+        if (legacy && legacy.verification !== krxCloseVerification && Array.isArray(legacy.stocks)) {
+          for (const stock of legacy.stocks) if (stock && session.prices[stock.code]?.[1] === stock.price) {
+            delete session.prices[stock.code];
+            if (session.trends) delete session.trends[stock.code];
+            excluded.add(stock.code);
+          }
+        }
+        session.rows = session.rows.filter(row => !excluded.has(row.code)).map(row =>
+          ({ ...row, turnover: undefined, signals: row.signals.filter(signal => signal.group !== "activity") }));
       }
     }
     return data;
@@ -107,7 +126,7 @@ function restoreClosingActivity(day: ScoreDay): ScoreDay {
     const { turnover, priorTurnovers } = closingTurnovers(code, close, trades);
     if (positive(turnover) && priorTurnovers && priorTurnovers.length >= 2) activity.push(code);
   }
-  return { ...day, rows, coverage: { ...day.coverage, activity } };
+  return { ...day, rows, activityVerification: krxCloseVerification, coverage: { ...day.coverage, activity } };
 }
 
 export async function loadScoreChanges(board: ChangeBoard) {

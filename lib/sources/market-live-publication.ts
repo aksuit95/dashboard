@@ -86,8 +86,9 @@ export async function exportMarketLivePublication(directory: string, now = Date.
   if (!day) return null;
   const current = readMarketLiveRotationFrame(date, day.baselineDate, 0, now, archiveFile);
   if (!current) return null;
-  const closingSnapshot = published?.closingSnapshot ?? validMarketLiveClose(readMarketLiveClose(date, archiveFile), date, day.baselineDate) ?? undefined;
-  const snapshot: PublishedArchive = published?.day.stockTape ? { ...published, closingSnapshot } : {
+  const closingSnapshot = validMarketLiveClose(readMarketLiveClose(date, archiveFile), date, day.baselineDate) ??
+    validMarketLiveClose(published?.closingSnapshot, date, day.baselineDate) ?? undefined;
+  const snapshot: PublishedArchive = published?.day.stockTape ? (closingSnapshot ? { ...published, closingSnapshot } : published) : {
     version: 1, market: "KRX", priceBasis: marketLiveCloseBasis(day.baselineDate), day,
     radar: buildMarketLiveRadar(date, day.baselineDate, current, false, archiveFile),
     closingSnapshot,

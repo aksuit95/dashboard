@@ -1,3 +1,4 @@
+import type { krxCloseVerification } from "@/lib/market/market-live";
 import { finite, positive, sign, type Group, type RankedStock, type ScoreSource, type Signal } from "./rank";
 import { compareRadarTrends, confirmRadarTrend, type RadarTrend, type TrendConfirmation } from "./minervini";
 
@@ -25,6 +26,7 @@ export type ScoreDay = {
   rows: RankedStock[];
   prices: Record<string, [previous: number, close: number]>;
   coverage: { flow: string[]; short: string[]; lending?: string[]; activity?: string[] };
+  activityVerification?: typeof krxCloseVerification;
   available: ScoreSource[];
   trends?: Record<string, RadarTrend>;
 };
