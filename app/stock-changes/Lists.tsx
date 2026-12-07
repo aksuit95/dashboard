@@ -22,7 +22,7 @@ function Evidence({ signal }: { signal: Signal }) {
 
 function Rows({ rows }: { rows: Recommendation[] }) {
   return <ol className="divide-y divide-white/10">
-    {rows.map(({ side, stock, rank, score, previousScore, scoreChange, supportCount, reasons, opposing }) => {
+    {rows.map(({ side, stock, rank, score, previousScore, scoreChange, supportCount, reasons, opposing, trend }) => {
       return <li key={stock.code} value={rank} className="grid grid-cols-[1.75rem_minmax(0,1fr)] gap-x-2 px-4 py-3.5 sm:px-5">
         <span aria-label={`${rank}위`} className="text-sm font-semibold tabular-nums text-zinc-400">{rank}</span>
         <div>
@@ -37,6 +37,11 @@ function Rows({ rows }: { rows: Recommendation[] }) {
             <span className="text-zinc-400">근거 영역 {supportCount}개</span>
             <span>점수 {signed(previousScore, "")} → {signed(score, "")}</span>
           </p>
+          {trend && <p className="mt-2 flex flex-wrap gap-x-2 text-xs tabular-nums text-zinc-400">
+            {trend.state === "confirmed" && <strong className={side === "buy" ? colors.up : colors.down}>미너비니 추세 확인</strong>}
+            <span>시장 내 RS {trend.previousRs.toFixed(1)} → {trend.rs.toFixed(1)}</span>
+            <span>50일선 {trend.above50 ? "위" : trend.below50 ? "아래" : "수준"}</span>
+          </p>}
           {stock.minervini && <p className="mt-2 flex flex-wrap items-baseline gap-x-2 text-xs tabular-nums text-zinc-400">
             <Link href="/minervini" className="font-medium text-zinc-200 hover:underline">미너비니 참고</Link>
             <span>종합 {stock.minervini.score.toFixed(1)}</span>
@@ -57,7 +62,7 @@ function Rows({ rows }: { rows: Recommendation[] }) {
   </ol>;
 }
 
-export function RecommendationList({ side, rows }: { side: RecommendationSide; rows: Recommendation[] }) {
+export function RecommendationList({ side, rows, onlyConfirmed }: { side: RecommendationSide; rows: Recommendation[]; onlyConfirmed: boolean }) {
   const label = side === "buy" ? "매수" : "매도";
   return <section aria-labelledby={`recommendation-${side}`} className={panel}>
     <div className="flex items-baseline justify-between gap-3 border-b border-white/10 px-4 py-3.5 sm:px-5">
@@ -65,6 +70,6 @@ export function RecommendationList({ side, rows }: { side: RecommendationSide; r
       <span className="text-xs tabular-nums text-zinc-400">{rows.length}종목</span>
     </div>
     <Rows rows={rows} />
-    {!rows.length && <p className={empty}>점수 변화 기준을 충족한 종목이 없습니다.</p>}
+    {!rows.length && <p className={empty}>{onlyConfirmed ? "미너비니 추세 확인을 충족한 종목이 없습니다." : "점수 변화 기준을 충족한 종목이 없습니다."}</p>}
   </section>;
 }

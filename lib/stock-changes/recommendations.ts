@@ -1,4 +1,5 @@
 import { finite, positive, sign, type Group, type RankedStock, type ScoreSource, type Signal } from "./rank";
+import { compareRadarTrends, confirmRadarTrend, type RadarTrend, type TrendConfirmation } from "./minervini";
 
 export const recommendationLimit = 10;
 export type RecommendationSide = "buy" | "sell";
@@ -12,6 +13,7 @@ export type Recommendation = {
   stock: RankedStock;
   reasons: Signal[];
   opposing?: Signal;
+  trend?: TrendConfirmation;
 };
 
 export type ScoreDay = {
@@ -23,6 +25,7 @@ export type ScoreDay = {
   prices: Record<string, [previous: number, close: number]>;
   coverage: { flow: string[]; short: string[] };
   available: ScoreSource[];
+  trends?: Record<string, RadarTrend>;
 };
 
 const weights: Record<Group, number> = { price: 1, flow: 1, company: 1, short: 0.6, overseas: 0.6, activity: 0, risk: 0 };
@@ -93,9 +96,11 @@ export function rankScoreChanges(current: ScoreDay | null, previous: ScoreDay | 
   const shorts = new Set(previous.coverage.short);
   const currentFlows = new Set(current.coverage.flow);
   const currentShorts = new Set(current.coverage.short);
+  const hasContinuousCloses = (code: string) => current.prices[code] && current.prices[code][0] === previous.prices[code]?.[1];
+  const trends = compareRadarTrends(current.trends ?? {}, previous.trends ?? {}, hasContinuousCloses);
   for (const stock of current.rows) {
     const prices = current.prices[stock.code];
-    if (!prices || prices[0] !== previous.prices[stock.code]?.[1] || prices[1] !== stock.close) continue;
+    if (!hasContinuousCloses(stock.code) || prices[1] !== stock.close) continue;
     const sources = new Set(common);
     if (flows.has(stock.code) && currentFlows.has(stock.code)) sources.add("flow");
     if (shorts.has(stock.code) && currentShorts.has(stock.code)) sources.add("short");
@@ -105,7 +110,8 @@ export function rankScoreChanges(current: ScoreDay | null, previous: ScoreDay | 
     const scoreChange = Math.round((score.score - previousScore) * 10) / 10;
     if ((score.side === "buy" && scoreChange <= 0) || (score.side === "sell" && scoreChange >= 0)) continue;
     const { side, supportCount, reasons, opposing } = score;
-    results[side].push({ rank: 0, side, score: score.score, previousScore, scoreChange, stock, supportCount, reasons, opposing });
+    results[side].push({ rank: 0, side, score: score.score, previousScore, scoreChange, stock, supportCount, reasons, opposing,
+      trend: confirmRadarTrend(trends.get(stock.code), side, stock.change) });
   }
   for (const rows of Object.values(results)) {
     rows.sort((a, b) => Math.abs(b.scoreChange) - Math.abs(a.scoreChange) || Math.abs(b.score) - Math.abs(a.score) ||
@@ -113,4 +119,9 @@ export function rankScoreChanges(current: ScoreDay | null, previous: ScoreDay | 
     rows.forEach((row, i) => { row.rank = i + 1; });
   }
   return results;
+}
+
+export function shortlistRecommendations(rows: Recommendation[], onlyConfirmed: boolean) {
+  return (onlyConfirmed ? rows.filter(row => row.trend?.state === "confirmed") : rows).slice(0, recommendationLimit)
+    .map((row, i) => ({ ...row, rank: i + 1 }));
 }

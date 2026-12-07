@@ -1,13 +1,15 @@
 import { mkdir, rename, rm, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 import { loadChangeBoard } from "@/lib/stock-changes/board";
-import { captureScoreDay, preferScoreDay, readScorePublication, scorePath } from "@/lib/stock-changes/publication";
+import { captureScoreDay, preferScoreDay, readScorePublication, retainTrendCoverage, scorePath } from "@/lib/stock-changes/publication";
 
 async function main() {
   const publication = await readScorePublication();
   const day = captureScoreDay(await loadChangeBoard());
-  if (!day || !preferScoreDay(day, publication.sessions.find(saved => saved.date === day.date))) return;
-  publication.sessions = [...publication.sessions.filter(saved => saved.date !== day.date), day]
+  if (!day) return;
+  const saved = publication.sessions.find(row => row.date === day.date);
+  if (!preferScoreDay(day, saved)) return;
+  publication.sessions = [...publication.sessions.filter(row => row.date !== day.date), retainTrendCoverage(day, saved)]
     .sort((a, b) => a.date.localeCompare(b.date)).slice(-10);
   await mkdir(dirname(scorePath), { recursive: true });
   const temporary = `${scorePath}.${process.pid}.tmp`;

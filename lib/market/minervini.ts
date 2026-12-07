@@ -26,7 +26,7 @@ function rising200(bars: MinerviniBar[], days: number) {
   }
   return true;
 }
-export function rsScore(bars: MinerviniBar[]): number | null {
+export function rsScore(bars: readonly Pick<MinerviniBar, "close">[]): number | null {
   if (bars.length < 253) return null;
   const last = bars.at(-1)!.close;
   return [63, 126, 189, 252].reduce((sum, days, i) => sum + pct(last, bars[bars.length - 1 - days].close) * (i === 0 ? 0.4 : 0.2), 0);

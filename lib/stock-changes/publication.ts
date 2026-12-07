@@ -25,7 +25,7 @@ export function captureScoreDay(board: ChangeBoard): ScoreDay | null {
   }
   const rows = board.rows.filter(row => prices[row.code] && row.signals.some(signal => signal.scoreSource))
     .map(row => ({ ...row, signals: row.signals.filter(signal => signal.scoreSource) }));
-  return { date: board.date, previous: board.previous, capturedAt: board.generatedAt, rows, prices, coverage: board.coverage, available };
+  return { date: board.date, previous: board.previous, capturedAt: board.generatedAt, rows, prices, coverage: board.coverage, available, trends: board.trends };
 }
 
 export async function readScorePublication(): Promise<ScorePublication> {
@@ -42,6 +42,11 @@ export async function readScorePublication(): Promise<ScorePublication> {
             !codePattern.test(code) || !Array.isArray(pair) || pair.length !== 2 || !positive(pair[0]) || !positive(pair[1]))) {
         throw new Error("KRX 점수 저장 기준 검증 실패");
       }
+      if (session.trends && Object.entries(session.trends).some(([code, trend]) =>
+        !Object.hasOwn(session.prices, code) || !trend || (trend.market !== "KOSPI" && trend.market !== "KOSDAQ") ||
+        !finite(trend.momentum) || typeof trend.above50 !== "boolean" || typeof trend.below50 !== "boolean" || typeof trend.trendTemplate !== "boolean")) {
+        throw new Error("KRX 추세 저장 기준 검증 실패");
+      }
     }
     return data;
   } catch (error) {
@@ -55,7 +60,19 @@ const scoreCoverage = (day: ScoreDay) => day.coverage.flow.length + day.coverage
 export function preferScoreDay(candidate: ScoreDay, current: ScoreDay | undefined) {
   if (!current) return true;
   if (scoreCoverage(candidate) !== scoreCoverage(current)) return scoreCoverage(candidate) > scoreCoverage(current);
-  return Object.keys(candidate.prices).length > Object.keys(current.prices).length;
+  const priceCount = Object.keys(candidate.prices).length - Object.keys(current.prices).length;
+  if (priceCount !== 0) return priceCount > 0;
+  return Object.keys(candidate.trends ?? {}).length > Object.keys(current.trends ?? {}).length;
+}
+
+export function retainTrendCoverage(day: ScoreDay, saved: ScoreDay | undefined): ScoreDay {
+  if (day.date !== saved?.date || !saved.trends) return day;
+  const trends = { ...day.trends };
+  for (const [code, trend] of Object.entries(saved.trends)) {
+    const prices = day.prices[code], prior = saved.prices[code];
+    if (!trends[code] && prices && prior && prices[0] === prior[0] && prices[1] === prior[1]) trends[code] = trend;
+  }
+  return { ...day, trends };
 }
 
 export async function loadScoreChanges(board: ChangeBoard) {
@@ -63,7 +80,7 @@ export async function loadScoreChanges(board: ChangeBoard) {
   const days = new Map((publication?.sessions ?? []).filter(day => Date.parse(day.capturedAt) <= Date.parse(board.generatedAt))
     .map(day => [day.date, day]));
   const live = captureScoreDay(board);
-  if (live && preferScoreDay(live, days.get(live.date))) days.set(live.date, live);
+  if (live && preferScoreDay(live, days.get(live.date))) days.set(live.date, retainTrendCoverage(live, days.get(live.date)));
   const dates = [...days.keys()].filter(date => board.date !== null && date <= board.date).sort().reverse();
   for (const date of dates) {
     const current = days.get(date)!;
