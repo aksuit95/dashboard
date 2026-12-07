@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
-import { randomUUID } from "node:crypto";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { briefingDirectories } from "./briefing-archive";
 import { buildBriefing } from "./briefing-report";
 
@@ -57,12 +57,15 @@ export async function writeBriefingFiles(root: string, report: Report, canWrite:
   const { local } = briefingDirectories(root);
   await fs.mkdir(local, { recursive: true });
   const id = report.type + "-" + report.period.end;
-  const temporary = path.join(local, "." + id + "." + randomUUID());
-  const input = temporary + ".tmp.json";
-  const output = temporary + ".tmp.pdf";
+  // Stage on the archive volume. The runtime-created directory keeps these
+  // files out of Next.js deployment dependency tracing.
+  const temporary = await fs.mkdtemp(path.join(local, ".briefing-"));
+  const directory = pathToFileURL(temporary + path.sep);
+  const input = new URL("report.json", directory);
+  const output = new URL("report.pdf", directory);
   try {
     await fs.writeFile(input, JSON.stringify(report), { flag: "wx" });
-    await run(python, [path.join(root, "scripts", "briefing-pdf.py"), input, output], { timeout: 120_000, windowsHide: true })
+    await run(python, [path.join(root, "scripts", "briefing-pdf.py"), fileURLToPath(input), fileURLToPath(output)], { timeout: 120_000, windowsHide: true })
       .catch(() => { throw new Error("브리핑 PDF를 생성하지 못했습니다."); });
     if ((await fs.stat(output)).size <= 1000) throw new Error("브리핑 PDF가 비어 있습니다.");
     if (!await canWrite()) return false;
@@ -71,5 +74,6 @@ export async function writeBriefingFiles(root: string, report: Report, canWrite:
     return true;
   } finally {
     await Promise.all([input, output].map(file => fs.rm(file, { force: true }).catch(() => {})));
+    await fs.rmdir(temporary).catch(() => {});
   }
 }

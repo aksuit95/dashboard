@@ -1,6 +1,15 @@
 import type { NextConfig } from "next";
 import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
 
+const stockChangeFiles = [
+  "./data/stock-radar/board.json", "./data/sectors/board.json", "./data/investor-flow/board.json",
+  "./data/valuation/market-caps.json", "./data/stock-returns/board.json",
+  "./data/stocks.json", "./data/short-selling-kosdaq150/stocks.json", "./data/market_alerts.json",
+  "./data/minervini/board.json", "./data/events/board.json", "./data/etf/holdings.json", "./data/pension/board.json",
+  "./data/financials/*.json", "./data/value-investing/*.json", "./data/valuation/annual-estimates.json",
+  "./data/proxy-close/board.json", "./data/market-liquidity/*.json", "./public/data/market-indicators-live/sox*.json",
+];
+
 const nextConfig: NextConfig = {
   serverExternalPackages: ["node:sqlite"],
   outputFileTracingIncludes: { "/etf-holdings": ["./data/etf/holdings.json"], "/api/investor-flow/pension": ["./data/pension/board.json"], "/risk": ["./public/data/market-indicators-live/*.json"], "/adr": ["./data/adr/board.json", "./data/market-liquidity/board.json", "./data/market-liquidity/kofia.json"], "/events": ["./data/events/board.json"], "/api/proxy/adr-premium": ["./data/proxy-close/board.json"], "/api/proxy/samsung-preferred": ["./data/proxy-close/board.json"], "/api/minervini": ["./data/minervini/board.json"], "/api/valuation/us-sectors": ["./data/us-sectors/board.json"],
@@ -16,6 +25,8 @@ const nextConfig: NextConfig = {
     "/market-liquidity": ["./data/market-liquidity/board.json", "./data/market-liquidity/kofia.json"],
     "/api/stock-returns": ["./data/stock-returns/board.json"],
     "/stock-radar": ["./data/stock-radar/board.json"],
+    "/stock-changes": stockChangeFiles,
+    "/api/stock-changes": stockChangeFiles,
     "/index-technical": ["./data/index-technical/*.json", "./data/adr/board.json"],
     "/api/stock-radar/[code]": ["./data/stock-radar/board.json"],
     "/api/investment-risk": ["./data/valuation/market-caps.json"],
