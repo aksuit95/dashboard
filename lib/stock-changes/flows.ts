@@ -129,7 +129,7 @@ export async function etfSignals({ date, dates, now, add }: SignalScope): Promis
     state: pairs.length >= 2 ? "used" : "missing", detail: pairs.length >= 2 ? `${pairs.length}개 ETF의 연속 거래일 구성 비교` : "비교 가능한 당일·직전 거래일 ETF 자료 부족" };
 }
 
-export async function technicalSignals({ date, now, add }: SignalScope) {
+export async function technicalSignals({ date, now }: SignalScope) {
   const publication = await readMinerviniPublication().catch(() => null);
   const snapshots = Object.values(publication?.snapshots ?? {}).filter(snapshot => snapshot.asOf <= date && observed(snapshot.fetchedAt, now));
   const current = snapshots.filter(snapshot => snapshot.asOf === date);
@@ -139,12 +139,9 @@ export async function technicalSignals({ date, now, add }: SignalScope) {
     if (positive(row.price) && finite(row.score) && finite(row.rs) && row.rs >= 0 && row.rs <= 100 && typeof row.vcp === "boolean") {
       rows.set(row.code, { close: row.price, evidence: { date, observedAt: snapshot.fetchedAt, score: row.score, rs: row.rs, vcp: row.vcp } });
     }
-    if (!finite(row.volumeRatio) || row.volumeRatio < 2 || !finite(row.turnover) || row.turnover < 1e9) continue;
-    add(row.code, { group: "activity", label: "거래량 확대", date, observedAt: snapshot.fetchedAt, href: "/minervini",
-      detail: `직전 50거래일 평균 거래량 대비 ${row.volumeRatio.toFixed(1)}배`, direction: "neutral", points: Math.min(15, 5 + row.volumeRatio * 3) });
   }
   const source: SourceStatus = { name: "미너비니 기술적 분석", href: "/minervini", date: snapshots.map(s => s.asOf).sort().at(-1) ?? null,
-    observedAt: current.map(snapshot => snapshot.fetchedAt).sort().at(-1), state: current.length ? "used" : "missing",
-    detail: current.length ? "당일 KRX 거래량 비교 · 종가가 일치하는 종목의 종합점수·RS·VCP" : "당일 기술적 분석 저장본 없음" };
+    observedAt: current.map(snapshot => snapshot.fetchedAt).sort().at(-1), state: current.length ? "context" : "missing",
+    detail: current.length ? "같은 날 종가가 일치하는 종목의 종합점수·RS·VCP 참고" : "당일 기술적 분석 저장본 없음" };
   return { source, minerviniRows: rows };
 }

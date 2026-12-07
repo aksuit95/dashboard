@@ -5,12 +5,13 @@ import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { disclosureSignals, estimatesSignals, financialSignals } from "./company";
 import { etfSignals, investorSignals, observed, readJson, shortSignals, technicalSignals, type SignalScope } from "./flows";
 import { loadPrices, type SourceStatus } from "./prices";
-import { codePattern, percent, positive, rankStocks, sign, signed, type RankedStock, type Signal } from "./rank";
+import { codePattern, percent, positive, priceChange, rankStocks, sign, signed, type RankedStock, type Signal } from "./rank";
 
 export type MarketContext = { label: string; value: string; date: string; basis: string; href: string };
 export type ChangeBoard = {
   date: string | null; previous: string | null; generatedAt: string; priceTime: "15:30 KST"; exchange: "KRX";
   universe: number; verified: number; rows: RankedStock[]; sources: SourceStatus[]; context: MarketContext[]; error: string | null;
+  closes: Map<string, { close?: number; previous?: number; change: number | null }>;
 };
 
 export async function marketContext({ now, date, dates, add }: SignalScope) {
@@ -75,7 +76,7 @@ export async function loadChangeBoard(now = new Date()): Promise<ChangeBoard> {
   const common = { exchange: "KRX", priceTime: "15:30 KST", generatedAt: now.toISOString() } as const;
   let date: string;
   try { date = reviewedCloseSession(now, 0); }
-  catch { return { ...common, date: null, previous: null, rows: [], sources: [], context: [], universe: 0, verified: 0,
+  catch { return { ...common, date: null, previous: null, rows: [], sources: [], context: [], closes: new Map(), universe: 0, verified: 0,
     error: "거래 캘린더에서 최근 완료된 KRX 정규장을 확인할 수 없습니다." }; }
   const { stocks, dates, previous, sources, verified } = await loadPrices(date, now);
   // Each source writes independently so a corrupted source cannot leave partially added signals.
@@ -118,6 +119,7 @@ export async function loadChangeBoard(now = new Date()): Promise<ChangeBoard> {
     const match = minerviniRows?.get(stock.code);
     return match && match.close === stock.close ? { ...stock, minervini: match.evidence } : stock;
   });
-  return { ...common, date, previous, rows, sources, context, universe: stocks.length, verified,
+  const closes = new Map(stocks.map(stock => [stock.code, { close: stock.close, previous: stock.previous, change: priceChange(stock) }]));
+  return { ...common, date, previous, rows, sources, context, closes, universe: stocks.length, verified,
     error: stocks.length ? null : "검증된 KRX 종목 목록이나 지수 구성 자료가 없습니다." };
 }

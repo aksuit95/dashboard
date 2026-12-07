@@ -1,4 +1,4 @@
-import { finite, positive, sign, type Group, type RankedStock, type Signal } from "./rank";
+import { codePattern, finite, positive, sign, type Group, type RankedStock, type Signal } from "./rank";
 
 export const recommendationLimit = 10;
 export type RecommendationSide = "buy" | "sell";
@@ -10,7 +10,6 @@ export type Recommendation = {
   stock: RankedStock;
   reasons: Signal[];
   opposing?: Signal;
-  minerviniPoints?: number;
 };
 
 const weights: Record<Group, number> = { price: 1, flow: 1, company: 1, short: 0.6, overseas: 0.6, activity: 0, risk: 0 };
@@ -28,17 +27,6 @@ function signalSide(signal: Signal, change: number, date: string): Recommendatio
 
 function groupScore(signals: Signal[]) {
   return (signals[0]?.points ?? 0) + (signals[1]?.points ?? 0) * 0.25;
-}
-
-function minerviniAdjustment(stock: RankedStock, side: RecommendationSide, date: string) {
-  const evidence = stock.minervini;
-  if (!evidence || evidence.date !== date) return undefined;
-  // The composite score is the raw series used to derive the RS percentile.
-  // Combine them into one momentum adjustment before adding the bullish VCP setup.
-  const magnitude = Math.max(-1, Math.min(1, evidence.score / 50));
-  const relativeRank = (evidence.rs - 50) / 50;
-  const technical = 8 * (0.4 * magnitude + 0.6 * relativeRank) + (evidence.vcp ? 4 : 0);
-  return Math.round((side === "buy" ? technical : -technical) * 10) / 10 || 0;
 }
 
 function scoreStock(stock: RankedStock, date: string): Recommendation | null {
@@ -72,13 +60,21 @@ function scoreStock(stock: RankedStock, date: string): Recommendation | null {
   // Volume can strengthen a supported move, but cannot establish its direction.
   const activity = ((side === "buy" && stock.change > 0) || (side === "sell" && stock.change < 0))
     ? Math.max(0, ...stock.signals.filter(signal => signal.group === "activity" && signal.date === date).map(signal => signal.points)) * 0.35 : 0;
-  const minerviniPoints = minerviniAdjustment(stock, side, date);
-  const score = Math.min(100, Math.round((net + activity + 3 * (support.length - 1) + (minerviniPoints ?? 0)) * 10) / 10);
+  const score = Math.min(100, Math.round((net + activity + 3 * (support.length - 1)) * 10) / 10);
   return {
     rank: 0, side, score, stock, supportCount: support.length,
     reasons: support.map(vote => vote.reason),
-    opposing: counter[0]?.reason, minerviniPoints,
+    opposing: counter[0]?.reason,
   };
+}
+
+export function holdingsRisk(rows: Recommendation[], held: ReadonlySet<string>) {
+  return rows.filter(row => held.has(row.stock.code)).slice(0, recommendationLimit)
+    .map((row, i) => ({ ...row, rank: i + 1 }));
+}
+
+export function holdingCodes(value: string): string[] {
+  return [...new Set(value.toUpperCase().split(/[\s,;]+/).filter(code => codePattern.test(code)))].slice(0, 200);
 }
 
 export function rankRecommendations(stocks: RankedStock[], date: string | null) {

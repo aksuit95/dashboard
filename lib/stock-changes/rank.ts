@@ -36,7 +36,7 @@ export function median(values: number[]) {
 
 const caps: Record<Group, number> = { price: 24, activity: 15, flow: 18, short: 15, company: 22, risk: 15, overseas: 10 };
 
-function priceChange(stock: Stock) {
+export function priceChange(stock: Stock) {
   if (!positive(stock.close) || !positive(stock.previous) || (stock.reference != null && stock.reference !== stock.previous)) return null;
   const change = percent(stock.close, stock.previous);
   return Math.abs(change) > 30.1 ? null : change;
