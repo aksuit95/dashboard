@@ -91,6 +91,7 @@ export async function loadChangeBoard(now = new Date()): Promise<ChangeBoard> {
   ];
   const extra = new Map<string, Signal[]>();
   const context: MarketContext[] = [];
+  let minerviniRows: Awaited<ReturnType<typeof technicalSignals>>["minerviniRows"] | undefined;
   for (const [i, item] of settled.entries()) {
     if (item.status === "rejected") {
       const [name, href] = labels[i];
@@ -101,6 +102,9 @@ export async function loadChangeBoard(now = new Date()): Promise<ChangeBoard> {
     if ("context" in result) {
       context.push(...result.context);
       sources.push(...result.sources);
+    } else if ("minerviniRows" in result) {
+      minerviniRows = result.minerviniRows;
+      sources.push(result.source);
     } else if (Array.isArray(result)) sources.push(...result);
     else sources.push(result);
     for (const { code, signal } of signals) {
@@ -110,6 +114,10 @@ export async function loadChangeBoard(now = new Date()): Promise<ChangeBoard> {
       list.push(signal);
     }
   }
-  return { ...common, date, previous, rows: rankStocks(stocks, date, extra), sources, context, universe: stocks.length, verified,
+  const rows = rankStocks(stocks, date, extra).map(stock => {
+    const match = minerviniRows?.get(stock.code);
+    return match && match.close === stock.close ? { ...stock, minervini: match.evidence } : stock;
+  });
+  return { ...common, date, previous, rows, sources, context, universe: stocks.length, verified,
     error: stocks.length ? null : "검증된 KRX 종목 목록이나 지수 구성 자료가 없습니다." };
 }

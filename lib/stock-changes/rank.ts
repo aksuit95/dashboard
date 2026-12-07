@@ -15,8 +15,12 @@ export type Stock = {
   close?: number; previous?: number; reference?: number; turnover?: number;
   history?: number[]; priorTurnovers?: number[];
 };
+export type MinerviniEvidence = {
+  date: string; observedAt: string; score: number; rs: number; vcp: boolean;
+};
 export type RankedStock = Pick<Stock, "code" | "name" | "market" | "sector" | "close" | "turnover"> & {
   rank: number; score: number; groupCount: number; change: number | null; benchmark: number | null; signals: Signal[];
+  minervini?: MinerviniEvidence;
 };
 
 export const finite = (value: unknown): value is number => typeof value === "number" && Number.isFinite(value);

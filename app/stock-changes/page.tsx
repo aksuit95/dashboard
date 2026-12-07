@@ -35,7 +35,7 @@ function RecommendationList({ side, rows }: { side: RecommendationSide; rows: Re
       <span className="text-xs tabular-nums text-zinc-400">{rows.length}종목</span>
     </div>
     <ol className="divide-y divide-white/10">
-      {rows.map(({ stock, rank, score, supportCount, reasons, opposing }) => <li key={stock.code} value={rank} className="grid grid-cols-[1.75rem_minmax(0,1fr)] gap-x-2 gap-y-2 px-4 py-3.5 sm:px-5">
+      {rows.map(({ stock, rank, score, supportCount, reasons, opposing, minerviniPoints }) => <li key={stock.code} value={rank} className="grid grid-cols-[1.75rem_minmax(0,1fr)] gap-x-2 gap-y-2 px-4 py-3.5 sm:px-5">
         <span aria-label={`${sideLabels[side]} ${rank}위`} className="text-sm font-semibold tabular-nums text-zinc-400">{rank}</span>
         <div>
           <div className="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-1">
@@ -48,6 +48,13 @@ function RecommendationList({ side, rows }: { side: RecommendationSide; rows: Re
             {stock.change != null && <span className={colors[stock.change > 0 ? "up" : stock.change < 0 ? "down" : "neutral"]}>{signed(stock.change)}</span>}
             <span className="text-zinc-400">근거 영역 {supportCount}개</span>
           </p>
+          {stock.minervini && minerviniPoints != null && <p className="mt-2 flex flex-wrap items-baseline gap-x-2 text-xs tabular-nums text-zinc-400">
+            <Link href="/minervini" className="font-medium text-zinc-200 hover:underline">미너비니</Link>
+            <span>종합 {stock.minervini.score.toFixed(1)}</span>
+            <span>RS {stock.minervini.rs.toFixed(1)}</span>
+            <span>VCP {stock.minervini.vcp ? "충족" : "미충족"}</span>
+            <span className={colors[minerviniPoints > 0 ? "up" : minerviniPoints < 0 ? "down" : "neutral"]}>{minerviniPoints > 0 ? "+" : ""}{minerviniPoints.toFixed(1)}점 반영</span>
+          </p>}
           <ul className="mt-2 space-y-2">{reasons.slice(0, 2).map(signal => <Evidence key={signal.group} signal={signal} />)}</ul>
           {(reasons.length > 2 || opposing) && <details className="mt-2 text-xs text-zinc-400">
             <summary className="cursor-pointer hover:text-zinc-200">추가 근거</summary>
@@ -118,6 +125,7 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
     <details className="mt-5 rounded-xl border border-white/10 bg-[#151a22] px-4 py-3">
       <summary className="cursor-pointer text-sm font-medium text-zinc-200">점수 산정과 데이터 상태</summary>
       <p className="my-3 text-xs leading-relaxed text-zinc-400">확인된 KRX 종가를 바탕으로 두 개 이상 영역의 신호가 같은 방향을 지지할 때 추천에 포함합니다. 상반된 신호는 점수에서 차감하고 거래량·거래대금은 방향을 뒷받침할 때 가산합니다. 수급·공매도·대차는 종가 기준일과 같은 날의 자료를 추천 점수에 반영합니다.</p>
+      <p className="my-3 text-xs leading-relaxed text-zinc-400">미너비니는 같은 기준일의 종가가 일치할 때 반영합니다. 종합점수와 RS를 하나의 점수로 합쳐 최대 8점까지 보정하며, VCP 충족은 매수추천에 4점을 더하고 매도추천에서 4점을 뺍니다.</p>
       <ul className="grid gap-2 sm:grid-cols-2">
         {board.sources.map(source => <li key={source.name} className="rounded-md border border-white/10 px-3 py-2 text-xs">
           <div className="flex flex-wrap items-baseline gap-x-2"><Link className="font-medium text-zinc-100 hover:underline" href={source.href}>{source.name}</Link>

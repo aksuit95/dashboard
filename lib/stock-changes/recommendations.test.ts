@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { RankedStock, Signal } from "./rank";
+import type { MinerviniEvidence, RankedStock, Signal } from "./rank";
 import { rankRecommendations, recommendationLimit } from "./recommendations";
 
 const date = "2026-12-04";
@@ -7,6 +7,8 @@ const signal = (group: Signal["group"], direction: Signal["direction"], points =
   ({ group, direction, points, date: asOf, label: `${group} ${direction}`, detail: "", href: "/" });
 const stock = (code: string, change: number | null, signals: Signal[], overrides: Partial<RankedStock> = {}): RankedStock =>
   ({ code, name: code, market: "KOSPI", close: 100, rank: 1, score: 30, groupCount: 2, change, benchmark: null, signals, ...overrides });
+const minervini = (score: number, rs: number, vcp = false, asOf = date): MinerviniEvidence =>
+  ({ score, rs, vcp, date: asOf, observedAt: `${asOf}T18:00:00+09:00` });
 
 describe("directional recommendation ranking", () => {
   it("orders independently corroborated buy and sell candidates by directional score", () => {
@@ -49,5 +51,38 @@ describe("directional recommendation ranking", () => {
       stock("000003", 1, [signal("company", "up"), signal("flow", "up")], { close: undefined }),
     ], date);
     expect(result).toEqual({ buy: [], sell: [] });
+  });
+
+  it("uses both Minervini score and RS within one momentum adjustment", () => {
+    const positive = [signal("price", "up"), signal("flow", "up")];
+    const result = rankRecommendations([
+      stock("000003", 3, positive, { minervini: minervini(0, 50) }),
+      stock("000002", 3, positive, { minervini: minervini(50, 50) }),
+      stock("000001", 3, positive, { minervini: minervini(50, 100) }),
+    ], date);
+    expect(result.buy.map(row => [row.stock.code, row.minerviniPoints])).toEqual([
+      ["000001", 8], ["000002", 3.2], ["000003", 0],
+    ]);
+  });
+
+  it("boosts a buy-side VCP setup and offsets sell-side strength", () => {
+    const buy = [signal("price", "up"), signal("flow", "up")];
+    const sell = [signal("price", "down"), signal("flow", "down")];
+    const result = rankRecommendations([
+      stock("000001", 3, buy, { minervini: minervini(50, 100) }),
+      stock("000002", 3, buy, { minervini: minervini(50, 100, true) }),
+      stock("000003", -3, sell, { minervini: minervini(50, 100, true) }),
+      stock("000004", -3, sell, { minervini: minervini(-50, 0) }),
+    ], date);
+    expect(result.buy.map(row => [row.stock.code, row.score])).toEqual([["000002", 39], ["000001", 35]]);
+    expect(result.sell.map(row => [row.stock.code, row.score])).toEqual([["000004", 35], ["000003", 15]]);
+  });
+
+  it("ignores stale Minervini observations and does not turn them into a qualifying signal", () => {
+    const result = rankRecommendations([
+      stock("000001", 3, [signal("price", "up"), signal("flow", "up")], { minervini: minervini(50, 100, true, "2026-12-03") }),
+      stock("000002", 3, [signal("price", "up")], { minervini: minervini(50, 100, true) }),
+    ], date);
+    expect(result.buy.map(row => [row.stock.code, row.score, row.minerviniPoints])).toEqual([["000001", 27, undefined]]);
   });
 });
