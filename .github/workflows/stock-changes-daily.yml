@@ -2,15 +2,16 @@ name: Publish KRX stock change score history
 
 on:
   schedule:
+    - cron: '30 7 * * 1-5' # 16:30 KST first close snapshot
     - cron: '25 22 * * 0-4' # 07:25 KST retry before the morning report
-    - cron: '50 11 * * 1-5' # 20:50 KST after closing data publishes
+    - cron: '50 11 * * 1-5' # 20:50 KST refresh after later sources publish
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: sector-daily-production
+  group: stock-changes-score-publication
   cancel-in-progress: false
 
 jobs:
@@ -43,6 +44,10 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit --author="$OWNER <$OWNER_ID+$OWNER@users.noreply.github.com>" -m 'chore(data): publish KRX score changes'
-          git fetch origin "$BRANCH"
-          git rebase "origin/$BRANCH"
-          git push origin "HEAD:$BRANCH"
+          for attempt in 1 2 3; do
+            git fetch origin "$BRANCH"
+            git rebase "origin/$BRANCH"
+            if git push origin "HEAD:$BRANCH"; then exit 0; fi
+            if [[ "$attempt" == "3" ]]; then exit 1; fi
+            sleep 5
+          done
