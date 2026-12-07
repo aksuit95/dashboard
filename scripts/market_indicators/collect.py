@@ -41,7 +41,7 @@ def atomic(file, value):
     finally:
         if name and os.path.exists(name): os.unlink(name)
 
-def run(end=None, now=None, only=None):
+def run(end=None, now=None, only=None, treasury_now=False):
     now = now or dt.datetime.now(dt.timezone.utc)
     us_end = us.eastern_time(now.timestamp()).date()
     us_only = only is not None and only <= US_INDEXES | US_TREASURY
@@ -80,7 +80,7 @@ def run(end=None, now=None, only=None):
         if name in US_INDEXES and kst_hour < 9:
             print(f'{name}: 09:00 KST 이후 첫 수집 예정')
             continue
-        if name in US_TREASURY and kst_hour < 11:
+        if name in US_TREASURY and kst_hour < 11 and not treasury_now:
             print(f'{name}: 11:00 KST 이후 첫 수집 예정')
             continue
         query_start = start
@@ -143,10 +143,11 @@ def run(end=None, now=None, only=None):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='KRX 정규장 및 환율 이력을 수집합니다')
     parser.add_argument('--through', help='최신 완료 거래일 확인용 YYYY-MM-DD')
+    parser.add_argument('--treasury-now', action='store_true', help='수동 복구: 11시 전에도 완료 공표일의 공식 국채 금리를 확인합니다')
     parser.add_argument('--only', nargs='+', choices=['kospi','kosdaq','adr_kospi','adr_kosdaq','usdkrw','nasdaq','sp500','vix','sox','us10y','us2y'])
     args = parser.parse_args()
     try:
-        bad = run(dt.date.fromisoformat(args.through) if args.through else None, only=set(args.only) if args.only else None)
+        bad = run(dt.date.fromisoformat(args.through) if args.through else None, only=set(args.only) if args.only else None, treasury_now=args.treasury_now)
         raise SystemExit(1 if bad else 0)
     except Exception as error:
         print(f'수집 중단: {error}')

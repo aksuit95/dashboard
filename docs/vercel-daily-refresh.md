@@ -1,5 +1,7 @@
 # 일별 자동 갱신
 
+국채 금리는 공식 연별 XML이 404를 반환하거나 최신 완료 공표일을 빠뜨리면 같은 미 재무부의 연별 CSV로 재확인합니다. 두 경로 모두 최신 2년물·10년물 값을 확인하지 못하면 이전 정상 자료를 유지합니다. 오전 11시 전 수동 복구는 `python scripts/market_indicators/collect.py --only us10y us2y --treasury-now`로 실행하며, 완료 공표일 검증은 동일하게 적용합니다.
+
 | 항목 | 한국시간 | 실행 위치 |
 | --- | --- | --- |
 | NASDAQ·S&P 500 이격도와 VIX·SOX | 매일 09:00 최초 조회, 10:00·11:00 미반영 지수 재시도 | GitHub Actions `market-indicators-us.yml` |

@@ -1,5 +1,7 @@
 """US index closes from Yahoo and official Treasury constant-maturity par yields."""
 import datetime as dt
+import csv
+import io
 import json
 import math
 from pathlib import Path
@@ -107,16 +109,37 @@ def collect_treasury(start, end, maturity, fetch=None):
     values={}
     for year in range(start.year,end.year+1):
         url='https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?'+urllib.parse.urlencode({'data':'daily_treasury_yield_curve','field_tdr_date_value':year})
-        rows=ET.fromstring(fetch(url)).findall('.//m:properties',NS)
-        if not rows: raise ValueError(f'미 재무부 {year} 금리 이력 없음')
-        for row in rows:
-            raw_date=row.findtext('d:NEW_DATE',namespaces=NS)
-            raw_value=row.findtext('d:'+fields[maturity],namespaces=NS)
-            if not raw_date or raw_value is None or not raw_value.strip(): continue
-            day=dt.date.fromisoformat(raw_date[:10]); value=float(raw_value)
-            if not start <= day <= end: continue
-            if value < 0 or value > 100 or day.isoformat() in values: raise ValueError('미 국채금리 값·날짜 오류')
-            values[day.isoformat()]=value
+        yearly={}
+        def add(raw_date, raw_value):
+            if raw_value is None or not str(raw_value).strip() or str(raw_value).strip() == 'N/A': return
+            day=dt.date.fromisoformat(raw_date); value=float(raw_value)
+            if day.year != year: raise ValueError('미 국채금리 연도 오류')
+            if not start <= day <= end: return
+            if not math.isfinite(value) or value < 0 or value > 100 or day.isoformat() in yearly: raise ValueError('미 국채금리 값·날짜 오류')
+            yearly[day.isoformat()]=value
+        try:
+            rows=ET.fromstring(fetch(url)).findall('.//m:properties',NS)
+            if not rows: raise ValueError(f'미 재무부 {year} 금리 이력 없음')
+            for row in rows:
+                raw_date=row.findtext('d:NEW_DATE',namespaces=NS)
+                if raw_date: add(raw_date[:10], row.findtext('d:'+fields[maturity],namespaces=NS))
+            if year == end.year and (not yearly or max(yearly) != end.isoformat()):
+                raise ValueError('XML 최신 공표일 누락')
+        except (OSError, ValueError, ET.ParseError):
+            # The official CSV is a separate publication path; XML can return
+            # HTTP 404 or a successful but stale annual response.
+            yearly={}
+            url=f'https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{year}/all?'+urllib.parse.urlencode({'type':'daily_treasury_yield_curve','field_tdr_date_value':year,'_format':'csv'})
+            raw=fetch(url)
+            text=raw.decode('utf-8-sig') if isinstance(raw,bytes) else raw.lstrip('\ufeff')
+            reader=csv.DictReader(io.StringIO(text))
+            field=f'{maturity} Yr'
+            if not reader.fieldnames or 'Date' not in reader.fieldnames or field not in reader.fieldnames: raise ValueError('미 재무부 CSV 열 오류')
+            for row in reader:
+                day=dt.datetime.strptime(row['Date'],'%m/%d/%Y').date()
+                add(day.isoformat(), row[field])
+            if year == end.year and (not yearly or max(yearly) != end.isoformat()): raise ValueError('CSV 최신 공표일 누락')
+        values.update(yearly)
     points=[{'date':d,'value':v} for d,v in sorted(values.items())]
     if not points: raise ValueError('미 국채금리 이력 없음')
     return points

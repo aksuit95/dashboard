@@ -200,6 +200,29 @@ class TestMarketIndicators(unittest.TestCase):
         self.assertEqual(us.latest_treasury_session(dt.datetime(2026,11,12,0,tzinfo=dt.timezone.utc)), dt.date(2026,11,10))
         self.assertEqual(us.latest_treasury_session(dt.datetime(2026,4,4,0,tzinfo=dt.timezone.utc)), dt.date(2026,4,3))
 
+    def test_treasury_falls_back_to_official_csv_after_stale_xml_or_http_error(self):
+        import urllib.error
+        xml=b'''<feed xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices"><m:properties><d:NEW_DATE>2026-12-03T00:00:00</d:NEW_DATE><d:BC_10YEAR>4.5</d:BC_10YEAR></m:properties></feed>'''
+        csv=b'Date,2 Yr,10 Yr\n12/07/2026,4.1,4.6\n12/03/2026,4.0,4.5\n'
+        for mode in ('stale','404'):
+            calls=[]
+            def fetch(url):
+                calls.append(url)
+                if '/pages/xml?' in url:
+                    if mode == '404': raise urllib.error.HTTPError(url,404,'Not Found',{},None)
+                    return xml
+                self.assertIn('home.treasury.gov/',url)
+                self.assertIn('daily-treasury-rates.csv/2026/all?',url)
+                return csv
+            points=us.collect_treasury(dt.date(2026,12,3),dt.date(2026,12,7),'10',fetch)
+            self.assertEqual(points[-1],{'date':'2026-12-07','value':4.6})
+            self.assertEqual(len(calls),2)
+
+    def test_treasury_rejects_stale_or_invalid_csv_instead_of_marking_it_current(self):
+        for csv in (b'Date,2 Yr,10 Yr\n12/03/2026,4.1,4.6\n',b'Date,2 Yr,10 Yr\n12/07/2026,4.1,nan\n',b'Date,2 Yr,30 Yr\n12/07/2026,4.1,4.6\n'):
+            with self.assertRaises(ValueError):
+                us.collect_treasury(dt.date(2026,12,3),dt.date(2026,12,7),'10',lambda url: b'<feed/>' if '/pages/xml?' in url else csv)
+
     def test_treasury_reads_rate_not_price(self):
         xml=b'''<feed xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices"><m:properties><d:NEW_DATE>2026-11-06T00:00:00</d:NEW_DATE><d:BC_10YEAR>4.86</d:BC_10YEAR><d:BC_2YEAR>4.51</d:BC_2YEAR></m:properties></feed>'''
         data=us.collect_treasury(dt.date(2026,1,1),dt.date(2026,11,6),'10',lambda _:xml)
