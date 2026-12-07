@@ -1,6 +1,7 @@
 import { readMarketLiveClose, validMarketLiveClose } from "@/lib/sources/market-live-close";
 import { readMarketLivePublication } from "@/lib/sources/market-live-publication";
 import type { MarketLiveClosingSnapshot } from "@/lib/market/market-live";
+import { backfilledClosingActivity } from "./closing-activity-backfill";
 import { positive } from "./rank";
 
 const publishedCloses = new Map<string, MarketLiveClosingSnapshot>();
@@ -19,11 +20,12 @@ export function closingActivity(date: string, previous: string | undefined, now:
   }
   try {
     const saved = publishedCloses.get(date);
-    if (saved) return available(saved);
+    if (saved) return available(saved) ?? backfilledClosingActivity(date, now);
     const verified = available(readMarketLivePublication(date)?.closingSnapshot);
     if (verified) publishedCloses.set(date, verified);
-    return verified;
-  } catch { return null; }
+    if (verified) return verified;
+  } catch { /* The dated backfill can still be present. */ }
+  return backfilledClosingActivity(date, now);
 }
 
 export type ClosingTrades = ReadonlyMap<string, { price: number; turnover: number }>;

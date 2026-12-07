@@ -3,6 +3,7 @@ import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
 
 const stockChangeFiles = [
   "./data/stock-changes/scores.json",
+  "./data/stock-changes/closing-activity-backfill.json",
   "./data/stock-radar/board.json", "./data/sectors/board.json", "./data/investor-flow/board.json",
   "./data/valuation/market-caps.json", "./data/stock-returns/board.json",
   "./data/stocks.json", "./data/short-selling-kosdaq150/stocks.json", "./data/market_alerts.json",

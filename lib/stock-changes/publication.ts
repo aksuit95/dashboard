@@ -4,6 +4,7 @@ import { krxCloseVerification } from "@/lib/market/market-live";
 import { readMarketLivePublication } from "@/lib/sources/market-live-publication";
 import type { ChangeBoard } from "./board";
 import { closingActivity, closingTurnovers } from "./closing-activity";
+import { backfilledClosingActivity } from "./closing-activity-backfill";
 import { recentSessions } from "./prices";
 import { codePattern, finite, positive, turnoverSignal, type ScoreSource } from "./rank";
 import { comparisonCoverage, rankScoreChanges, withRecommendationStreaks, type ScoreDay } from "./recommendations";
@@ -108,12 +109,15 @@ export function retainTrendCoverage(day: ScoreDay, saved: ScoreDay | undefined):
   return { ...day, trends };
 }
 
-function restoreClosingActivity(day: ScoreDay): ScoreDay {
-  if (day.coverage.activity) return day;
+function restoreClosingActivity(day: ScoreDay, observedAt: Date): ScoreDay {
   const dates = recentSessions(day.date, 5);
+  const recovered = dates.slice(0, 4).map(date => backfilledClosingActivity(date, observedAt));
+  if (day.coverage.activity && !recovered.some(Boolean)) return day;
   const now = new Date(day.capturedAt);
-  const trades = dates.slice(0, 4).map((date, i) =>
-    new Map(closingActivity(date, dates[i + 1], now)?.stocks.map(stock => [stock.code, stock])));
+  const trades = dates.slice(0, 4).map((date, i) => {
+    const snapshot = closingActivity(date, dates[i + 1], now) ?? recovered[i];
+    return new Map(snapshot?.stocks.map(stock => [stock.code, stock]));
+  });
   const activity: string[] = [];
   const rows = day.rows.map(row => {
     const { turnover, priorTurnovers } = closingTurnovers(row.code, row.close, trades);
@@ -131,8 +135,9 @@ function restoreClosingActivity(day: ScoreDay): ScoreDay {
 
 export async function loadScoreChanges(board: ChangeBoard) {
   const publication = await readScorePublication().catch(() => null);
+  const observedAt = new Date(board.generatedAt);
   const days = new Map((publication?.sessions ?? []).filter(day => Date.parse(day.capturedAt) <= Date.parse(board.generatedAt))
-    .map(day => [day.date, restoreClosingActivity(day)]));
+    .map(day => [day.date, restoreClosingActivity(day, observedAt)]));
   const live = captureScoreDay(board);
   if (live && preferScoreDay(live, days.get(live.date))) days.set(live.date, retainTrendCoverage(live, days.get(live.date)));
   const dates = [...days.keys()].filter(date => board.date !== null && date <= board.date).sort().reverse();
