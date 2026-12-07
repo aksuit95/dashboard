@@ -1,4 +1,4 @@
-import { codePattern, finite, positive, sign, type Group, type RankedStock, type Signal } from "./rank";
+import { finite, positive, sign, type Group, type RankedStock, type ScoreSource, type Signal } from "./rank";
 
 export const recommendationLimit = 10;
 export type RecommendationSide = "buy" | "sell";
@@ -6,10 +6,23 @@ export type Recommendation = {
   rank: number;
   side: RecommendationSide;
   score: number;
+  previousScore: number;
+  scoreChange: number;
   supportCount: number;
   stock: RankedStock;
   reasons: Signal[];
   opposing?: Signal;
+};
+
+export type ScoreDay = {
+  date: string;
+  previous: string | null;
+  capturedAt: string;
+  reconstructedAt?: string;
+  rows: RankedStock[];
+  prices: Record<string, [previous: number, close: number]>;
+  coverage: { flow: string[]; short: string[] };
+  available: ScoreSource[];
 };
 
 const weights: Record<Group, number> = { price: 1, flow: 1, company: 1, short: 0.6, overseas: 0.6, activity: 0, risk: 0 };
@@ -29,10 +42,11 @@ function groupScore(signals: Signal[]) {
   return (signals[0]?.points ?? 0) + (signals[1]?.points ?? 0) * 0.25;
 }
 
-function scoreStock(stock: RankedStock, date: string): Recommendation | null {
-  if (!positive(stock.close) || !finite(stock.change)) return null;
+function scoreStock(stock: RankedStock | undefined, date: string, sources: ReadonlySet<ScoreSource>) {
+  if (!stock || !positive(stock.close) || !finite(stock.change)) return null;
+  const signalsForScore = stock.signals.filter(signal => signal.scoreSource && sources.has(signal.scoreSource));
   const grouped = new Map<Group, Record<RecommendationSide, Signal[]>>();
-  for (const signal of stock.signals) {
+  for (const signal of signalsForScore) {
     const side = signalSide(signal, stock.change, date);
     if (!side) continue;
     const group = grouped.get(signal.group) ?? { buy: [], sell: [] };
@@ -50,42 +64,52 @@ function scoreStock(stock: RankedStock, date: string): Recommendation | null {
   }
   const buyScore = votes.buy.reduce((sum, vote) => sum + vote.score, 0);
   const sellScore = votes.sell.reduce((sum, vote) => sum + vote.score, 0);
-  const side = buyScore >= sellScore ? "buy" : "sell";
+  const side: RecommendationSide = buyScore >= sellScore ? "buy" : "sell";
   const support = votes[side].sort((a, b) => b.score - a.score);
   const counter = votes[side === "buy" ? "sell" : "buy"].sort((a, b) => b.score - a.score);
   const stronger = Math.max(buyScore, sellScore), weaker = Math.min(buyScore, sellScore);
   const net = stronger - weaker;
-  if (support.length < 2 || !support.some(vote => coreGroups.has(vote.reason.group)) || net < 12 || weaker > stronger * 0.6) return null;
+  const eligible = support.length >= 2 && support.some(vote => coreGroups.has(vote.reason.group)) && net >= 12 && weaker <= stronger * 0.6;
 
   // Volume can strengthen a supported move, but cannot establish its direction.
   const activity = ((side === "buy" && stock.change > 0) || (side === "sell" && stock.change < 0))
-    ? Math.max(0, ...stock.signals.filter(signal => signal.group === "activity" && signal.date === date).map(signal => signal.points)) * 0.35 : 0;
-  const score = Math.min(100, Math.round((net + activity + 3 * (support.length - 1)) * 10) / 10);
+    ? Math.max(0, ...signalsForScore.filter(signal => signal.group === "activity" && signal.date === date).map(signal => signal.points)) * 0.35 : 0;
+  // We retain weak scores to measure the move from a quiet day into a qualified signal.
+  const magnitude = net > 0 ? Math.min(100, Math.round((net + activity + 3 * Math.max(0, support.length - 1)) * 10) / 10) : 0;
+  const score = magnitude === 0 || side === "buy" ? magnitude : -magnitude;
   return {
-    rank: 0, side, score, stock, supportCount: support.length,
+    side, score, eligible, stock, supportCount: support.length,
     reasons: support.map(vote => vote.reason),
     opposing: counter[0]?.reason,
   };
 }
 
-export function holdingsRisk(rows: Recommendation[], held: ReadonlySet<string>) {
-  return rows.filter(row => held.has(row.stock.code)).slice(0, recommendationLimit)
-    .map((row, i) => ({ ...row, rank: i + 1 }));
-}
-
-export function holdingCodes(value: string): string[] {
-  return [...new Set(value.toUpperCase().split(/[\s,;]+/).filter(code => codePattern.test(code)))].slice(0, 200);
-}
-
-export function rankRecommendations(stocks: RankedStock[], date: string | null) {
+export function rankScoreChanges(current: ScoreDay | null, previous: ScoreDay | null) {
   const results: Record<RecommendationSide, Recommendation[]> = { buy: [], sell: [] };
-  if (!date) return results;
-  for (const stock of stocks) {
-    const recommendation = scoreStock(stock, date);
-    if (recommendation) results[recommendation.side].push(recommendation);
+  if (!current || !previous || current.previous !== previous.date || current.date <= previous.date) return results;
+  const previousRows = new Map(previous.rows.map(row => [row.code, row]));
+  const common = current.available.filter(source => previous.available.includes(source));
+  const flows = new Set(previous.coverage.flow);
+  const shorts = new Set(previous.coverage.short);
+  const currentFlows = new Set(current.coverage.flow);
+  const currentShorts = new Set(current.coverage.short);
+  for (const stock of current.rows) {
+    const prices = current.prices[stock.code];
+    if (!prices || prices[0] !== previous.prices[stock.code]?.[1] || prices[1] !== stock.close) continue;
+    const sources = new Set(common);
+    if (flows.has(stock.code) && currentFlows.has(stock.code)) sources.add("flow");
+    if (shorts.has(stock.code) && currentShorts.has(stock.code)) sources.add("short");
+    const score = scoreStock(stock, current.date, sources);
+    if (!score?.eligible) continue;
+    const previousScore = scoreStock(previousRows.get(stock.code), previous.date, sources)?.score ?? 0;
+    const scoreChange = Math.round((score.score - previousScore) * 10) / 10;
+    if ((score.side === "buy" && scoreChange <= 0) || (score.side === "sell" && scoreChange >= 0)) continue;
+    const { side, supportCount, reasons, opposing } = score;
+    results[side].push({ rank: 0, side, score: score.score, previousScore, scoreChange, stock, supportCount, reasons, opposing });
   }
   for (const rows of Object.values(results)) {
-    rows.sort((a, b) => b.score - a.score || b.supportCount - a.supportCount || a.stock.rank - b.stock.rank || a.stock.code.localeCompare(b.stock.code));
+    rows.sort((a, b) => Math.abs(b.scoreChange) - Math.abs(a.scoreChange) || Math.abs(b.score) - Math.abs(a.score) ||
+      b.supportCount - a.supportCount || a.stock.code.localeCompare(b.stock.code));
     rows.forEach((row, i) => { row.rank = i + 1; });
   }
   return results;

@@ -1,90 +1,63 @@
 import { describe, expect, it } from "vitest";
-import type { MinerviniEvidence, RankedStock, Signal } from "./rank";
-import { holdingCodes, holdingsRisk, rankRecommendations, recommendationLimit } from "./recommendations";
+import type { Direction, RankedStock, Signal } from "./rank";
+import { rankScoreChanges, recommendationLimit, type ScoreDay } from "./recommendations";
 
-const date = "2026-12-04";
-const signal = (group: Signal["group"], direction: Signal["direction"], points = 12, asOf = date): Signal =>
-  ({ group, direction, points, date: asOf, label: `${group} ${direction}`, detail: "", href: "/" });
-const stock = (code: string, change: number | null, signals: Signal[], overrides: Partial<RankedStock> = {}): RankedStock =>
-  ({ code, name: code, market: "KOSPI", close: 100, rank: 1, score: 30, groupCount: 2, change, benchmark: null, signals, ...overrides });
-const minervini = (score: number, rs: number, vcp = false, asOf = date): MinerviniEvidence =>
-  ({ score, rs, vcp, date: asOf, observedAt: `${asOf}T18:00:00+09:00` });
+const yesterday = "2026-12-03";
+const today = "2026-12-04";
+const signal = (group: "price" | "flow" | "short", direction: Direction, date: string, points = 12): Signal =>
+  ({ group, direction, date, label: group, points, href: "/", detail: "", scoreSource: group });
 
-describe("directional recommendation ranking", () => {
-  it("orders independently corroborated buy and sell candidates by directional score", () => {
-    const rows = [
-      stock("000001", 4, [signal("price", "up"), signal("flow", "up")], { score: 80 }),
-      stock("000002", 7, [signal("price", "up", 18), signal("company", "up", 17), signal("activity", "neutral", 15)]),
-      stock("000003", -6, [signal("price", "down", 16), signal("short", "up", 15)]),
-      stock("000004", -3, [signal("price", "down"), signal("flow", "down")]),
-    ];
-    const result = rankRecommendations(rows, date);
-    expect(result.buy.map(row => row.stock.code)).toEqual(["000002", "000001"]);
-    expect(result.sell.map(row => row.stock.code)).toEqual(["000003", "000004"]);
-    expect(result.sell[0].reasons.map(reason => reason.group)).toEqual(["price", "short"]);
-    expect(result.buy.map(row => row.rank)).toEqual([1, 2]);
+function stock(code: string, date: string, side: "up" | "down", points = 12): RankedStock {
+  return { code, name: code, market: "KOSPI", close: 100, rank: 1, score: 30, groupCount: 2,
+    change: side === "up" ? 3 : -3, benchmark: null, signals: [signal("price", side, date, points), signal("flow", side, date, points)] };
+}
+
+function day(date: string, rows: RankedStock[], codes = rows.map(row => row.code)): ScoreDay {
+  return { date, previous: date === today ? yesterday : "2026-12-02", capturedAt: `${date}T20:00:00+09:00`,
+    rows, prices: Object.fromEntries(codes.map(code => [code, [100, 100]])), available: ["price"],
+    coverage: { flow: codes, short: [] } };
+}
+
+describe("KRX recommendation score changes", () => {
+  it("ranks each direction by the signed change before the current score", () => {
+    const previous = day(yesterday, [
+      stock("000001", yesterday, "up"), stock("000002", yesterday, "down"), stock("000004", yesterday, "up"),
+    ], ["000001", "000002", "000003", "000004"]);
+    const current = day(today, [
+      stock("000001", today, "up", 18), stock("000002", today, "up"), stock("000003", today, "down", 18), stock("000004", today, "down"),
+    ]);
+    const result = rankScoreChanges(current, previous);
+    expect(result.buy.map(row => [row.stock.code, row.previousScore, row.score, row.scoreChange]))
+      .toEqual([["000002", -27, 27, 54], ["000001", 27, 39, 12]]);
+    expect(result.sell.map(row => [row.stock.code, row.previousScore, row.score, row.scoreChange]))
+      .toEqual([["000004", 27, -27, -54], ["000003", 0, -39, -39]]);
+    expect(result.sell.map(row => row.rank)).toEqual([1, 2]);
     expect(recommendationLimit).toBe(10);
   });
 
-  it("does not assign a direction from neutral news, volume, or relative strength on a falling day", () => {
-    const result = rankRecommendations([
-      stock("000001", -2, [signal("price", "up", 18), signal("flow", "up"), signal("activity", "neutral", 15)]),
-      stock("000002", 6, [signal("company", "neutral", 22), signal("activity", "up", 15), signal("flow", "up")]),
-    ], date);
-    expect(result).toEqual({ buy: [], sell: [] });
+  it("keeps only price-continuous pairs and treats verified quiet dates as zero", () => {
+    const previous = day(yesterday, [], ["000001", "000002"]);
+    const current = day(today, [stock("000001", today, "up"), stock("000002", today, "up"), stock("000003", today, "up")]);
+    current.prices["000002"] = [50, 100];
+    expect(rankScoreChanges(current, previous).buy.map(row => [row.stock.code, row.previousScore, row.scoreChange]))
+      .toEqual([["000001", 0, 27]]);
+    expect(rankScoreChanges(current, { ...previous, date: "2026-12-02" })).toEqual({ buy: [], sell: [] });
   });
 
-  it("nets conflicts within a group and across groups", () => {
-    const result = rankRecommendations([
-      stock("000001", 5, [signal("price", "up"), signal("flow", "up"), signal("flow", "down")]),
-      stock("000002", 5, [signal("price", "up", 16), signal("flow", "up", 12), signal("company", "down", 8)]),
-    ], date);
-    expect(result.buy.map(row => row.stock.code)).toEqual(["000002"]);
-    expect(result.buy[0].score).toBe(23);
-    expect(result.buy[0].opposing?.direction).toBe("down");
+  it("compares only shared sources and ignores stale directional signals", () => {
+    const previous = day(yesterday, [], ["000001", "000002"]);
+    previous.coverage.flow = ["000002"];
+    const stale = stock("000002", today, "up");
+    stale.signals[1].date = yesterday;
+    expect(rankScoreChanges(day(today, [stock("000001", today, "up"), stale]), previous)).toEqual({ buy: [], sell: [] });
   });
 
-  it("omits stale market signals and candidates with unverified close comparisons", () => {
-    const result = rankRecommendations([
-      stock("000001", 3, [signal("price", "up"), signal("flow", "up", 15, "2026-12-03")]),
-      stock("000002", null, [signal("company", "up"), signal("flow", "up")]),
-      stock("000003", 1, [signal("company", "up"), signal("flow", "up")], { close: undefined }),
-    ], date);
-    expect(result).toEqual({ buy: [], sell: [] });
-  });
-
-  it("keeps the same score and rank across Minervini inputs", () => {
-    const positive = [signal("price", "up"), signal("flow", "up")];
-    const result = rankRecommendations([
-      stock("000003", 3, positive, { minervini: minervini(0, 50) }),
-      stock("000002", 3, positive, { minervini: minervini(50, 50) }),
-      stock("000001", 3, positive, { minervini: minervini(50, 100) }),
-    ], date);
-    expect(result.buy.map(row => [row.stock.code, row.score, row.stock.minervini?.rs])).toEqual([
-      ["000001", 27, 100], ["000002", 27, 50], ["000003", 27, 50],
-    ]);
-  });
-
-  it("lists sell-side risk only for explicitly held codes, with compact ranks", () => {
-    const buy = [signal("price", "up"), signal("flow", "up")];
-    const sell = [signal("price", "down"), signal("flow", "down")];
-    const result = rankRecommendations([
-      stock("000001", 3, buy, { minervini: minervini(50, 100) }),
-      stock("000002", 3, buy, { minervini: minervini(50, 100, true) }),
-      stock("000003", -3, sell, { minervini: minervini(50, 100, true) }),
-      stock("000004", -3, sell, { minervini: minervini(-50, 0) }),
-    ], date);
-    expect(result.buy.map(row => [row.stock.code, row.score])).toEqual([["000001", 27], ["000002", 27]]);
-    expect(holdingsRisk(result.sell, new Set(holdingCodes("000004, 000004, 000001"))).map(row => [row.stock.code, row.rank, row.score]))
-      .toEqual([["000004", 1, 27]]);
-    expect(holdingsRisk(result.sell, new Set())).toEqual([]);
-  });
-
-  it("ignores stale Minervini observations and does not turn them into a qualifying signal", () => {
-    const result = rankRecommendations([
-      stock("000001", 3, [signal("price", "up"), signal("flow", "up")], { minervini: minervini(50, 100, true, "2026-12-03") }),
-      stock("000002", 3, [signal("price", "up")], { minervini: minervini(50, 100, true) }),
-    ], date);
-    expect(result.buy.map(row => [row.stock.code, row.score])).toEqual([["000001", 27]]);
+  it("requires the change to match today's qualified direction and keeps technical data as reference", () => {
+    const previous = day(yesterday, [stock("000001", yesterday, "up", 18)], ["000001", "000002"]);
+    const technical = stock("000002", today, "up");
+    technical.minervini = { date: today, score: 100, rs: 100, vcp: true, observedAt: `${today}T17:00:00+09:00` };
+    const result = rankScoreChanges(day(today, [stock("000001", today, "up"), technical]), previous);
+    expect(result.sell).toEqual([]);
+    expect(result.buy.map(row => [row.stock.code, row.score, row.scoreChange, row.stock.minervini?.vcp])).toEqual([["000002", 27, 27, true]]);
   });
 });

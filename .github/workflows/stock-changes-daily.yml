@@ -1,10 +1,9 @@
-name: Capture the KRX premarket watchlist and close checks
+name: Publish KRX stock change score history
 
 on:
   schedule:
-    - cron: '45 22 * * 0-4' # 07:45 KST on trading mornings
-    - cron: '15 23 * * 0-4' # 08:15 KST retry if the morning capture is missing
-    - cron: '45 10 * * 1-5' # 19:45 KST after the closing data publishes
+    - cron: '25 22 * * 0-4' # 07:25 KST retry before the morning report
+    - cron: '50 11 * * 1-5' # 20:50 KST after closing data publishes
   workflow_dispatch:
 
 permissions:
@@ -27,23 +26,23 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      - name: Capture or check the watchlist
+      - name: Capture the latest completed KRX session
         env:
           KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
         run: npx tsx jobs/stock-changes-export.ts
-      - name: Publish the watchlist
+      - name: Publish the score snapshots
         shell: bash
         env:
           OWNER: ${{ github.repository_owner }}
           OWNER_ID: ${{ github.event.repository.owner.id }}
           BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          if [[ ! -f data/stock-changes/watchlist.json ]]; then exit 0; fi
-          git add -- data/stock-changes/watchlist.json
+          if [[ ! -f data/stock-changes/scores.json ]]; then exit 0; fi
+          git add -- data/stock-changes/scores.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit --author="$OWNER <$OWNER_ID+$OWNER@users.noreply.github.com>" -m 'chore(data): publish stock change watchlist'
+          git commit --author="$OWNER <$OWNER_ID+$OWNER@users.noreply.github.com>" -m 'chore(data): publish KRX score changes'
           git fetch origin "$BRANCH"
           git rebase "origin/$BRANCH"
           git push origin "HEAD:$BRANCH"

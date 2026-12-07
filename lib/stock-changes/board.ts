@@ -5,13 +5,14 @@ import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { disclosureSignals, estimatesSignals, financialSignals } from "./company";
 import { etfSignals, investorSignals, observed, readJson, shortSignals, technicalSignals, type SignalScope } from "./flows";
 import { loadPrices, type SourceStatus } from "./prices";
-import { codePattern, percent, positive, priceChange, rankStocks, sign, signed, type RankedStock, type Signal } from "./rank";
+import { codePattern, percent, positive, priceChange, rankStocks, sign, signed, type RankedStock, type ScoreSource, type Signal } from "./rank";
 
 export type MarketContext = { label: string; value: string; date: string; basis: string; href: string };
 export type ChangeBoard = {
   date: string | null; previous: string | null; generatedAt: string; priceTime: "15:30 KST"; exchange: "KRX";
   universe: number; verified: number; rows: RankedStock[]; sources: SourceStatus[]; context: MarketContext[]; error: string | null;
   closes: Map<string, { close?: number; previous?: number; change: number | null }>;
+  coverage: { flow: string[]; short: string[] };
 };
 
 export async function marketContext({ now, date, dates, add }: SignalScope) {
@@ -44,7 +45,7 @@ export async function marketContext({ now, date, dates, add }: SignalScope) {
       const move = percent(adr, oldAdr);
       context.push({ label: "SK하이닉스 ADR", value: signed(move), date: usDate, basis: usBasis, href: "/proxy" });
       if (usClose > Date.parse(`${date}T15:30:00+09:00`) && Math.abs(move) >= 3) {
-        add("000660", { group: "overseas", label: "SK하이닉스 ADR 변동", date: usDate, observedAt: proxy.usFetchedAt,
+        add("000660", { group: "overseas", scoreSource: "overseas", label: "SK하이닉스 ADR 변동", date: usDate, observedAt: proxy.usFetchedAt,
           detail: `미국 정규장 종가 ${signed(move)} (ET)`, direction: sign(move), points: Math.min(10, 5 + Math.abs(move)), href: "/proxy" });
       }
     }
@@ -76,15 +77,18 @@ export async function loadChangeBoard(now = new Date()): Promise<ChangeBoard> {
   const common = { exchange: "KRX", priceTime: "15:30 KST", generatedAt: now.toISOString() } as const;
   let date: string;
   try { date = reviewedCloseSession(now, 0); }
-  catch { return { ...common, date: null, previous: null, rows: [], sources: [], context: [], closes: new Map(), universe: 0, verified: 0,
+  catch { return { ...common, date: null, previous: null, rows: [], sources: [], context: [], closes: new Map(), coverage: { flow: [], short: [] }, universe: 0, verified: 0,
     error: "거래 캘린더에서 최근 완료된 KRX 정규장을 확인할 수 없습니다." }; }
   const { stocks, dates, previous, sources, verified } = await loadPrices(date, now);
   // Each source writes independently so a corrupted source cannot leave partially added signals.
   const readers = [investorSignals, shortSignals, etfSignals, technicalSignals, disclosureSignals, estimatesSignals, financialSignals, marketContext] as const;
-  const settled = await Promise.allSettled(readers.map(async reader => {
+  const settled = await Promise.allSettled(readers.map(async (reader, i) => {
     const signals: { code: string; signal: Signal }[] = [];
-    const result = await reader({ date, dates, now, add: (code, signal) => signals.push({ code, signal }) });
-    return { result, signals };
+    const coverage = new Set<string>();
+    const source: ScoreSource | undefined = i === 0 ? "flow" : i === 1 ? "short" : undefined;
+    const result = await reader({ date, dates, now, covered: code => coverage.add(code),
+      add: (code, signal) => signals.push({ code, signal: source ? { ...signal, scoreSource: source } : signal }) });
+    return { result, signals, coverage: [...coverage] };
   }));
   const labels = [
     ["투자자별 수급", "/investor-flow/kospi200"], ["공매도·대차", "/short-selling"], ["ETF 편입", "/etf-holdings"], ["미너비니 기술적 분석", "/minervini"],
@@ -92,6 +96,7 @@ export async function loadChangeBoard(now = new Date()): Promise<ChangeBoard> {
   ];
   const extra = new Map<string, Signal[]>();
   const context: MarketContext[] = [];
+  const coverage: ChangeBoard["coverage"] = { flow: [], short: [] };
   let minerviniRows: Awaited<ReturnType<typeof technicalSignals>>["minerviniRows"] | undefined;
   for (const [i, item] of settled.entries()) {
     if (item.status === "rejected") {
@@ -100,6 +105,8 @@ export async function loadChangeBoard(now = new Date()): Promise<ChangeBoard> {
       continue;
     }
     const { result, signals } = item.value;
+    if (i === 0) coverage.flow = item.value.coverage;
+    if (i === 1) coverage.short = item.value.coverage;
     if ("context" in result) {
       context.push(...result.context);
       sources.push(...result.sources);
@@ -120,6 +127,6 @@ export async function loadChangeBoard(now = new Date()): Promise<ChangeBoard> {
     return match && match.close === stock.close ? { ...stock, minervini: match.evidence } : stock;
   });
   const closes = new Map(stocks.map(stock => [stock.code, { close: stock.close, previous: stock.previous, change: priceChange(stock) }]));
-  return { ...common, date, previous, rows, sources, context, closes, universe: stocks.length, verified,
+  return { ...common, date, previous, rows, sources, context, closes, coverage, universe: stocks.length, verified,
     error: stocks.length ? null : "검증된 KRX 종목 목록이나 지수 구성 자료가 없습니다." };
 }

@@ -9,13 +9,13 @@ import { finite, median, positive, sign, signed, type MinerviniEvidence, type Si
 import type { SourceStatus } from "./prices";
 
 export type AddSignal = (code: string, signal: Signal) => void;
-export type SignalScope = { date: string; now: Date; dates: string[]; add: AddSignal };
+export type SignalScope = { date: string; now: Date; dates: string[]; add: AddSignal; covered?: (code: string) => void };
 export const readJson = async <T,>(path: string): Promise<T | null> =>
   readFile(path, "utf8").then(value => JSON.parse(value) as T).catch(() => null);
 export const observed = (stamp: string | null | undefined, now: Date) =>
   Boolean(stamp && Number.isFinite(Date.parse(stamp)) && Date.parse(stamp) <= now.getTime());
 
-export async function investorSignals({ dates, now, add }: SignalScope): Promise<SourceStatus> {
+export async function investorSignals({ dates, now, add, covered }: SignalScope): Promise<SourceStatus> {
   const saved = await readInvestorPublication().catch(() => null);
   const href = "/investor-flow/kospi200", name = "투자자별 수급";
   let latest: string | null = null, observedAt: string | undefined, count = 0;
@@ -38,6 +38,7 @@ export async function investorSignals({ dates, now, add }: SignalScope): Promise
           const previous = stock.points.slice(-21, -1);
           const values = previous.map(p => p[investor]).filter(finite);
           if (!finite(current) || values.length < 10) continue;
+          if (age === 0) covered?.(stock.code);
           const typical = median(values.map(Math.abs));
           const multiple = Math.abs(current) / typical;
           const lastFive = previous.slice(-5).map(p => p[investor]);
@@ -68,7 +69,7 @@ type ShortFile = {
   price_basis: { exchange: string; session: string; price_time: string; timezone: string; adjusted: boolean };
 };
 
-export async function shortSignals({ dates, now, add }: SignalScope): Promise<SourceStatus> {
+export async function shortSignals({ dates, now, add, covered }: SignalScope): Promise<SourceStatus> {
   const files = await Promise.all([readJson<ShortFile>("data/stocks.json"), readJson<ShortFile>("data/short-selling-kosdaq150/stocks.json")]);
   let latest: string | null = null, saved: string | null = null, observedAt: string | undefined;
   for (const [i, file] of files.entries()) {
@@ -84,6 +85,7 @@ export async function shortSignals({ dates, now, add }: SignalScope): Promise<So
     for (const row of file.stocks) {
       if (row.date !== file.as_of || row.session_status !== "trading") continue;
       const mean = row.short_value_ratio_pct_mean_20, ratio = row.short_value_ratio_pct, change = row.short_value_ratio_pct_change_1d;
+      if (age === 0 && finite(mean) && finite(ratio) && finite(change) && finite(row.short_value)) covered?.(row.code);
       if (finite(mean) && finite(ratio) && finite(change) && positive(row.short_value) && row.short_value >= 100e6) {
         const gap = ratio - mean;
         if (Math.abs(gap) >= 3 && gap * change > 0 && Math.abs(change) >= 1.5) add(row.code, {

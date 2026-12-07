@@ -6,9 +6,10 @@ export const groupLabels = {
 } as const;
 export type Group = keyof typeof groupLabels;
 export type Direction = "up" | "down" | "neutral";
+export type ScoreSource = "price" | "flow" | "short" | "ownership" | "estimates" | "financials" | "cashflow" | "overseas";
 export type Signal = {
   group: Group; label: string; detail: string; date: string; observedAt?: string;
-  direction: Direction; points: number; href: string;
+  direction: Direction; points: number; href: string; scoreSource?: ScoreSource;
 };
 export type Stock = {
   code: string; name: string; market: "KOSPI" | "KOSDAQ"; sector?: string;
@@ -46,7 +47,7 @@ function priceSignals(stock: Stock, date: string, change: number | null, benchma
   const signals: Signal[] = [];
   const history = stock.history ?? [];
   const add = (group: Group, label: string, detail: string, direction: Direction, points: number, href: string) =>
-    signals.push({ group, label, detail, direction, points, date, href });
+    signals.push({ group, label, detail, direction, points, date, href, scoreSource: "price" });
   if (change != null && benchmark != null) {
     const excess = change - benchmark;
     const recent = history.slice(-21);

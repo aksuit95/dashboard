@@ -1,93 +1,78 @@
 import { readFile } from "node:fs/promises";
-import { CALENDAR_YEAR, KR_UNCONFIRMED, krxCloseTime } from "@/config/market-calendar";
-import { localDate } from "@/lib/market/market-hours";
-import { marketLiveTradingWindow } from "@/lib/market/market-live-session";
-import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
-import { readLiquidityPublication } from "@/lib/sources/market-liquidity-publication";
-import { fetchNaverCashIndex } from "@/lib/sources/naver-cash-index";
+import { krxCloseTime } from "@/config/market-calendar";
 import type { ChangeBoard } from "./board";
-import { codePattern, percent, positive } from "./rank";
-import { rankRecommendations, recommendationLimit, type Recommendation } from "./recommendations";
-import { confirmWatch, type Confirmation } from "./watchlist";
+import { codePattern, finite, positive, type ScoreSource } from "./rank";
+import { rankScoreChanges, type ScoreDay } from "./recommendations";
 
-export const watchlistPath = "data/stock-changes/watchlist.json";
-export type Watchlist = {
-  basis: string;
-  session: string;
-  capturedAt: string;
-  rows: Recommendation[];
-  review?: Record<string, Confirmation>;
-};
-export type WatchlistPublication = { version: 1; sessions: Watchlist[] };
+export const scorePath = "data/stock-changes/scores.json";
+export type ScorePublication = { version: 1; exchange: "KRX"; priceTime: "15:30 KST"; sessions: ScoreDay[] };
 
-export function watchlistSession(now: Date) {
-  const session = localDate(now.getTime());
-  const window = marketLiveTradingWindow(session);
-  if (!window || +session.slice(0, 4) !== CALENDAR_YEAR || KR_UNCONFIRMED[session] || krxCloseTime(session) !== "15:30" ||
-      now.getTime() >= window.openAt) return null;
-  try {
-    const basis = reviewedCloseSession(now, 0);
-    return krxCloseTime(basis) === "15:30" ? { basis, session } : null;
-  } catch { return null; }
+const sourceLabels = [
+  ["지분 공시", "ownership"], ["연간 컨센서스", "estimates"], ["재무건전성", "financials"],
+  ["가치투자 분석", "cashflow"], ["ADR·환율 프록시", "overseas"],
+] as const;
+
+export function captureScoreDay(board: ChangeBoard): ScoreDay | null {
+  if (!board.date || !board.previous || board.error || krxCloseTime(board.date) !== "15:30" || krxCloseTime(board.previous) !== "15:30") return null;
+  const prices: ScoreDay["prices"] = {};
+  for (const [code, quote] of board.closes) {
+    if (finite(quote.change) && positive(quote.close) && positive(quote.previous)) prices[code] = [quote.previous, quote.close];
+  }
+  if (!Object.keys(prices).length) return null;
+  const available: ScoreSource[] = ["price"];
+  for (const [label, source] of sourceLabels) {
+    if (board.sources.some(status => status.name === label && status.state !== "missing")) available.push(source);
+  }
+  const rows = board.rows.filter(row => prices[row.code] && row.signals.some(signal => signal.scoreSource))
+    .map(row => ({ ...row, signals: row.signals.filter(signal => signal.scoreSource) }));
+  return { date: board.date, previous: board.previous, capturedAt: board.generatedAt, rows, prices, coverage: board.coverage, available };
 }
 
-export async function readWatchlists(): Promise<WatchlistPublication> {
+export async function readScorePublication(): Promise<ScorePublication> {
+  const empty = { version: 1, exchange: "KRX", priceTime: "15:30 KST", sessions: [] } satisfies ScorePublication;
   try {
-    const document = JSON.parse(await readFile(watchlistPath, "utf8")) as WatchlistPublication;
-    if (document.version !== 1 || !Array.isArray(document.sessions)) throw new Error("장전 목록 저장본 오류");
-    for (const row of document.sessions) {
-      const capture = new Date(row.capturedAt);
-      const session = Number.isFinite(capture.getTime()) ? watchlistSession(capture) : null;
-      if (session?.basis !== row.basis || session?.session !== row.session || !Array.isArray(row.rows) ||
-          row.rows.length > recommendationLimit || row.rows.some(entry => entry.side !== "buy" ||
-            !codePattern.test(entry.stock.code) || !positive(entry.stock.close))) throw new Error("장전 목록 기준 검증 실패");
+    const data = JSON.parse(await readFile(scorePath, "utf8")) as ScorePublication;
+    if (data.version !== 1 || data.exchange !== "KRX" || data.priceTime !== "15:30 KST" || !Array.isArray(data.sessions)) throw new Error("점수 저장본 형식 오류");
+    for (const session of data.sessions) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(session.date) || !session.previous || !/^\d{4}-\d{2}-\d{2}$/.test(session.previous) ||
+          session.previous >= session.date || krxCloseTime(session.date) !== "15:30" || krxCloseTime(session.previous) !== "15:30" ||
+          !Number.isFinite(Date.parse(session.capturedAt)) || Date.parse(session.capturedAt) < Date.parse(`${session.date}T15:30:00+09:00`) ||
+          !Array.isArray(session.rows) || !session.prices || !Array.isArray(session.coverage?.flow) || !Array.isArray(session.coverage?.short) ||
+          !Array.isArray(session.available) || Object.entries(session.prices).some(([code, pair]) =>
+            !codePattern.test(code) || !Array.isArray(pair) || pair.length !== 2 || !positive(pair[0]) || !positive(pair[1]))) {
+        throw new Error("KRX 점수 저장 기준 검증 실패");
+      }
     }
-    return document;
+    return data;
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code === "ENOENT") return { version: 1, sessions: [] };
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") return empty;
     throw error;
   }
 }
 
-export function captureWatchlist(board: ChangeBoard, now: Date, ranked = rankRecommendations(board.rows, board.date)) {
-  const session = watchlistSession(now);
-  if (!session || session.basis !== board.date || !board.verified || board.error) return null;
-  return { ...session, capturedAt: now.toISOString(), rows: ranked.buy.slice(0, recommendationLimit) } satisfies Watchlist;
+const scoreCoverage = (day: ScoreDay) => day.coverage.flow.length + day.coverage.short.length + day.available.length;
+
+export function preferScoreDay(candidate: ScoreDay, current: ScoreDay | undefined) {
+  if (!current) return true;
+  if (scoreCoverage(candidate) !== scoreCoverage(current)) return scoreCoverage(candidate) > scoreCoverage(current);
+  return Object.keys(candidate.prices).length > Object.keys(current.prices).length;
 }
 
-export async function reviewWatchlist(watch: Watchlist, board: ChangeBoard) {
-  if (board.date !== watch.session || board.previous !== watch.basis || !watch.rows.length) return watch;
-  const published = await readLiquidityPublication().catch(() => null);
-  const markets = [...new Set(watch.rows.map(({ stock }) => stock.market))];
-  const indexes = new Map(await Promise.all(markets.map(async market => {
-    const saved = published?.[market].value;
-    let previous = saved?.find(row => row.date === watch.basis)?.close;
-    let close = saved?.find(row => row.date === watch.session)?.close;
-    if (!positive(previous) || !positive(close)) {
-      const rows = await fetchNaverCashIndex(market, watch.basis, watch.session, (url, options) =>
-        fetch(url, { ...options, signal: AbortSignal.timeout(3500) })).catch(() => []);
-      previous = rows.find(row => row.date === watch.basis)?.close;
-      close = rows.find(row => row.date === watch.session)?.close;
-    }
-    return [market, positive(previous) && positive(close) ? percent(close, previous) : null] as const;
-  })));
-  const review = { ...watch.review };
-  for (const { stock } of watch.rows) {
-    if (review[stock.code] && review[stock.code].state !== "missing") continue;
-    review[stock.code] = confirmWatch(stock.close!, board.closes.get(stock.code), indexes.get(stock.market) ?? null);
+export async function loadScoreChanges(board: ChangeBoard) {
+  const publication = await readScorePublication().catch(() => null);
+  const days = new Map((publication?.sessions ?? []).filter(day => Date.parse(day.capturedAt) <= Date.parse(board.generatedAt))
+    .map(day => [day.date, day]));
+  const live = captureScoreDay(board);
+  if (live && preferScoreDay(live, days.get(live.date))) days.set(live.date, live);
+  const dates = [...days.keys()].filter(date => board.date !== null && date <= board.date).sort().reverse();
+  for (const date of dates) {
+    const current = days.get(date)!;
+    const previous = current.previous ? days.get(current.previous) : null;
+    if (!previous) continue;
+    const recommendations = rankScoreChanges(current, previous);
+    if (date === board.date && !recommendations.buy.length && !recommendations.sell.length &&
+        !current.coverage.flow.length && !current.coverage.short.length && dates.length > 1) continue;
+    return { date, previous: previous.date, capturedAt: current.capturedAt, reconstructed: Boolean(current.reconstructedAt), recommendations };
   }
-  return { ...watch, review };
-}
-
-export async function loadWatchlistView(board: ChangeBoard, ranked: ReturnType<typeof rankRecommendations>) {
-  const now = new Date(board.generatedAt);
-  const premarket = watchlistSession(now);
-  const saved = await readWatchlists().catch(() => null);
-  const snapshots = saved?.sessions.filter(row => Date.parse(row.capturedAt) <= now.getTime()) ?? [];
-  const current = premarket ? snapshots.find(row => row.session === premarket.session) : snapshots.find(row => row.session > (board.date ?? ""));
-  const pending = current ?? (premarket ? captureWatchlist(board, now, ranked) : null);
-  const recent = snapshots.filter(row => row.session <= (board.date ?? "")).at(-1);
-  const reviewed = recent && (recent.session !== board.date || recent.rows.every(row => recent.review?.[row.stock.code]?.state !== undefined &&
-    recent.review?.[row.stock.code]?.state !== "missing")) ? recent : recent ? await reviewWatchlist(recent, board) : null;
-  return { pending, reviewed, published: Boolean(current) };
+  return { date: null, previous: null, capturedAt: null, reconstructed: false, recommendations: rankScoreChanges(null, null) };
 }

@@ -39,6 +39,7 @@ export async function disclosureSignals({ dates, now, add }: SignalScope): Promi
           !finite(row.changeRate) || Math.abs(row.changeRate) < 0.3 || rows.has(`${row.code}:${row.type}`)) continue;
       rows.add(`${row.code}:${row.type}`);
       add(row.code, { group: "company", label: row.corrected ? "지분 변동 정정 공시" : "주요주주·임원 지분 변동 공시",
+        scoreSource: "ownership",
         date: row.filedAt, detail: `${row.report} · 보유 비율 ${signed(row.changeRate, "%p")}`,
         href: dartReportUrl(row.id), direction: sign(row.changeRate), points: Math.min(17, 8 + 3 * Math.abs(row.changeRate)) });
     }
@@ -77,6 +78,7 @@ export async function estimatesSignals({ dates, now, add }: SignalScope): Promis
       if (Math.abs(delta) < 5) continue;
       changes++;
       add(code, { group: "company", label: `예상 EPS ${delta > 0 ? "상향" : "하향"}`,
+        scoreSource: "estimates",
         detail: `${current.fiscalPeriod} 결산 전망 · ${previous.eps.toLocaleString("ko-KR")}원 → ${current.eps.toLocaleString("ko-KR")}원 (${signed(delta)})`,
         date: localDate(Date.parse(current.observedAt)), observedAt: current.observedAt, href: "/valuation/stocks",
         direction: sign(delta), points: Math.min(18, 9 + Math.abs(delta) / 3) * (1 - age * 0.2) });
@@ -113,7 +115,7 @@ export async function financialSignals({ dates, now, add }: SignalScope): Promis
     recentFinancial++;
     const prior = reports.find(r => r.year === current.year - 1 && r.quarter === current.quarter && r.scope === current.scope);
     const comparison = prior ? materialChange(current.values.operatingProfit, prior.values.operatingProfit, "영업이익") : null;
-    add(company.code, { group: "company", label: comparison?.label ?? "재무 공시 접수", date: current.filedAt, href: dartReportUrl(current.receipt),
+    add(company.code, { group: "company", scoreSource: "financials", label: comparison?.label ?? "재무 공시 접수", date: current.filedAt, href: dartReportUrl(current.receipt),
       detail: `${current.periodEnd} · ${current.scope === "CFS" ? "연결" : "별도"} 공시${comparison ? " · 전년 같은 기간 대비" : ""}`,
       direction: comparison?.direction ?? "neutral", points: comparison?.points ?? 9 });
   }
@@ -127,7 +129,7 @@ export async function financialSignals({ dates, now, add }: SignalScope): Promis
     seen.add(company.code);
     recentValue++;
     const cash = materialChange(current.current.flows.cfo, current.prior?.flows.cfo ?? null, "영업현금흐름");
-    if (cash) add(company.code, { group: "company", label: cash.label, date: current.filedAt, href: `/value-investing/${company.code}`,
+    if (cash) add(company.code, { group: "company", scoreSource: "cashflow", label: cash.label, date: current.filedAt, href: `/value-investing/${company.code}`,
       detail: `${current.end} · 같은 공시의 전년 동기 대비`, direction: cash.direction, points: cash.points });
   }
   return [
