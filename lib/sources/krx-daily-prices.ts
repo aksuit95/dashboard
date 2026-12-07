@@ -14,9 +14,9 @@ async function requestPage(url: string, fetchImpl: typeof fetch): Promise<unknow
 }
 
 /** The legacy chart feed's close can include NXT. Never fall back to closingPrice. */
-export function parseKrxDailyPage(payload: unknown, through: string): { bars: KrxDailyClose[]; hasNext: boolean; dates: string[] } {
+export function parseKrxDailyPage(payload: unknown, through: string, pageSize = 100): { bars: KrxDailyClose[]; hasNext: boolean; dates: string[] } {
   const data = payload as { items?: Record<string, unknown>[]; hasNext?: boolean };
-  if (!Array.isArray(data?.items) || typeof data.hasNext !== "boolean" || (data.hasNext && data.items.length !== 100)) throw new Error("KRX 일별 시세 페이지 형식 오류");
+  if (!Array.isArray(data?.items) || typeof data.hasNext !== "boolean" || (data.hasNext && data.items.length !== pageSize)) throw new Error("KRX 일별 시세 페이지 형식 오류");
   const bars: KrxDailyClose[] = [];
   const dates: string[] = [];
   for (const item of data.items) {
@@ -39,16 +39,16 @@ export function parseKrxDailyPage(payload: unknown, through: string): { bars: Kr
   return { bars, hasNext: data.hasNext, dates };
 }
 
-async function fetchKrxDailyRows(code: string, through: string, fetchImpl: typeof fetch, count: number): Promise<KrxDailyRows> {
+async function fetchKrxDailyRows(code: string, through: string, fetchImpl: typeof fetch, count: number, pageSize = 100): Promise<KrxDailyRows> {
   if (!Number.isInteger(count) || count < 1 || count > 1500) throw new Error("KRX 일봉 조회 개수 오류");
   const bars: KrxDailyClose[] = [];
   const items = new Map<string, Record<string, unknown>>();
   let previousDate: string | undefined;
-  for (let index = 0; index < Math.ceil(count / 100) + 1; index++) {
+  for (let index = 0; index < Math.ceil(count / pageSize) + 1; index++) {
     let page: ReturnType<typeof parseKrxDailyPage>;
     try {
-      const payload = await requestPage(`https://stock.naver.com/api/stockSecurity/items/v2/domestic/${code}/daily-prices/paged?size=100&index=${index}`, fetchImpl);
-      page = parseKrxDailyPage(payload, through);
+      const payload = await requestPage(`https://stock.naver.com/api/stockSecurity/items/v2/domestic/${code}/daily-prices/paged?size=${pageSize}&index=${index}`, fetchImpl);
+      page = parseKrxDailyPage(payload, through, pageSize);
       for (const item of (payload as { items: Record<string, unknown>[] }).items) items.set(String(item.tradingDateKst), item);
     }
     catch (error) { throw new Error(`${code} ${(error as Error).message}`); }
@@ -69,8 +69,8 @@ export async function fetchKrxDailyCloses(code: string, through: string, fetchIm
 
 const numeric = (value: unknown) => typeof value === "number" ? value : typeof value === "string" && /^\d+(?:\.\d+)?$/.test(value) ? Number(value) : NaN;
 
-export async function fetchKrxDailyObservations(code: string, through: string, fetchImpl: typeof fetch = fetch, count = 253) {
-  const { closes, items } = await fetchKrxDailyRows(code, through, fetchImpl, count);
+export async function fetchKrxDailyObservations(code: string, through: string, fetchImpl: typeof fetch = fetch, count = 253, pageSize: 10 | 100 = 100) {
+  const { closes, items } = await fetchKrxDailyRows(code, through, fetchImpl, count, pageSize);
   return closes.map(({ date, close }) => {
     const item = items.get(date)!;
     const reference = numeric(item.basePrice);

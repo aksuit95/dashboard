@@ -6,6 +6,7 @@ const stockChangeFiles = [
   "./data/stock-radar/board.json", "./data/sectors/board.json", "./data/investor-flow/board.json",
   "./data/valuation/market-caps.json", "./data/stock-returns/board.json",
   "./data/stocks.json", "./data/short-selling-kosdaq150/stocks.json", "./data/market_alerts.json",
+  "./data/lending.json", "./data/short-selling-kosdaq150/lending.json", "./data/market-live-publication/*.json",
   "./data/minervini/board.json", "./data/events/board.json", "./data/etf/holdings.json", "./data/pension/board.json",
   "./data/financials/*.json", "./data/value-investing/*.json", "./data/valuation/annual-estimates.json",
   "./data/proxy-close/board.json", "./data/market-liquidity/*.json", "./public/data/market-indicators-live/sox*.json",

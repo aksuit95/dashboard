@@ -1,8 +1,10 @@
 import { readFile } from "node:fs/promises";
 import { krxCloseTime } from "@/config/market-calendar";
 import type { ChangeBoard } from "./board";
-import { codePattern, finite, positive, type ScoreSource } from "./rank";
-import { rankScoreChanges, withRecommendationStreaks, type ScoreDay } from "./recommendations";
+import { closingActivity, closingTurnovers } from "./closing-activity";
+import { recentSessions } from "./prices";
+import { codePattern, finite, positive, turnoverSignal, type ScoreSource } from "./rank";
+import { comparisonCoverage, rankScoreChanges, withRecommendationStreaks, type ScoreDay } from "./recommendations";
 
 export const scorePath = "data/stock-changes/scores.json";
 export type ScorePublication = { version: 1; exchange: "KRX"; priceTime: "15:30 KST"; sessions: ScoreDay[] };
@@ -42,6 +44,16 @@ export async function readScorePublication(): Promise<ScorePublication> {
             !codePattern.test(code) || !Array.isArray(pair) || pair.length !== 2 || !positive(pair[0]) || !positive(pair[1]))) {
         throw new Error("KRX 점수 저장 기준 검증 실패");
       }
+      if ([session.coverage.activity, session.coverage.lending].some(codes =>
+        codes !== undefined && (!Array.isArray(codes) || codes.some(code => !codePattern.test(code))))) {
+        throw new Error("KRX 점수 자료 범위 형식 오류");
+      }
+      // Historical files used one source label for shorting and lending.
+      for (const row of session.rows) row.signals = row.signals.map(signal =>
+        signal.group === "short" && signal.scoreSource === "short" && signal.label.startsWith("대차잔고")
+          ? { ...signal, scoreSource: "lending" } : signal);
+      session.coverage.lending ??= session.rows.filter(row => row.signals.some(signal =>
+        signal.scoreSource === "lending" && signal.date === session.date)).map(row => row.code);
       if (session.trends && Object.entries(session.trends).some(([code, trend]) =>
         !Object.hasOwn(session.prices, code) || !trend || (trend.market !== "KOSPI" && trend.market !== "KOSDAQ") ||
         !finite(trend.momentum) || typeof trend.above50 !== "boolean" || typeof trend.below50 !== "boolean" || typeof trend.trendTemplate !== "boolean")) {
@@ -55,13 +67,15 @@ export async function readScorePublication(): Promise<ScorePublication> {
   }
 }
 
-const scoreCoverage = (day: ScoreDay) => day.coverage.flow.length + day.coverage.short.length + day.available.length;
+const scoreCoverage = (day: ScoreDay) =>
+  day.coverage.flow.length + day.coverage.short.length + (day.coverage.lending?.length ?? 0) +
+  (day.coverage.activity?.length ?? 0) + day.available.length;
 
 export function preferScoreDay(candidate: ScoreDay, current: ScoreDay | undefined) {
   if (!current) return true;
-  if (scoreCoverage(candidate) !== scoreCoverage(current)) return scoreCoverage(candidate) > scoreCoverage(current);
   const priceCount = Object.keys(candidate.prices).length - Object.keys(current.prices).length;
   if (priceCount !== 0) return priceCount > 0;
+  if (scoreCoverage(candidate) !== scoreCoverage(current)) return scoreCoverage(candidate) > scoreCoverage(current);
   return Object.keys(candidate.trends ?? {}).length > Object.keys(current.trends ?? {}).length;
 }
 
@@ -75,10 +89,31 @@ export function retainTrendCoverage(day: ScoreDay, saved: ScoreDay | undefined):
   return { ...day, trends };
 }
 
+function restoreClosingActivity(day: ScoreDay): ScoreDay {
+  if (day.coverage.activity) return day;
+  const dates = recentSessions(day.date, 5);
+  const now = new Date(day.capturedAt);
+  const trades = dates.slice(0, 4).map((date, i) =>
+    new Map(closingActivity(date, dates[i + 1], now)?.stocks.map(stock => [stock.code, stock])));
+  const activity: string[] = [];
+  const rows = day.rows.map(row => {
+    const { turnover, priorTurnovers } = closingTurnovers(row.code, row.close, trades);
+    const signals = row.signals.filter(signal => signal.group !== "activity");
+    const signal = turnoverSignal({ turnover, priorTurnovers }, day.date, row.change);
+    if (signal) signals.push(signal);
+    return { ...row, turnover, signals };
+  });
+  for (const [code, [, close]] of Object.entries(day.prices)) {
+    const { turnover, priorTurnovers } = closingTurnovers(code, close, trades);
+    if (positive(turnover) && priorTurnovers && priorTurnovers.length >= 2) activity.push(code);
+  }
+  return { ...day, rows, coverage: { ...day.coverage, activity } };
+}
+
 export async function loadScoreChanges(board: ChangeBoard) {
   const publication = await readScorePublication().catch(() => null);
   const days = new Map((publication?.sessions ?? []).filter(day => Date.parse(day.capturedAt) <= Date.parse(board.generatedAt))
-    .map(day => [day.date, day]));
+    .map(day => [day.date, restoreClosingActivity(day)]));
   const live = captureScoreDay(board);
   if (live && preferScoreDay(live, days.get(live.date))) days.set(live.date, retainTrendCoverage(live, days.get(live.date)));
   const dates = [...days.keys()].filter(date => board.date !== null && date <= board.date).sort().reverse();
@@ -88,10 +123,12 @@ export async function loadScoreChanges(board: ChangeBoard) {
     if (!previous) continue;
     const recommendations = rankScoreChanges(current, previous);
     if (date === board.date && !recommendations.buy.length && !recommendations.sell.length &&
-        !current.coverage.flow.length && !current.coverage.short.length && dates.length > 1) continue;
+        !current.coverage.flow.length && !current.coverage.short.length && !current.coverage.lending?.length && dates.length > 1) continue;
     return { date, previous: previous.date, capturedAt: current.capturedAt, reconstructed: Boolean(current.reconstructedAt),
+      coverage: comparisonCoverage(current, previous),
       streakAvailable: previous.previous !== null && days.has(previous.previous),
       recommendations: withRecommendationStreaks(recommendations, current, days) };
   }
-  return { date: null, previous: null, capturedAt: null, reconstructed: false, streakAvailable: false, recommendations: rankScoreChanges(null, null) };
+  return { date: null, previous: null, capturedAt: null, reconstructed: false, streakAvailable: false, coverage: null,
+    recommendations: rankScoreChanges(null, null) };
 }

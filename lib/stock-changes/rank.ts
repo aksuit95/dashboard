@@ -6,7 +6,7 @@ export const groupLabels = {
 } as const;
 export type Group = keyof typeof groupLabels;
 export type Direction = "up" | "down" | "neutral";
-export type ScoreSource = "price" | "flow" | "short" | "ownership" | "estimates" | "financials" | "cashflow" | "overseas";
+export type ScoreSource = "price" | "activity" | "flow" | "short" | "lending" | "ownership" | "estimates" | "financials" | "cashflow" | "overseas";
 export type Signal = {
   group: Group; label: string; detail: string; date: string; observedAt?: string;
   direction: Direction; points: number; href: string; scoreSource?: ScoreSource;
@@ -41,6 +41,17 @@ export function priceChange(stock: Stock) {
   if (!positive(stock.close) || !positive(stock.previous) || (stock.reference != null && stock.reference !== stock.previous)) return null;
   const change = percent(stock.close, stock.previous);
   return Math.abs(change) > 30.1 ? null : change;
+}
+
+export function turnoverSignal(stock: Pick<Stock, "turnover" | "priorTurnovers">, date: string, change: number | null): Signal | null {
+  const turnover = stock.turnover, prior = stock.priorTurnovers ?? [];
+  if (!positive(turnover) || turnover < 1e9 || prior.length < 2) return null;
+  const usual = median(prior);
+  const multiple = turnover / usual;
+  if (!positive(usual) || multiple < 1.8) return null;
+  return { group: "activity", scoreSource: "activity", label: "거래대금 확대",
+    detail: `직전 ${prior.length}거래일 거래대금 중앙값의 ${multiple.toFixed(1)}배`,
+    direction: sign(change ?? 0), points: Math.min(15, 5 + 3 * multiple), date, href: "/market-live" };
 }
 
 function priceSignals(stock: Stock, date: string, change: number | null, benchmark: number | null, benchmarkName: string): Signal[] {
@@ -80,15 +91,8 @@ function priceSignals(stock: Stock, date: string, change: number | null, benchma
       }
     }
   }
-  const turnover = stock.turnover, prior = stock.priorTurnovers ?? [];
-  if (positive(turnover) && turnover >= 1e9 && prior.length >= 2) {
-    const usual = median(prior);
-    const multiple = turnover / usual;
-    if (positive(usual) && multiple >= 1.8) {
-      add("activity", "거래대금 확대", `최근 확인된 ${prior.length}거래일 거래대금 중앙값의 ${multiple.toFixed(1)}배`,
-        sign(change ?? 0), Math.min(15, 5 + 3 * multiple), "/market-live");
-    }
-  }
+  const activity = turnoverSignal(stock, date, change);
+  if (activity) signals.push(activity);
   return signals;
 }
 

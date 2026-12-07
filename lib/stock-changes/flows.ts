@@ -5,7 +5,7 @@ import { readEtfPublication } from "@/lib/etf/publication";
 import { readInvestorPublication } from "@/lib/sources/investor-flow-publication";
 import { readMinerviniPublication } from "@/lib/sources/minervini-publication";
 import type { TossStockFlow } from "@/lib/sources/toss-investor-flow";
-import { finite, median, positive, sign, signed, type MinerviniEvidence, type Signal } from "./rank";
+import { codePattern, finite, median, positive, sign, signed, type MinerviniEvidence, type Signal } from "./rank";
 import type { SourceStatus } from "./prices";
 
 export type AddSignal = (code: string, signal: Signal) => void;
@@ -69,15 +69,23 @@ type ShortFile = {
   price_basis: { exchange: string; session: string; price_time: string; timezone: string; adjusted: boolean };
 };
 
-export async function shortSignals({ dates, now, add, covered }: SignalScope): Promise<SourceStatus> {
-  const files = await Promise.all([readJson<ShortFile>("data/stocks.json"), readJson<ShortFile>("data/short-selling-kosdaq150/stocks.json")]);
-  let latest: string | null = null, saved: string | null = null, observedAt: string | undefined;
-  for (const [i, file] of files.entries()) {
+const shortDirectories = ["data", "data/short-selling-kosdaq150"];
+
+async function shortFiles(now: Date, date: string) {
+  const files = await Promise.all(shortDirectories.map(path => readJson<ShortFile>(`${path}/stocks.json`)));
+  return files.filter((file, i): file is ShortFile => {
     const p = file?.price_basis;
-    if (!file || file.schema_version !== "short-selling.krx-close.v1" || file.is_sample !== false ||
-        file.universe !== (i === 0 ? "kospi200" : "kosdaq150") || p?.exchange !== "KRX" || p.session !== "regular" ||
-        p.price_time !== "15:30:00" || p.timezone !== "Asia/Seoul" || p.adjusted !== false || !observed(file.collected_at, now) ||
-        !Array.isArray(file.stocks) || file.as_of > dates[0]) continue;
+    return Boolean(file && file.schema_version === "short-selling.krx-close.v1" && file.is_sample === false &&
+      file.universe === (i === 0 ? "kospi200" : "kosdaq150") && p?.exchange === "KRX" && p.session === "regular" &&
+      p.price_time === "15:30:00" && p.timezone === "Asia/Seoul" && p.adjusted === false && observed(file.collected_at, now) &&
+      Array.isArray(file.stocks) && file.as_of <= date);
+  });
+}
+
+export async function shortSignals({ dates, now, add, covered }: SignalScope): Promise<SourceStatus> {
+  const files = await shortFiles(now, dates[0]);
+  let latest: string | null = null, saved: string | null = null, observedAt: string | undefined, count = 0;
+  for (const file of files) {
     if (!saved || file.as_of > saved) saved = file.as_of;
     const age = dates.indexOf(file.as_of);
     if (age < 0 || age >= 3) continue;
@@ -85,28 +93,73 @@ export async function shortSignals({ dates, now, add, covered }: SignalScope): P
     for (const row of file.stocks) {
       if (row.date !== file.as_of || row.session_status !== "trading") continue;
       const mean = row.short_value_ratio_pct_mean_20, ratio = row.short_value_ratio_pct, change = row.short_value_ratio_pct_change_1d;
-      if (age === 0 && finite(mean) && finite(ratio) && finite(change) && finite(row.short_value)) covered?.(row.code);
+      if (age === 0 && finite(mean) && finite(ratio) && finite(change) && finite(row.short_value)) {
+        covered?.(row.code);
+        count++;
+      }
       if (finite(mean) && finite(ratio) && finite(change) && positive(row.short_value) && row.short_value >= 100e6) {
         const gap = ratio - mean;
         if (Math.abs(gap) >= 3 && gap * change > 0 && Math.abs(change) >= 1.5) add(row.code, {
-          group: "short", date: row.date, observedAt: file.collected_at, href: "/short-selling", direction: sign(gap),
+          group: "short", scoreSource: "short", date: row.date, observedAt: file.collected_at, href: "/short-selling", direction: sign(gap),
           label: `공매도 거래 비중 ${gap > 0 ? "확대" : "축소"}`, detail: `${ratio.toFixed(2)}% · 20일 평균 대비 ${signed(gap, "%p")} · 전일 대비 ${signed(change, "%p")}`,
           points: Math.min(15, 6 + Math.abs(gap)) * (1 - age * 0.2),
         });
       }
-      const loan = row.latest_lending;
-      const loanAge = loan ? dates.slice(0, 3).indexOf(loan.as_of) : -1;
-      if (loan && loanAge >= 0 && loan.as_of <= file.as_of && finite(loan.change_shares_pct) && Math.abs(loan.change_shares_pct) >= 0.15 &&
-          observed(loan.collected_at, now) && (!loan.updated_at || observed(loan.updated_at, now))) {
-        add(row.code, { group: "short", date: loan.as_of, observedAt: loan.updated_at ?? loan.collected_at ?? undefined,
-          href: "/short-selling", label: `대차잔고 ${loan.change_shares_pct > 0 ? "증가" : "감소"}`,
-          detail: `상장주식수 대비 잔고 ${signed(loan.change_shares_pct, "%p")} 변화 · 토스증권`,
-          points: Math.min(13, 7 + 5 * Math.abs(loan.change_shares_pct)) * (1 - loanAge * 0.2), direction: sign(loan.change_shares_pct) });
-      }
     }
   }
-  return { name: "공매도·대차", href: "/short-selling", date: latest ?? saved, observedAt, state: latest ? "used" : "missing",
-    detail: latest ? "원본의 비중·대차 기준일을 개별 표시 · 공매도 집계의 거래소 범위는 미검증" : "최근 3거래일 자료 없음" };
+  return { name: "공매도", href: "/short-selling", date: latest ?? saved, observedAt, state: count ? "used" : latest ? "context" : "missing",
+    detail: count ? `당일 비교 자료 ${count}종목 · 공매도 집계의 거래소 범위는 미검증` : "기준일의 점수 비교 자료 대기" };
+}
+
+type LendingFile = {
+  version: 1; source: "TOSS_SECURITIES"; universe: string;
+  rows: { code: string; date: string; previous: string; quantity: number; previousQuantity: number; listedShares: number;
+    updatedAt: string; previousUpdatedAt: string; collectedAt: string }[];
+};
+
+export async function lendingSignals({ dates, now, add, covered }: SignalScope): Promise<SourceStatus> {
+  const [files, legacy] = await Promise.all([
+    Promise.all(shortDirectories.map(path => readJson<LendingFile>(`${path}/lending.json`))),
+    shortFiles(now, dates[0]),
+  ]);
+  const href = "/short-selling", loans = new Map<string, NonNullable<ShortRow["latest_lending"]>>();
+  function remember(code: string, item: NonNullable<ShortRow["latest_lending"]>) {
+    const age = dates.indexOf(item.as_of);
+    if (!codePattern.test(code) || age < 0 || age >= 3 || !finite(item.change_shares_pct) ||
+        !observed(item.collected_at, now) || (item.updated_at && !observed(item.updated_at, now))) return;
+    const saved = loans.get(code);
+    if (!saved || saved.as_of < item.as_of || (saved.as_of === item.as_of && saved.collected_at! <= item.collected_at!)) loans.set(code, item);
+  }
+  for (const file of legacy) for (const row of file.stocks) {
+    const loan = row.latest_lending;
+    if (row.session_status === "trading" && loan && loan.as_of <= file.as_of) remember(row.code, loan);
+  }
+  for (const [i, file] of files.entries()) {
+    if (file?.version !== 1 || file.source !== "TOSS_SECURITIES" ||
+        file.universe !== (i === 0 ? "kospi200" : "kosdaq150") || !Array.isArray(file.rows)) continue;
+    for (const row of file.rows) {
+      if (!row || dates[dates.indexOf(row.date) + 1] !== row.previous ||
+          ![row.quantity, row.previousQuantity, row.listedShares].every(Number.isSafeInteger) ||
+          row.quantity < 0 || row.previousQuantity < 0 || row.listedShares <= 0 ||
+          !observed(row.previousUpdatedAt, now) || !observed(row.updatedAt, now) ||
+          Date.parse(row.collectedAt) < Math.max(Date.parse(row.updatedAt), Date.parse(row.previousUpdatedAt))) continue;
+      remember(row.code, { as_of: row.date, change_shares_pct: (row.quantity - row.previousQuantity) / row.listedShares * 100,
+        updated_at: row.updatedAt, collected_at: row.collectedAt });
+    }
+  }
+  let count = 0, latest: string | null = null, observedAt: string | undefined;
+  for (const [code, loan] of loans) {
+    const age = dates.indexOf(loan.as_of), change = loan.change_shares_pct!;
+    if (age === 0) { covered?.(code); count++; }
+    if (!latest || latest < loan.as_of) { latest = loan.as_of; observedAt = loan.updated_at ?? loan.collected_at ?? undefined; }
+    if (Math.abs(change) < 0.15) continue;
+    add(code, { group: "short", scoreSource: "lending", date: loan.as_of, observedAt: loan.updated_at ?? loan.collected_at ?? undefined,
+      href, label: `대차잔고 ${change > 0 ? "증가" : "감소"}`,
+      detail: `상장주식수 대비 잔고 ${signed(change, "%p")} 변화 · 토스증권`,
+      points: Math.min(13, 7 + 5 * Math.abs(change)) * (1 - age * 0.2), direction: sign(change) });
+  }
+  return { name: "대차잔고", href, date: latest, observedAt, state: count ? "used" : latest ? "context" : "missing",
+    detail: count ? `당일·직전 거래일 잔고 확인 · ${count}종목` : "기준일의 점수 비교 자료 대기" };
 }
 
 export async function etfSignals({ date, dates, now, add }: SignalScope): Promise<SourceStatus> {

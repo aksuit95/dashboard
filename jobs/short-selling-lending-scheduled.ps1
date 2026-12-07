@@ -36,6 +36,7 @@ try {
       $remoteHead = & $git -c "safe.directory=$runnerRoot" rev-parse "origin/$branch"
       if ($localHead -eq $remoteHead) { break }
       $dataPaths = @('data/summary.json', 'data/stocks.json', 'data/market_history.json', 'data/constituents.json', 'data/history')
+      if (Test-Path -LiteralPath (Join-Path $runnerRoot 'data\lending.json')) { $dataPaths += 'data/lending.json' }
       if (Test-Path -LiteralPath (Join-Path $runnerRoot 'data\short-selling-kosdaq150')) { $dataPaths += 'data/short-selling-kosdaq150' }
       & $git -c "safe.directory=$runnerRoot" -c user.name='Dashboard Collector' -c user.email='dashboard-collector@users.noreply.github.com' stash push --include-untracked -m 'lending pre-refresh' -- $dataPaths
       if ($LASTEXITCODE -ne 0) { throw 'Cannot preserve collected lending data.' }
@@ -52,6 +53,10 @@ try {
     }
     & $git -c "safe.directory=$runnerRoot" add -- data/summary.json data/stocks.json data/market_history.json data/constituents.json data/history
     if ($LASTEXITCODE -ne 0) { throw 'Cannot stage data.' }
+    if (Test-Path -LiteralPath (Join-Path $runnerRoot 'data\lending.json')) {
+      & $git -c "safe.directory=$runnerRoot" add -- data/lending.json
+      if ($LASTEXITCODE -ne 0) { throw 'Cannot stage lending radar data.' }
+    }
     if (Test-Path -LiteralPath (Join-Path $runnerRoot 'data\short-selling-kosdaq150')) {
       & $git -c "safe.directory=$runnerRoot" add -- data/short-selling-kosdaq150
       if ($LASTEXITCODE -ne 0) { throw 'Cannot stage KOSDAQ lending data.' }

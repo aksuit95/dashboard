@@ -62,7 +62,9 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
       </label>
       <button className="h-10 rounded-lg bg-emerald-400 px-4 text-sm font-semibold text-[#092019] hover:bg-emerald-300">적용</button>
     </form>
-    <p className="mb-2 text-right text-xs text-zinc-400">기준일 종가 확인 {number.format(board.verified)} / {number.format(board.universe)}종목</p>
+    {comparison.coverage && <p className="mb-2 text-right text-xs text-zinc-400">
+      두 거래일 종가 비교 {number.format(comparison.coverage.prices)}종목
+    </p>}
     <nav aria-label="레이더 바로가기" className="mb-3 flex gap-2 lg:hidden">
       <a href="#recommendation-buy" className="rounded-md border border-white/10 px-3 py-1.5 text-xs text-rose-300">매수</a>
       <a href="#recommendation-sell" className="rounded-md border border-white/10 px-3 py-1.5 text-xs text-sky-300">매도</a>
@@ -80,6 +82,10 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
     <details className="mt-5 rounded-xl border border-white/10 bg-[#151a22] px-4 py-3">
       <summary className="cursor-pointer text-sm font-medium text-zinc-200">점수 산정과 데이터 상태</summary>
       <p className="my-3 text-xs leading-relaxed text-zinc-400">두 거래일 모두 확인된 자료로 방향 점수를 계산합니다. 기준일에 두 개 이상 영역이 같은 방향을 지지하고 전일 대비 점수가 그 방향으로 움직인 종목을 변화량순으로 표시합니다.</p>
+      {comparison.coverage && <p className="my-3 text-xs leading-relaxed text-zinc-400">
+        두 거래일 모두 점수에 쓸 수 있는 종목 · 정규장 거래대금 {number.format(comparison.coverage.activity)} · 공매도 {number.format(comparison.coverage.short)} · 대차잔고 {number.format(comparison.coverage.lending)}
+      </p>}
+      <p className="my-3 text-xs leading-relaxed text-zinc-400">15:30 거래대금 확대는 해당 방향에 가점을 줍니다. 공매도와 대차잔고는 자료를 따로 확인하고 한 영역의 점수로 합칩니다.</p>
       <p className="my-3 text-xs leading-relaxed text-zinc-400">연속 표시는 저장된 KRX 거래일을 기준으로 시장 전체 상위 10개에 같은 방향으로 2거래일 이상 오른 종목에 붙습니다. 검색과 미너비니 추세 필터를 적용해도 집계 기준은 시장 전체 목록입니다.</p>
       <p className="my-3 text-xs leading-relaxed text-zinc-400">미너비니 추세 확인은 KRX 15:30 종가로 계산합니다. 매수는 주가 상승, 종가가 50일선 위, 50·150·200일선 정배열, 상승 중인 200일선, 시장 내 RS 70 이상과 RS·모멘텀 동반 개선을 확인합니다. 매도는 주가 하락, 50일선 하회, 시장 내 RS와 모멘텀 동반 하락을 확인합니다.</p>
       <p className="my-3 text-xs leading-relaxed text-zinc-400">시장 내 RS는 두 날 모두 비교 가능한 같은 시장 종목으로 계산합니다. 미너비니 화면의 종합점수·RS·VCP는 참고 항목으로 표시합니다.</p>

@@ -3,8 +3,8 @@ import { readLiquidityPublication } from "@/lib/sources/market-liquidity-publica
 import { readProxyPublication } from "@/lib/sources/proxy-publication";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { disclosureSignals, estimatesSignals, financialSignals } from "./company";
-import { etfSignals, investorSignals, observed, readJson, shortSignals, technicalSignals, type SignalScope } from "./flows";
-import { loadPrices, type SourceStatus } from "./prices";
+import { etfSignals, investorSignals, lendingSignals, observed, readJson, shortSignals, technicalSignals, type SignalScope } from "./flows";
+import { loadPrices, type SavedPricePairs, type SourceStatus } from "./prices";
 import { radarTrend, type RadarTrend } from "./minervini";
 import { codePattern, percent, positive, priceChange, rankStocks, sign, signed, type RankedStock, type ScoreSource, type Signal } from "./rank";
 
@@ -13,7 +13,7 @@ export type ChangeBoard = {
   date: string | null; previous: string | null; generatedAt: string; priceTime: "15:30 KST"; exchange: "KRX";
   universe: number; verified: number; rows: RankedStock[]; sources: SourceStatus[]; context: MarketContext[]; error: string | null;
   closes: Map<string, { close?: number; previous?: number; change: number | null }>;
-  coverage: { flow: string[]; short: string[] };
+  coverage: { flow: string[]; short: string[]; lending: string[]; activity: string[] };
   trends: Record<string, RadarTrend>;
 };
 
@@ -75,30 +75,31 @@ export async function marketContext({ now, date, dates, add }: SignalScope) {
   return { context, sources };
 }
 
-export async function loadChangeBoard(now = new Date()): Promise<ChangeBoard> {
+export async function loadChangeBoard(now = new Date(), savedPairs?: SavedPricePairs): Promise<ChangeBoard> {
   const common = { exchange: "KRX", priceTime: "15:30 KST", generatedAt: now.toISOString() } as const;
+  const coverage: ChangeBoard["coverage"] = { flow: [], short: [], lending: [], activity: [] };
   let date: string;
   try { date = reviewedCloseSession(now, 0); }
-  catch { return { ...common, date: null, previous: null, rows: [], sources: [], context: [], closes: new Map(), coverage: { flow: [], short: [] }, trends: {}, universe: 0, verified: 0,
+  catch { return { ...common, date: null, previous: null, rows: [], sources: [], context: [], closes: new Map(), coverage, trends: {}, universe: 0, verified: 0,
     error: "거래 캘린더에서 최근 완료된 KRX 정규장을 확인할 수 없습니다." }; }
-  const { stocks, dates, previous, sources, verified } = await loadPrices(date, now);
+  const { stocks, dates, previous, sources, verified } = await loadPrices(date, now, savedPairs);
   // Each source writes independently so a corrupted source cannot leave partially added signals.
-  const readers = [investorSignals, shortSignals, etfSignals, technicalSignals, disclosureSignals, estimatesSignals, financialSignals, marketContext] as const;
+  const readers = [investorSignals, shortSignals, lendingSignals, etfSignals, technicalSignals, disclosureSignals, estimatesSignals, financialSignals, marketContext] as const;
+  const coverageKeys = ["flow", "short", "lending"] as const;
   const settled = await Promise.allSettled(readers.map(async (reader, i) => {
     const signals: { code: string; signal: Signal }[] = [];
     const coverage = new Set<string>();
-    const source: ScoreSource | undefined = i === 0 ? "flow" : i === 1 ? "short" : undefined;
+    const source: ScoreSource | undefined = i === 0 ? "flow" : undefined;
     const result = await reader({ date, dates, now, covered: code => coverage.add(code),
       add: (code, signal) => signals.push({ code, signal: source ? { ...signal, scoreSource: source } : signal }) });
     return { result, signals, coverage: [...coverage] };
   }));
   const labels = [
-    ["투자자별 수급", "/investor-flow/kospi200"], ["공매도·대차", "/short-selling"], ["ETF 편입", "/etf-holdings"], ["미너비니 기술적 분석", "/minervini"],
+    ["투자자별 수급", "/investor-flow/kospi200"], ["공매도", "/short-selling"], ["대차잔고", "/short-selling"], ["ETF 편입", "/etf-holdings"], ["미너비니 기술적 분석", "/minervini"],
     ["DART 공시·시장경보", "/events?country=kr"], ["연간 컨센서스", "/valuation/stocks"], ["재무 공시", "/financials"], ["시장·해외 프록시", "/proxy"],
   ];
   const extra = new Map<string, Signal[]>();
   const context: MarketContext[] = [];
-  const coverage: ChangeBoard["coverage"] = { flow: [], short: [] };
   let minerviniRows: Awaited<ReturnType<typeof technicalSignals>>["minerviniRows"] | undefined;
   for (const [i, item] of settled.entries()) {
     if (item.status === "rejected") {
@@ -107,8 +108,8 @@ export async function loadChangeBoard(now = new Date()): Promise<ChangeBoard> {
       continue;
     }
     const { result, signals } = item.value;
-    if (i === 0) coverage.flow = item.value.coverage;
-    if (i === 1) coverage.short = item.value.coverage;
+    const key = coverageKeys[i];
+    if (key) coverage[key] = item.value.coverage;
     if ("context" in result) {
       context.push(...result.context);
       sources.push(...result.sources);
@@ -129,6 +130,7 @@ export async function loadChangeBoard(now = new Date()): Promise<ChangeBoard> {
     return match && match.close === stock.close ? { ...stock, minervini: match.evidence } : stock;
   });
   const closes = new Map(stocks.map(stock => [stock.code, { close: stock.close, previous: stock.previous, change: priceChange(stock) }]));
+  coverage.activity = stocks.filter(stock => positive(stock.turnover) && (stock.priorTurnovers?.length ?? 0) >= 2).map(stock => stock.code);
   const trends: ChangeBoard["trends"] = {};
   for (const stock of stocks) {
     const trend = radarTrend(stock);

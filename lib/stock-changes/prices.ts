@@ -11,6 +11,7 @@ import type { RadarSnapshot } from "@/lib/stock-radar/model";
 import { readStockRadar } from "@/lib/stock-radar/publication";
 import { readStockReturns } from "@/lib/stock-returns/publication";
 import { readMarketCaps } from "@/lib/valuation/market-caps";
+import { closingActivity, closingTurnovers } from "./closing-activity";
 import { codePattern, positive, type Stock } from "./rank";
 
 export type SourceStatus = {
@@ -29,7 +30,7 @@ function previousOrdinarySession(date: string) {
   } catch { return null; }
 }
 
-function recentSessions(date: string, count: number) {
+export function recentSessions(date: string, count: number) {
   const dates = [date];
   while (dates.length < count) {
     try { dates.push(previousSession(dates.at(-1)!)); }
@@ -40,6 +41,7 @@ function recentSessions(date: string, count: number) {
 
 type OfficialDay = { rows: Map<string, KrxRadarQuote>; fetchedAt: string; markets: number };
 type DailyObservation = Awaited<ReturnType<typeof fetchKrxDailyObservations>>[number];
+export type SavedPricePairs = ReadonlyMap<string, Readonly<Record<string, [number, number]>>>;
 
 async function officialDay(date: string): Promise<OfficialDay> {
   const rows = new Map<string, KrxRadarQuote>();
@@ -48,7 +50,11 @@ async function officialDay(date: string): Promise<OfficialDay> {
     const source = market === "KOSPI" ? "sto/stk_bydd_trd" : "sto/ksq_bydd_trd";
     const payload = await requestKrxOpenApi(source, date.replaceAll("-", ""), (url, options) =>
       fetch(url, { ...options, signal: AbortSignal.timeout(4500) }));
-    return parseRadarQuotes(payload, market, date);
+    const quotes = parseRadarQuotes(payload, market, date);
+    const benchmark = market === "KOSPI" ? "005930" : "086520";
+    const [daily] = await fetchKrxDailyObservations(benchmark, date, limitedFetch, 1, 10);
+    if (!positive(daily?.close) || quotes[benchmark]?.close !== daily.close) throw new Error("KRX 정규장 종가 교차검증 실패");
+    return quotes;
   }));
   for (const result of results) {
     if (result.status === "fulfilled") for (const [code, quote] of Object.entries(result.value)) {
@@ -58,25 +64,27 @@ async function officialDay(date: string): Promise<OfficialDay> {
   return { rows, fetchedAt: new Date().toISOString(), markets: results.filter(result => result.status === "fulfilled").length };
 }
 
-async function naverCloses(date: string, codes: string[], count: number) {
+const limitedFetch: typeof fetch = (url, options) => fetch(url, { ...options, signal: AbortSignal.timeout(3000) });
+
+async function naverCloses(date: string, codes: string[], count: number, full: boolean) {
   const rows = new Map<string, Map<string, DailyObservation>>();
   if (!codes.length) return rows;
-  const deadline = AbortSignal.timeout(6000);
+  const deadline = AbortSignal.timeout(full ? 180_000 : 6_000);
   const fetcher: typeof fetch = (url, options) =>
     fetch(url, { ...options, signal: AbortSignal.any([deadline, AbortSignal.timeout(2500)]) });
   async function read(code: string) {
     try {
-      const points = await fetchKrxDailyObservations(code, date, fetcher, count);
+      const points = await fetchKrxDailyObservations(code, date, fetcher, count, 10);
       rows.set(code, new Map(points.filter(point => krxCloseTime(point.date) === "15:30").map(point => [point.date, point])));
     } catch { /* Unavailable explicit KRX closes stay missing. */ }
   }
-  const probes = ["005930", "000660"].filter(code => codes.includes(code));
+  const probes = ["005930", "000660"].filter(code => full || codes.includes(code));
   if (!probes.length) probes.push(...codes.slice(0, 2));
   await Promise.all(probes.map(read));
   if (!rows.size) return rows;
   const candidates = codes.filter(code => !probes.includes(code));
   let next = 0;
-  await Promise.all(Array.from({ length: Math.min(16, candidates.length) }, async () => {
+  await Promise.all(Array.from({ length: Math.min(full ? 24 : 16, candidates.length) }, async () => {
     while (!deadline.aborted && next < candidates.length) await read(candidates[next++]);
   }));
   return rows;
@@ -123,7 +131,7 @@ function radarHistory(snapshot: RadarSnapshot | null, code: string, before: stri
     date < before ? [{ date, close: series.prices[i] }] : []);
 }
 
-export async function loadPrices(date: string, now: Date) {
+export async function loadPrices(date: string, now: Date, savedPairs?: SavedPricePairs) {
   const [radar, sectors, caps, returns] = await Promise.all([
     readStockRadar().catch(() => null), readSectorPublication().catch(() => null),
     readMarketCaps().catch(() => null), readStockReturns().catch(() => null),
@@ -151,9 +159,12 @@ export async function loadPrices(date: string, now: Date) {
   const securities = new Map<string, Stock>([...industry].map(([code, row]) => [code, { ...row, code }]));
   for (const row of snapshot?.rows ?? []) securities.set(row.code, { code: row.code, name: row.name, market: row.market, sector: industry.get(row.code)?.sector });
   const dates = recentSessions(date, 5);
+  const captures = dates.slice(0, 4).map((day, i) => closingActivity(day, dates[i + 1], now));
+  const trades = captures.map(capture => new Map(capture?.stocks.map(row => [row.code, row])));
   const previous = dates[1] ?? null;
+  const savedToday = savedPairs?.get(date);
   const [official, archived] = await Promise.all([
-    Promise.all(dates.slice(0, 4).map(day => officialDay(day))),
+    Promise.all(dates.slice(0, 2).map(day => officialDay(day))),
     Promise.all(dates.map(day => Promise.resolve().then(() => archivedBaseline(day, now)).catch(() => ({ closes: new Map<string, number>(), observedAt: undefined })))),
   ]);
   const exactRadar = snapshot?.asOf === date;
@@ -164,11 +175,14 @@ export async function loadPrices(date: string, now: Date) {
       (snapshot?.asOf === dates[i] ? radarRows.get(code)?.close ?? undefined : undefined) ??
       (capsDay?.asOf === dates[i] ? capsDay.closes[code] ?? undefined : undefined) ??
       (returnsDay?.asOf === dates[i] && positive(returnRows.get(code)) ? returnRows.get(code)! : undefined) ??
+      trades[i]?.get(code)?.price ?? savedPairs?.get(dates[i])?.[code]?.[1] ??
+      (i === 1 ? savedToday?.[code]?.[0] : undefined) ??
       sectorPrices.get(dates[i])?.get(code) ?? archived[i].closes.get(code) : undefined;
   const normalSession = krxCloseTime(date) === "15:30";
-  const candidates = normalSession ? [...industry.keys()].filter(code =>
+  // The scheduled capture keeps verified closes and fills more of the universe on retries.
+  const candidates = normalSession ? [...(savedPairs ? securities : industry).keys()].filter(code =>
     !positive(savedClose(code, 0)) || (previous && krxCloseTime(previous) === "15:30" && !positive(savedClose(code, 1)))) : [];
-  const naver = await naverCloses(date, candidates, dates.length);
+  const naver = await naverCloses(date, candidates, dates.length, Boolean(savedPairs));
   const naverObservedAt = naver.size ? new Date().toISOString() : undefined;
   const historicalClose = (code: string, i: number) =>
     savedClose(code, i) ?? naver.get(code)?.get(dates[i])?.close ?? undefined;
@@ -201,17 +215,16 @@ export async function loadPrices(date: string, now: Date) {
     stock.previous = previous && krxCloseTime(previous) === "15:30" ?
       historicalClose(stock.code, 1) ?? (history.at(-1)?.date === previous ? history.at(-1)?.close : undefined) : undefined;
     const naverPoint = naver.get(stock.code)?.get(date);
+    const savedPair = savedToday?.[stock.code];
     stock.reference = latest?.reference ?? (naverPoint?.close === stock.close ? naverPoint?.reference : undefined) ??
+      (savedPair?.[1] === stock.close ? savedPair?.[0] : undefined) ??
       (exactRadar && snapshot?.series[stock.code]?.adjustedFrom === date ? NaN : undefined);
     // Require continuity when appending days to the established radar history.
     if (history.at(-1)?.date === lastOrdinary) stock.history = history.map(point => point.close);
-    stock.turnover = latest?.turnover ?? (exactRadar && snapshot?.source !== "NAVER_KRX_CLOSE" && row?.close === stock.close ? row?.turnover ?? undefined : undefined);
-    stock.priorTurnovers = official.slice(1).flatMap(day => {
-      const value = day?.rows.get(stock.code)?.turnover;
-      return positive(value) ? [value] : [];
-    });
+    Object.assign(stock, closingTurnovers(stock.code, stock.close, trades));
   }
   const verified = [...securities.values()].filter(stock => positive(stock.close)).length;
+  const turnoverCount = [...securities.values()].filter(stock => positive(stock.turnover) && (stock.priorTurnovers?.length ?? 0) >= 2).length;
   const sources: SourceStatus[] = [
     { name: "KRX 정규장 종가", href: "/market-live", date: verified ? date : null, state: verified ? "used" : "missing",
       observedAt: naverObservedAt ?? (official[0].markets ? official[0].fetchedAt : undefined) ??
@@ -222,6 +235,9 @@ export async function loadPrices(date: string, now: Date) {
     { name: "신고가·신저가 레이더", href: "/stock-radar", date: snapshot?.asOf ?? null, observedAt: snapshot?.fetchedAt,
       state: exactRadar ? "used" : snapshot ? "context" : "missing", detail: exactRadar ? "당일 종가와 검증된 과거 이력" :
         snapshot ? "검증된 과거 이력과 종목 목록에 사용" : "검증된 저장 자료 없음" },
+    { name: "KRX 정규장 거래대금", href: "/market-live", date: captures[0]?.date ?? null, observedAt: captures[0]?.collectedAt,
+      state: turnoverCount ? "used" : "missing", detail: turnoverCount ?
+        `당일과 직전 3거래일 중 2일 이상 확인 · ${turnoverCount.toLocaleString("ko-KR")}종목` : "당일과 과거를 함께 비교할 수 있는 마감 저장 자료 없음" },
   ];
   return { stocks: [...securities.values()], previous, dates, sources, verified };
 }

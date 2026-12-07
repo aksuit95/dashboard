@@ -24,7 +24,7 @@ export type ScoreDay = {
   reconstructedAt?: string;
   rows: RankedStock[];
   prices: Record<string, [previous: number, close: number]>;
-  coverage: { flow: string[]; short: string[] };
+  coverage: { flow: string[]; short: string[]; lending?: string[]; activity?: string[] };
   available: ScoreSource[];
   trends?: Record<string, RadarTrend>;
 };
@@ -76,14 +76,16 @@ function scoreStock(stock: RankedStock | undefined, date: string, sources: Reado
   const eligible = support.length >= 2 && support.some(vote => coreGroups.has(vote.reason.group)) && net >= 12 && weaker <= stronger * 0.6;
 
   // Volume can strengthen a supported move, but cannot establish its direction.
-  const activity = ((side === "buy" && stock.change > 0) || (side === "sell" && stock.change < 0))
-    ? Math.max(0, ...signalsForScore.filter(signal => signal.group === "activity" && signal.date === date).map(signal => signal.points)) * 0.35 : 0;
+  const activitySignal = ((side === "buy" && stock.change > 0) || (side === "sell" && stock.change < 0))
+    ? signalsForScore.filter(signal => signal.group === "activity" && signal.date === date && positive(signal.points))
+      .sort((a, b) => b.points - a.points)[0] : undefined;
+  const activity = (activitySignal?.points ?? 0) * 0.35;
   // We retain weak scores to measure the move from a quiet day into a qualified signal.
   const magnitude = net > 0 ? Math.min(100, Math.round((net + activity + 3 * Math.max(0, support.length - 1)) * 10) / 10) : 0;
   const score = magnitude === 0 || side === "buy" ? magnitude : -magnitude;
   return {
     side, score, eligible, stock, supportCount: support.length,
-    reasons: support.map(vote => vote.reason),
+    reasons: [...support.map(vote => vote.reason), ...(activitySignal ? [activitySignal] : [])],
     opposing: counter[0]?.reason,
   };
 }
@@ -92,19 +94,19 @@ export function rankScoreChanges(current: ScoreDay | null, previous: ScoreDay | 
   const results: Record<RecommendationSide, Recommendation[]> = { buy: [], sell: [] };
   if (!current || !previous || current.previous !== previous.date || current.date <= previous.date) return results;
   const previousRows = new Map(previous.rows.map(row => [row.code, row]));
-  const common = current.available.filter(source => previous.available.includes(source));
-  const flows = new Set(previous.coverage.flow);
-  const shorts = new Set(previous.coverage.short);
-  const currentFlows = new Set(current.coverage.flow);
-  const currentShorts = new Set(current.coverage.short);
+  const dailySources = ["flow", "short", "lending", "activity"] as const;
+  const common = current.available.filter(source => previous.available.includes(source) && !dailySources.some(daily => daily === source));
+  const dailyCoverage = dailySources.map(source => {
+    const prior = new Set(previous.coverage[source]);
+    return { source, codes: new Set(current.coverage[source]?.filter(code => prior.has(code))) };
+  });
   const hasContinuousCloses = (code: string) => current.prices[code] && current.prices[code][0] === previous.prices[code]?.[1];
   const trends = compareRadarTrends(current.trends ?? {}, previous.trends ?? {}, hasContinuousCloses);
   for (const stock of current.rows) {
     const prices = current.prices[stock.code];
     if (!hasContinuousCloses(stock.code) || prices[1] !== stock.close) continue;
     const sources = new Set(common);
-    if (flows.has(stock.code) && currentFlows.has(stock.code)) sources.add("flow");
-    if (shorts.has(stock.code) && currentShorts.has(stock.code)) sources.add("short");
+    for (const { source, codes } of dailyCoverage) if (codes.has(stock.code)) sources.add(source);
     const score = scoreStock(stock, current.date, sources);
     if (!score?.eligible) continue;
     const previousScore = scoreStock(previousRows.get(stock.code), previous.date, sources)?.score ?? 0;
@@ -120,6 +122,15 @@ export function rankScoreChanges(current: ScoreDay | null, previous: ScoreDay | 
     rows.forEach((row, i) => { row.rank = i + 1; });
   }
   return results;
+}
+
+export function comparisonCoverage(current: ScoreDay, previous: ScoreDay) {
+  const comparable = Object.keys(current.prices).filter(code => current.prices[code][0] === previous.prices[code]?.[1]);
+  const shared = (source: "activity" | "short" | "lending") => {
+    const today = new Set(current.coverage[source]), prior = new Set(previous.coverage[source]);
+    return comparable.filter(code => today.has(code) && prior.has(code)).length;
+  };
+  return { prices: comparable.length, activity: shared("activity"), short: shared("short"), lending: shared("lending") };
 }
 
 export function shortlistRecommendations(rows: Recommendation[], onlyConfirmed: boolean) {

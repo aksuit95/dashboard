@@ -52,6 +52,38 @@ describe("KRX recommendation score changes", () => {
     expect(rankScoreChanges(day(today, [stock("000001", today, "up"), stale]), previous)).toEqual({ buy: [], sell: [] });
   });
 
+  it("accepts verified lending independently and keeps both inputs in one group", () => {
+    const code = "000001";
+    const previous = day(yesterday, [], [code]);
+    const candidate = stock(code, today, "down");
+    const short = signal("short", "up", today, 12);
+    candidate.signals = [candidate.signals[0], short, { ...short, scoreSource: "lending", points: 10 }];
+    const current = day(today, [candidate]);
+    previous.coverage.lending = current.coverage.lending = [code];
+    current.coverage.short = [code];
+    expect(rankScoreChanges(current, previous).sell[0]).toMatchObject({ score: -21, supportCount: 2 });
+    previous.coverage.short = [code];
+    expect(rankScoreChanges(current, previous).sell[0]).toMatchObject({ score: -23.7, supportCount: 2 });
+    previous.coverage.lending = [];
+    expect(rankScoreChanges(current, previous).sell[0]).toMatchObject({ score: -22.2, supportCount: 2 });
+  });
+
+  it("gives a turnover bonus only on a directionally supported and comparable move", () => {
+    const code = "000001";
+    const previous = day(yesterday, [], [code]);
+    const candidate = stock(code, today, "up");
+    candidate.signals.push({ ...signal("price", "up", today, 10), group: "activity", scoreSource: "activity" });
+    const current = day(today, [candidate]);
+    current.coverage.activity = [code];
+    expect(rankScoreChanges(current, previous).buy[0].score).toBe(27);
+    previous.coverage.activity = [code];
+    const result = rankScoreChanges(current, previous).buy[0];
+    expect(result.score).toBe(30.5);
+    expect(result.reasons.map(reason => reason.group)).toEqual(["price", "flow", "activity"]);
+    candidate.signals.splice(1, 1);
+    expect(rankScoreChanges(current, previous).buy).toEqual([]);
+  });
+
   it("requires the change to match today's qualified direction and keeps technical data as reference", () => {
     const previous = day(yesterday, [stock("000001", yesterday, "up", 18)], ["000001", "000002"]);
     const technical = stock("000002", today, "up");
