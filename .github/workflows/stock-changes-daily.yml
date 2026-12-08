@@ -3,6 +3,7 @@ name: Publish KRX stock change score history
 on:
   schedule:
     - cron: '30 7 * * 1-5' # 16:30 KST first close snapshot
+    - cron: '35 21 * * 0-4' # 06:35 KST premarket refresh
     - cron: '25 22 * * 0-4' # 07:25 KST retry before the morning report
     - cron: '50 11 * * 1-5' # 20:50 KST refresh after later sources publish
   push:
