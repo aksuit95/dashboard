@@ -2,7 +2,7 @@
   "schema_version": "market-alerts.v2",
   "source": "네이버페이 증권 관리·거래정지·시장경보 목록",
   "source_url": "https://stock.naver.com/market/stock/kr/management/investmentAlert",
-  "observed_at": "2026-12-08T09:28:54.385742+09:00",
+  "observed_at": "2026-12-08T21:30:47.245465+09:00",
   "alerts": {
     "026910": [
       "투자주의"
@@ -213,7 +213,8 @@
       "관리"
     ],
     "224060": [
-      "관리"
+      "관리",
+      "거래정지"
     ],
     "031860": [
       "관리",
@@ -896,6 +897,9 @@
       "거래정지"
     ],
     "265690": [
+      "거래정지"
+    ],
+    "159910": [
       "거래정지"
     ]
   },
@@ -1963,6 +1967,10 @@
     "265690": {
       "name": "ACE 러시아MSCI(합성)",
       "market": "KOSPI"
+    },
+    "159910": {
+      "name": "에코글로우",
+      "market": "KOSDAQ"
     }
   }
 }
