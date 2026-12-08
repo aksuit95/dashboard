@@ -10,6 +10,7 @@ import {
 } from "@/lib/stock-changes/recommendation-performance";
 import { RecommendationList } from "../Lists";
 import { SectorLeaders } from "../SectorLeaders";
+import { SectorPerformance } from "./SectorPerformance";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
@@ -84,6 +85,7 @@ export default async function StockChangeHistoryPage({ searchParams }: { searchP
         updateDetail={snapshot.reconstructed ? "검증된 저장 자료로 복원한 순위" : "순위 저장 시각"} />
       <p className="mb-3 text-sm text-zinc-400">두 거래일 종가 비교 {number.format(snapshot.compared)}종목</p>
       <SectorLeaders data={snapshot.sectorLeadership} />
+      {snapshot.sectorLeadership && <SectorPerformance leadership={snapshot.sectorLeadership} performance={performance} />}
       {performance ? <PerformanceSummary basis={snapshot.date} data={performance}
         buy={snapshot.recommendations.buy.map(row => row.stock.code)} sell={snapshot.recommendations.sell.map(row => row.stock.code)} />
         : <p role="status" className="mb-3 text-sm text-zinc-400">성과 기준 거래일을 확인할 수 없습니다.</p>}

@@ -7,7 +7,7 @@ import {
   comparisonCoverage, rankScoreChanges, recommendationLimit, shortlistRecommendations, withRecommendationStreaks,
   type RecommendationSide, type RecommendationView, type ScoreDay,
 } from "./recommendations";
-import { validSectorLeadership, type SectorLeadership } from "./sector-leadership";
+import { validatedSectorBasis, validSectorLeadership, type SectorLeadership } from "./sector-leadership";
 import { calculateSectorLeadership } from "./sector-leadership-data";
 
 export const recommendationHistoryDirectory = "data/stock-changes/history";
@@ -40,6 +40,9 @@ export async function readRecommendationHistory(date: string, directory = recomm
         !Number.isSafeInteger(data.compared) || data.compared <= 0 ||
         !sides.every(side => validRows(data.recommendations[side], side))) throw new Error("저장된 순위의 형식이 올바르지 않습니다.");
     if (data.sectorLeadership && !validSectorLeadership(data.sectorLeadership, data.date, data.previous)) delete data.sectorLeadership;
+    for (const row of data.sectorLeadership?.leaders ?? []) {
+      if (!validatedSectorBasis(row)) delete row.basisStocks;
+    }
     return data;
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code === "ENOENT") return null;
@@ -59,6 +62,19 @@ export async function listRecommendationHistory(directory = recommendationHistor
   }
 }
 
+function restoreArchivedSectorBasis(saved: SectorLeadership, calculated: SectorLeadership) {
+  if (saved.classifications.kospi200 !== calculated.classifications.kospi200 ||
+      saved.classifications.kosdaq150 !== calculated.classifications.kosdaq150) return saved;
+  const leaders = saved.leaders.map(row => {
+    if (row.basisStocks) return row;
+    const match = calculated.leaders.find(candidate => candidate.sector === row.sector &&
+      candidate.compared === row.compared && candidate.members === row.members && candidate.rising === row.rising &&
+      candidate.move === row.move && candidate.relativeMove === row.relativeMove);
+    return match?.basisStocks ? { ...row, basisStocks: match.basisStocks } : row;
+  });
+  return leaders.every((row, index) => row === saved.leaders[index]) ? saved : { ...saved, leaders };
+}
+
 export async function saveRecommendationHistory(
   days: ReadonlyMap<string, ScoreDay>, now: Date, directory = recommendationHistoryDirectory,
 ) {
@@ -71,7 +87,7 @@ export async function saveRecommendationHistory(
   for (const [date, current] of days) {
     const existing = archived.has(date) ? await readRecommendationHistory(date, directory) : null;
     const historical = existing && date !== recent;
-    if (historical && existing.sectorLeadership) continue;
+    if (historical && existing.sectorLeadership?.leaders.every(row => row.basisStocks)) continue;
     const previous = current.previous ? days.get(current.previous) : undefined;
     if (!previous) continue;
     const compared = comparisonCoverage(current, previous).prices;
@@ -79,8 +95,11 @@ export async function saveRecommendationHistory(
     const ranked = rankScoreChanges(current, previous);
     const sectorLeadership = calculateSectorLeadership(sectors, current, previous, ranked, now);
     if (historical) {
-      if (sectorLeadership && existing.previous === sectorLeadership.previous) {
-        await atomicJson(join(directory, `${date}.json`), { ...existing, sectorLeadership });
+      if (existing && sectorLeadership && existing.previous === sectorLeadership.previous) {
+        const archivedLeadership = existing.sectorLeadership
+          ? restoreArchivedSectorBasis(existing.sectorLeadership, sectorLeadership) : sectorLeadership;
+        if (archivedLeadership === existing.sectorLeadership) continue;
+        await atomicJson(join(directory, `${date}.json`), { ...existing, sectorLeadership: archivedLeadership });
         changed.push(date);
       }
       continue;

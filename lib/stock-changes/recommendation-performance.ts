@@ -3,17 +3,25 @@ import { shiftDate } from "@/lib/market/market-hours";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { fetchKrxDailyObservationRange } from "@/lib/sources/krx-daily-prices";
 import type { RecommendationHistory } from "./recommendation-history";
-import { positive, percent } from "./rank";
+import { median, positive, percent } from "./rank";
+import { minimumSectorComparison, type LeadingSector } from "./sector-leadership";
 
-export const performanceColumns = [
+export const sectorPerformanceColumns = [
   { key: "day1", label: "1거래일" }, { key: "day5", label: "5거래일" },
-  { key: "day20", label: "20거래일" }, { key: "latest", label: "최신" },
+  { key: "day20", label: "20거래일" },
 ] as const;
+export const performanceColumns = [...sectorPerformanceColumns, { key: "latest", label: "최신" }] as const;
 type Period = typeof performanceColumns[number]["key"];
 type Targets = Record<Period, string | null>;
 export type PerformanceValues = Record<Period, number | null>;
 type Observation = Awaited<ReturnType<typeof fetchKrxDailyObservationRange>>[number];
 type LoadObservations = (code: string, from: string, through: string) => Promise<Observation[]>;
+type SectorPeriod = typeof sectorPerformanceColumns[number]["key"];
+type SectorPeriodResult = { median: number | null; count: number; up: number };
+type SectorReturns = {
+  total: number;
+  periods: Record<SectorPeriod, SectorPeriodResult>;
+};
 
 function tradingDay(date: string) {
   const weekday = new Date(`${date}T12:00:00Z`).getUTCDay();
@@ -49,6 +57,20 @@ export function returnsFromRecommendation(basis: string, close: number, asOf: st
   return { day1: value(targets.day1), day5: value(targets.day5), day20: value(targets.day20), latest: value(targets.latest) };
 }
 
+function sectorReturns(row: LeadingSector, basis: string, asOf: string, targets: Targets, history: ReadonlyMap<string, Observation[]>): SectorReturns | null {
+  if (!row.basisStocks) return null;
+  const returns = row.basisStocks.map(stock => returnsFromRecommendation(basis, stock.close, asOf, targets, history.get(stock.code) ?? []));
+  const total = returns.length;
+  const summarize = (period: SectorPeriod) => {
+    const values = returns.map(result => result[period]).filter(value => value !== null);
+    return {
+      median: values.length >= minimumSectorComparison(total) ? median(values) : null,
+      count: values.length, up: values.filter(value => value > 0).length,
+    };
+  };
+  return { total, periods: { day1: summarize("day1"), day5: summarize("day5"), day20: summarize("day20") } };
+}
+
 export async function loadRecommendationPerformance(snapshot: RecommendationHistory, now = new Date(),
   load: LoadObservations = fetchKrxDailyObservationRange) {
   let asOf: string;
@@ -56,11 +78,28 @@ export async function loadRecommendationPerformance(snapshot: RecommendationHist
   catch { return null; }
   const targets = performanceTargets(snapshot.date, asOf);
   const stocks = [...snapshot.recommendations.buy, ...snapshot.recommendations.sell].map(row => row.stock);
-  const observations = await Promise.all(stocks.map(async stock => {
-    const rows = asOf > snapshot.date ? await load(stock.code, snapshot.date, asOf).catch(() => []) : [];
-    return [stock.code, returnsFromRecommendation(snapshot.date, stock.close ?? NaN, asOf, targets, rows)] as const;
-  }));
-  return { asOf, targets, byCode: new Map(observations) };
+  const sectors = snapshot.sectorLeadership?.leaders ?? [];
+  const requests = new Map<string, string>();
+  if (asOf > snapshot.date) for (const { code } of stocks) requests.set(code, asOf);
+  const sectorThrough = sectorPerformanceColumns.map(({ key }) => targets[key]).findLast(date => date && date <= asOf);
+  if (sectorThrough) for (const row of sectors) for (const { code } of row.basisStocks ?? []) {
+    if (!requests.has(code)) requests.set(code, sectorThrough);
+  }
+  const queue = requests.entries();
+  const history = new Map<string, Observation[]>();
+  const budget = AbortSignal.timeout(10_000);
+  async function fetchHistory() {
+    for (const [code, through] of queue) {
+      if (budget.aborted) break;
+      const rows = await load(code, snapshot.date, through).catch(() => []);
+      history.set(code, rows);
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(20, requests.size) }, fetchHistory));
+  const byCode = new Map(stocks.map(stock => [stock.code,
+    returnsFromRecommendation(snapshot.date, stock.close ?? NaN, asOf, targets, history.get(stock.code) ?? [])]));
+  const bySector = new Map(sectors.map(row => [row.sector, sectorReturns(row, snapshot.date, asOf, targets, history)]));
+  return { asOf, targets, byCode, bySector };
 }
 
 export type RecommendationPerformance = NonNullable<Awaited<ReturnType<typeof loadRecommendationPerformance>>>;
@@ -76,7 +115,7 @@ export function summarizePerformance(codes: string[], period: Period, values: Re
   };
 }
 
-export function performanceStatus(period: Period, basis: string, { targets, asOf }: RecommendationPerformance) {
+export function performanceStatus(period: Period, basis: string, { targets, asOf }: Pick<RecommendationPerformance, "targets" | "asOf">) {
   const date = targets[period];
   if (!date) return "일정 미확인";
   if (date > asOf || date <= basis) return "마감 대기";

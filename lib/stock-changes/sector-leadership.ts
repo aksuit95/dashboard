@@ -1,6 +1,6 @@
 import { minerviniUniverseIds, minerviniUniverses, type MinerviniUniverse } from "@/config/minervini";
 import { sectorNames, type Sector } from "@/config/sectors";
-import { median, percent, positive } from "./rank";
+import { codePattern, median, percent, positive } from "./rank";
 import type { Recommendation, RecommendationSide, ScoreDay } from "./recommendations";
 
 export const leadingSectorLimit = 5;
@@ -13,11 +13,14 @@ type Member = { code: string; universe: MinerviniUniverse; sector: Sector };
 type Prices = Pick<ScoreDay, "date" | "previous" | "prices">;
 type Trades = ReadonlyMap<string, { price: number; turnover: number }>;
 type Ranked = Readonly<Record<RecommendationSide, readonly Pick<Recommendation, "stock" | "scoreChange">[]>>;
-type MemberMove = Member & { change: number; turnoverMultiple: number | null };
+type MemberMove = SectorBasisStock & { universe: MinerviniUniverse; change: number; turnoverMultiple: number | null };
+
+export type SectorBasisStock = { code: string; close: number };
 
 export type LeadingSector = {
   sector: Sector; score: number; move: number; relativeMove: number; rising: number; compared: number; members: number;
   turnoverMultiple: number | null; turnoverCompared: number; radarChange: number;
+  basisStocks?: SectorBasisStock[];
 };
 export type SectorLeadership = {
   date: string; previous: string; compared: number; members: number;
@@ -26,6 +29,7 @@ export type SectorLeadership = {
 };
 
 const points = (value: number) => Math.min(1, Math.max(0, value));
+export const minimumSectorComparison = (members: number) => Math.max(minimumMembers, Math.ceil(members * coverageThreshold));
 
 export function rankLeadingSectors(
   members: Member[], current: Prices, previous: Prices, ranked: Ranked, today: Trades, prior: Trades,
@@ -51,19 +55,17 @@ export function rankLeadingSectors(
     marketMoves[universe].push(change);
     const moves = sectorMoves.get(sector) ?? [];
     if (!sectorMoves.has(sector)) sectorMoves.set(sector, moves);
-    moves.push({ code, universe, sector, change, turnoverMultiple });
+    moves.push({ code, close, universe, change, turnoverMultiple });
   }
 
-  if (minerviniUniverseIds.some(id => marketMoves[id].length < Math.max(
-    minimumMembers, Math.ceil(marketMembers[id] * coverageThreshold),
-  ))) return null;
+  if (minerviniUniverseIds.some(id => marketMoves[id].length < minimumSectorComparison(marketMembers[id]))) return null;
 
   const benchmark = { kospi200: median(marketMoves.kospi200), kosdaq150: median(marketMoves.kosdaq150) };
   const leaders = sectorNames.flatMap((sector): LeadingSector[] => {
     if (sector === "기타/미분류") return [];
     const moves = sectorMoves.get(sector) ?? [];
     const total = sectorMembers.get(sector) ?? 0;
-    if (moves.length < Math.max(minimumMembers, Math.ceil(total * coverageThreshold))) return [];
+    if (moves.length < minimumSectorComparison(total)) return [];
     const rising = moves.filter(row => row.change > 0).length;
     const risingShare = rising / moves.length;
     const move = median(moves.map(row => row.change));
@@ -75,13 +77,22 @@ export function rankLeadingSectors(
     const score = 35 * points(relativeMove / 3) + 35 * points((risingShare - 0.5) / 0.4) +
       (turnoverMultiple === null ? 0 : 20 * points((turnoverMultiple - 1) / 0.75)) + 10 * points(radarChange / 15);
     return [{ sector, score, move, relativeMove, rising, compared: moves.length, members: total,
-      turnoverMultiple, turnoverCompared: multiples.length, radarChange }];
+      turnoverMultiple, turnoverCompared: multiples.length, radarChange,
+      basisStocks: moves.map(({ code, close }) => ({ code, close })).sort((a, b) => a.code.localeCompare(b.code)) }];
   }).sort((a, b) => b.score - a.score || b.relativeMove - a.relativeMove ||
     b.rising / b.compared - a.rising / a.compared || a.sector.localeCompare(b.sector, "ko"));
   return {
     leaders: leaders.slice(0, leadingSectorLimit),
     compared: marketMoves.kospi200.length + marketMoves.kosdaq150.length, members: members.length,
   };
+}
+
+export function validatedSectorBasis(row: LeadingSector): SectorBasisStock[] | undefined {
+  const stocks = row.basisStocks;
+  if (!Array.isArray(stocks) || stocks.length !== row.compared ||
+      !stocks.every(stock => stock && codePattern.test(stock.code) && positive(stock.close)) ||
+      new Set(stocks.map(stock => stock.code)).size !== stocks.length) return undefined;
+  return stocks;
 }
 
 export function validSectorLeadership(value: SectorLeadership, date: string, previous: string) {
