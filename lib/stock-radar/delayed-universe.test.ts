@@ -34,13 +34,20 @@ function quotes(market: typeof markets[number]) {
   }));
 }
 
-function webResponses({ omit = false } = {}) {
-  vi.mocked(krxClient.query).mockImplementation(async (bld, { mktId, trdDd }) => {
+function webResponses({ omit = false, delistedOn = "", delistedMarket = "KOSDAQ" } = {}) {
+  vi.mocked(krxClient.query).mockImplementation(async (bld, { mktId, trdDd, strtDd, endDd, isuCd }) => {
     const market = mktId === "STK" ? "KOSPI" : "KOSDAQ";
     const daily = quotes(market);
     if (bld === "MDCSTAT01501") {
       expect(trdDd).toBe("20261202");
       return { OutBlock_1: daily };
+    }
+    if (bld === "dbms/MDC/STAT/issue/MDCSTAT23801") {
+      expect({ mktId, strtDd, endDd, isuCd }).toEqual({ mktId: "KSQ", strtDd: "20261202", endDd: "20261203", isuCd: "ALL" });
+      return { output: delistedOn ? [{
+        ISU_CD: "Q00098", ISU_NM: "정리매매종목", MKT_NM: delistedMarket, LIST_DD: "2020/01/01",
+        DELIST_DD: delistedOn, SECUGRP_NM: "주권", KIND_STKCERT_TP_NM: "보통주",
+      }] : [] };
     }
     expect(bld).toBe("MDCSTAT01901");
     const listed = (omit && market === "KOSDAQ" ? daily.slice(0, -1) : daily)
@@ -71,6 +78,21 @@ describe("delayed radar listing refresh", () => {
     webResponses({ omit: true });
     await expect(collectDatedRadarUniverse(date, benchmarks)).rejects.toThrow("종목기본정보 1종목 누락");
   });
+
+  it("recovers a missing security from the official delisting history for the next day", async () => {
+    webResponses({ omit: true, delistedOn: "2026/12/03" });
+    const companyList = await collectDatedRadarUniverse(date, benchmarks);
+    expect(companyList).toHaveLength(200);
+    expect(companyList).toContainEqual({ code: "Q00098", name: "정리매매종목", listedOn: "2020-01-01", market: "KOSDAQ" });
+  });
+
+  it.each([["2026/12/02", "KOSDAQ"], ["2026/12/04", "KOSDAQ"], ["2026/12/03", "KOSPI"]])(
+    "rejects a delisting record outside the date window or market (%s, %s)",
+    async (delistedOn, delistedMarket) => {
+      webResponses({ omit: true, delistedOn, delistedMarket });
+      await expect(collectDatedRadarUniverse(date, benchmarks)).rejects.toThrow("종목기본정보 1종목 누락");
+    },
+  );
 
   it("updates the listing date without replacing saved prices if the verified universe is identical", async () => {
     webResponses();

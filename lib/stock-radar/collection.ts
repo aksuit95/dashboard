@@ -1,12 +1,13 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { atomicJson } from "@/lib/financials/source";
+import { localDate } from "@/lib/market/market-hours";
 import { createInvestorKrxWebQuery } from "@/lib/sources/investor-flow-krx-web";
 import { krxClient } from "@/lib/sources/krx-client";
 import { fetchKrxDailyCloses } from "@/lib/sources/krx-daily-prices";
 import { KrxOpenApiNoDataError, KrxOpenApiUnavailableError, requestKrxOpenApi } from "@/lib/sources/krx-openapi";
 import { fetchNaverKrxStockBatch, fetchNaverStockMinuteChart } from "@/lib/sources/naver-market-live";
-import { buildRadarSnapshot, marketCapFromNaverListedShares, parseNaverRadarQuote, parseRadarQuotes, parseRadarSecurities, radarCloseTime, radarHistoryLength, radarMarkets, type KrxRadarDay, type RadarSecurity } from "./krx";
+import { buildRadarSnapshot, isoDatePattern, marketCapFromNaverListedShares, parseNaverRadarQuote, parseRadarQuotes, parseRadarSecurities, radarCloseTime, radarHistoryLength, radarMarkets, type KrxRadarDay, type RadarSecurity } from "./krx";
 import type { RadarMarket, RadarSnapshot } from "./model";
 
 const sources = {
@@ -138,6 +139,24 @@ async function collectWebQuotes(date: string, benchmarks: Benchmarks) {
   return day;
 }
 
+async function recoverDelistedListings(date: string, market: RadarMarket, missingCodes: Set<string>) {
+  const today = localDate(Date.now());
+  if (today <= date) return [];
+  const response = await krxClient.query("dbms/MDC/STAT/issue/MDCSTAT23801", {
+    mktId: webMarketIds[market], isuCd: "ALL", strtDd: date.replaceAll("-", ""), endDd: today.replaceAll("-", ""),
+  });
+  if (!Array.isArray(response.output)) throw new Error(`${date} ${market} KRX 상장폐지종목 현황 응답 오류`);
+
+  return response.output.flatMap(row => {
+    if (!row || !missingCodes.has(row.ISU_CD) || !webMarketMatches(market, row.MKT_NM)) return [];
+    const listedOn = String(row.LIST_DD ?? "").replaceAll("/", "-");
+    const delistedOn = String(row.DELIST_DD ?? "").replaceAll("/", "-");
+    if (!isoDatePattern.test(listedOn) || !isoDatePattern.test(delistedOn) ||
+        listedOn > date || delistedOn <= date || delistedOn > today) return [];
+    return [{ ...row, ISU_SRT_CD: row.ISU_CD, ISU_ABBRV: row.ISU_NM, MKT_TP_NM: market, LIST_DD: listedOn }];
+  });
+}
+
 async function collectWebUniverse(day: KrxRadarDay) {
   const { date } = day;
   const results = await Promise.all(radarMarkets.map(async market => {
@@ -145,10 +164,14 @@ async function collectWebUniverse(day: KrxRadarDay) {
     if (!Array.isArray(listings.OutBlock_1)) throw new Error(`${date} ${market} KRX 웹 종목기본정보 누락`);
     const matched = listings.OutBlock_1.filter(row => Object.hasOwn(day.markets[market], row.ISU_SRT_CD));
     const matchedCodes = new Set(matched.map(row => row.ISU_SRT_CD));
-    const missing = Object.keys(day.markets[market]).filter(code => !matchedCodes.has(code));
+    const missingCodes = new Set(Object.keys(day.markets[market]).filter(code => !matchedCodes.has(code)));
+    const recovered = missingCodes.size ? await recoverDelistedListings(date, market, missingCodes) : [];
+    const recoveredCodes = new Set(recovered.map(row => row.ISU_SRT_CD));
+    const missing = [...missingCodes].filter(code => !recoveredCodes.has(code));
     if (missing.length) throw new Error(`${date} ${market} KRX 웹 종목기본정보 ${missing.length}종목 누락 · ${missing.slice(0, 30).join(", ")}`);
-    const securities = parseListings(matched, market, date);
+    const securities = parseListings([...matched, ...recovered], market, date);
     if (securities.length < 100) throw new Error(`${date} ${market} KRX 웹 보통주 목록 누락`);
+    if (recovered.length) console.log(`${date} ${market} KRX 상장폐지 이력으로 ${recovered.length}종목 확인 · ${[...recoveredCodes].join(", ")}`);
     return securities;
   }));
   const securities = results.flat();
@@ -165,8 +188,7 @@ export async function collectDatedRadarUniverse(date: string, benchmarks: Benchm
     }));
     return groups.flat();
   } catch (error) {
-    // The web master is current. Join it to the full, verified daily quote list for the requested session.
-    // Keep the saved universe if the current master cannot account for all dated listings.
+    // Match the dated quotes to current listings and listings delisted after that session.
     console.log(`${date} KRX 날짜별 종목 목록 확인 보류 · ${(error as Error).message}`);
     return collectWebUniverse(await collectWebQuotes(date, benchmarks));
   }
