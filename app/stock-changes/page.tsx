@@ -2,6 +2,7 @@ import Link from "next/link";
 import { DataFreshness } from "@/components/DataFreshness";
 import { PageHeader } from "@/components/PageHeader";
 import { RecommendationList } from "./Lists";
+import { SectorLeaders } from "./SectorLeaders";
 import { loadChangeBoard } from "@/lib/stock-changes/board";
 import { groupLabels, type Group } from "@/lib/stock-changes/rank";
 import { shortlistRecommendations, type RecommendationSide } from "@/lib/stock-changes/recommendations";
@@ -41,6 +42,7 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
         <span className="mt-0.5 block text-[11px] text-zinc-400">{item.date} · {item.basis}</span>
       </Link>)}
     </section>}
+    <SectorLeaders data={comparison.sectorLeadership} />
     <form action="/stock-changes" className="mb-4 flex flex-wrap items-end gap-2">
       <label className="grid min-w-36 flex-1 gap-1 text-xs text-zinc-400">종목명·코드
         <input name="q" defaultValue={q} maxLength={40} type="search" className={control} placeholder="종목 검색" />

@@ -2,12 +2,14 @@ import { readFile } from "node:fs/promises";
 import { krxCloseTime } from "@/config/market-calendar";
 import { krxCloseVerification } from "@/lib/market/market-live";
 import { readMarketLivePublication } from "@/lib/sources/market-live-publication";
+import { readSectorPublication } from "@/lib/sources/sector-publication";
 import type { ChangeBoard } from "./board";
 import { closingActivity, closingTurnovers } from "./closing-activity";
 import { backfilledClosingActivity } from "./closing-activity-backfill";
 import { recentSessions } from "./prices";
 import { codePattern, finite, positive, turnoverSignal, type ScoreSource } from "./rank";
 import { comparisonCoverage, rankScoreChanges, withRecommendationStreaks, type ScoreDay } from "./recommendations";
+import { calculateSectorLeadership } from "./sector-leadership-data";
 
 export const scorePath = "data/stock-changes/scores.json";
 export type ScorePublication = { version: 1; exchange: "KRX"; priceTime: "15:30 KST"; sessions: ScoreDay[] };
@@ -139,8 +141,11 @@ export function scoreDaysAsOf(sessions: ScoreDay[], observedAt: Date) {
 }
 
 export async function loadScoreChanges(board: ChangeBoard) {
-  const publication = await readScorePublication().catch(() => null);
-  const days = scoreDaysAsOf(publication?.sessions ?? [], new Date(board.generatedAt));
+  const [publication, sectorPublication] = await Promise.all([
+    readScorePublication().catch(() => null), readSectorPublication().catch(() => null),
+  ]);
+  const now = new Date(board.generatedAt);
+  const days = scoreDaysAsOf(publication?.sessions ?? [], now);
   const live = captureScoreDay(board);
   if (live && preferScoreDay(live, days.get(live.date))) days.set(live.date, retainTrendCoverage(live, days.get(live.date)));
   const dates = [...days.keys()].filter(date => board.date !== null && date <= board.date).sort().reverse();
@@ -154,8 +159,9 @@ export async function loadScoreChanges(board: ChangeBoard) {
     return { date, previous: previous.date, capturedAt: current.capturedAt, reconstructed: Boolean(current.reconstructedAt),
       coverage: comparisonCoverage(current, previous),
       streakAvailable: previous.previous !== null && days.has(previous.previous),
+      sectorLeadership: calculateSectorLeadership(sectorPublication, current, previous, recommendations, now),
       recommendations: withRecommendationStreaks(recommendations, current, days) };
   }
   return { date: null, previous: null, capturedAt: null, reconstructed: false, streakAvailable: false, coverage: null,
-    recommendations: rankScoreChanges(null, null) };
+    sectorLeadership: null, recommendations: rankScoreChanges(null, null) };
 }

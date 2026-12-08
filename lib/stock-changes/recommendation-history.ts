@@ -1,11 +1,14 @@
 import { readFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
 import { atomicJson } from "@/lib/atomic-json";
+import { readSectorPublication } from "@/lib/sources/sector-publication";
 import { codePattern, finite, positive } from "./rank";
 import {
   comparisonCoverage, rankScoreChanges, recommendationLimit, shortlistRecommendations, withRecommendationStreaks,
   type RecommendationSide, type RecommendationView, type ScoreDay,
 } from "./recommendations";
+import { validSectorLeadership, type SectorLeadership } from "./sector-leadership";
+import { calculateSectorLeadership } from "./sector-leadership-data";
 
 export const recommendationHistoryDirectory = "data/stock-changes/history";
 const datePattern = /^\d{4}-\d{2}-\d{2}$/;
@@ -15,6 +18,7 @@ export type RecommendationHistory = {
   version: 1; exchange: "KRX"; priceTime: "15:30 KST"; date: string; previous: string;
   capturedAt: string; savedAt: string; reconstructed: boolean; streakAvailable: boolean; compared: number;
   recommendations: Record<RecommendationSide, RecommendationView[]>;
+  sectorLeadership?: SectorLeadership;
 };
 
 function validRows(rows: RecommendationView[], side: RecommendationSide) {
@@ -35,6 +39,7 @@ export async function readRecommendationHistory(date: string, directory = recomm
         !Number.isFinite(Date.parse(data.savedAt)) || Date.parse(data.savedAt) < Date.parse(data.capturedAt) ||
         !Number.isSafeInteger(data.compared) || data.compared <= 0 ||
         !sides.every(side => validRows(data.recommendations[side], side))) throw new Error("저장된 순위의 형식이 올바르지 않습니다.");
+    if (data.sectorLeadership && !validSectorLeadership(data.sectorLeadership, data.date, data.previous)) delete data.sectorLeadership;
     return data;
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code === "ENOENT") return null;
@@ -57,17 +62,31 @@ export async function listRecommendationHistory(directory = recommendationHistor
 export async function saveRecommendationHistory(
   days: ReadonlyMap<string, ScoreDay>, now: Date, directory = recommendationHistoryDirectory,
 ) {
-  const archived = new Set(await listRecommendationHistory(directory));
+  const [archivedDates, sectors] = await Promise.all([
+    listRecommendationHistory(directory), readSectorPublication().catch(() => null),
+  ]);
+  const archived = new Set(archivedDates);
   const recent = [...days.keys()].sort().at(-1);
   const changed: string[] = [];
   for (const [date, current] of days) {
-    if (archived.has(date) && date !== recent) continue;
+    const existing = archived.has(date) ? await readRecommendationHistory(date, directory) : null;
+    const historical = existing && date !== recent;
+    if (historical && existing.sectorLeadership) continue;
     const previous = current.previous ? days.get(current.previous) : undefined;
     if (!previous) continue;
     const compared = comparisonCoverage(current, previous).prices;
     if (!compared) continue;
-    const ranked = withRecommendationStreaks(rankScoreChanges(current, previous), current, days);
-    const shortlist = (side: RecommendationSide): RecommendationView[] => shortlistRecommendations(ranked[side], false)
+    const ranked = rankScoreChanges(current, previous);
+    const sectorLeadership = calculateSectorLeadership(sectors, current, previous, ranked, now);
+    if (historical) {
+      if (sectorLeadership && existing.previous === sectorLeadership.previous) {
+        await atomicJson(join(directory, `${date}.json`), { ...existing, sectorLeadership });
+        changed.push(date);
+      }
+      continue;
+    }
+    const withStreaks = withRecommendationStreaks(ranked, current, days);
+    const shortlist = (side: RecommendationSide): RecommendationView[] => shortlistRecommendations(withStreaks[side], false)
       .map(({ stock: { code, name, market, sector, close, change, minervini }, ...row }) =>
         ({ ...row, stock: { code, name, market, sector, close, change, minervini } }));
     const data: RecommendationHistory = {
@@ -76,7 +95,8 @@ export async function saveRecommendationHistory(
       streakAvailable: previous.previous !== null && days.has(previous.previous),
       compared, recommendations: { buy: shortlist("buy"), sell: shortlist("sell") },
     };
-    const existing = await readRecommendationHistory(date, directory);
+    const savedLeadership = sectorLeadership ?? existing?.sectorLeadership;
+    if (savedLeadership && savedLeadership.previous === data.previous) data.sectorLeadership = savedLeadership;
     if (existing && JSON.stringify({ ...existing, savedAt: data.savedAt }) === JSON.stringify(data)) continue;
     await atomicJson(join(directory, `${date}.json`), data);
     changed.push(date);
