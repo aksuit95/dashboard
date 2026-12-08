@@ -5,6 +5,16 @@ on:
     - cron: '30 7 * * 1-5' # 16:30 KST first close snapshot
     - cron: '25 22 * * 0-4' # 07:25 KST retry before the morning report
     - cron: '50 11 * * 1-5' # 20:50 KST refresh after later sources publish
+  push:
+    paths:
+      - data/stocks.json
+      - data/short-selling-kosdaq150/stocks.json
+      - data/lending.json
+      - data/short-selling-kosdaq150/lending.json
+  # The short-selling collectors dispatch after publishing with GITHUB_TOKEN.
+  # The Windows lending collector uses a normal push.
+  repository_dispatch:
+    types: [stock-radar-short-selling-published]
   workflow_dispatch:
 
 permissions:
@@ -16,6 +26,7 @@ concurrency:
 
 jobs:
   publish:
+    if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -27,27 +38,30 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      - name: Capture the latest completed KRX session
-        env:
-          KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
-        run: npx tsx jobs/stock-changes-export.ts
-      - name: Publish score snapshots and dated top-ten lists
+      - name: Recalculate and publish KRX scores and dated rankings
         shell: bash
         env:
+          KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
           OWNER: ${{ github.repository_owner }}
           OWNER_ID: ${{ github.event.repository.owner.id }}
           BRANCH: ${{ github.event.repository.default_branch }}
+          POSITIONING_ONLY: ${{ github.event_name == 'push' || github.event_name == 'repository_dispatch' }}
         run: |
-          if [[ ! -f data/stock-changes/scores.json ]]; then exit 0; fi
-          git add -- data/stock-changes/scores.json
-          if [[ -d data/stock-changes/history ]]; then git add -- data/stock-changes/history; fi
-          if git diff --cached --quiet; then exit 0; fi
+          args=()
+          if [[ "$POSITIONING_ONLY" == "true" ]]; then args+=(--positioning-only); fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit --author="$OWNER <$OWNER_ID+$OWNER@users.noreply.github.com>" -m 'chore(data): publish KRX score changes'
           for attempt in 1 2 3; do
+            # If another collector published while we scored, recompute from
+            # the new branch tip before retrying the push.
             git fetch origin "$BRANCH"
-            git rebase "origin/$BRANCH"
+            git switch --detach FETCH_HEAD
+            npx tsx jobs/stock-changes-export.ts "${args[@]}"
+            if [[ ! -f data/stock-changes/scores.json ]]; then exit 0; fi
+            git add -- data/stock-changes/scores.json
+            if [[ -d data/stock-changes/history ]]; then git add -- data/stock-changes/history; fi
+            if git diff --cached --quiet; then exit 0; fi
+            git commit --author="$OWNER <$OWNER_ID+$OWNER@users.noreply.github.com>" -m 'chore(data): publish KRX score changes'
             if git push origin "HEAD:$BRANCH"; then exit 0; fi
             if [[ "$attempt" == "3" ]]; then exit 1; fi
             sleep 5
