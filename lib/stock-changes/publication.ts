@@ -133,11 +133,14 @@ function restoreClosingActivity(day: ScoreDay, observedAt: Date): ScoreDay {
   return { ...day, rows, activityVerification: krxCloseVerification, coverage: { ...day.coverage, activity } };
 }
 
+export function scoreDaysAsOf(sessions: ScoreDay[], observedAt: Date) {
+  return new Map(sessions.filter(day => Date.parse(day.capturedAt) <= observedAt.getTime())
+    .map(day => [day.date, restoreClosingActivity(day, observedAt)]));
+}
+
 export async function loadScoreChanges(board: ChangeBoard) {
   const publication = await readScorePublication().catch(() => null);
-  const observedAt = new Date(board.generatedAt);
-  const days = new Map((publication?.sessions ?? []).filter(day => Date.parse(day.capturedAt) <= Date.parse(board.generatedAt))
-    .map(day => [day.date, restoreClosingActivity(day, observedAt)]));
+  const days = scoreDaysAsOf(publication?.sessions ?? [], new Date(board.generatedAt));
   const live = captureScoreDay(board);
   if (live && preferScoreDay(live, days.get(live.date))) days.set(live.date, retainTrendCoverage(live, days.get(live.date)));
   const dates = [...days.keys()].filter(date => board.date !== null && date <= board.date).sort().reverse();

@@ -30,6 +30,7 @@ const nextConfig: NextConfig = {
     "/api/stock-returns": ["./data/stock-returns/board.json"],
     "/stock-radar": ["./data/stock-radar/board.json"],
     "/stock-changes": stockChangeFiles,
+    "/stock-changes/history": ["./data/stock-changes/history/*.json"],
     "/api/stock-changes": stockChangeFiles,
     "/index-technical": ["./data/index-technical/*.json", "./data/adr/board.json"],
     "/api/stock-radar/[code]": ["./data/stock-radar/board.json"],

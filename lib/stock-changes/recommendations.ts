@@ -18,6 +18,10 @@ export type Recommendation = {
   streak?: { days: number; since: string };
 };
 
+export type RecommendationView = Omit<Recommendation, "stock"> & {
+  stock: Pick<RankedStock, "code" | "name" | "market" | "sector" | "close" | "change" | "minervini">;
+};
+
 export type ScoreDay = {
   date: string;
   previous: string | null;

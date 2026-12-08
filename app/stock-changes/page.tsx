@@ -61,6 +61,7 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
         </select>
       </label>
       <button className="h-10 rounded-lg bg-emerald-400 px-4 text-sm font-semibold text-[#092019] hover:bg-emerald-300">적용</button>
+      <Link href="/stock-changes/history" className="flex h-10 items-center rounded-lg border border-white/15 px-3 text-sm text-zinc-200 hover:border-white/30">날짜별 순위</Link>
     </form>
     {comparison.coverage && <p className="mb-2 text-right text-xs text-zinc-400">
       두 거래일 종가 비교 {number.format(comparison.coverage.prices)}종목

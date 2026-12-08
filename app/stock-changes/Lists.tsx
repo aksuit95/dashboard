@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { StockChartButton } from "@/components/StockChartProvider";
 import { signed, type Signal } from "@/lib/stock-changes/rank";
-import type { Recommendation, RecommendationSide } from "@/lib/stock-changes/recommendations";
+import type { RecommendationView, RecommendationSide } from "@/lib/stock-changes/recommendations";
 
 const number = new Intl.NumberFormat("ko-KR");
 const time = new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", dateStyle: "short", timeStyle: "short" });
@@ -20,7 +20,7 @@ function Evidence({ signal }: { signal: Signal }) {
   </li>;
 }
 
-function Rows({ rows }: { rows: Recommendation[] }) {
+function Rows({ rows }: { rows: RecommendationView[] }) {
   return <ol className="divide-y divide-white/10">
     {rows.map(({ side, stock, rank, score, previousScore, scoreChange, supportCount, reasons, opposing, trend, streak }) => {
       return <li key={stock.code} value={rank} className="grid grid-cols-[1.75rem_minmax(0,1fr)] gap-x-2 px-4 py-3.5 sm:px-5">
@@ -67,7 +67,7 @@ function Rows({ rows }: { rows: Recommendation[] }) {
 }
 
 export function RecommendationList({ side, rows, onlyConfirmed, streakAvailable }: {
-  side: RecommendationSide; rows: Recommendation[]; onlyConfirmed: boolean; streakAvailable: boolean;
+  side: RecommendationSide; rows: RecommendationView[]; onlyConfirmed: boolean; streakAvailable: boolean;
 }) {
   const label = side === "buy" ? "매수" : "매도";
   const recurring = rows.filter(row => row.streak).length;

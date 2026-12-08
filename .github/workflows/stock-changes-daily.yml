@@ -31,7 +31,7 @@ jobs:
         env:
           KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
         run: npx tsx jobs/stock-changes-export.ts
-      - name: Publish the score snapshots
+      - name: Publish score snapshots and dated top-ten lists
         shell: bash
         env:
           OWNER: ${{ github.repository_owner }}
@@ -40,6 +40,7 @@ jobs:
         run: |
           if [[ ! -f data/stock-changes/scores.json ]]; then exit 0; fi
           git add -- data/stock-changes/scores.json
+          if [[ -d data/stock-changes/history ]]; then git add -- data/stock-changes/history; fi
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
