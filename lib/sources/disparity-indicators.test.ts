@@ -30,12 +30,12 @@ describe("disparity publications", () => {
         basis: "미국 정규장 종가 · 뉴욕 거래일 (ET)", asOf: dates.at(-1)?.date,
       }) as never;
     });
-    const result = await loadDisparityIndicators(new Date("2026-12-01T09:00:00+09:00"));
+    const result = await loadDisparityIndicators(new Date("2026-12-01T08:00:00+09:00"));
     expect(result[2]).toMatchObject({ error: false, latest50: 100, asOf: dates.at(-1)?.date });
     expect(result[2].warning).toContain("2026-11-30 종가 갱신 지연");
   });
 
-  it("waits until the 09:00 KST refresh before expecting a new US close", async () => {
+  it("waits until the 08:00 KST refresh before expecting a new US close", async () => {
     const points = [...dates.slice(0, -1), { date: "2026-11-27", value: 100 }];
     vi.mocked(readFile).mockImplementation(async file => {
       const name = String(file);
@@ -45,8 +45,8 @@ describe("disparity publications", () => {
         basis: "미국 정규장 종가 · 뉴욕 거래일 (ET)", asOf: "2026-11-27",
       }) as never;
     });
-    const before = await loadDisparityIndicators(new Date("2026-12-01T08:59:59+09:00"));
-    const after = await loadDisparityIndicators(new Date("2026-12-01T09:00:00+09:00"));
+    const before = await loadDisparityIndicators(new Date("2026-12-01T07:59:59+09:00"));
+    const after = await loadDisparityIndicators(new Date("2026-12-01T08:00:00+09:00"));
     expect(before[2].warning).toBeNull();
     expect(after[2].warning).toContain("2026-11-30 종가 갱신 대기");
   });

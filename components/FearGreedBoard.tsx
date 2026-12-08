@@ -105,7 +105,7 @@ export function FearGreedBoard() {
         <div className="mt-6"><HistoryChart points={snapshot.points} /></div>
         {board?.stale && <p className="mt-3 text-xs text-amber-200">갱신 지연</p>}
       </>}
-      <p className="mt-3 text-xs text-zinc-500"><a href="https://www.cnn.com/markets/fear-and-greed" target="_blank" rel="noreferrer" className="underline">출처: CNN</a> · 매일 오전 10시 이후 확인 (KST) · 같은 날에는 저장값 표시 · 마지막 점은 수집 시점의 최신 수치</p>
+      <p className="mt-3 text-xs text-zinc-500"><a href="https://www.cnn.com/markets/fear-and-greed" target="_blank" rel="noreferrer" className="underline">출처: CNN</a> · 매일 오전 8시 이후 확인 (KST) · 같은 날에는 저장값 표시 · 마지막 점은 수집 시점의 최신 수치</p>
     </section>
   </>);
 }

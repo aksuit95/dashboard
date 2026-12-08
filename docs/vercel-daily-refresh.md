@@ -1,17 +1,17 @@
 # 일별 자동 갱신
 
-국채 금리는 공식 연별 XML이 404를 반환하거나 최신 완료 공표일을 빠뜨리면 같은 미 재무부의 연별 CSV로 재확인합니다. 두 경로 모두 최신 2년물·10년물 값을 확인하지 못하면 이전 정상 자료를 유지합니다. 오전 11시 전 수동 복구는 `python scripts/market_indicators/collect.py --only us10y us2y --treasury-now`로 실행하며, 완료 공표일 검증은 동일하게 적용합니다.
+국채 금리는 공식 연별 XML이 404를 반환하거나 최신 완료 공표일을 빠뜨리면 같은 미 재무부의 연별 CSV로 재확인합니다. 두 경로 모두 최신 2년물·10년물 값을 확인하지 못하면 이전 정상 자료를 유지합니다. 오전 8시 전 수동 복구는 `python scripts/market_indicators/collect.py --only us10y us2y --treasury-now`로 실행하며, 완료 공표일 검증은 동일하게 적용합니다.
 
 | 항목 | 한국시간 | 실행 위치 |
 | --- | --- | --- |
-| NASDAQ·S&P 500 이격도와 VIX·SOX | 매일 09:00 최초 조회, 10:00·11:00 미반영 지수 재시도 | GitHub Actions `market-indicators-us.yml` |
-| 미국 장단기 금리차 | 매일 11:00 최초 조회, 12:00·13:00 미반영 만기 재시도 | GitHub Actions `market-indicators-us.yml` |
+| NASDAQ·S&P 500 이격도와 VIX·SOX | 매일 08:00 최초 조회 | GitHub Actions `market-indicators-us.yml` |
+| 미국 장단기 금리차 | 매일 08:00 최초 조회 | GitHub Actions `market-indicators-us.yml` |
 | 미국 ADR·환율 | 정규장 마감 25분 후 (통상 서머타임 05:25, 표준시 06:25). 미반영 시 1시간 후와 09:00 재시도 | GitHub Actions `proxy-us-close.yml` (뉴욕 13:25·16:25·17:25, 평일), `market-indicators-us.yml` (09:00) |
 | 한국 프록시 종가·섹터·미너비니·시가총액 | 평일 16:00 · Worker 설치 시 16:20 보완 확인 | GitHub Actions `sector-daily.yml` · Cloudflare Worker `dashboard-sector-close-backup` |
 | 증시자금·신용융자·국내 주식형 펀드 | 평일 18:30. 미반영 지표는 19:30·20:30과 21:20에 재시도 | Windows 작업 `Dashboard FreeSIS Market Liquidity`, GitHub Actions `market-liquidity-kofia.yml` (21:20) |
 | 코스피·코스닥 지수와 주간 파생 통계 | 평일 18:30 | GitHub Actions `market-liquidity-daily.yml` |
 | ETF 보유종목·발행 좌수·순자산 | KRX 거래일 10:05에 직전 거래일 자료 수집 | GitHub Actions `etf-holdings-daily.yml` |
-| CNN 공포·탐욕 지수 | 매일 오전 10시 | Vercel Cron `/api/cron/fear-greed` (`0 1 * * *`, UTC) |
+| CNN 공포·탐욕 지수 | 매일 오전 8시 | Vercel Cron `/api/cron/fear-greed` (`0 23 * * *`, UTC) |
 
 국내 종가 보완 Worker는 저장소 운영 브랜치의 `data/sectors/board.json` 기준일과 국내 종가 워크플로의 대기·실행 상태를 확인합니다. 당일 섹터 자료가 이미 커밋되어 있거나 해당 워크플로가 진행 중이면 건너뜁니다. 휴장일, 16:20까지 정규장이 끝나지 않은 날, 상태를 확인할 수 없는 경우도 건너뜁니다. 배포 설정은 `workers/sector-close-backup/wrangler.toml`에 있습니다. GitHub의 해당 저장소에만 적용되는 Actions 읽기·쓰기 토큰을 Worker secret `GITHUB_WORKFLOW_TOKEN`으로 추가합니다. 연도별 KRX 캘린더를 갱신할 때 Worker도 다시 배포합니다.
 
@@ -21,11 +21,11 @@
 
 GitHub 예약 및 Vercel 배포는 지연될 수 있습니다. `KRX_API_KEY`는 GitHub Actions Secrets에 필요합니다. `npm run proxy-close:export`로 로컬에서 수동 수집할 수 있습니다. 화면 조회는 배포된 파일만 읽습니다. 데이터 수집 전에 가격·과거 이력을 KRX 정규장 기준으로 확인하며 기존 Yahoo 국내 가격이나 통합 종가 캐시는 사용하지 않습니다.
 
-NASDAQ·S&P 500·VIX·SOX의 첫 수집은 모두 09:00 KST 이후입니다. 예약·수동 실행이 09:00 전에 시작되면 네 지수는 다음 회차까지 수집을 보류합니다. NASDAQ·S&P 500은 해당 뉴욕 거래일의 정규장 종료 이후 발행된 시세와 일봉 종가가 일치해야 게시합니다. 각 지수는 최신 완료 거래일의 정상 저장본이 있으면 원본을 다시 요청하지 않습니다.
+NASDAQ·S&P 500·VIX·SOX의 첫 수집은 모두 08:00 KST 이후입니다. 예약·수동 실행이 08:00 전에 시작되면 네 지수는 다음 회차까지 수집을 보류합니다. NASDAQ·S&P 500은 해당 뉴욕 거래일의 정규장 종료 이후 발행된 시세와 일봉 종가가 일치해야 게시합니다. 각 지수는 최신 완료 거래일의 정상 저장본이 있으면 원본을 다시 요청하지 않습니다.
 
 VIX·SOX는 `public/data/market-indicators-live/{vix,sox}.json`과 대응하는 `.meta.json`을 사용합니다. 페이지 조회 중 Yahoo를 직접 호출하던 `risk-history-us-v1` 캐시는 사용하지 않습니다. 수집기는 요청한 심볼·USD 통화·지수 유형·거래소 시간대(VIX Chicago, SOX New York), 완료 거래일과 최신성까지 확인합니다. 뉴욕 17시 전의 당일 일봉은 제외합니다. 원본 응답이 최신 완료 거래일보다 뒤처지면 기존 파일을 유지하고 실패를 기록합니다. 화면은 수집 실패나 게시본 지연을 경고하고 마지막 유효 종가와 실제 수집 시각을 표시합니다. 수동 복구는 `python scripts/market_indicators/collect.py --only vix sox`입니다.
 
-CNN 예약에는 Vercel Production 환경의 `CRON_SECRET`이 필요합니다. Hobby Cron은 오전 10시부터 11시 사이에 실행될 수 있습니다. 실패는 View Logs에서 확인하며 최초 요청도 같은 일별 수집을 시도합니다.
+CNN 예약에는 Vercel Production 환경의 `CRON_SECRET`이 필요합니다. Hobby Cron은 오전 8시부터 9시 사이에 실행될 수 있습니다. 실패는 View Logs에서 확인하며 최초 요청도 같은 일별 수집을 시도합니다.
 
 개별종목 밸류에이션과 현금·재무건전성의 시총은 KRX 웹 통계 공통 저장 파일을 사용합니다. GitHub Secrets에 `KRX_ID`, `KRX_PW`가 필요합니다. 종가·상장주식수·시총과 상위 종목의 정규장 종가를 검증하며, 소수 종목의 불일치는 해당 종목만 결측으로 두고 대량 결측이나 전체 조회 오류 시 이전 파일을 유지합니다. 재무 공시와 QuantiWise 원본은 별도 갱신합니다.
 
@@ -51,7 +51,7 @@ ADR 일봉의 최신 종가가 비어 있으면 Yahoo의 `regularMarketPrice`만
 | `events-daily.yml` | 매일 02:50 | 한국·미국 전체 피드의 당일 회차 갱신 시각과 수집 오류 |
 | `proxy-us-close.yml` | 뉴욕 16:45·17:45, 조기 폐장일은 13:45도 확인 | ADR·환율의 뉴욕 거래일 |
 | `us-sector-daily.yml` | 화~토 07:00 | 미국 섹터 종가 저장 파일의 뉴욕 거래일 |
-| `market-indicators-us.yml` | 지수 09:20·10:20·11:20, 금리 11:20·12:20·13:20 | 해당 회차의 지수 또는 미국 국채 금리 기준일과 성공 상태. 09:20은 ADR·환율도 확인 |
+| `market-indicators-us.yml` | 지수·금리 08:20 | 08:00 회차의 미국 지수·국채 금리 기준일과 성공 상태 |
 
 보완 Worker는 위 작업을 직접 수집하지 않습니다. 운영 브랜치의 자료가 빠져 있고 해당 워크플로와 동시 실행 그룹이 비어 있을 때 GitHub API로 기존 작업을 호출합니다. 조회 오류나 확인되지 않은 거래소 달력이 있으면 해당 호출을 건너뜁니다. Vercel 배포와 Windows 작업은 각 배치가 원래 사용하는 경로에서 운영합니다.
 

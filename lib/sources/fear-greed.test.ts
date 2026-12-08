@@ -51,13 +51,13 @@ describe("CNN 공포·탐욕 지수", () => {
     expect(fearGreedRating(Number(value))).toBe(expected);
   });
 
-  it("성공 응답을 저장하고 다음 오전 10시까지 재요청하지 않는다", async () => {
+  it("성공 응답을 저장하고 다음 오전 8시까지 재요청하지 않는다", async () => {
     const db = database();
     const request = vi.fn<typeof fetch>().mockResolvedValue(new Response(JSON.stringify(payload)));
     const first = await loadFearGreed(db, request, new Date("2026-10-31T01:00:00Z"));
     expect(first.stale).toBe(false);
     expect(first.snapshot?.score).toBe(26.4);
-    const cached = await loadFearGreed(db, request, new Date("2026-11-01T00:59:59Z"));
+    const cached = await loadFearGreed(db, request, new Date("2026-10-31T22:59:59Z"));
     expect(cached).toEqual(first);
     expect(request).toHaveBeenCalledTimes(1);
   });
@@ -80,9 +80,9 @@ describe("CNN 공포·탐욕 지수", () => {
     expect(await loadFearGreed(database(), request)).toMatchObject({ snapshot: null, fetchedAt: null, stale: true });
   });
 
-  it.each(["2026-07-01", "2026-11-02"])("서머타임과 무관하게 %s 오전 10시 KST에 일별 키가 바뀐다", (date) => {
-    const before = new Date(`${date}T00:59:59Z`);
-    const at = new Date(`${date}T01:00:00Z`);
+  it.each(["2026-07-01", "2026-11-02"])("서머타임과 무관하게 %s 오전 8시 KST에 일별 키가 바뀐다", (date) => {
+    const before = new Date(`${date}T07:59:59+09:00`);
+    const at = new Date(`${date}T08:00:00+09:00`);
     expect(fearGreedDay(before)).not.toBe(fearGreedDay(at));
     expect(nextFearGreedRefresh(before)).toBe(at.getTime());
     expect(nextFearGreedRefresh(at)).toBe(at.getTime() + 86_400_000);

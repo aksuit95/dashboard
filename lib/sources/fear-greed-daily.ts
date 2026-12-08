@@ -8,7 +8,7 @@ const cachedDaily = unstable_cache(async (_day: string) => {
   const board = await loadFearGreed(getDb());
   if (board.stale || !board.snapshot) throw new Error(board.error ?? "CNN unavailable");
   return board;
-}, ["cnn-fear-greed-daily-v1"], { revalidate: false });
+}, ["cnn-fear-greed-daily-08kst-v2"], { revalidate: false });
 
 let active: { day: string; promise: Promise<FearGreedBoard> } | null = null;
 let failure: { day: string; until: number; board: FearGreedBoard } | null = null;

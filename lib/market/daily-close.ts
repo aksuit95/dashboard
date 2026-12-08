@@ -42,19 +42,19 @@ export function nextUsCloseDelay(now = new Date()): number {
   return usRegularCloseAt(date) - now.getTime();
 }
 
-function lastSeoulMorningRefresh(now: Date): number {
+function lastSeoulMorningRefresh(now: Date, hour = 9): number {
   const date = localDate(now.getTime());
-  const refresh = zonedTime(date, 540, "Asia/Seoul");
-  return refresh <= now.getTime() ? refresh : zonedTime(shiftDate(date, -1), 540, "Asia/Seoul");
+  const refresh = zonedTime(date, hour * 60, "Asia/Seoul");
+  return refresh <= now.getTime() ? refresh : zonedTime(shiftDate(date, -1), hour * 60, "Asia/Seoul");
 }
 
 /** Publish completed US closes with the daily 09:00 Seoul US indicators refresh. */
-export function usRefreshDate(now = new Date()): string {
-  return usCloseDate(new Date(lastSeoulMorningRefresh(now)));
+export function usRefreshDate(now = new Date(), hour = 9): string {
+  return usCloseDate(new Date(lastSeoulMorningRefresh(now, hour)));
 }
 
 export function usTreasuryRefreshDate(now = new Date()): string {
-  let date = localDate(lastSeoulMorningRefresh(now), "America/New_York");
+  let date = localDate(lastSeoulMorningRefresh(now, 8), "America/New_York");
   for (;;) {
     const weekday = new Date(`${date}T12:00:00Z`).getUTCDay();
     if (weekday !== 0 && weekday !== 6 && !US_TREASURY_HOLIDAYS.has(date)) return date;

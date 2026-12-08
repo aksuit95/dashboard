@@ -111,7 +111,7 @@ class TestMarketIndicators(unittest.TestCase):
             now=dt.datetime.fromisoformat(moment).replace(tzinfo=dt.timezone.utc)
             self.assertEqual(us.latest_index_session(now,cash_close=True).isoformat(),expected)
 
-    def test_four_indexes_wait_until_nine_kst_in_winter_and_summer(self):
+    def test_four_indexes_wait_until_eight_kst_in_winter_and_summer(self):
         with tempfile.TemporaryDirectory() as temp:
             target = Path(temp)
             saved = {'asOf': '2026-12-01', 'status': 'ok'}
@@ -120,12 +120,24 @@ class TestMarketIndicators(unittest.TestCase):
             before = {f.name: f.read_bytes() for f in target.iterdir()}
             with patch.object(collect, 'DEST', target), patch.object(us, 'collect_index') as fetch, patch.object(collect, 'atomic') as write:
                 for moment in ('2026-12-02T21:17:42+00:00', '2026-12-02T22:22:35+00:00',
-                               '2026-12-02T23:59:59+00:00', '2026-07-08T23:59:59+00:00'):
+                               '2026-12-02T22:59:59+00:00', '2026-07-08T22:59:59+00:00'):
                     with self.subTest(moment=moment):
                         self.assertEqual(collect.run(now=dt.datetime.fromisoformat(moment), only=collect.US_INDEXES), [])
                 fetch.assert_not_called()
                 write.assert_not_called()
                 self.assertEqual({f.name: f.read_bytes() for f in target.iterdir()}, before)
+
+    def test_all_six_risk_series_start_at_eight_kst(self):
+        with tempfile.TemporaryDirectory() as temp:
+            target=Path(temp)
+            old=[{'date':'2026-12-04','value':100}]
+            for name,symbol in [('nasdaq','^IXIC'),('sp500','^GSPC')]:
+                (target/f'{name}.json').write_text(json.dumps(old),encoding='utf-8')
+                (target/f'{name}.meta.json').write_text(json.dumps({'status':'ok','source':f'Yahoo Finance {symbol}','basis':'미국 정규장 종가 · 뉴욕 거래일 (ET)','asOf':'2026-12-04'}),encoding='utf-8')
+            with patch.object(collect,'DEST',target), patch.object(us,'collect_index',return_value=old+[{'date':'2026-12-07','value':101}]) as indexes, patch.object(us,'collect_treasury',return_value=[{'date':'2026-12-07','value':4.5}]) as rates:
+                self.assertEqual(collect.run(now=dt.datetime(2026,12,7,23,tzinfo=dt.timezone.utc),only=collect.US_INDEXES|collect.US_TREASURY),[])
+                self.assertEqual(indexes.call_count,4)
+                self.assertEqual(rates.call_count,2)
 
     def test_hourly_retries_fetch_only_unpublished_index_closes(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -160,11 +172,11 @@ class TestMarketIndicators(unittest.TestCase):
                         self.assertEqual(meta['asOf'], '2026-11-27' if name in failures else '2026-11-30')
                         self.assertEqual(meta['status'], 'error' if name in failures else 'ok')
 
-    def test_treasury_waits_until_eleven_kst(self):
+    def test_treasury_waits_until_eight_kst(self):
         with tempfile.TemporaryDirectory() as temp:
             target = Path(temp)
             with patch.object(collect, 'DEST', target), patch.object(us, 'collect_treasury') as fetch:
-                for hour, minute in ((0, 0), (1, 0), (1, 59)):
+                for hour, minute in ((20, 0), (21, 0), (22, 59)):
                     now = dt.datetime(2026, 12, 3, hour, minute, tzinfo=dt.timezone.utc)
                     self.assertEqual(collect.run(now=now, only=collect.US_TREASURY), [])
                 fetch.assert_not_called()

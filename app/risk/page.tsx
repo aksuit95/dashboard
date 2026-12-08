@@ -37,7 +37,7 @@ export default async function RiskPage() {
           </section>
         ))}
       </div>
-      <p className="mt-6 text-xs text-zinc-500">나스닥·S&amp;P 500 이격도, VIX, 필라델피아 반도체 지수는 오전 9시 KST 이후 처음 갱신합니다. 미반영 지수는 오전 10시와 11시에 다시 확인합니다. 미국 장단기 금리차는 오전 11시에 처음 조회하고, 미반영이면 정오와 오후 1시에 다시 확인합니다.</p>
+      <p className="mt-6 text-xs text-zinc-500">CNN 공포·탐욕 지수, 나스닥·S&amp;P 500 이격도, VIX, 필라델피아 반도체 지수와 미국 장단기 금리차는 매일 오전 8시 KST에 갱신을 시작합니다. 원본 미공표·수집 실패 시 마지막 확인값을 유지하며, 예약 실행과 배포에는 지연이 생길 수 있습니다.</p>
       <div className="mt-4 grid gap-4 lg:grid-cols-2">
         {charts.map(item => <section key={item.id} className="rounded-xl border border-white/10 bg-[#151a22] p-4">
           <h2 className="font-medium">{item.name}</h2>

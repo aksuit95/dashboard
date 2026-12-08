@@ -68,7 +68,7 @@ describe("Cloudflare workflow calendars", () => {
     expect(calendar[0]).toMatchObject({ workflow: "events-daily.yml", fallbackStart: time("02:50") });
     expect(calendar[0].inputs).toBeUndefined();
     expect(dueChecks(time("02:50", "2026-12-06")).some(round => round.check.kind === "events")).toBe(true);
-    expect(dueChecks(time("09:20")).find(x => x.check.kind === "indicators").inputs.scope).toBe("indexes-and-proxy");
+    expect(dueChecks(time("08:20")).find(x => x.check.kind === "indicators").inputs.scope).toBe("indexes-and-treasury");
     expect(dueChecks(time("18:20", "2026-12-25")).some(x => x.check.kind === "radar")).toBe(false);
     expect(dueChecks(time("20:20", "2027-01-04")).some(x => x.check.kind === "short")).toBe(false);
   });
@@ -87,22 +87,21 @@ describe("Cloudflare workflow calendars", () => {
     for (const clock of ["10:20", "10:50", "20:20"]) expect(etf(clock)).toBeUndefined();
   });
 
-  it("checks Treasury first at 11:20 KST and reuses the same US date after midnight ET", () => {
+  it("checks all US risk indicators at 08:20 KST in winter and summer", () => {
     const indicator = (clock, day) => dueChecks(time(clock, day)).find(round => round.check.kind === "indicators");
-    expect(indicator("09:20").check.treasuryDate).toBeNull();
-    expect(indicator("10:20")).toMatchObject({ check: { treasuryDate: null }, inputs: { scope: "indexes" } });
-    expect(indicator("11:20")).toMatchObject({
-      check: { cashDate: "2026-12-01", treasuryDate: "2026-12-01" },
+    expect(indicator("08:15")).toBeUndefined();
+    expect(indicator("08:20")).toMatchObject({
+      check: { cashDate: "2026-12-01", treasuryDate: "2026-12-01", proxy: false },
       inputs: { scope: "indexes-and-treasury" },
     });
-    for (const clock of ["12:20", "13:20"]) {
-      expect(indicator(clock, "2026-07-11")).toMatchObject({
-        check: { cashDate: null, treasuryDate: "2026-07-10", proxy: false },
-        inputs: { scope: "treasury" },
-      });
-    }
-    expect(indicator("12:20", "2026-11-12")).toBeUndefined();
-    expect(indicator("14:20")).toBeUndefined();
+    expect(indicator("08:20", "2026-07-11")).toMatchObject({
+      check: { cashDate: "2026-07-10", treasuryDate: "2026-07-10" },
+    });
+    expect(indicator("08:20", "2026-11-12")).toMatchObject({
+      check: { cashDate: "2026-11-11", treasuryDate: null }, inputs: { scope: "indexes" },
+    });
+    expect(indicator("08:20", "2026-11-27")).toBeUndefined();
+    for (const clock of ["09:20", "10:20", "11:20", "12:20", "13:20"]) expect(indicator(clock)).toBeUndefined();
   });
 
   it("handles New York DST, Thanksgiving and the following early close", () => {

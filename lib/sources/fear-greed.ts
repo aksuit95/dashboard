@@ -1,13 +1,13 @@
 import type { AppDatabase } from "@/lib/db/client";
 
 export const CNN_FEAR_GREED_URL = "https://production.dataviz.cnn.io/index/fearandgreed/graphdata/2021-02-01";
-/** Daily refresh boundary: 01:00 UTC = 10:00 KST, after the US evening. */
+/** Daily refresh boundary: 23:00 UTC on the previous date = 08:00 KST. */
 export function fearGreedDay(now = new Date()): string {
-  return new Date(now.getTime() - 60 * 60 * 1000).toISOString().slice(0, 10);
+  return new Date(now.getTime() + 60 * 60 * 1000).toISOString().slice(0, 10);
 }
 
 export function nextFearGreedRefresh(now = new Date()): number {
-  return Date.parse(`${fearGreedDay(now)}T01:00:00Z`) + 86_400_000;
+  return Date.parse(`${fearGreedDay(now)}T00:00:00Z`) - 3_600_000 + 86_400_000;
 }
 
 export type FearGreedSnapshot = {

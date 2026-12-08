@@ -1,7 +1,16 @@
 import { describe, expect, it } from "vitest";
-import { closeDate, nextCloseDelay, nextUsRefreshDelay, usCloseDate, usRefreshDate } from "@/lib/market/daily-close";
+import { closeDate, nextCloseDelay, nextUsRefreshDelay, usCloseDate, usRefreshDate, usTreasuryRefreshDate } from "@/lib/market/daily-close";
 
 describe("괴리율 일별 종가 갱신", () => {
+  it("위험 지표의 미국 지수와 금리는 오전 8시 경계에서 새 완료 거래일을 확인한다", () => {
+    for (const [date, previous, latest] of [["2026-12-08", "2026-12-04", "2026-12-07"], ["2026-07-09", "2026-07-07", "2026-07-08"]]) {
+      const before = new Date(`${date}T07:59:59+09:00`), at = new Date(`${date}T08:00:00+09:00`);
+      expect(usRefreshDate(before, 8)).toBe(previous);
+      expect(usRefreshDate(at, 8)).toBe(latest);
+      expect(usTreasuryRefreshDate(before)).toBe(previous);
+      expect(usTreasuryRefreshDate(at)).toBe(latest);
+    }
+  });
   it("미국 종가는 서머타임 여부와 무관하게 한국 오전 9시에 반영한다", () => {
     expect(usRefreshDate(new Date("2026-11-03T08:59:59+09:00"))).toBe("2026-10-30");
     expect(usRefreshDate(new Date("2026-11-03T09:00:00+09:00"))).toBe("2026-11-02");

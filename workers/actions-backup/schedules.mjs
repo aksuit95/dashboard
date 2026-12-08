@@ -86,19 +86,15 @@ export function dueChecks(scheduledTime) {
     }
   }
 
-  // From 09:00 through the final 13:00 KST round, the prior KST date is
-  // the latest possible completed New York session, even after midnight ET in summer.
+  // All risk-page US series start at 08:00 KST; verify the same round at 08:20.
   const completedUsDate = dayBefore(date);
-  if (minute >= at(9) && minute < at(14) && usReviewed(completedUsDate) && businessDay(completedUsDate)) {
-    for (const hour of [9, 10, 11, 12, 13]) {
-      const cashDate = hour <= 11 && !cashHoliday(completedUsDate) ? completedUsDate : null;
-      const treasuryDate = hour >= 11 && !treasuryHoliday(completedUsDate) ? completedUsDate : null;
-      if (!cashDate && !treasuryDate) continue;
-      const proxy = hour === 9 && !!cashDate;
-      let scope = proxy ? "indexes-and-proxy" : "indexes";
-      if (treasuryDate) scope = cashDate ? "indexes-and-treasury" : "treasury";
-      add("market-indicators-us", "sector-daily-production", at(hour), {
-        kind: "indicators", cashDate, treasuryDate, proxy,
+  if (usReviewed(completedUsDate) && businessDay(completedUsDate)) {
+    const cashDate = !cashHoliday(completedUsDate) ? completedUsDate : null;
+    const treasuryDate = !treasuryHoliday(completedUsDate) ? completedUsDate : null;
+    if (cashDate || treasuryDate) {
+      const scope = cashDate && treasuryDate ? "indexes-and-treasury" : cashDate ? "indexes" : "treasury";
+      add("market-indicators-us", "sector-daily-production", at(8), {
+        kind: "indicators", cashDate, treasuryDate, proxy: false,
       }, { inputs: { scope } });
     }
   }

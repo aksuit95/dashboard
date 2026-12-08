@@ -77,11 +77,11 @@ def run(end=None, now=None, only=None, treasury_now=False):
     for name,(source,basis,collect) in sources.items():
         if only is not None and name not in only: continue
         # A delayed schedule or manual dispatch can reach this step before the morning round.
-        if name in US_INDEXES and kst_hour < 9:
-            print(f'{name}: 09:00 KST 이후 첫 수집 예정')
+        if name in US_INDEXES and kst_hour < 8:
+            print(f'{name}: 08:00 KST 이후 첫 수집 예정')
             continue
-        if name in US_TREASURY and kst_hour < 11 and not treasury_now:
-            print(f'{name}: 11:00 KST 이후 첫 수집 예정')
+        if name in US_TREASURY and kst_hour < 8 and not treasury_now:
+            print(f'{name}: 08:00 KST 이후 첫 수집 예정')
             continue
         query_start = start
         datafile = DEST / f'{name}.json'; metafile = DEST / f'{name}.meta.json'
@@ -143,7 +143,7 @@ def run(end=None, now=None, only=None, treasury_now=False):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='KRX 정규장 및 환율 이력을 수집합니다')
     parser.add_argument('--through', help='최신 완료 거래일 확인용 YYYY-MM-DD')
-    parser.add_argument('--treasury-now', action='store_true', help='수동 복구: 11시 전에도 완료 공표일의 공식 국채 금리를 확인합니다')
+    parser.add_argument('--treasury-now', action='store_true', help='수동 복구: 8시 전에도 완료 공표일의 공식 국채 금리를 확인합니다')
     parser.add_argument('--only', nargs='+', choices=['kospi','kosdaq','adr_kospi','adr_kosdaq','usdkrw','nasdaq','sp500','vix','sox','us10y','us2y'])
     args = parser.parse_args()
     try:

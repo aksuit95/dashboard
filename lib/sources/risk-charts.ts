@@ -10,7 +10,7 @@ async function indexChart(id: string, name: string, symbol: string, now: Date): 
     const dir = path.join(process.cwd(), "public/data/market-indicators-live");
     const [raw, info] = await Promise.all([readFile(path.join(dir, `${id}.json`), "utf8"), readFile(path.join(dir, `${id}.meta.json`), "utf8")]);
     const points: Point[] = JSON.parse(raw), meta = JSON.parse(info);
-    const expected = usRefreshDate(now);
+    const expected = usRefreshDate(now, 8);
     if (!["ok", "error"].includes(meta.status) || meta.source !== base.source || meta.basis !== base.basis
       || !Array.isArray(points) || !points.length || !Number.isFinite(Date.parse(meta.fetchedAt))) throw new Error("지수 메타데이터 오류");
     let previous = "";

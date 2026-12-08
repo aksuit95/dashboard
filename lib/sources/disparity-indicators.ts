@@ -13,7 +13,7 @@ const markets = [
 
 export async function loadDisparityIndicators(now = new Date()) {
   const completedUsClose = usCloseDate(now);
-  const expectedUsClose = usRefreshDate(now);
+  const expectedUsClose = usRefreshDate(now, 8);
   return Promise.all(markets.map(async market => {
     const isUs = market.id === "nasdaq" || market.id === "sp500";
     try {
