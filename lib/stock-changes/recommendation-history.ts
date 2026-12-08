@@ -11,7 +11,7 @@ export const recommendationHistoryDirectory = "data/stock-changes/history";
 const datePattern = /^\d{4}-\d{2}-\d{2}$/;
 const sides = ["buy", "sell"] as const;
 
-type RecommendationHistory = {
+export type RecommendationHistory = {
   version: 1; exchange: "KRX"; priceTime: "15:30 KST"; date: string; previous: string;
   capturedAt: string; savedAt: string; reconstructed: boolean; streakAvailable: boolean; compared: number;
   recommendations: Record<RecommendationSide, RecommendationView[]>;

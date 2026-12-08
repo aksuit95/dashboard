@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { StockChartButton } from "@/components/StockChartProvider";
 import { signed, type Signal } from "@/lib/stock-changes/rank";
+import { performanceColumns, performanceStatus, type RecommendationPerformance } from "@/lib/stock-changes/recommendation-performance";
 import type { RecommendationView, RecommendationSide } from "@/lib/stock-changes/recommendations";
 
 const number = new Intl.NumberFormat("ko-KR");
@@ -20,7 +21,9 @@ function Evidence({ signal }: { signal: Signal }) {
   </li>;
 }
 
-function Rows({ rows }: { rows: RecommendationView[] }) {
+type FollowUp = { basis: string; data: RecommendationPerformance };
+
+function Rows({ rows, followUp }: { rows: RecommendationView[]; followUp?: FollowUp }) {
   return <ol className="divide-y divide-white/10">
     {rows.map(({ side, stock, rank, score, previousScore, scoreChange, supportCount, reasons, opposing, trend, streak }) => {
       return <li key={stock.code} value={rank} className="grid grid-cols-[1.75rem_minmax(0,1fr)] gap-x-2 px-4 py-3.5 sm:px-5">
@@ -41,6 +44,17 @@ function Rows({ rows }: { rows: RecommendationView[] }) {
             <span className="text-zinc-400">근거 영역 {supportCount}개</span>
             <span>점수 {signed(previousScore, "")} → {signed(score, "")}</span>
           </p>
+          {followUp && <dl className="mt-2 grid grid-cols-2 gap-1 rounded-md bg-white/5 p-2 text-xs tabular-nums sm:grid-cols-4">
+            {performanceColumns.map(({ key, label }) => {
+              const value = followUp.data.byCode.get(stock.code)?.[key];
+              return <div key={key}>
+                <dt className="text-zinc-400">{label}</dt>
+                <dd className={colors[value == null || value === 0 ? "neutral" : value > 0 ? "up" : "down"]}>
+                  {value == null ? performanceStatus(key, followUp.basis, followUp.data) : signed(value)}
+                </dd>
+              </div>;
+            })}
+          </dl>}
           {trend && <p className="mt-2 flex flex-wrap gap-x-2 text-xs tabular-nums text-zinc-400">
             {trend.state === "confirmed" && <strong className={side === "buy" ? colors.up : colors.down}>미너비니 추세 확인</strong>}
             <span>시장 내 RS {trend.previousRs.toFixed(1)} → {trend.rs.toFixed(1)}</span>
@@ -66,8 +80,9 @@ function Rows({ rows }: { rows: RecommendationView[] }) {
   </ol>;
 }
 
-export function RecommendationList({ side, rows, onlyConfirmed, streakAvailable }: {
+export function RecommendationList({ side, rows, onlyConfirmed, streakAvailable, followUp }: {
   side: RecommendationSide; rows: RecommendationView[]; onlyConfirmed: boolean; streakAvailable: boolean;
+  followUp?: FollowUp;
 }) {
   const label = side === "buy" ? "매수" : "매도";
   const recurring = rows.filter(row => row.streak).length;
@@ -76,7 +91,7 @@ export function RecommendationList({ side, rows, onlyConfirmed, streakAvailable 
       <h2 id={`recommendation-${side}`} className={`text-lg font-semibold ${side === "buy" ? colors.up : colors.down}`}>{label}</h2>
       <span className="text-xs tabular-nums text-zinc-400">{rows.length}종목 · {streakAvailable ? `연속 ${recurring}종목` : "연속 기록 대기"}</span>
     </div>
-    <Rows rows={rows} />
+    <Rows rows={rows} followUp={followUp} />
     {!rows.length && <p className={empty}>{onlyConfirmed ? "미너비니 추세 확인을 충족한 종목이 없습니다." : "점수 변화 기준을 충족한 종목이 없습니다."}</p>}
   </section>;
 }

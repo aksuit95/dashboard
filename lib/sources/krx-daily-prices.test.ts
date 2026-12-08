@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { fetchKrx1530Closes, fetchKrxDailyBars, fetchKrxDailyCloses, parseKrxDailyPage } from "./krx-daily-prices";
+import { fetchKrx1530Closes, fetchKrxDailyBars, fetchKrxDailyCloses, fetchKrxDailyObservationRange, parseKrxDailyPage } from "./krx-daily-prices";
 import { calculateReturns, returnPeriods } from "@/lib/market/sector-returns";
 
 describe("KRX 정규장 종가 전용 시세", () => {
@@ -29,6 +29,20 @@ describe("KRX 정규장 종가 전용 시세", () => {
     const item = { tradingDateKst: "2026-11-02", regularMarketClosingPrice: "229000" };
     expect(() => parseKrxDailyPage({ hasNext: false, items: [item, item] }, "2026-11-02")).toThrow("중복");
     expect(() => parseKrxDailyPage({ hasNext: true, items: [item] }, "2026-11-02")).toThrow("페이지 형식");
+  });
+
+  it("후속 성과 조회에서 최신 KRX 종가가 없으면 확인된 과거 종가만 반환한다", async () => {
+    const fetcher = vi.fn<typeof fetch>().mockImplementation(async () => Response.json({ hasNext: false, items: [
+      { tradingDateKst: "2026-12-08", closingPrice: "120" },
+      { tradingDateKst: "2026-12-07", closingPrice: "115", regularMarketClosingPrice: "110", basePrice: "100", regularMarketChangePrice: "10" },
+      { tradingDateKst: "2026-12-04", regularMarketClosingPrice: "100" },
+    ] }));
+    const rows = await fetchKrxDailyObservationRange("005930", "2026-12-04", "2026-12-08", fetcher);
+    expect(rows).toMatchObject([
+      { date: "2026-12-04", close: 100 },
+      { date: "2026-12-07", close: 110, reference: 100 },
+      { date: "2026-12-08", close: null, reference: null },
+    ]);
   });
   it("3페이지의 과거 비교 가격까지 KRX만 사용하여 여섯 기간 수익률을 계산한다", async () => {
     const items = Array.from({ length: 300 }, (_, i) => ({ tradingDateKst: new Date(Date.UTC(2026, 10, 2) - i * 86400000).toISOString().slice(0, 10), regularMarketClosingPrice: String(1000 - i), closingPrice: String(5000 + i) }));

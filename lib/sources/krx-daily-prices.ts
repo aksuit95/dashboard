@@ -15,7 +15,7 @@ async function requestPage(url: string, fetchImpl: typeof fetch): Promise<unknow
 }
 
 /** The legacy chart feed's close can include NXT. Never fall back to closingPrice. */
-export function parseKrxDailyPage(payload: unknown, through: string, pageSize = 100, standardCloseOnly = false): { bars: KrxDailyClose[]; hasNext: boolean; dates: string[] } {
+export function parseKrxDailyPage(payload: unknown, through: string, pageSize = 100, standardCloseOnly = false, allowMissing = false): { bars: KrxDailyClose[]; hasNext: boolean; dates: string[] } {
   const data = payload as { items?: Record<string, unknown>[]; hasNext?: boolean };
   if (!Array.isArray(data?.items) || typeof data.hasNext !== "boolean" || (data.hasNext && data.items.length !== pageSize)) throw new Error("KRX 일별 시세 페이지 형식 오류");
   const bars: KrxDailyClose[] = [];
@@ -38,35 +38,45 @@ export function parseKrxDailyPage(payload: unknown, through: string, pageSize = 
       bars.push({ date, close: null });
       continue;
     }
-    if (!Number.isFinite(close) || close <= 0) throw new Error(`${date} KRX 정규장 종가 없음`);
+    if (!Number.isFinite(close) || close <= 0) {
+      if (!allowMissing) throw new Error(`${date} KRX 정규장 종가 없음`);
+      bars.push({ date, close: null });
+      continue;
+    }
     bars.push({ date, close });
   }
   return { bars, hasNext: data.hasNext, dates };
 }
 
-async function fetchKrxDailyRows(code: string, through: string, fetchImpl: typeof fetch, count: number, pageSize = 100, standardCloseOnly = false): Promise<KrxDailyRows> {
-  if (!Number.isInteger(count) || count < 1 || count > 1500) throw new Error("KRX 일봉 조회 개수 오류");
+async function fetchKrxDailyRows(code: string, through: string, fetchImpl: typeof fetch, window: number | { from: string }, pageSize = 100, standardCloseOnly = false): Promise<KrxDailyRows> {
+  const from = typeof window === "number" ? undefined : window.from;
+  const count = typeof window === "number" ? window : null;
+  if (count !== null && (!Number.isInteger(count) || count < 1 || count > 1500)) throw new Error("KRX 일봉 조회 개수 오류");
   if (standardCloseOnly && krxCloseTime(through) !== "15:30") throw new Error(`${code} ${through} KRX 15:30 종가 결측`);
   const bars: KrxDailyClose[] = [];
   const items = new Map<string, Record<string, unknown>>();
   let previousDate: string | undefined;
-  for (let index = 0; index < Math.ceil(count / pageSize) + 1; index++) {
+  const pageLimit = count === null ? 30 : Math.ceil(count / pageSize) + 1;
+  for (let index = 0; index < pageLimit; index++) {
     let page: ReturnType<typeof parseKrxDailyPage>;
     try {
       const payload = await requestPage(`https://stock.naver.com/api/stockSecurity/items/v2/domestic/${code}/daily-prices/paged?size=${pageSize}&index=${index}`, fetchImpl);
-      page = parseKrxDailyPage(payload, through, pageSize, standardCloseOnly);
+      page = parseKrxDailyPage(payload, through, pageSize, standardCloseOnly, from !== undefined);
       for (const item of (payload as { items: Record<string, unknown>[] }).items) items.set(String(item.tradingDateKst), item);
     }
     catch (error) { throw new Error(`${code} ${(error as Error).message}`); }
     if (previousDate && page.dates[0] && previousDate <= page.dates[0]) throw new Error(`${code} KRX 일별 시세 페이지 중복·순서 오류`);
     previousDate = page.dates.at(-1);
     bars.push(...page.bars);
-    if (!page.hasNext || bars.length >= count) break;
+    if (!page.hasNext || (count !== null && bars.length >= count) ||
+        (from && previousDate && previousDate <= from)) break;
   }
-  const sorted = bars.sort((a, b) => a.date.localeCompare(b.date)).slice(-count);
-  if (sorted.at(-1)?.date !== through) throw new Error(`${code} ${through} KRX 종가 미반영`);
-  if (sorted.at(-1)?.close == null) throw new Error(`${code} ${through} KRX 정규장 종가 없음`);
-  return { closes: sorted, items };
+  const sorted = bars.sort((a, b) => a.date.localeCompare(b.date));
+  if (typeof window !== "number") return { closes: sorted.filter(bar => bar.date >= window.from), items };
+  const recent = sorted.slice(-window);
+  if (recent.at(-1)?.date !== through) throw new Error(`${code} ${through} KRX 종가 미반영`);
+  if (recent.at(-1)?.close == null) throw new Error(`${code} ${through} KRX 정규장 종가 없음`);
+  return { closes: recent, items };
 }
 
 export async function fetchKrxDailyCloses(code: string, through: string, fetchImpl: typeof fetch = fetch, count = 253): Promise<KrxDailyClose[]> {
@@ -81,7 +91,14 @@ export async function fetchKrx1530Closes(code: string, through: string, fetchImp
 const numeric = (value: unknown) => typeof value === "number" ? value : typeof value === "string" && /^\d+(?:\.\d+)?$/.test(value) ? Number(value) : NaN;
 
 export async function fetchKrxDailyObservations(code: string, through: string, fetchImpl: typeof fetch = fetch, count = 253, pageSize: 10 | 100 = 100) {
-  const { closes, items } = await fetchKrxDailyRows(code, through, fetchImpl, count, pageSize);
+  return observations(await fetchKrxDailyRows(code, through, fetchImpl, count, pageSize));
+}
+
+export async function fetchKrxDailyObservationRange(code: string, from: string, through: string, fetchImpl: typeof fetch = fetch) {
+  return observations(await fetchKrxDailyRows(code, through, fetchImpl, { from }));
+}
+
+function observations({ closes, items }: KrxDailyRows) {
   return closes.map(({ date, close }) => {
     const item = items.get(date)!;
     const reference = numeric(item.basePrice);
