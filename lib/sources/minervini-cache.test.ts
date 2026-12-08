@@ -1,3 +1,4 @@
+import { minerviniSnapshotVersion } from "@/lib/sources/minervini";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 const state = vi.hoisted(() => ({ cache: new Map<string, unknown>(), load: vi.fn(), save: vi.fn(), saved: null as unknown }));
@@ -10,7 +11,7 @@ vi.mock("next/cache", () => ({ unstable_cache: (fn: (...args: string[]) => Promi
 } }));
 vi.mock("@/lib/db/client", () => ({ getDb: () => ({}) }));
 vi.mock("@/lib/sources/minervini-daily", () => ({ loadMinervini: state.load, readMinervini: () => state.saved, saveMinervini: state.save }));
-const snapshot = { version: 4, priceBasis: "KRX_REGULAR_CLOSE", asOf: "2026-11-02", fetchedAt: "2026-11-02T08:00:00Z", universeSize: 201, rows: [] };
+const snapshot = { version: minerviniSnapshotVersion, priceBasis: "KRX_REGULAR_CLOSE", asOf: "2026-11-02", fetchedAt: "2026-11-02T08:00:00Z", universeSize: 201, rows: [] };
 const success = { snapshot, expectedDate: "2026-11-02", stale: false, error: null };
 beforeEach(() => {
   vi.resetModules(); vi.useFakeTimers(); vi.setSystemTime(new Date("2026-11-02T08:00:00Z"));
@@ -39,6 +40,25 @@ describe("미너비니 공통 일별 캐시와 예약 수집", () => {
     expect((await loadDailyMinervini()).snapshot?.asOf).toBe("2026-11-03");
     expect(state.load).toHaveBeenCalledTimes(2);
   });
+  it("전 거래일 수집이 진행 중이어도 새 거래일을 별도로 수집한다", async () => {
+    const { loadDailyMinervini } = await import("./minervini-cache");
+    let finishPrevious!: (board: typeof success) => void;
+    const previous = new Promise<typeof success>(resolve => { finishPrevious = resolve; });
+    const newDate = "2026-11-03";
+    const next = { ...success, snapshot: { ...snapshot, asOf: newDate }, expectedDate: newDate };
+    state.load.mockReturnValueOnce(previous).mockResolvedValueOnce(next);
+
+    const earlier = loadDailyMinervini();
+    await Promise.resolve();
+    vi.setSystemTime(new Date("2026-11-03T07:00:00Z"));
+    const later = loadDailyMinervini();
+    await Promise.resolve();
+    finishPrevious(success);
+
+    expect(await Promise.all([earlier, later])).toEqual([success, next]);
+    expect(state.load).toHaveBeenCalledTimes(2);
+  });
+
   it("실패를 하루 종일 캐시하지 않고 이전 결과를 보존하며 1분 후 재시도한다", async () => {
     state.saved = { ...snapshot, asOf: "2026-10-30" };
     state.load.mockResolvedValueOnce({ snapshot: state.saved, stale: true, error: "종가 미반영" });

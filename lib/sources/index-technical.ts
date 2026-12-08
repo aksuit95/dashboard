@@ -1,5 +1,5 @@
-import { isKrxCashIndexSource } from "@/lib/sources/naver-cash-index";
-import { CALENDAR_YEAR, KR_HOLIDAYS, krxCloseTime } from "@/config/market-calendar";
+import { validateKrxCashIndexPublication } from "./krx-cash-index-publication";
+import { KR_CALENDAR_YEARS, KR_HOLIDAYS, krxCloseTime } from "@/config/market-calendar";
 import { calculateIndexTechnical, indexChange, type IndexSession } from "@/lib/market/index-technical";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { adrRatio } from "@/lib/market/series";
@@ -26,27 +26,20 @@ export type IndexTechnicalMarket = {
   breadth: { adr: number | null; stocks: IndexBreadth | null };
 };
 
-function validDate(value: string) {
-  return /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value;
-}
-
 function readIndexSessions(
   points: { date: string; value: number }[],
   meta: { status: string; source: string; basis: string; asOf: string; fetchedAt: string },
   through: string,
   bars: IndexBar[] = [],
 ) {
-  if (meta.status !== "ok" || !isKrxCashIndexSource(meta.source) || !validDate(meta.asOf) ||
-    meta.basis !== `KRX 정규장 ${krxCloseTime(meta.asOf)} KST` || !Number.isFinite(Date.parse(meta.fetchedAt)) ||
-    !Array.isArray(points) || points.at(-1)?.date !== meta.asOf) return null;
+  let publication: ReturnType<typeof validateKrxCashIndexPublication>;
+  try { publication = validateKrxCashIndexPublication(points, meta); }
+  catch { return null; }
 
   const timeline = new Map<string, IndexSession>();
   const byDate = new Map(bars.map(bar => [bar.date, bar]));
-  let previous = "";
   let asOf = "";
-  for (const point of points) {
-    if (!validDate(point.date) || point.date <= previous || !Number.isFinite(point.value) || point.value <= 0) return null;
-    previous = point.date;
+  for (const point of publication.points) {
     if (point.date > through) continue;
     const regular1530 = krxCloseTime(point.date) === "15:30";
     const bar = byDate.get(point.date);
@@ -57,7 +50,7 @@ function readIndexSessions(
   if (!asOf) return null;
 
   // A missing regular session must retain its place in return and lookback windows.
-  const start = `${CALENDAR_YEAR}-01-01`;
+  const start = `${KR_CALENDAR_YEARS[0]}-01-01`;
   const first = points[0].date;
   for (const day = new Date(first > start ? first : start); day.toISOString().slice(0, 10) < asOf; day.setUTCDate(day.getUTCDate() + 1)) {
     const date = day.toISOString().slice(0, 10);

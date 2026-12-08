@@ -1,9 +1,9 @@
 import { loadEnv } from "@/lib/env";
-import { atomicJson } from "@/lib/financials/source";
+import { atomicJson } from "@/lib/atomic-json";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { addMarketCapsToLegacyRadar, collectStockRadar } from "@/lib/stock-radar/collection";
 import { localDate } from "@/lib/market/market-hours";
-import { radarCloseTime } from "@/lib/stock-radar/krx";
+import { krxCloseTime } from "@/config/market-calendar";
 import { readStockRadar, stockRadarPath } from "@/lib/stock-radar/publication";
 import { collectNaverStockRadar } from "@/lib/stock-radar/naver-publication";
 import { publishIndexBreadth } from "@/lib/sources/index-breadth";
@@ -11,7 +11,7 @@ import { publishIndexBreadth } from "@/lib/sources/index-breadth";
 async function main() {
   loadEnv();
   const asOf = reviewedCloseSession(new Date(), 0);
-  if (radarCloseTime(asOf) !== "15:30") {
+  if (krxCloseTime(asOf) !== "15:30") {
     console.log(`${asOf} 특별 운영일 KRX 15:30 종가 결측 · 이전 저장본 유지`);
     return;
   }

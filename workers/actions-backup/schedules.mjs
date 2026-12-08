@@ -1,4 +1,4 @@
-import { CALENDAR_YEAR, KR_HOLIDAYS, KR_UNCONFIRMED, US_EARLY_CLOSE, US_HOLIDAYS, US_TREASURY_HOLIDAYS, krxCloseTime } from "../../config/market-calendar.ts";
+import { hasKrxCalendar, KR_HOLIDAYS, KR_UNCONFIRMED, US_EARLY_CLOSE, US_HOLIDAYS, US_TREASURY_HOLIDAYS, krxCloseTime } from "../../config/market-calendar.ts";
 import { calendarCollectionTime } from "../../config/calendar-collection.ts";
 import { etfCollectionTime } from "../../config/etf-collection.ts";
 
@@ -12,7 +12,7 @@ const at = (h, m = 0) => h * 60 + m;
 const weekday = date => new Date(`${date}T12:00:00Z`).getUTCDay();
 const businessDay = date => weekday(date) >= 1 && weekday(date) <= 5;
 const dayBefore = date => new Date(Date.parse(`${date}T12:00:00Z`) - 86_400_000).toISOString().slice(0, 10);
-const krReviewed = date => date.startsWith(`${CALENDAR_YEAR}-`) && !KR_UNCONFIRMED[date];
+const krReviewed = date => hasKrxCalendar(date) && !KR_UNCONFIRMED[date];
 const usCalendarYears = new Set(Object.keys(US_HOLIDAYS).map(date => date.slice(0, 4)));
 const usReviewed = date => usCalendarYears.has(date.slice(0, 4));
 const cashHoliday = date => Boolean(US_HOLIDAYS[date]);

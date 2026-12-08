@@ -3,7 +3,6 @@ import path from "node:path";
 import { DatabaseSync } from "node:sqlite";
 import { gunzipSync, gzipSync } from "node:zlib";
 import { localDate } from "@/lib/market/market-hours";
-import { KR_CSAT_2026 } from "@/config/market-calendar";
 import { marketLiveCloseBasis, marketLiveTradingWindow } from "@/lib/market/market-live-session";
 import { MARKET_LIVE_STALE_MS, type MarketLiveBoardData, type MarketLiveSector } from "@/lib/market/market-live";
 import { packMarketLiveReplayStocks, summarizeMarketLiveArchiveSectors, type MarketLiveArchiveFrame, type MarketLiveArchiveResponse } from "@/lib/market/market-live-archive";
@@ -114,32 +113,12 @@ function saveArchiveFrame(file: string, date: string, baselineDate: string, phas
         exchange TEXT NOT NULL CHECK (exchange = 'KRX'),
         time_zone TEXT NOT NULL CHECK (time_zone = 'Asia/Seoul'),
         session TEXT NOT NULL CHECK (session IN ('open', 'auction')),
-        price_basis TEXT NOT NULL CHECK (price_basis = CASE
-          WHEN baseline_date = '${KR_CSAT_2026}' THEN '${marketLiveCloseBasis(KR_CSAT_2026)}'
-          ELSE 'KRX_REGULAR_CLOSE_1530_KST' END),
+        price_basis TEXT NOT NULL CHECK (price_basis = 'KRX_REGULAR_CLOSE_1530_KST'),
         sectors BLOB NOT NULL,
         stocks BLOB NOT NULL,
         PRIMARY KEY (trade_date, minute_ms)
       ) STRICT`;
-    if (baselineDate === KR_CSAT_2026) {
-      db.exec("BEGIN IMMEDIATE");
-      try {
-        const schema = db.prepare("SELECT sql FROM sqlite_schema WHERE type = 'table' AND name = ?").get(table);
-        if (schema && !String(schema.sql).includes(marketLiveCloseBasis(KR_CSAT_2026))) {
-          const legacy = `${table}_legacy`;
-          db.exec(`ALTER TABLE ${table} RENAME TO ${legacy}; ${create};
-            INSERT INTO ${table} SELECT * FROM ${legacy}; DROP TABLE ${legacy};`);
-        } else {
-          db.exec(create);
-        }
-        db.exec("COMMIT");
-      } catch (error) {
-        db.exec("ROLLBACK");
-        throw error;
-      }
-    } else {
-      db.exec(create);
-    }
+    db.exec(create);
     const time = Date.parse(frame.collectedAt);
     const result = db.prepare(`INSERT INTO ${table}
       (trade_date, baseline_date, minute_ms, collected_ms, collected_at, exchange, time_zone, session, price_basis, sectors, stocks)
@@ -162,7 +141,7 @@ export async function recordMarketLiveArchive({
   const expected = resolveMarketLiveSession(now);
   if (expected.state !== "open" && expected.state !== "auction") return { status: "skipped" };
   const { date, baselineDate } = expected;
-  if (!baselineDate) return { status: "missing", date, reason: "직전 KRX 정규장 종가 기준일 미확인" };
+  if (!baselineDate) return { status: "missing", date, reason: "직전 거래일 KRX 15:30 비교 종가 결측" };
 
   const board = await collect();
   const observed = Date.parse(board.collectedAt);

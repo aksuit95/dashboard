@@ -1,9 +1,14 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { loadPrices } from "./prices";
 import { fetchKrxDailyObservations } from "@/lib/sources/krx-daily-prices";
+import { requestKrxOpenApi } from "@/lib/sources/krx-openapi";
 import { readMarketLiveRotationFrame } from "@/lib/sources/market-live-archive";
 import { closingActivity } from "./closing-activity";
 
+vi.mock("@/lib/sources/krx-openapi", async importOriginal => ({
+  ...await importOriginal<typeof import("@/lib/sources/krx-openapi")>(),
+  requestKrxOpenApi: vi.fn(),
+}));
 vi.mock("@/lib/stock-radar/publication", () => ({ readStockRadar: async () => null }));
 vi.mock("@/lib/stock-returns/publication", () => ({ readStockReturns: async () => null }));
 vi.mock("@/lib/valuation/market-caps", () => ({ readMarketCaps: async () => null }));
@@ -41,6 +46,28 @@ describe("premarket close selection", () => {
     expect(stock?.turnover).toBeUndefined();
     expect(board.stocks.find(stock => stock.code === "000660")?.close).toBeUndefined();
     expect(readMarketLiveRotationFrame).not.toHaveBeenCalledWith("2026-12-07", expect.anything(), expect.anything(), expect.anything());
+  });
+
+  it("keeps the verified KOSPI prices when the other KRX market fails", async () => {
+    vi.stubEnv("KRX_API_KEY", "test-key");
+    vi.mocked(requestKrxOpenApi).mockImplementation(async (service, date) => {
+      if (service !== "sto/stk_bydd_trd") throw new Error("market unavailable");
+      const close = date === "20261204" ? 110 : 100;
+      return [["005930", close], ["000660", close * 2]].map(([code, price]) => ({
+        ISU_CD: code, BAS_DD: date, MKT_NM: "KOSPI", TDD_CLSPRC: price, LIST_SHRS: 1000, MKTCAP: Number(price) * 1000,
+        ACC_TRDVAL: 10_000, ACC_TRDVOL: 100, CMPPREVDD_PRC: 0, FLUC_RT: 0,
+      }));
+    });
+    vi.mocked(fetchKrxDailyObservations).mockImplementation(async (code, date) => {
+      expect(code).toBe("005930");
+      return [observation(date, date === "2026-12-04" ? 110 : 100, 100)];
+    });
+    const board = await loadPrices("2026-12-04", new Date("2026-12-07T08:45:00+09:00"));
+    expect(requestKrxOpenApi).toHaveBeenCalledWith("sto/ksq_bydd_trd", "20261204", expect.any(Function));
+    expect(board.stocks).toEqual(expect.arrayContaining([
+      expect.objectContaining({ code: "005930", close: 110, previous: 100 }),
+      expect.objectContaining({ code: "000660", close: 220, previous: 200 }),
+    ]));
   });
 
   it("keeps the 15:30 price missing on the special 16:30 session", async () => {

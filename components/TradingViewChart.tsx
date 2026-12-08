@@ -1,6 +1,7 @@
 "use client";
 
 import { ColorType, createChart, type CandlestickData } from "lightweight-charts";
+import { observeChartWidth } from "@/components/observeChartWidth";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { MinerviniBar } from "@/lib/market/minervini";
 import { StockBandDialog } from "./StockBandDialog";
@@ -62,8 +63,7 @@ export function TradingViewChart({ code, name }: { code: string; name: string })
       setHover(byDate.get(date) ?? null);
     });
     chart.timeScale().fitContent();
-    const observer = new ResizeObserver(() => chart.applyOptions({ width: element.clientWidth })); observer.observe(element);
-    return () => { observer.disconnect(); chart.remove(); };
+    return observeChartWidth(chart, element);
   }, [selected]);
   const detail = hover ?? selected.at(-1);
   return <section className="overflow-hidden rounded-xl border border-white/10 bg-[#151a22] p-4 sm:p-6" aria-label={`${name} 트레이딩뷰 주가 차트`}>

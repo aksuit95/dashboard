@@ -1,10 +1,5 @@
-import { collectInvestorDaily } from "@/lib/sources/investor-flow-daily";
-import { getDb } from "@/lib/db/client";
 import { loadEnv } from "@/lib/env";
-import { ingestQuotes } from "@/lib/ingest/run";
-import { loadMinervini } from "@/lib/sources/minervini-daily";
-import { minerviniUniverseIds } from "@/config/minervini";
-import { loadSectors } from "@/lib/sources/sector-returns-daily";
+import { collectDashboard } from "./collect-dashboard";
 
 loadEnv();
 
@@ -15,16 +10,17 @@ async function tick(): Promise<void> {
   if (running) return;
   running = true;
   try {
-    const investorFlow = await collectInvestorDaily(getDb());
-    if (!investorFlow.ok) console.error("investor-flow", investorFlow.error);
-    const reports = await ingestQuotes(getDb());
-    console.log(new Date().toISOString(), reports.map((report) => `${report.source}:${report.status}`).join(" "));
-    for (const universe of minerviniUniverseIds) {
-      const minervini = await loadMinervini(getDb(), new Date(), fetch, universe);
-      if (minervini.stale) console.error(`minervini:${universe}`, minervini.error);
-      const sectors = await loadSectors(getDb(), new Date(), fetch, universe);
-      if (sectors.stale) console.error(`sectors:${universe}`, sectors.error);
-    }
+    await collectDashboard({
+      onInvestorFlow(result) {
+        if (!result.ok) console.error("investor-flow", result.error);
+      },
+      onQuotes(reports) {
+        console.log(new Date().toISOString(), reports.map(report => report.source + ":" + report.status).join(" "));
+      },
+      onSnapshot(label, board) {
+        if (board.stale) console.error(label, board.error);
+      },
+    });
   } catch (error) {
     console.error(error);
   } finally {

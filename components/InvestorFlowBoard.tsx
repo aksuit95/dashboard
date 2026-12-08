@@ -1,10 +1,12 @@
 "use client";
+import { krxCloseTime } from "@/config/market-calendar";
 import { StockChartButton } from "@/components/StockChartProvider";
 import { DataFreshness, krxCloseDetail, latestDataTime } from "@/components/DataFreshness";
 
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ColorType, createChart } from "lightweight-charts";
+import { observeChartWidth } from "@/components/observeChartWidth";
 import { minerviniUniverses, type MinerviniUniverse } from "@/config/minervini";
 import { alignFlows, buyingStreak, cumulativeFlows, investorColors, investorNames, investors, rankNetBuyers, rollingFlows, windowSum, type FlowPeriod, type Investor, type InvestorPoint, type NetBuyGroup } from "@/lib/market/investor-flow";
 import type { InvestorBoard } from "@/lib/sources/investor-flow";
@@ -78,9 +80,7 @@ function FlowChart({ points, prices = [], period, overlay, divisor = 1e8, unit, 
       } else setHover(null);
     });
     chart.timeScale().fitContent();
-    const observer = new ResizeObserver(() => chart.applyOptions({ width: element.clientWidth }));
-    observer.observe(element);
-    return () => { observer.disconnect(); chart.remove(); };
+    return observeChartWidth(chart, element);
   }, [plotted, prices, overlay, divisor, hasData]);
   return <>{hasData && <div className="mb-2 flex flex-wrap gap-x-4 gap-y-1 text-xs text-zinc-400" aria-live="polite"><span>{hover?.date || "최근 거래일"}</span>{investors.map(key => <span key={key} style={{ color: investorColors[key] }}>{investorNames[key]} {number(hover ? hover.values[key] : (plotted.at(-1)?.[key] == null ? null : plotted.at(-1)![key]! / divisor), divisor === 1 ? 0 : 1)}</span>)}{overlay && <span>지수 {(hover ? hover.index : prices.at(-1)?.value)?.toLocaleString("ko-KR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) ?? "—"}</span>}</div>}{hasData ? <div ref={host} className="w-full" aria-label="투자자별 수급 추이 차트" /> : <div className="flex h-60 items-center justify-center text-sm text-zinc-500">이 구간의 확정 수급 데이터가 없습니다.</div>}<div className="mt-3 flex flex-wrap gap-4 text-xs text-zinc-400">{investors.map(key => <span key={key}><span style={{ color: investorColors[key] }}>●</span> {investorNames[key]}</span>)}{overlay && <span>● 지수 (왼쪽 축 · pt)</span>}<span className="ml-auto">수급 오른쪽 축 · {unit ?? (divisor === 1 ? "계약" : "억 원")}</span></div></>;
 }
@@ -112,7 +112,7 @@ function TossMarketFlow({ board, universe, data, failure }: {
   const chartPrices = useMemo(() => (data?.prices ?? []).filter(point => point.date >= from), [data, from]);
   const latest = data?.points.at(-1)?.date;
   return <><section className={`${box} space-y-4`}><h2 className="font-semibold">{universe === "kospi200" ? "코스피" : "코스닥"} 시장 전체 · 투자자별 순매수 대금</h2>
-    <p className="text-xs leading-relaxed text-zinc-400">토스증권 KRX 시장 전체 · 매수대금 − 매도대금 · 억 원 · 외국인에는 등록·미등록 외국인이 포함됩니다. 비교 차트는 {universe === "kospi200" ? "코스피" : "코스닥"} KRX 정규장 종가입니다. 2026-11-19은 16:30 종가입니다.</p>
+    <p className="text-xs leading-relaxed text-zinc-400">토스증권 KRX 시장 전체 · 매수대금 − 매도대금 · 억 원 · 외국인에는 등록·미등록 외국인이 포함됩니다. 비교 차트는 {universe === "kospi200" ? "코스피" : "코스닥"} KRX 정규장 마감 시세입니다.</p>
     {failure && <Notice>{failure}</Notice>}
     {!failure && !data && <p className="text-sm text-zinc-400">저장된 시장 수급을 불러오고 있습니다…</p>}
     {data && <>{data.latestUpdatedAt && <p className="text-xs text-zinc-500">토스증권 원본 갱신 {kst(data.latestUpdatedAt)} KST</p>}
@@ -277,7 +277,7 @@ function TossFlow({ board, universe, data, failure }: {
       </div>
       <div className="flex flex-wrap justify-between gap-2 text-xs text-zinc-400">
         <span role="status">{filtered.length} / {rows.length}종목 표시</span>
-        <span>시가총액 {board.asOf} KRX {board.asOf === "2026-11-19" ? "16:30" : "15:30"} 기준 · 열 제목을 눌러 정렬</span>
+        <span>시가총액 {board.asOf} KRX {krxCloseTime(board.asOf)} 기준 · 열 제목을 눌러 정렬</span>
       </div>
       {filtered.length ? <div className="max-h-[70vh] overflow-auto" tabIndex={0} role="region" aria-label="구성종목 수급 표">
         <table className="w-full whitespace-nowrap text-right text-sm tabular-nums">

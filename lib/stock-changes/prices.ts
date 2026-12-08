@@ -3,10 +3,10 @@ import { shiftDate } from "@/lib/market/market-hours";
 import { marketLiveTradingWindow } from "@/lib/market/market-live-session";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { fetchKrxDailyObservations } from "@/lib/sources/krx-daily-prices";
-import { requestKrxOpenApi } from "@/lib/sources/krx-openapi";
 import { readMarketLiveRotationFrame } from "@/lib/sources/market-live-archive";
 import { readSectorPublication } from "@/lib/sources/sector-publication";
-import { parseRadarQuotes, radarMarkets, type KrxRadarQuote } from "@/lib/stock-radar/krx";
+import { radarMarkets, type KrxRadarQuote } from "@/lib/stock-radar/krx";
+import { fetchKrxRadarQuotes, matchesKrxRadarBenchmark, radarBenchmarkCodes } from "@/lib/stock-radar/krx-quotes";
 import type { RadarSnapshot } from "@/lib/stock-radar/model";
 import { readStockRadar } from "@/lib/stock-radar/publication";
 import { readStockReturns } from "@/lib/stock-returns/publication";
@@ -47,13 +47,10 @@ async function officialDay(date: string): Promise<OfficialDay> {
   const rows = new Map<string, KrxRadarQuote>();
   if (!process.env.KRX_API_KEY || krxCloseTime(date) !== "15:30") return { rows, fetchedAt: "", markets: 0 };
   const results = await Promise.allSettled(radarMarkets.map(async market => {
-    const source = market === "KOSPI" ? "sto/stk_bydd_trd" : "sto/ksq_bydd_trd";
-    const payload = await requestKrxOpenApi(source, date.replaceAll("-", ""), (url, options) =>
+    const quotes = await fetchKrxRadarQuotes(market, date, (url, options) =>
       fetch(url, { ...options, signal: AbortSignal.timeout(4500) }));
-    const quotes = parseRadarQuotes(payload, market, date);
-    const benchmark = market === "KOSPI" ? "005930" : "086520";
-    const [daily] = await fetchKrxDailyObservations(benchmark, date, limitedFetch, 1, 10);
-    if (!positive(daily?.close) || quotes[benchmark]?.close !== daily.close) throw new Error("KRX 정규장 종가 교차검증 실패");
+    const [daily] = await fetchKrxDailyObservations(radarBenchmarkCodes[market], date, limitedFetch, 1, 10);
+    if (daily?.date !== date || !matchesKrxRadarBenchmark(market, quotes, daily.close)) throw new Error("KRX 정규장 종가 교차검증 실패");
     return quotes;
   }));
   for (const result of results) {

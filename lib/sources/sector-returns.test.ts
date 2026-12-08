@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { openDatabase, type AppDatabase } from "@/lib/db/client";
-import { fetchSectorSnapshot, parseIndustryGroups, sectorSnapshotVersion, type SectorSnapshot } from "./sector-returns";
+import { fetchSectorSnapshot, fetchSectorSnapshots, parseIndustryGroups, sectorSnapshotVersion, type SectorSnapshot } from "./sector-returns";
 import { loadSectors, loadSectorsAtDate, readSectors, saveSectors } from "./sector-returns-daily";
 
 const now = new Date("2026-11-02T08:00:00Z");
@@ -73,6 +73,19 @@ describe("섹터 수집과 일별 저장", () => {
     expect(result.stale).toBe(false);
     expect(result.snapshot).toMatchObject({ priceBasis: "KRX_REGULAR_CLOSE", version: sectorSnapshotVersion });
     expect(result.snapshot?.rows).toHaveLength(190);
+  });
+  it("특별 운영일과 다음 거래일의 1일 비교를 결측 처리한다", async () => {
+    const fetcher = upstream();
+    const respond = fetcher.getMockImplementation()!;
+    fetcher.mockImplementation(async (url, options) => String(url).includes("daily-prices")
+      ? Response.json({ hasNext: false, items: [
+        { tradingDateKst: "2026-11-20", regularMarketClosingPrice: "110" },
+        { tradingDateKst: "2026-11-19", regularMarketClosingPrice: "999" },
+        { tradingDateKst: "2026-11-18", regularMarketClosingPrice: "100" },
+      ] }) : respond(url, options));
+    const results = await fetchSectorSnapshots(["2026-11-18", "2026-11-19", "2026-11-20"], "kospi200", fetcher, now);
+    expect(results.map(snapshot => snapshot.rows[0].price)).toEqual([100, null, 110]);
+    expect(results[2].rows[0].returns["1d"]).toBeNull();
   });
   it("선택 날짜별로 저장·재사용하고 실패해도 다른 날짜의 결과를 표시하지 않는다", async () => {
     const d = db(); const fetcher = upstream();

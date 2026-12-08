@@ -4,6 +4,7 @@ import path from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { GET } from "@/app/api/valuation/route";
 import { exportValuation } from "./export";
+import { readStableWorkbook } from "./xlsx";
 
 const created: { directory: string; file: string; output: string }[] = [];
 afterEach(async () => {
@@ -52,6 +53,17 @@ describe("엑셀에서 배포 JSON 내보내기", () => {
     await writeFixture(file, 12, 2000);
     expect((await exportValuation(file, output)).snapshot.data.series[0].points[0].value).toBe(12);
     expect((await fs.readdir(directory)).sort()).toEqual(["snapshot.json", "valuation.xlsx"]);
+  });
+
+  it("원본 내용이 읽는 도중 바뀌면 검증을 거부한다", async () => {
+    const { file } = await fixture();
+    await fs.writeFile(file, "before");
+    await expect(readStableWorkbook(file, async (buffer, name) => {
+      expect(name).toBe("valuation.xlsx");
+      expect(Buffer.from(buffer).toString("utf8")).toBe("before");
+      await fs.appendFile(file, " changed");
+      return "parsed";
+    })).rejects.toThrow("내보내는 도중 엑셀이 변경됐습니다");
   });
 
   it("손상된 엑셀을 내보내면 기존 JSON을 바꾸지 않는다", async () => {

@@ -2,6 +2,7 @@
 import { DataFreshness } from "@/components/DataFreshness";
 
 import { ColorType, createChart, LineStyle, type LineData } from "lightweight-charts";
+import { observeChartWidth } from "@/components/observeChartWidth";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { fearGreedRating, nextFearGreedRefresh, type FearGreedBoard as Board } from "@/lib/sources/fear-greed";
 
@@ -148,9 +149,7 @@ function HistoryChart({ points }: { points: { date: string; value: number }[] })
       setHover({ date, value: point.value });
     });
     chart.timeScale().fitContent();
-    const observer = new ResizeObserver(() => chart.applyOptions({ width: element.clientWidth }));
-    observer.observe(element);
-    return () => { observer.disconnect(); chart.remove(); };
+    return observeChartWidth(chart, element);
   }, [selected]);
 
   const detail = hover ?? selected.at(-1);

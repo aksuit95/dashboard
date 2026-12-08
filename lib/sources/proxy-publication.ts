@@ -1,5 +1,6 @@
-import fs from "node:fs/promises";
 import path from "node:path";
+import { atomicJson } from "@/lib/atomic-json";
+import { krxCloseTime } from "@/config/market-calendar";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
 import { usCloseDate, usRegularCloseAt } from "@/lib/market/daily-close";
 import { adrPremiumSeries, latestAdrPremium, type CloseBar } from "@/lib/market/adr-premium";
@@ -8,6 +9,7 @@ import { fetchKrxDailyCloses } from "./krx-daily-prices";
 import { requestKrxOpenApi } from "./krx-openapi";
 import { fetchYahooHistory } from "./yahoo";
 import { fetchFxAtUsClose, fetchUsRegularClose } from "./us-regular-close";
+import { readJsonPublication } from "@/lib/read-json-publication";
 
 type KrSymbol = "005930" | "005935" | "000660";
 const codes: KrSymbol[] = ["005930", "005935", "000660"];
@@ -26,21 +28,21 @@ export function validateProxyPublication(value: unknown): Publication {
   return p;
 }
 export async function readProxyPublication(file = proxyPublicationPath) {
-  try { return validateProxyPublication(JSON.parse(await fs.readFile(file, "utf8"))); }
-  catch (error) { if ((error as NodeJS.ErrnoException).code === "ENOENT") return null; throw error; }
+  return readJsonPublication(file, validateProxyPublication);
 }
 export async function publishedProxyClose(file = proxyPublicationPath) {
   const p = await readProxyPublication(file);
   if (!p) throw new Error("프록시 종가 수집·배포 대기 중입니다.");
-  const samsung = preferredDiscountSeries(p.kr["005930"], p.kr["005935"]);
-  const input = { common: p.kr["000660"], adr: p.adr, usdkrw: p.fx, sharesPerReceipt: 0.1 };
+  const ordinaryCloses = (bars: CloseBar[]) => bars.filter(bar => krxCloseTime(bar.date) === "15:30");
+  const samsung = preferredDiscountSeries(ordinaryCloses(p.kr["005930"]), ordinaryCloses(p.kr["005935"]));
+  const input = { common: ordinaryCloses(p.kr["000660"]), adr: p.adr, usdkrw: p.fx, sharesPerReceipt: 0.1 };
   const adr = adrPremiumSeries({ ...input, atLatestClose: true });
   const latest = latestAdrPremium(input);
   if (latest) { const index = adr.findIndex(point => point.date === latest.date); if (index >= 0) adr[index] = latest; else adr.push(latest); }
   if (!samsung.length || !adr.length) throw new Error("프록시 종가 비교 자료 없음");
   const usdkrw = p.fx.findLast(bar => bar.date === latest?.fxDate)?.close;
   const adrUsd = p.adr.findLast(bar => bar.date === latest?.adrDate)?.close;
-  return { closeDate: p.krAsOf, usAsOf: p.usAsOf, fetchedAt: p.fetchedAt, krFetchedAt: p.krFetchedAt, usFetchedAt: p.usFetchedAt, fxCloseAt: p.fxCloseAt, usdkrw, adrUsd, priceBasis: p.priceBasis, krSource: p.krSource ?? "KRX_OPEN_API", samsung, adr: adr.map(point => ({ ...point, value: point.premium })) };
+  return { closeDate: input.common.at(-1)?.date ?? samsung.at(-1)!.date, usAsOf: p.usAsOf, fetchedAt: p.fetchedAt, krFetchedAt: p.krFetchedAt, usFetchedAt: p.usFetchedAt, fxCloseAt: p.fxCloseAt, usdkrw, adrUsd, priceBasis: p.priceBasis, krSource: p.krSource ?? "KRX_OPEN_API", samsung, adr: adr.map(point => ({ ...point, value: point.premium })) };
 }
 
 type Dependencies = { krx: typeof requestKrxOpenApi; history: typeof fetchKrxDailyCloses; yahoo: typeof fetchYahooHistory; regularClose: typeof fetchUsRegularClose; fxAtClose: typeof fetchFxAtUsClose };
@@ -105,9 +107,6 @@ export async function exportProxyPublication(file = proxyPublicationPath, now = 
     usFetchedAt = now.toISOString();
   }
   const p = validateProxyPublication({ version: 1, priceBasis: "KRX_REGULAR_CLOSE", krAsOf, usAsOf, fetchedAt: now.toISOString(), krFetchedAt, usFetchedAt, krSource, kr, adr, fx, fxCloseAt });
-  await fs.mkdir(path.dirname(file), { recursive: true });
-  const temporary = `${file}.${process.pid}.tmp`;
-  try { await fs.writeFile(temporary, JSON.stringify(p) + "\n", { flag: "wx" }); await fs.rename(temporary, file); }
-  finally { await fs.unlink(temporary).catch(() => undefined); }
+  await atomicJson(file, p);
   return { changed: true, krAsOf, usAsOf };
 }

@@ -1,5 +1,6 @@
 "use client";
 import { DataFreshness, latestDataTime } from "@/components/DataFreshness";
+import { useQuoteBoard } from "@/components/useQuoteBoard";
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { proxyNames, proxyRanges, type ProxyRange, type ProxyVenue } from "@/config/proxy";
@@ -64,34 +65,8 @@ function convertCandles(candles: Candle[], unit: "KRW" | "USD", rate: number | n
 }
 
 export function ProxyBoard() {
-  const [board, setBoard] = useState<ProxyBoard | null>(null);
-  const [problem, setProblem] = useState<string | null>(null);
+  const { board, problem } = useQuoteBoard("/api/proxy/board", isBoard);
   const [kimchiOn, setKimchiOn] = useState(true);
-  const seq = useRef(0);
-
-  useEffect(() => {
-    let timer = 0;
-    async function load() {
-      if (document.hidden) return;
-      const id = ++seq.current;
-      try {
-        const response = await fetch("/api/proxy/board");
-        const payload: unknown = await response.json();
-        if (id !== seq.current) return;
-        if (!response.ok || !isBoard(payload)) {
-          setProblem("시세를 갱신하지 못했습니다.");
-          return;
-        }
-        setBoard(payload);
-        setProblem(null);
-      } catch {
-        if (id === seq.current) setProblem("시세를 갱신하지 못했습니다.");
-      }
-    }
-    void load();
-    timer = window.setInterval(() => void load(), 60_000);
-    return () => window.clearInterval(timer);
-  }, []);
 
   const [livePrices, setLivePrices] = useState<Record<string, { price: number; at: number }>>({});
   const [socketStatus, setSocketStatus] = useState("연결 중");

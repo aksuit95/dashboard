@@ -4,7 +4,8 @@ import os from "node:os";
 import path from "node:path";
 import { analyzeCompany, discreteQuarters, flowSummary, ratio } from "./analyze";
 import { classifyFinancial, parseAmount, parseFinancialReport, type DartAccount } from "./parse";
-import { applyFinancialMarketCaps, atomicJson, dartRequest, financialPath, financialSummary, readFinancialPublication, reportRequests, reportRequestsForCompany } from "./source";
+import { atomicJson } from "@/lib/atomic-json";
+import { applyFinancialMarketCaps, dartRequest, financialPath, financialSummary, readFinancialPublication, reportRequests, reportRequestsForCompany } from "./source";
 import { metricLabels, type FinancialCompany, type FinancialReport, type Metric } from "./types";
 
 const now = new Date("2026-11-04T12:00:00+09:00");

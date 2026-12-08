@@ -1,6 +1,7 @@
-import fs from "node:fs/promises";
 import path from "node:path";
+import { krxCloseTimeKst } from "@/config/market-calendar";
 import { createInvestorKrxWebQuery } from "@/lib/sources/investor-flow-krx-web";
+import { readJsonPublication } from "@/lib/read-json-publication";
 type Row = Record<string, unknown>;
 type Query = (bld: string, params: Record<string, string>) => Promise<Row>;
 export type ValuationMarketCaps = {
@@ -9,7 +10,7 @@ export type ValuationMarketCaps = {
   securities?: Record<string, { name: string; market: "KOSPI" | "KOSDAQ" }>;
 };
 export const marketCapsPath = path.join(process.cwd(), "data", "valuation", "market-caps.json");
-export const marketCapCloseTime = (day: string): "15:30 KST" | "16:30 KST" => day === "2026-11-19" ? "16:30 KST" : "15:30 KST";
+export const marketCapCloseTime = krxCloseTimeKst;
 export function validateMarketCaps(value: unknown): ValuationMarketCaps {
   const p = value as ValuationMarketCaps;
   if (p?.version !== 1 || (p.source !== "KRX_WEB_VERIFIED" && p.source !== "NAVER_KRX_CLOSE") || p.exchange !== "KRX" || p.priceTime !== marketCapCloseTime(p.asOf) || p.priceBasis !== "KRX_REGULAR_CLOSE" || !/^\d{4}-\d{2}-\d{2}$/.test(p.asOf) || !Number.isFinite(Date.parse(p.fetchedAt)) || !p.values || !p.closes || Object.keys(p.values).length < 10 || Object.keys(p.values).length !== Object.keys(p.closes).length) throw new Error("KRX 시총 파일 형식 오류");
@@ -21,8 +22,7 @@ export function validateMarketCaps(value: unknown): ValuationMarketCaps {
   return p;
 }
 export async function readMarketCaps(file = marketCapsPath): Promise<ValuationMarketCaps | null> {
-  try { return validateMarketCaps(JSON.parse(await fs.readFile(file, "utf8"))); }
-  catch (e) { if ((e as NodeJS.ErrnoException).code === "ENOENT") return null; throw e; }
+  return readJsonPublication(file, validateMarketCaps);
 }
 export async function fetchValuationMarketCaps(asOf: string, query: Query = createInvestorKrxWebQuery(undefined, undefined, { allowInvalidRows: true }), now = new Date()): Promise<ValuationMarketCaps> {
   const values: ValuationMarketCaps["values"] = {}, closes: ValuationMarketCaps["closes"] = {};

@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { dartFetch, extractDocuments } from "@/lib/events/dart-earnings";
-import { atomicJson } from "@/lib/financials/source";
+import { atomicJson } from "@/lib/atomic-json";
 
 const cache = path.join(process.cwd(), "tmp", "value-investing", "peer-original-v1");
 

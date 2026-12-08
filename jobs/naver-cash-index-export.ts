@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { krxCloseTime } from "@/config/market-calendar";
-import { atomicJson } from "@/lib/financials/source";
+import { atomicJson } from "@/lib/atomic-json";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { fetchNaverCashIndex, isKrxCashIndexSource, naverKrxIndexSource } from "@/lib/sources/naver-cash-index";
 

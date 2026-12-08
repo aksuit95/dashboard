@@ -1,8 +1,10 @@
+import { krxCloseTime } from "@/config/market-calendar";
 import { fetchKrxDailyCloses, fetchKrxDailyObservations } from "@/lib/sources/krx-daily-prices";
 import { fetchNaverKrxStockBatch } from "@/lib/sources/naver-market-live";
 import { readMarketCaps } from "@/lib/valuation/market-caps";
 import { collectDatedRadarUniverse } from "./collection";
-import { marketCapFromNaverListedShares, radarCloseTime, radarHistoryLength, radarMarkets } from "./krx";
+import { marketCapFromNaverListedShares, radarHistoryLength, radarMarkets } from "./krx";
+import { radarBenchmarkCodes } from "./krx-quotes";
 import { calculateRadarMetrics, radarPeriods, type RadarRow, type RadarSnapshot } from "./model";
 
 type Observation = Awaited<ReturnType<typeof fetchKrxDailyObservations>>[number];
@@ -28,7 +30,7 @@ export function extendRadarSeries(previous: Pick<RadarSnapshot, "asOf" | "series
         adjustedFrom = null;
       }
     }
-    if (point?.close != null && point.volume && radarCloseTime(date) === "15:30") prices.push(point.close);
+    if (point?.close != null && point.volume && krxCloseTime(date) === "15:30") prices.push(point.close);
     prior = point?.close ?? null;
   }
   return { prices: prices.slice(-radarHistoryLength), adjustedFrom };
@@ -59,14 +61,14 @@ async function currentUniverse(asOf: string, previous: RadarSnapshot, benchmarks
 }
 
 export async function collectNaverStockRadar(asOf: string, previous: RadarSnapshot, refreshUniverseOnly = false): Promise<RadarSnapshot> {
-  const [kospi, kosdaq] = await Promise.all(["005930", "086520"].map(code => fetchKrxDailyCloses(code, asOf, fetch, radarHistoryLength + 10)));
+  const [kospi, kosdaq] = await Promise.all(radarMarkets.map(market => fetchKrxDailyCloses(radarBenchmarkCodes[market], asOf, fetch, radarHistoryLength + 10)));
   const calendar = kospi.map(row => row.date);
   if (kosdaq.length !== calendar.length || kosdaq.some((row, index) => row.date !== calendar[index])) {
     throw new Error("코스피·코스닥 거래일 이력 불일치");
   }
   if (!calendar.includes(previous.asOf)) throw new Error("레이더 이전 검증 이력과 거래일 연결 실패");
   const days = asOf === previous.asOf ? [asOf] : calendar.filter(date => date > previous.asOf);
-  const dates = calendar.filter(date => radarCloseTime(date) === "15:30").slice(-radarHistoryLength);
+  const dates = calendar.filter(date => krxCloseTime(date) === "15:30").slice(-radarHistoryLength);
   const priorDates = dates.filter(date => date <= previous.asOf);
   if (!days.length || dates.length !== radarHistoryLength || dates.at(-1) !== asOf ||
       priorDates.some((date, index) => date !== previous.dates.at(index - priorDates.length))) {
@@ -119,8 +121,8 @@ export async function collectNaverStockRadar(asOf: string, previous: RadarSnapsh
     }));
     if ((i + 24) % 480 === 0) console.log(asOf, "네이버 KRX 종가", Math.min(i + 24, previous.rows.length), "/", universe.length);
   }
-  if (rows.find(row => row.code === "005930")?.close !== kospi.at(-1)?.close ||
-      rows.find(row => row.code === "086520")?.close !== kosdaq.at(-1)?.close) throw new Error("레이더 네이버 기준종목 종가 확인 실패");
+  if (rows.find(row => row.code === radarBenchmarkCodes.KOSPI)?.close !== kospi.at(-1)?.close ||
+      rows.find(row => row.code === radarBenchmarkCodes.KOSDAQ)?.close !== kosdaq.at(-1)?.close) throw new Error("레이더 네이버 기준종목 종가 확인 실패");
   for (const market of radarMarkets) {
     const members = rows.filter(row => row.market === market);
     if (members.filter(row => row.close !== null).length < members.length * 0.9 || !members.some(row => row.metrics["52w"])) {

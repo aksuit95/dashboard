@@ -1,13 +1,13 @@
-import { krxCloseTime } from "@/config/market-calendar";
+import { localDate } from "@/lib/market/market-hours";
+import { krxCloseReadyAt } from "@/config/market-calendar";
 import { addDays, resolvePeriod } from "./briefing";
 
 function afterCollectionStarts(date: string, now: Date) {
-  const time = krxCloseTime(date) === "16:30" ? "16:30" : "16:00";
-  return now.getTime() >= Date.parse(`${date}T${time}:00+09:00`);
+  return now.getTime() >= krxCloseReadyAt(date);
 }
 
 export function scheduledBriefings(now = new Date()) {
-  const date = new Date(now.getTime() + 9 * 3600000).toISOString().slice(0, 10);
+  const date = localDate(now.getTime());
   const weekday = new Date(`${date}T00:00:00Z`).getUTCDay();
   const monday = addDays(date, -((weekday + 6) % 7));
   const schedule: { type: "daily" | "weekly"; period: ReturnType<typeof resolvePeriod> }[] = [];

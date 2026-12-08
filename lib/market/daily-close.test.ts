@@ -42,6 +42,13 @@ describe("괴리율 일별 종가 갱신", () => {
     expect(closeDate(new Date("2026-11-02T16:00:00+09:00"))).toBe("2026-11-02");
     expect(closeDate(new Date("2026-11-01T18:00:00+09:00"))).toBe("2026-10-30");
   });
+  it("특별 운영일의 실제 마감 전에는 갱신하지 않고 휴장일을 건너뛴다", () => {
+    const beforeClose = new Date("2026-11-19T16:29:59+09:00");
+    expect(closeDate(beforeClose)).toBe("2026-11-18");
+    expect(nextCloseDelay(beforeClose)).toBe(1000);
+    expect(closeDate(new Date("2026-11-19T16:30:00+09:00"))).toBe("2026-11-19");
+    expect(closeDate(new Date("2026-12-25T18:00:00+09:00"))).toBe("2026-12-24");
+  });
   it("자정이나 24시간 간격 대신 다음 평일 16:00에 갱신한다", () => {
     const now = new Date("2026-10-30T16:00:00+09:00");
     expect(new Date(now.getTime() + nextCloseDelay(now)).toISOString()).toBe("2026-11-02T07:00:00.000Z");

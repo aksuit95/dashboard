@@ -1,17 +1,12 @@
-import csv, io, json, os, re, tempfile, time, urllib.request
+import csv, io, json, os, sys, tempfile, time, urllib.request
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone, timedelta
+from datetime import date, datetime, timezone, timedelta
 from urllib.parse import quote
 
-def eastern(now):
-    # US daylight time: second Sunday in March to first Sunday in November.
-    year = now.year
-    march = datetime(year, 3, 1, tzinfo=timezone.utc)
-    november = datetime(year, 11, 1, tzinfo=timezone.utc)
-    start = march + timedelta(days=(6-march.weekday()) % 7 + 7, hours=7)
-    end = november + timedelta(days=(6-november.weekday()) % 7, hours=6)
-    return now.astimezone(timezone(timedelta(hours=-4 if start <= now < end else -5)))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from us_market_calendar import eastern_time as eastern
+from us_market_calendar import latest_completed_session, read_us_market_calendar
 
 SP = 'https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv'
 NASDAQ = 'https://raw.githubusercontent.com/Gary-Strauss/NASDAQ100_Constituents/master/data/nasdaq100_constituents.csv'
@@ -109,32 +104,14 @@ def estimate_market_cap(day, close, shares, splits):
             count *= ratio
     return round(close * count)
 
-def is_completed_session(day, now_et):
-    return day < now_et.date().isoformat() or (day == now_et.date().isoformat() and (now_et.hour, now_et.minute) >= (16, 0))
-
-def expected_session(now_et, calendar_text):
-    year = re.search(r'export const CALENDAR_YEAR = (\d{4})', calendar_text)
-    if not year or int(year.group(1)) != now_et.year:
-        raise ValueError('미국 거래일 캘린더 갱신 필요')
-    section = calendar_text.split('export const US_HOLIDAYS:', 1)[1].split('};', 1)[0]
-    holidays = set(re.findall(r'"(\d{4}-\d{2}-\d{2})"', section))
-    day = now_et.date()
-    if (now_et.hour, now_et.minute) < (16, 0): day -= timedelta(days=1)
-    while day.weekday() >= 5 or day.isoformat() in holidays:
-        day -= timedelta(days=1)
-    # The explicit calendar covers one year only. Do not guess across its boundary.
-    if day.year != int(year.group(1)): raise ValueError('이전 연도 미국 거래일 캘린더 확인 필요')
-    return day.isoformat()
-
 def main():
     now = datetime.now(timezone.utc)
     et = eastern(now)
-    calendar = Path('config/market-calendar.ts').read_text(encoding='utf-8')
-    expected = expected_session(et, calendar)
-    early_closes = calendar.split('export const US_EARLY_CLOSE', 1)[1].split(';', 1)[0]
-    close_hour = 13 if f'"{expected}"' in early_closes else 16
+    calendar = read_us_market_calendar()
+    expected = latest_completed_session(et, calendar).isoformat()
+    close_hour = calendar.regular_close_time(date.fromisoformat(expected)).hour
     benchmark = closes_from_chart(chart('SPY'))
-    dates = sorted(d for d in benchmark if is_completed_session(d, et))
+    dates = sorted(d for d in benchmark if d <= expected)
     if len(dates) < 280: raise ValueError('미국 정규장 기준 이력 부족')
     if dates[-1] != expected: raise ValueError(f'미국 최신 거래일 미반영: 기대 {expected}, SPY {dates[-1]}')
     if os.environ.get('SKIP_IF_CURRENT') == 'true' and os.path.exists(OUT):

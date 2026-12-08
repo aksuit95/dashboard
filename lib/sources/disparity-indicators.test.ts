@@ -11,7 +11,7 @@ describe("disparity publications", () => {
       const name = String(file);
       if (!name.endsWith(".meta.json")) return JSON.stringify(dates) as never;
       const kr = name.includes("kospi") || name.includes("kosdaq");
-      return JSON.stringify({ status: "ok", source: kr ? "KRX 정보데이터시스템" : name.includes("nasdaq") ? "Yahoo Finance ^IXIC" : "Yahoo Finance ^GSPC", basis: name.includes("kospi") ? "통합 종가" : kr ? "KRX 정규장 15:30 KST" : "미국 정규장 종가 · 뉴욕 거래일 (ET)", asOf: dates.at(-1)?.date }) as never;
+      return JSON.stringify({ status: "ok", source: kr ? "KRX 정보데이터시스템" : name.includes("nasdaq") ? "Yahoo Finance ^IXIC" : "Yahoo Finance ^GSPC", basis: name.includes("kospi") ? "통합 종가" : kr ? "KRX 정규장 15:30 KST" : "미국 정규장 종가 · 뉴욕 거래일 (ET)", asOf: dates.at(-1)?.date, fetchedAt: dates.at(-1)?.date + "T08:00:00Z" }) as never;
     });
     const result = await loadDisparityIndicators();
     expect(result[0]).toMatchObject({ error: true, latest50: null, series50: [] });

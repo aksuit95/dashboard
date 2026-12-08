@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { daySessions, marketStatus, sessionsForDate, timeText } from "@/lib/market/market-hours";
+import { daySessions, localDate, marketStatus, sessionsForDate, timeText } from "@/lib/market/market-hours";
 
 const status = (market: "krx" | "nxt" | "us", iso: string) => marketStatus(market, Date.parse(iso));
 
@@ -19,6 +19,10 @@ describe("시장 운영시간", () => {
       expect(status(market, "2026-11-02T16:00:00+09:00").active[0].label).toBe("애프터마켓");
       expect(status(market, "2026-11-02T20:00:00+09:00").active).toHaveLength(0);
     }
+  });
+  it("서울 자정에 기준 날짜를 바꾼다", () => {
+    expect(localDate(Date.parse("2026-12-31T14:59:59.999Z"))).toBe("2026-12-31");
+    expect(localDate(Date.parse("2026-12-31T15:00:00.000Z"))).toBe("2027-01-01");
   });
   it("미국의 서머타임 전환을 뉴욕 거래일 기준으로 적용한다", () => {
     const summer = sessionsForDate("us", "2026-10-30").find(s => s.phase === "regular")!;
@@ -43,7 +47,28 @@ describe("시장 운영시간", () => {
     expect(status("us", "2026-11-27T13:00:00-05:00").active).toHaveLength(0);
     expect(status("us", "2026-11-27T13:00:00-05:00").uncertain).toBe(true);
     expect(status("krx", "2026-11-19T09:00:00+09:00").uncertain).toBe(true);
-    expect(status("krx", "2027-01-04T10:00:00+09:00").uncertain).toBe(true);
+    expect(status("krx", "2026-11-19T10:00:00+09:00").active[0].phase).toBe("regular");
+    expect(status("krx", "2026-11-19T16:29:59+09:00").active[0].label).toBe("종가 동시호가");
+    expect(status("krx", "2026-11-19T16:30:00+09:00").active).toHaveLength(0);
+    expect(status("nxt", "2026-11-19T14:00:00+09:00").uncertain).toBe(true);
+    expect(status("krx", "2027-01-04T10:00:00+09:00")).toMatchObject({
+      active: [], note: "연초 개장 시간 확인 필요", uncertain: true,
+    });
+    expect(status("krx", "2027-11-18T14:00:00+09:00")).toMatchObject({
+      active: [], note: "수능일 특별 운영시간 확인 필요", uncertain: true,
+    });
+    expect(status("krx", "2028-01-04T10:00:00+09:00").uncertain).toBe(true);
+    expect(status("us", "2027-01-04T10:00:00-05:00").active[0].phase).toBe("regular");
+  });
+
+  it("2027년 KRX 거래일과 평일 휴장일에 맞춰 시장 상태를 표시한다", () => {
+    expect(status("krx", "2027-01-05T10:00:00+09:00").active[0].phase).toBe("regular");
+    expect(status("krx", "2027-02-05T10:00:00+09:00").active[0].phase).toBe("regular");
+    expect(status("krx", "2027-02-08T10:00:00+09:00").note).toBe("설 연휴");
+    expect(status("krx", "2027-02-09T10:00:00+09:00").note).toBe("설날 대체공휴일");
+    expect(status("krx", "2027-05-03T10:00:00+09:00").note).toBe("노동절 대체공휴일");
+    expect(status("krx", "2027-07-19T10:00:00+09:00").note).toBe("제헌절 대체공휴일");
+    expect(status("krx", "2027-12-31T10:00:00+09:00").note).toBe("연말 휴장");
   });
 
   it("오버나이트는 한국 표준시 10–18시, 서머타임 09–17시로 표시한다", () => {

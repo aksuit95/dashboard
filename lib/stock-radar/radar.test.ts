@@ -1,8 +1,9 @@
+import { krxCloseTime } from "@/config/market-calendar";
 import { extendRadarSeries } from "./naver-publication";
 import type { RadarRow } from "./model";
 import { describe, expect, it } from "vitest";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
-import { buildRadarSnapshot, marketCapFromNaverListedShares, parseNaverRadarQuote, parseRadarQuotes, parseRadarSecurities, radarCloseTime, type KrxRadarDay, type KrxRadarQuote, type RadarSecurity } from "./krx";
+import { buildRadarSnapshot, marketCapFromNaverListedShares, parseNaverRadarQuote, parseRadarQuotes, parseRadarSecurities, type KrxRadarDay, type KrxRadarQuote, type RadarSecurity } from "./krx";
 import { calculateRadarMetrics, radarSignal } from "./model";
 import { getRadarChart } from "./publication";
 
@@ -14,7 +15,7 @@ function priceHistory() {
   const cursor = new Date(`${end}T00:00:00Z`);
   for (let index = 0; index < 254; index++) {
     const date = cursor.toISOString().slice(0, 10);
-    days.unshift({ date, source: "KRX_OPEN_API", priceTime: radarCloseTime(date), markets: { KOSPI: { [company.code]: { close: 100, reference: 100, shares: 1000, turnover: 200, volume: 2 } }, KOSDAQ: {} } });
+    days.unshift({ date, source: "KRX_OPEN_API", priceTime: krxCloseTime(date), markets: { KOSPI: { [company.code]: { close: 100, reference: 100, shares: 1000, turnover: 200, volume: 2 } }, KOSDAQ: {} } });
     cursor.setUTCDate(cursor.getUTCDate() - 1);
   }
   return days;

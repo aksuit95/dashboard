@@ -6,44 +6,25 @@ import json
 import math
 from pathlib import Path
 import re
+import sys
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from us_market_calendar import eastern_time as eastern, latest_completed_session, read_us_market_calendar
+
 UTC = dt.timezone.utc
 
-def regular_close_time(day, early_closes):
-    return dt.time(13 if day.isoformat() in early_closes else 16)
-
-
-def us_calendar():
-    text = (Path(__file__).resolve().parents[2] / 'config/market-calendar.ts').read_text(encoding='utf-8')
-    holidays = set(re.findall(r'"(\d{4}-\d{2}-\d{2})"\s*:', text.split('export const US_HOLIDAYS', 1)[1].split('};', 1)[0]))
-    early_closes = set(re.findall(r'"(\d{4}-\d{2}-\d{2})"', text.split('export const US_EARLY_CLOSE', 1)[1].split(';', 1)[0]))
-    return holidays, early_closes
-
-
 def latest_index_session(now, *, cash_close=False):
-    """NASDAQ/S&P close at 16:00 ET (13:00 early); VIX/SOX keep their publication cutoff."""
-    holidays, early_closes = us_calendar()
-    years = {int(date[:4]) for date in holidays}
-    clock = eastern_time(now.timestamp())
-    cutoff = regular_close_time(clock.date(), early_closes) if cash_close else dt.time(17)
-    day = clock.date() - dt.timedelta(days=clock.time() < cutoff)
-    for _ in range(15):
-        if day.year not in years: raise ValueError('미국 거래 캘린더 업데이트 필요')
-        if day.weekday() < 5 and day.isoformat() not in holidays: return day
-        day -= dt.timedelta(days=1)
-    raise ValueError('최근 미국 거래일 확인 실패')
+    """NASDAQ/S&P use the cash close; VIX/SOX use their later publication cutoff."""
+    cutoff = None if cash_close else dt.time(17)
+    return latest_completed_session(eastern(now), read_us_market_calendar(), fixed_close=cutoff)
+
 
 def eastern_time(timestamp):
-    utc = dt.datetime.fromtimestamp(timestamp, UTC)
-    def nth_sunday(year, month, ordinal):
-        first = dt.date(year,month,1)
-        return 1 + ((6-first.weekday()) % 7) + 7*(ordinal-1)
-    begin=dt.datetime(utc.year,3,nth_sunday(utc.year,3,2),7,tzinfo=UTC)
-    end=dt.datetime(utc.year,11,nth_sunday(utc.year,11,1),6,tzinfo=UTC)
-    return utc + dt.timedelta(hours=-4 if begin <= utc < end else -5)
+    return eastern(dt.datetime.fromtimestamp(timestamp, UTC))
+
 
 def collect_index(start, end, symbol, now=None, fetch=None):
     if symbol not in ('^IXIC','^GSPC','^VIX','^SOX'): raise ValueError('미국 지수 심볼 오류')
@@ -61,7 +42,7 @@ def collect_index(start, end, symbol, now=None, fetch=None):
     timestamps=result['timestamp']; closes=result['indicators']['quote'][0]['close']
     if len(timestamps)!=len(closes): raise ValueError('미국 지수 일봉 길이 불일치')
     is_disparity = symbol in ('^IXIC', '^GSPC')
-    ny_now = eastern_time(now.timestamp())
+    ny_now = eastern(now)
     expected = min(end, latest_index_session(now, cash_close=is_disparity))
     values = {}
     for stamp,close in zip(timestamps,closes):
@@ -78,8 +59,8 @@ def collect_index(start, end, symbol, now=None, fetch=None):
         if type(reported_at) is not int or not 0 < reported_at <= now.timestamp():
             raise ValueError(f"{expected} 미국 정규장 종가 시각 미확인")
         quote_clock = eastern_time(reported_at)
-        _, early_closes = us_calendar()
-        if quote_clock.date() != expected or quote_clock.time() < regular_close_time(expected, early_closes):
+        calendar = read_us_market_calendar()
+        if quote_clock.date() != expected or quote_clock.time() < calendar.regular_close_time(expected):
             raise ValueError(f"{expected} 미국 정규장 종가 시각 미확인")
         if type(reported_close) not in (int, float) or not math.isclose(points[-1]['value'], reported_close, abs_tol=0.005):
             raise ValueError(f"{expected} 미국 일봉과 정규장 종가 불일치")
@@ -89,7 +70,7 @@ def latest_treasury_session(now):
     text = (Path(__file__).resolve().parents[2] / 'config/market-calendar.ts').read_text(encoding='utf-8')
     holidays = set(re.findall(r'"(\d{4}-\d{2}-\d{2})"', text.split('export const US_TREASURY_HOLIDAYS', 1)[1].split(';', 1)[0]))
     years = {int(date[:4]) for date in holidays}
-    clock = eastern_time(now.timestamp())
+    clock = eastern(now)
     day = clock.date() - dt.timedelta(days=clock.hour < 17)
     for _ in range(15):
         if day.year not in years: raise ValueError('미국 국채 공표 캘린더 업데이트 필요')

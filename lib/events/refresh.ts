@@ -1,3 +1,4 @@
+import { localDate, timeText } from "@/lib/market/market-hours";
 import { addDays, type MarketEvent } from "./calendar";
 
 export type Feed = { updatedAt: string | null; error: string | null; events: MarketEvent[]; generatedAt?: string; capAsOf?: string | null; companies?: import("./dart-earnings").EarningsCompany[] };
@@ -22,8 +23,7 @@ function localToSeoul(year: number, month: number, day: number, hour: number, mi
   if (!offset) throw new Error(`Cannot resolve New York offset: ${zone}`);
   const hours = Number(offset[1]);
   const instant = guess - (hours * 60 + Math.sign(hours) * Number(offset[2] ?? 0)) * 60000;
-  const seoul = new Date(instant + 9 * 3600000).toISOString();
-  return { date: seoul.slice(0, 10), time: seoul.slice(11, 16) };
+  return { date: localDate(instant), time: timeText(instant) };
 }
 export function parseBls(html: string, year: number): MarketEvent[] {
   const result: MarketEvent[] = [];

@@ -1,11 +1,13 @@
 import { loadEnv } from "@/lib/env";
+import { krxCloseTime } from "@/config/market-calendar";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
-import { atomicJson } from "@/lib/financials/source";
+import { atomicJson } from "@/lib/atomic-json";
 import { collectRiskPrices, readRiskPrices, riskPricePath } from "@/lib/investment-risk/history";
 
 async function main() {
   loadEnv();
   const asOf = minerviniSession();
+  if (krxCloseTime(asOf) !== "15:30") { console.log(`${asOf} KRX 15:30 종가 결측`); return; }
   const previous = await readRiskPrices();
   const savedDate = previous?.days.at(-1)?.date;
   if (savedDate === asOf && previous?.latestMarket && Array.isArray(previous.verifiedCandidates)) return;

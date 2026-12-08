@@ -1,4 +1,4 @@
-import { CALENDAR_YEAR, KR_HOLIDAYS } from "@/config/market-calendar";
+import { hasKrxCalendar, KR_HOLIDAYS } from "@/config/market-calendar";
 import type { IndexBar } from "@/lib/sources/index-bars";
 
 export const indexTimeframes = ["day", "week", "month"] as const;
@@ -31,7 +31,7 @@ export function isIndexPeriodIncomplete(date: string, timeframe: Exclude<IndexTi
     if (weekday === 0 || weekday === 6) continue;
     const next = iso(time);
     // A weekday beyond the reviewed calendar is conservatively left open.
-    if (+next.slice(0, 4) > CALENDAR_YEAR || !KR_HOLIDAYS[next]) return true;
+    if (!hasKrxCalendar(next) || !KR_HOLIDAYS[next]) return true;
   }
   return false;
 }

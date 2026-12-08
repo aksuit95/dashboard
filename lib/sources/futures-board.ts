@@ -1,7 +1,8 @@
+import { fetchQuoteJson } from "./fetch-quote-json";
 import { parseDecimal } from "@/lib/sources/proxy-board";
 import { loadNightFutures } from "@/lib/sources/night-futures";
 import { marketLiveGlobalQuotes } from "@/config/market-live-global";
-import { localDate, shiftDate, zonedTime } from "@/lib/market/market-hours";
+import { localDate, shiftDate, usCashWindow, zonedTime } from "@/lib/market/market-hours";
 
 /** 글로벌 시장 카드. 해외 지표는 Yahoo, 코스피200 주간은 Naver, 야간은 PreKOSPI 수집 기록. */
 
@@ -90,22 +91,10 @@ export function parseNaverFuturesQuote(payload: unknown): { price: number; chang
   };
 }
 
-/** 미국 정규장 09:30–16:00 뉴욕. 주말은 장마감. */
 export function usCashSession(now: Date): "live" | "closed" {
-  const parts = new Intl.DateTimeFormat("en-US", {
-    timeZone: "America/New_York",
-    weekday: "short",
-    hour: "2-digit",
-    minute: "2-digit",
-    hourCycle: "h23",
-  }).formatToParts(now);
-  const weekday = parts.find((part) => part.type === "weekday")?.value ?? "";
-  const hour = Number(parts.find((part) => part.type === "hour")?.value);
-  const minute = Number(parts.find((part) => part.type === "minute")?.value);
-  if (weekday === "Sat" || weekday === "Sun") return "closed";
-  const minutes = (hour === 24 ? 0 : hour) * 60 + minute;
-  if (minutes >= 9 * 60 + 30 && minutes < 16 * 60) return "live";
-  return "closed";
+  const time = now.getTime();
+  const window = usCashWindow(localDate(time, "America/New_York"));
+  return window && window.start <= time && time < window.end ? "live" : "closed";
 }
 
 export function clockSession(tradedAtMs: number | null, nowMs: number): "live" | "closed" {
@@ -169,24 +158,21 @@ function cmeEquityStatus(tradedAt: number | null, now: number): Pick<MarketCard,
 
 /** Vendor periods include local DST and trading-day adjustments; missing periods stay unknown. */
 export function vendorCashSession(period: YahooChartQuote["regularSession"], now: Date, timeZone: string): MarketCard["session"] {
-  const weekday = new Intl.DateTimeFormat("en-US", { timeZone, weekday: "short" }).format(now);
-  if (weekday === "Sat" || weekday === "Sun") return "closed";
-  const date = new Intl.DateTimeFormat("en-CA", { timeZone, year: "numeric", month: "2-digit", day: "2-digit" });
-  if (!period || date.format(new Date(period.startMs)) !== date.format(now)) return "unknown";
-  if (now.getTime() < period.startMs) return "pre";
-  return now.getTime() < period.endMs ? "open" : "closed";
+  const time = now.getTime();
+  const date = localDate(time, timeZone);
+  const weekday = new Date(date + "T12:00:00Z").getUTCDay();
+  if (weekday === 0 || weekday === 6) return "closed";
+  const window = timeZone === "America/New_York" ? usCashWindow(date) : null;
+  if (timeZone === "America/New_York" && (!window || time >= window.end)) return "closed";
+  if (!period || localDate(period.startMs, timeZone) !== date) return "unknown";
+  if (time < Math.max(period.startMs, window?.start ?? period.startMs)) return "pre";
+  return time < period.endMs ? "open" : "closed";
 }
 
 type FetchLike = typeof fetch;
 
-async function getJson(fetchImpl: FetchLike, url: string): Promise<unknown> {
-  const response = await fetchImpl(url, {
-    cache: "no-store",
-    signal: AbortSignal.timeout(8000),
-    headers: { accept: "application/json", "user-agent": "Mozilla/5.0" },
-  });
-  if (!response.ok) throw new Error(String(response.status));
-  return response.json();
+function getJson(fetchImpl: FetchLike, url: string) {
+  return fetchQuoteJson(fetchImpl, url, { cache: "no-store" });
 }
 
 const futuresSpec = [

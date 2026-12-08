@@ -1,3 +1,4 @@
+import { localDate } from "@/lib/market/market-hours";
 import type { ValuationData, ValuationSeries } from "./types";
 import { minerviniSession } from "@/lib/market/minervini-session";
 
@@ -37,7 +38,7 @@ export function valuationDate(value: unknown): string | null {
   return Number.isFinite(parsed.getTime()) && parsed.toISOString().slice(0, 10) === iso ? iso : null;
 }
 
-export function parseValuationSheets(sheets: SourceSheet[], fileName: string, savedAt: string, today = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10), indexCode = "IKS200", completedSession?: string): ValuationData {
+export function parseValuationSheets(sheets: SourceSheet[], fileName: string, savedAt: string, today = localDate(Date.now()), indexCode = "IKS200", completedSession?: string): ValuationData {
   const candidates = new Map<string, ValuationSeries[]>();
   const warnings = new Set<string>();
   let sourceUpdatedAt: string | null = null;

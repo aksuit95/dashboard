@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { fetchKrxDailyBars, fetchKrxDailyCloses, parseKrxDailyPage } from "./krx-daily-prices";
+import { fetchKrx1530Closes, fetchKrxDailyBars, fetchKrxDailyCloses, parseKrxDailyPage } from "./krx-daily-prices";
 import { calculateReturns, returnPeriods } from "@/lib/market/sector-returns";
 
 describe("KRX 정규장 종가 전용 시세", () => {
@@ -12,6 +12,18 @@ describe("KRX 정규장 종가 전용 시세", () => {
     expect(result.bars).toEqual([{ date: "2026-11-02", close: 229000 }, { date: "2026-10-30", close: 225000 }]);
     expect(calculateReturns([...result.bars].reverse())["1d"]).toBeCloseTo(1.77777778);
   });
+  it.each(["2025-11-13", "2026-11-19"])("특별 운영일 %s을 15:30 비교 구간에서 결측으로 남긴다", async date => {
+    const ordinary = { tradingDateKst: "2026-11-20", regularMarketClosingPrice: "110", openingPrice: "105", highPrice: "120", lowPrice: "100", tradingVolume: "500" };
+    const special = { ...ordinary, tradingDateKst: date, regularMarketClosingPrice: "105", closingPrice: "120" };
+    const fetcher = vi.fn<typeof fetch>().mockImplementation(async () => Response.json({ hasNext: false, items: [ordinary, special] }));
+    const closes = await fetchKrx1530Closes("005930", ordinary.tradingDateKst, fetcher);
+    expect(closes).toEqual([{ date, close: null }, { date: ordinary.tradingDateKst, close: 110 }]);
+    expect(calculateReturns(closes)["1d"]).toBeNull();
+    await expect(fetchKrx1530Closes("005930", date, fetcher)).rejects.toThrow("KRX 15:30 종가 결측");
+    await expect(fetchKrxDailyBars("005930", ordinary.tradingDateKst, fetcher)).resolves.toMatchObject([{ date: ordinary.tradingDateKst, close: 110 }]);
+    await expect(fetchKrxDailyCloses("005930", date, fetcher, 1)).resolves.toEqual([{ date, close: 105 }]);
+  });
+
   it("KRX 필드 결측·오류값에 통합 종가로 대체하지 않고 중복·불완전 페이지를 거절한다", () => {
     for (const value of [undefined, null, "", "N/A", "0", -1]) expect(() => parseKrxDailyPage({ hasNext: false, items: [{ tradingDateKst: "2026-11-02", closingPrice: "230000", regularMarketClosingPrice: value }] }, "2026-11-02")).toThrow("KRX 정규장 종가 없음");
     const item = { tradingDateKst: "2026-11-02", regularMarketClosingPrice: "229000" };

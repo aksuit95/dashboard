@@ -1,5 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import { atomicJson } from "@/lib/atomic-json";
+import { krxCloseTime } from "@/config/market-calendar";
 import { minerviniUniverseIds, minerviniUniverses, type MinerviniUniverse } from "@/config/minervini";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
 import { fetchMinerviniSnapshot, minerviniSnapshotVersion, type MinerviniSnapshot } from "./minervini";
@@ -15,13 +17,22 @@ export function validateMinerviniPublication(value: unknown): Publication {
     const snapshot = data.snapshots[universe];
     if (!snapshot) continue;
     const spec = minerviniUniverses[universe];
-    if (snapshot.version !== minerviniSnapshotVersion || snapshot.priceBasis !== "KRX_REGULAR_CLOSE" || snapshot.universe !== universe || !/^\d{4}-\d{2}-\d{2}$/.test(snapshot.asOf) || !Number.isFinite(Date.parse(snapshot.fetchedAt)) || !Array.isArray(snapshot.rows) || snapshot.universeSize < spec.minSize || snapshot.universeSize > spec.maxSize || snapshot.rows.length !== snapshot.universeSize || new Set(snapshot.rows.map(row => row.code)).size !== snapshot.rows.length) throw new Error(`${universe} 미너비니 KRX 스냅샷 검증 실패`);
+    if (snapshot.version !== minerviniSnapshotVersion || snapshot.priceBasis !== "KRX_REGULAR_CLOSE" || snapshot.universe !== universe || !/^\d{4}-\d{2}-\d{2}$/.test(snapshot.asOf) || krxCloseTime(snapshot.asOf) !== "15:30" || !Number.isFinite(Date.parse(snapshot.fetchedAt)) || !Array.isArray(snapshot.rows) || snapshot.universeSize < spec.minSize || snapshot.universeSize > spec.maxSize || snapshot.rows.length !== snapshot.universeSize || new Set(snapshot.rows.map(row => row.code)).size !== snapshot.rows.length) throw new Error(`${universe} 미너비니 KRX 스냅샷 검증 실패`);
   }
   return data;
 }
 
 export async function readMinerviniPublication(file = minerviniPublicationPath): Promise<Publication | null> {
-  try { return validateMinerviniPublication(JSON.parse(await fs.readFile(file, "utf8"))); }
+  try {
+    const data = JSON.parse(await fs.readFile(file, "utf8")) as Publication;
+    if (data.version === 1 && data.snapshots) {
+      for (const universe of minerviniUniverseIds) {
+        const snapshot = data.snapshots[universe];
+        if (snapshot && snapshot.version < minerviniSnapshotVersion && snapshot.priceBasis === "KRX_REGULAR_CLOSE") delete data.snapshots[universe];
+      }
+    }
+    return validateMinerviniPublication(data);
+  }
   catch (error) { if ((error as NodeJS.ErrnoException).code === "ENOENT") return null; throw error; }
 }
 
@@ -29,6 +40,7 @@ export async function readPublishedMinervini(universe: MinerviniUniverse, now = 
   let expectedDate: string;
   try { expectedDate = minerviniSession(now); }
   catch (error) { return { snapshot: null, stale: true, expectedDate: null, error: (error as Error).message }; }
+  if (krxCloseTime(expectedDate) !== "15:30") return { snapshot: null, stale: true, expectedDate, error: `${expectedDate} KRX 15:30 종가 결측` };
   const publication = await readMinerviniPublication(file);
   const candidate = publication?.snapshots[universe];
   const snapshot = candidate && candidate.asOf <= expectedDate ? candidate : null;
@@ -38,6 +50,7 @@ export async function readPublishedMinervini(universe: MinerviniUniverse, now = 
 
 export async function exportMinerviniPublication(file = minerviniPublicationPath, now = new Date(), collect = fetchMinerviniSnapshot) {
   const asOf = minerviniSession(now);
+  if (krxCloseTime(asOf) !== "15:30") return { asOf, changed: false, ok: true, errors: [] };
   const previous = await readMinerviniPublication(file);
   const snapshots = { ...previous?.snapshots };
   const errors: string[] = [];
@@ -55,10 +68,7 @@ export async function exportMinerviniPublication(file = minerviniPublicationPath
   }
   if (changed) {
     const publication = validateMinerviniPublication({ version: 1, snapshots });
-    await fs.mkdir(path.dirname(file), { recursive: true });
-    const temporary = `${file}.${process.pid}.tmp`;
-    try { await fs.writeFile(temporary, JSON.stringify(publication) + "\n", { flag: "wx" }); await fs.rename(temporary, file); }
-    finally { await fs.unlink(temporary).catch(() => undefined); }
+    await atomicJson(file, publication);
   }
   return { asOf, changed, ok: errors.length === 0, errors };
 }

@@ -1,3 +1,4 @@
+import { fetchQuoteJson } from "./fetch-quote-json";
 import { proxyNames, type ProxyNameConfig, type ProxyRange, type ProxyVenue } from "@/config/proxy";
 
 /**
@@ -62,8 +63,6 @@ export type CandleBook = {
   unit: "KRW" | "USD";
   candles: Candle[];
 };
-
-const UA = "Mozilla/5.0";
 
 export function parseDecimal(value: unknown): number | null {
   if (typeof value === "number" && Number.isFinite(value)) return value;
@@ -309,16 +308,6 @@ export function parseHyperliquidCandles(payload: unknown): Candle[] {
 
 type FetchLike = typeof fetch;
 
-async function getJson(fetchImpl: FetchLike, url: string, init?: RequestInit): Promise<unknown> {
-  const response = await fetchImpl(url, {
-    ...init,
-    signal: AbortSignal.timeout(8000),
-    headers: { accept: "application/json", "user-agent": UA, ...init?.headers },
-  });
-  if (!response.ok) throw new Error(String(response.status));
-  return response.json();
-}
-
 async function attempt<T>(work: () => Promise<T | null>): Promise<{ data: T | null; error?: string }> {
   try {
     const data = await work();
@@ -343,9 +332,9 @@ function fundingHours(payload: unknown): Map<string, number> {
 
 async function loadBinance(fetchImpl: FetchLike, symbol: string, intervalHours: number | null): Promise<PerpQuote | null> {
   const [premium, ticker, openInterest] = await Promise.all([
-    getJson(fetchImpl, `https://fapi.binance.com/fapi/v1/premiumIndex?symbol=${symbol}`),
-    getJson(fetchImpl, `https://fapi.binance.com/fapi/v1/ticker/24hr?symbol=${symbol}`),
-    getJson(fetchImpl, `https://fapi.binance.com/fapi/v1/openInterest?symbol=${symbol}`).catch(() => null),
+    fetchQuoteJson(fetchImpl, `https://fapi.binance.com/fapi/v1/premiumIndex?symbol=${symbol}`),
+    fetchQuoteJson(fetchImpl, `https://fapi.binance.com/fapi/v1/ticker/24hr?symbol=${symbol}`),
+    fetchQuoteJson(fetchImpl, `https://fapi.binance.com/fapi/v1/openInterest?symbol=${symbol}`).catch(() => null),
   ]);
   return parseBinancePerp({ symbol, premium, ticker, openInterest, fundingIntervalHours: intervalHours });
 }
@@ -376,14 +365,14 @@ const rangePlan: Record<ProxyRange, { binanceInterval: string; binanceLimit: num
 
 export async function loadProxyBoard(fetchImpl: FetchLike = fetch, now = new Date()): Promise<ProxyBoard> {
   const [fxUpbit, fxNaver, hyperliquid, fundingInfo] = await Promise.all([
-    attempt(() => getJson(fetchImpl, "https://api.upbit.com/v1/ticker?markets=KRW-USDT").then(parseUpbitUsdt)),
-    attempt(() => getJson(fetchImpl, "https://m.stock.naver.com/front-api/marketIndex/prices?category=exchange&reutersCode=FX_USDKRW&page=1").then(parseNaverFxClose)),
-    attempt(() => getJson(fetchImpl, "https://api.hyperliquid.xyz/info", {
+    attempt(() => fetchQuoteJson(fetchImpl, "https://api.upbit.com/v1/ticker?markets=KRW-USDT").then(parseUpbitUsdt)),
+    attempt(() => fetchQuoteJson(fetchImpl, "https://m.stock.naver.com/front-api/marketIndex/prices?category=exchange&reutersCode=FX_USDKRW&page=1").then(parseNaverFxClose)),
+    attempt(() => fetchQuoteJson(fetchImpl, "https://api.hyperliquid.xyz/info", {
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify({ type: "metaAndAssetCtxs", dex: "xyz" }),
     })),
-    attempt(() => getJson(fetchImpl, "https://fapi.binance.com/fapi/v1/fundingInfo")),
+    attempt(() => fetchQuoteJson(fetchImpl, "https://fapi.binance.com/fapi/v1/fundingInfo")),
   ]);
   const intervals = fundingHours(fundingInfo.data);
 
@@ -404,7 +393,7 @@ async function loadName(
   intervals: Map<string, number>,
 ): Promise<ProxyNameQuote> {
   const [naver, binance] = await Promise.all([
-    attempt(() => getJson(fetchImpl, `https://m.stock.naver.com/api/stock/${name.code}/basic`).then((payload) => parseNaverProxyQuote(payload, now))),
+    attempt(() => fetchQuoteJson(fetchImpl, `https://m.stock.naver.com/api/stock/${name.code}/basic`).then((payload) => parseNaverProxyQuote(payload, now))),
     attempt(() => loadBinance(fetchImpl, name.binanceSymbol, intervals.get(name.binanceSymbol) ?? null)),
   ]);
   const hyper = parseHyperliquidPerp(hyperliquidPayload, name.hyperliquidCoin);
@@ -440,18 +429,18 @@ export async function loadProxyCandles(
     const url = plan.naverKind === "minute"
       ? `https://api.stock.naver.com/chart/domestic/item/${name.code}/minute?startDateTime=${seoulStamp(start)}&endDateTime=${seoulStamp(now)}`
       : `https://api.stock.naver.com/chart/domestic/item/${name.code}/day?startDateTime=${seoulStamp(start).slice(0, 8)}000000&endDateTime=${seoulStamp(now).slice(0, 8)}235959`;
-    const candles = parseNaverCandles(await getJson(fetchImpl, url));
+    const candles = parseNaverCandles(await fetchQuoteJson(fetchImpl, url));
     return { unit: "KRW", candles: plan.bucketSec ? bucketCandles(candles, plan.bucketSec) : candles };
   }
   if (venue === "binance") {
-    const candles = parseBinanceKlines(await getJson(
+    const candles = parseBinanceKlines(await fetchQuoteJson(
       fetchImpl,
       `https://fapi.binance.com/fapi/v1/klines?symbol=${name.binanceSymbol}&interval=${plan.binanceInterval}&limit=${plan.binanceLimit}`,
     ));
     return { unit: "USD", candles };
   }
   const end = now.getTime();
-  const candles = parseHyperliquidCandles(await getJson(fetchImpl, "https://api.hyperliquid.xyz/info", {
+  const candles = parseHyperliquidCandles(await fetchQuoteJson(fetchImpl, "https://api.hyperliquid.xyz/info", {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify({

@@ -2,7 +2,7 @@
 import { DataFreshness } from "@/components/DataFreshness";
 
 import { useEffect, useMemo, useState } from "react";
-import { CALENDAR_YEAR } from "@/config/market-calendar";
+import { KR_CALENDAR_YEARS } from "@/config/market-calendar";
 import { MARKETS, calendarNote, daySessions, localDate, marketStatus, remainingText, shiftDate, timeText, zonedTime, type Phase, type TradingSession } from "@/lib/market/market-hours";
 
 const tones: Record<Phase, string> = { overnight: "#22d3ee", pre: "#38bdf8", regular: "#34d399", after: "#a78bfa", auction: "#fbbf24", closing: "#fb923c" };
@@ -111,10 +111,10 @@ export function MarketHoursBoard() {
     <details className="rounded-xl border border-white/10 px-5 py-4 text-xs text-zinc-400">
       <summary className="cursor-pointer text-zinc-300">시간표 기준 및 반영 범위</summary>
       <div className="mt-4 space-y-2 leading-relaxed">
-        <p>PC 시각과 거래 일정으로 계산하는 세션 시계입니다. {CALENDAR_YEAR}년 주말·공휴일·미국 본장 조기폐장을 반영하며, 미국 서머타임은 뉴욕 시간대로 자동 전환합니다. 임시 휴장·거래정지 등 실시간 거래소 상태는 연결하지 않습니다.</p>
+        <p>PC 시각과 거래 일정으로 계산하는 세션 시계입니다. 국내 {KR_CALENDAR_YEARS.join("·")}년 거래 일정과 미국 캘린더의 휴장·조기폐장을 반영합니다. 미국 서머타임은 뉴욕 시간대로 자동 전환합니다. 임시 휴장·거래정지 등 실시간 거래소 상태는 연결하지 않습니다.</p>
         <p>KRX: 09:00–15:30 정규장(15:20부터 종가 동시호가), 15:40–16:00 시간외종가, 16:00–20:00 애프터마켓. 시가 단일가 주문접수는 08:30부터이며 장전 시간외종가와 겹칩니다.</p>
         <p>NXT: 08:00–08:50 프리마켓, 09:00:30–15:20 메인마켓, 15:30–16:00 종가매매, 16:00–20:00 애프터마켓. 거래 가능한 종목은 시장별로 다릅니다.</p>
-        <p>미국: 뉴욕 04:00–09:30 프리마켓, 09:30–16:00 본장, 16:00–20:00 애프터마켓. 시간외는 Nasdaq 기준이며 증권사별 지원 시간이 다릅니다. 조기폐장일의 시간외는 별도 공지 확인이 필요합니다. 수능일 등 미확인 특별 일정은 확인 필요로 표시합니다.</p>
+        <p>미국: 뉴욕 04:00–09:30 프리마켓, 09:30–16:00 본장, 16:00–20:00 애프터마켓. 시간외는 Nasdaq 기준이며 증권사별 지원 시간이 다릅니다. 조기폐장일의 시간외는 별도 공지 확인이 필요합니다. 특별 운영일에는 확인된 KRX 정규장 시간을 표시합니다.</p>
         <p>미국 주간거래는 Blue Ocean ATS의 뉴욕 일–목 20:00부터 다음 날 04:00까지를 표시합니다. 다음 날 미국 거래일을 기준으로 휴장 여부를 판단하므로 한국 월요일 낮에는 열리고 토요일 낮에는 열리지 않습니다. 공휴일 밤에도 다음 거래일이 정상 운영일이면 다음 날 주간거래가 표시됩니다. 실제 주문 가능 시간은 이용 증권사 기준을 확인하세요.</p>
         <p><a className="underline hover:text-white" href="https://my.blueocean-tech.io/faq/how-does-blue-oceanats-operate" target="_blank" rel="noreferrer">Blue Ocean ATS 운영시간·거래일 기준</a> · <a className="underline hover:text-white" href="https://blueocean-tech.io/trading-updates/" target="_blank" rel="noreferrer">ATS 휴장 일정</a></p>
         <p className="pt-1">기준 확인: 2026-11-02 · <a className="underline hover:text-white" href="https://www.kbsec.com/go.able?idt=20260904&linkcd=s060901010000&seq=10010298" target="_blank" rel="noreferrer">KRX·NXT 개편 안내</a> · <a className="underline hover:text-white" href="https://www.myasset.com/myasset/static/trading/TR_1608001_T1.jsp?forcetm=w&gnbHide=" target="_blank" rel="noreferrer">국내 거래시간</a> · <a className="underline hover:text-white" href="https://nasdaqtrader.com/Trader.aspx?id=Calendar" target="_blank" rel="noreferrer">미국 거래 캘린더</a> · <a className="underline hover:text-white" href="https://www.nasdaq.com/market-activity/stock-market-holiday-schedule" target="_blank" rel="noreferrer">미국 거래시간</a> · <a className="underline hover:text-white" href="https://www.kasi.re.kr/kor/post/newsMaterial/32031" target="_blank" rel="noreferrer">한국 공휴일</a></p>

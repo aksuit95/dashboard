@@ -100,7 +100,7 @@ export async function GET(request: Request) {
     if (session.state === "closed") {
       return baselineDate
         ? await closingArchive({ ...session, baselineDate }, saved, now, untilBoundary, includeLocal)
-        : cached({ ...saved, radar: null, warning: "직전 거래일의 KRX 정규장 비교 종가를 확인할 수 없습니다." }, ttl);
+        : cached({ ...saved, day: null, radar: null, warning: "직전 거래일 KRX 15:30 비교 종가가 결측입니다." }, ttl);
     }
 
     if (day && baselineDate && day.baselineDate === baselineDate) {
@@ -119,7 +119,7 @@ export async function GET(request: Request) {
         }
         warning = rebuilt.warning;
       } else {
-        warning = "직전 거래일의 KRX 정규장 비교 종가를 확인할 수 없습니다.";
+        warning = "직전 거래일 KRX 15:30 비교 종가가 결측입니다.";
       }
     }
 

@@ -1,3 +1,4 @@
+import { readKrxRows } from "./krx-response";
 import type { MinerviniUniverse } from "@/config/minervini";
 import { minerviniUniverses } from "@/config/minervini";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
@@ -24,9 +25,7 @@ export function krxDate(raw: unknown): string {
   return date;
 }
 function rows(data: Row, key = "output"): Row[] {
-  const result = data[key];
-  if (!Array.isArray(result) || !result.length || result.some(r => !r || typeof r !== "object")) throw new Error("KRX 통계 데이터 없음 · 인증 또는 발표 시각 확인 필요");
-  return result as Row[];
+  return readKrxRows(data, key, "KRX 통계 데이터 없음 · 인증 또는 발표 시각 확인 필요");
 }
 function sorted<T extends { date: string }>(points: T[]): T[] {
   if (new Set(points.map(p => p.date)).size !== points.length) throw new Error("KRX 날짜 중복");

@@ -4,7 +4,7 @@ import { krxCloseTime } from "@/config/market-calendar";
 import type { MarketLiveArchiveResponse } from "@/lib/market/market-live-archive";
 import { krxClient } from "@/lib/sources/krx-client";
 import { readSectorPublication } from "@/lib/sources/sector-publication";
-import { atomicJson } from "@/lib/financials/source";
+import { atomicJson } from "@/lib/atomic-json";
 import { readMarketCaps } from "@/lib/valuation/market-caps";
 import { collectNaverSectorCaps } from "@/lib/sources/naver-sector-data";
 

@@ -13,6 +13,7 @@ import tempfile
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
+from ..krx_calendar import LATE_CLOSES
 from .model import PRICE, VERSION, build, normalize, price_basis
 from .sources import KST, ROOT, Source, completed_day, known_calendar, number
 
@@ -144,14 +145,9 @@ def collect(args, config):
         if requested > end:
             raise ValueError("Requested session is not completed")
         end = requested
-    # A fixed KRX 15:30 contract deliberately blocks unverified special sessions.
-    year, holidays, uncertain = known_calendar()
-    # KRX confirmed the 2026 CSAT session closed at 16:30.
-    uncertain = uncertain - {"2026-11-19"}
-    # 2025 CSAT: KRX equity session closed at 16:30, outside the fixed
-    # 15:30 contract. Preserve the session, but not its close as a 15:30 price.
-    uncertain = uncertain | {"2025-11-13"}
-    if end.year != year or end.weekday() >= 5 or end.isoformat() in holidays | uncertain:
+    years, holidays, uncertain = known_calendar()
+    uncertain = uncertain - LATE_CLOSES
+    if end.year not in years or end.weekday() >= 5 or end.isoformat() in holidays | uncertain:
         raise ValueError("Requested date is not a verified regular KRX session")
     period_days = getattr(args, "period_days", 365)
     if not 30 <= period_days <= 365:
@@ -177,10 +173,10 @@ def collect(args, config):
         index[day] = value
     if not index or max(index) != end.isoformat():
         raise ValueError("Latest completed session index not published; keep previous JSON")
-    # Detect missing index dates against the reviewed calendar for its covered year.
+    # Detect missing index dates across all reviewed years in the requested range.
     d = start
     while d <= end:
-        if d.year == year and d.weekday() < 5 and d.isoformat() not in holidays:
+        if d.year in years and d.weekday() < 5 and d.isoformat() not in holidays:
             if d.isoformat() not in uncertain and d.isoformat() not in index:
                 raise ValueError("Index missing a verified KRX session: " + d.isoformat())
         d += timedelta(days=1)

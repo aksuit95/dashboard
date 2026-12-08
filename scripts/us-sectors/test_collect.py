@@ -13,19 +13,27 @@ class CollectorTest(unittest.TestCase):
         self.assertEqual(collector.classify('Semiconductors', 'Technology', 'NVDA'), '반도체')
         self.assertEqual(collector.classify('Industrial Machinery', 'Technology', 'ASML'), '반도체 장비')
         self.assertEqual(collector.classify('Biotechnology', 'Health Care', 'AMGN'), '제약·바이오')
-    def test_session_completes_at_regular_close(self):
-        before = collector.eastern(datetime(2026,11,10,20,59,tzinfo=timezone.utc))
-        after = collector.eastern(datetime(2026,11,10,21,10,tzinfo=timezone.utc))
-        self.assertFalse(collector.is_completed_session('2026-11-10', before))
-        self.assertTrue(collector.is_completed_session('2026-11-10', after))
-        self.assertTrue(collector.is_completed_session('2026-11-09', before))
     def test_expected_session_uses_us_holidays_and_close(self):
-        calendar = 'export const CALENDAR_YEAR = 2026; export const US_HOLIDAYS: Record<string, string> = { "2026-11-26": "Thanksgiving" };'
-        self.assertEqual(collector.expected_session(collector.eastern(datetime(2026,11,12,21,10,tzinfo=timezone.utc)), calendar), '2026-11-12')
-        self.assertEqual(collector.expected_session(collector.eastern(datetime(2026,11,12,20,59,tzinfo=timezone.utc)), calendar), '2026-11-11')
-        self.assertEqual(collector.expected_session(collector.eastern(datetime(2026,11,26,21,10,tzinfo=timezone.utc)), calendar), '2026-11-25')
-        self.assertEqual(collector.expected_session(collector.eastern(datetime(2026,11,29,21,10,tzinfo=timezone.utc)), calendar), '2026-11-27')
-        with self.assertRaises(ValueError): collector.expected_session(collector.eastern(datetime(2027,1,4,22,tzinfo=timezone.utc)), calendar)
+        calendar = collector.read_us_market_calendar()
+        cases = {
+            '2026-11-12T21:00:00': '2026-11-12',
+            '2026-11-12T20:59:59': '2026-11-11',
+            '2026-11-26T21:10:00': '2026-11-25',
+            '2026-11-27T17:59:59': '2026-11-25',
+            '2026-11-27T18:00:00': '2026-11-27',
+            '2026-11-29T21:10:00': '2026-11-27',
+            '2027-01-01T22:00:00': '2026-12-31',
+            '2027-01-04T20:59:59': '2026-12-31',
+            '2027-01-04T21:00:00': '2027-01-04',
+            '2027-11-26T18:00:00': '2027-11-26',
+        }
+        for utc_time, expected in cases.items():
+            with self.subTest(utc_time=utc_time):
+                clock = collector.eastern(datetime.fromisoformat(utc_time).replace(tzinfo=timezone.utc))
+                self.assertEqual(collector.latest_completed_session(clock, calendar).isoformat(), expected)
+        with self.assertRaises(ValueError):
+            collector.latest_completed_session(collector.eastern(datetime(2028, 1, 4, 22, tzinfo=timezone.utc)), calendar)
+
     def test_us_daylight_transition(self):
         self.assertEqual(collector.eastern(datetime(2026,3,8,6,59,tzinfo=timezone.utc)).utcoffset().total_seconds(), -18000)
         self.assertEqual(collector.eastern(datetime(2026,3,8,7,0,tzinfo=timezone.utc)).utcoffset().total_seconds(), -14400)

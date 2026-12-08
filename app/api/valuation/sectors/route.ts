@@ -1,4 +1,5 @@
 import { isMinerviniUniverse } from "@/config/minervini";
+import { krxCloseTime } from "@/config/market-calendar";
 import { resolveSectorDate, sectorDateRange, sectorPublicationClock } from "@/lib/market/sector-date";
 import { readSectorPublication } from "@/lib/sources/sector-publication";
 import { readIndexPublication } from "@/lib/sources/sector-index";
@@ -21,8 +22,10 @@ export async function GET(request: Request) {
   const snapshot = publication.snapshots[universe][session];
   if (!snapshot) return Response.json({ error: "선택한 거래일의 배포 데이터가 없습니다." }, { status: 404 });
   const indices = await readIndexPublication().catch(() => null);
-  const indexDaily = indices?.series[universe]?.[session] ?? null;
+  const standardClose = krxCloseTime(session) === "15:30";
+  const index = indices?.series[universe]?.[session];
+  const indexDaily = standardClose && index && krxCloseTime(index.previousDate) === "15:30" ? index : null;
   const caps = await readSectorCaps().catch(() => null);
-  const marketCaps = matchingCaps(snapshot.rows, caps?.dates[session]);
-  return Response.json({ snapshot, indexDaily, marketCaps, marketCapsPriceTime: caps?.priceTimeByDate?.[session] ?? null, stale: false, expectedDate: session, error: null, ...range, requestedDate: date ?? range.latestDate, publishedAt: publication.publishedAt }, { headers: { "Cache-Control": "no-store" } });
+  const marketCaps = standardClose ? matchingCaps(snapshot.rows, caps?.dates[session]) : {};
+  return Response.json({ snapshot, indexDaily, marketCaps, marketCapsPriceTime: standardClose ? caps?.priceTimeByDate?.[session] ?? null : null, stale: publication.needsRefresh === true, expectedDate: session, error: standardClose ? (publication.needsRefresh ? "KRX 15:30 기준 등락률 재수집을 기다리고 있습니다." : null) : `${session} KRX 15:30 종가는 결측입니다.`, ...range, requestedDate: date ?? range.latestDate, publishedAt: publication.publishedAt }, { headers: { "Cache-Control": "no-store" } });
 }

@@ -57,7 +57,7 @@ def run(end=None, now=None, only=None, treasury_now=False):
     except ValueError: start = end.replace(year=end.year-5, day=28)
     query_start = start
     stamp = now.isoformat()
-    close_basis = 'KRX 정규장 ' + ('16:30' if end.isoformat() == '2026-11-19' else '15:30') + ' KST'
+    close_basis = 'KRX 정규장 ' + session.close_time(end.isoformat()) + ' KST'
     sources = {
       'kospi': ('KRX 정보데이터시스템', close_basis, lambda: (krx.collect(query_start,end,'KOSPI',ROOT), stamp)),
       'kosdaq': ('KRX 정보데이터시스템', close_basis, lambda: (krx.collect(query_start,end,'KOSDAQ',ROOT), stamp)),
@@ -94,7 +94,7 @@ def run(end=None, now=None, only=None, treasury_now=False):
             if incremental:
                 old_points = json.loads(datafile.read_text(encoding='utf-8'))
                 old_meta = json.loads(metafile.read_text(encoding='utf-8'))
-                old_basis = ('KRX 정규장 ' + ('16:30' if old_meta.get('asOf') == '2026-11-19' else '15:30') + ' KST') if name in ('kospi','kosdaq') else basis
+                old_basis = ('KRX 정규장 ' + session.close_time(old_meta.get('asOf')) + ' KST') if name in ('kospi','kosdaq') else basis
                 if old_meta.get('source') != source or old_meta.get('basis') != old_basis or not old_points:
                     raise ValueError('검증된 기존 이력이 없어 증분 수집 불가')
                 validate(old_points, dt.date.fromisoformat(old_points[0]['date']), target, allow_zero=treasury)

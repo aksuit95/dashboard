@@ -1,3 +1,4 @@
+import { rejectUnauthorizedCron } from "@/lib/cron-auth";
 import { getDb } from "@/lib/db/client";
 import { collectInvestorDaily } from "@/lib/sources/investor-flow-daily";
 
@@ -5,8 +6,8 @@ export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 export const maxDuration = 300;
 export async function GET(request: Request) {
-  const secret = process.env.CRON_SECRET;
-  if (!secret || request.headers.get("authorization") !== `Bearer ${secret}`) return Response.json({ error: "Unauthorized" }, { status: 401 });
+  const unauthorized = rejectUnauthorizedCron(request);
+  if (unauthorized) return unauthorized;
   try {
     const result = await collectInvestorDaily(getDb());
     return Response.json(result, { status: result.ok ? 200 : 503 });

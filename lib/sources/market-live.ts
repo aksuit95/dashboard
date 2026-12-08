@@ -1,8 +1,8 @@
-import { isKrxCashIndexSource } from "@/lib/sources/naver-cash-index";
+import { readKrxCashIndexPublication } from "./krx-cash-index-publication";
 import { minerviniUniverseIds, minerviniUniverses } from "@/config/minervini";
 import { classifySector } from "@/config/sectors";
 import { latestDataTime } from "@/lib/format";
-import { KR_CSAT_2026, krxCloseTime } from "@/config/market-calendar";
+import { krxCloseTime } from "@/config/market-calendar";
 import { hasMarketLiveClosingBasis, marketLiveTradingWindow, resolveMarketLiveSession } from "@/lib/market/market-live-session";
 import {
   MARKET_LIVE_POLL_MS, MARKET_LIVE_STALE_MS, krxCloseVerification, marketLiveChange, marketLiveIndexExtremes, marketLiveSymbols, summarizeMarketLiveStocks,
@@ -42,26 +42,14 @@ function numberField(value: unknown) {
 }
 
 async function publishedIndexClose(symbol: MarketLiveSymbol, date: string) {
-  const file = path.join(process.cwd(), "public/data/market-indicators-live", symbol.toLowerCase());
-  try {
-    const [points, metadata] = await Promise.all([
-      readFile(`${file}.json`, "utf8").then(JSON.parse) as Promise<{ date: string; value: unknown }[]>,
-      readFile(`${file}.meta.json`, "utf8").then(JSON.parse),
-    ]);
-    if (metadata?.status !== "ok" || !isKrxCashIndexSource(metadata.source) ||
-        typeof metadata.asOf !== "string" || metadata.asOf < date || metadata.basis !== `KRX 정규장 ${krxCloseTime(metadata.asOf)} KST`) return null;
-    const value = points.find(point => point.date === date)?.value;
-    return typeof value === "number" && Number.isFinite(value) && value > 0
-      ? { value, fetchedAt: typeof metadata.fetchedAt === "string" ? metadata.fetchedAt : null }
-      : null;
-  } catch {
-    return null;
-  }
+  const publication = await readKrxCashIndexPublication(symbol).catch(() => null);
+  const point = publication?.points.find(row => row.date === date);
+  return point && publication ? { value: point.value, fetchedAt: publication.fetchedAt } : null;
 }
 
 async function collectCloses(symbol: MarketLiveSymbol, date: string): Promise<MarketCloses> {
   const publishedCaps = readMarketCaps().catch(() => null);
-  if (date === KR_CSAT_2026) {
+  if (krxCloseTime(date) !== "15:30") {
     const [index, caps] = await Promise.all([publishedIndexClose(symbol, date), publishedCaps]);
     const stocks = new Map<string, number>();
     const marketCaps = new Map<string, number>();
@@ -73,7 +61,6 @@ async function collectCloses(symbol: MarketLiveSymbol, date: string): Promise<Ma
         if (cap != null) marketCaps.set(code, cap);
       }
     }
-    // The sector publication supplies the same dated close when the latest caps have rolled forward.
     return {
       index: index?.value ?? null, stocks, marketCaps,
       fetchedAt: latestDataTime([index?.fetchedAt, stocks.size ? caps?.fetchedAt : null]),
@@ -213,11 +200,12 @@ async function collectBoard(session: Session): Promise<MarketLiveBoardData> {
   const indexFeed = marketLiveSymbols.map(symbol => fetchNaverLiveIndex(symbol, date, openAt, closeAt, Date.now()));
   const previousCloses = marketLiveSymbols.map(symbol => loadCloses(symbol, baselineDate));
   const standardClose = hasMarketLiveClosingBasis(date, closeAt);
+  const stockCloseAvailable = standardClose && krxCloseTime(date) === "15:30";
   const finalCloses = state === "closed"
     ? Promise.all(marketLiveSymbols.map(symbol => loadCloses(symbol, standardClose ? date : null)))
     : Promise.resolve([]);
   const membership = loadMarketLiveMembers(date, publication);
-  const savedClose = state === "closed" && standardClose ? loadSavedClose(date, baselineDate).catch(() => null) : Promise.resolve(null);
+  const savedClose = state === "closed" && stockCloseAvailable ? loadSavedClose(date, baselineDate).catch(() => null) : Promise.resolve(null);
   const stockFeed = membership.then(async ({ members }) => {
     const at = Date.now();
     if (state === "closed") {
@@ -239,7 +227,7 @@ async function collectBoard(session: Session): Promise<MarketLiveBoardData> {
     for (const row of (baselineDate && saved?.snapshots[universe][baselineDate]?.rows) || []) {
       if (row.price != null && !closeByCode.has(row.code)) closeByCode.set(row.code, row.price);
     }
-    const snapshot = state === "closed" && standardClose ? saved?.snapshots[universe][date] : undefined;
+    const snapshot = state === "closed" && stockCloseAvailable ? saved?.snapshots[universe][date] : undefined;
     for (const row of snapshot?.rows ?? []) {
       if (row.price != null && !final[i].stocks.has(row.code)) savedFinal.set(row.code, row.price);
     }
@@ -262,7 +250,7 @@ async function collectBoard(session: Session): Promise<MarketLiveBoardData> {
     const isClosed = state === "closed";
     const price = isClosed ? final[i].index : live.price;
     const asOf = isClosed ? price == null ? null : closedStamp : live.asOf;
-    const base = previous[i].index ?? (baselineDate && baselineDate !== KR_CSAT_2026 && live.previousDate === baselineDate ? live.previousClose : null);
+    const base = previous[i].index ?? (baselineDate && live.previousDate === baselineDate ? live.previousClose : null);
     const changePct = marketLiveChange(price, base ?? undefined);
     const points = isClosed ? live.points.filter(point => Date.parse(point.time) < closeAt) : live.points;
     if (isClosed && price != null) points.push({ time: closedStamp, value: price });
@@ -272,7 +260,7 @@ async function collectBoard(session: Session): Promise<MarketLiveBoardData> {
     };
   });
   let regularCloses: Awaited<ReturnType<typeof loadMarketLiveRegularCloses>> | undefined;
-  if (state === "closed" && standardClose && baselineDate) {
+  if (state === "closed" && stockCloseAvailable && baselineDate) {
     const missing = members.filter(({ code }) => !confirmedClosePrices.has(code) && !closingByCode.has(code)).map(({ code }) => code);
     const baselineWindow = krxCloseTime(baselineDate) === "15:30" ? marketLiveTradingWindow(baselineDate) : null;
     const baselineMissing = baselineWindow ? members.filter(({ code }) => !closeByCode.has(code)).map(({ code }) => code) : [];
@@ -287,7 +275,7 @@ async function collectBoard(session: Session): Promise<MarketLiveBoardData> {
     }
   }
   const regularCloseUpdates: string[] = [];
-  const quotes = state === "closed" ? members.flatMap(member => {
+  const quotes = state === "closed" ? (stockCloseAvailable ? members : []).flatMap(member => {
     const closing = closingByCode.get(member.code);
     const fallback = regularCloses?.get(member.code);
     const price = confirmedClosePrices.get(member.code) ?? closing?.price ?? fallback?.price;
@@ -306,9 +294,10 @@ async function collectBoard(session: Session): Promise<MarketLiveBoardData> {
       : "검증된 KRX 정규장 종가를 확인할 수 없습니다.");
   }
   if (state === "open" && indexes.some(index => index.asOf && now - Date.parse(index.asOf) > MARKET_LIVE_STALE_MS)) warnings.push("일부 지수 시세 수신이 90초 이상 지연됐습니다.");
-  if (state === "closed" && standardClose && summary.breadth.compared < members.length) warnings.push(`KRX 정규장 종가 비교 가능 ${summary.breadth.compared}/${members.length}종목`);
+  if (state === "closed" && stockCloseAvailable && summary.breadth.compared < members.length) warnings.push(`KRX 정규장 종가 비교 가능 ${summary.breadth.compared}/${members.length}종목`);
   if (state !== "closed" && members.length && !summary.breadth.compared) warnings.push("최근 체결가와 직전 KRX 종가를 함께 확인한 종목이 없습니다.");
-  if (!baselineDate) warnings.push("비교에 필요한 직전 거래일 KRX 정규장 종가를 확인할 수 없습니다.");
+  if (!baselineDate) warnings.push("비교에 필요한 직전 거래일 KRX 15:30 종가가 결측입니다.");
+  if (state === "closed" && krxCloseTime(date) !== "15:30") warnings.push(date + " 종목 비교용 KRX 15:30 종가가 결측입니다.");
   const collectedAt = new Date(now).toISOString();
   const updatedAt = state === "closed"
     ? latestDataTime([...final.map(result => result.fetchedAt), ...publishedCloseUpdates, ...regularCloseUpdates, closingSnapshot?.collectedAt])
@@ -327,5 +316,3 @@ export function loadMarketLiveBoard(now = Date.now()) {
   boardCache = entry;
   return entry.result;
 }
-import { readFile } from "node:fs/promises";
-import path from "node:path";

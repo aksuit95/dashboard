@@ -1,4 +1,5 @@
-import { readFile } from "node:fs/promises";
+import { localDate } from "@/lib/market/market-hours";
+import { readJsonPublication } from "@/lib/read-json-publication";
 import path from "node:path";
 import { krxCloseTime } from "@/config/market-calendar";
 import type { IndexDay, Point } from "@/lib/market/market-liquidity";
@@ -48,7 +49,7 @@ function validateSeries(data: Partial<LiquidityPublication>, keys: readonly (key
     if (series.check && (!Number.isFinite(Date.parse(series.check.at)) || (series.check.error !== null && typeof series.check.error !== "string"))) {
       throw new Error(`배포용 시장지표 조회 시각 오류 · ${key}`);
     }
-    const collectionDay = new Date(Date.parse(series.collectedAt) + 9 * 3_600_000).toISOString().slice(0, 10);
+    const collectionDay = localDate(Date.parse(series.collectedAt));
     let previous = "";
     for (const point of series.value) {
       const row = point as unknown as Record<string, unknown>;
@@ -85,19 +86,12 @@ export function validateKofiaPublication(value: unknown): KofiaPublication {
   return data;
 }
 
-function readPublication<T>(file: string, validate: (value: unknown) => T): Promise<T | null> {
-  return readFile(file, "utf8").then(text => validate(JSON.parse(text))).catch(error => {
-    if ((error as NodeJS.ErrnoException).code === "ENOENT") return null;
-    throw error;
-  });
-}
-
 export function readKofiaPublication(file = kofiaPublicationPath) {
-  return readPublication(file, validateKofiaPublication);
+  return readJsonPublication(file, validateKofiaPublication);
 }
 
 export function readBaseLiquidityPublication(file = liquidityPublicationPath) {
-  return readPublication(file, validateLiquidityPublication);
+  return readJsonPublication(file, validateLiquidityPublication);
 }
 
 export async function readLiquidityPublication(): Promise<LiquidityPublication | null> {

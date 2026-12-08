@@ -2,7 +2,7 @@ import { DataFreshness } from "@/components/DataFreshness";
 import { PageHeader } from "@/components/PageHeader";
 import { StockRadarBoard } from "@/components/StockRadarBoard";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
-import { radarCloseTime } from "@/lib/stock-radar/krx";
+import { krxCloseTime } from "@/config/market-calendar";
 import { readStockRadar } from "@/lib/stock-radar/publication";
 
 export const dynamic = "force-dynamic";
@@ -13,7 +13,7 @@ export default async function StockRadarPage() {
   let stale = true;
   try {
     const expected = reviewedCloseSession(new Date(), 0);
-    if (radarCloseTime(expected) !== "15:30") notice = `${expected} 특별 운영일의 KRX 15:30 종가는 결측입니다.`;
+    if (krxCloseTime(expected) !== "15:30") notice = `${expected} 특별 운영일의 KRX 15:30 종가는 결측입니다.`;
     else if (snapshot?.asOf !== expected) notice = `${expected} 기준 자료가 아직 게시되지 않았습니다.`;
     else {
       stale = false;

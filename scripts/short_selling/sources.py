@@ -6,11 +6,9 @@ import io
 import math
 import re
 import time
-from datetime import date, datetime, timedelta, timezone
-from pathlib import Path
+from datetime import date, time as local_time
 
-KST = timezone(timedelta(hours=9))
-ROOT = Path(__file__).resolve().parents[2]
+from ..krx_calendar import KST, ROOT, completed_session, reviewed_calendar as known_calendar
 
 
 class KrxPriceNotPublished(ValueError):
@@ -159,28 +157,5 @@ class Source:
         records(frame, ["종가", "거래대금"])
         return {"rows": len(frame), "columns": list(frame.columns)}
 
-def known_calendar():
-    """Share the repository's explicitly reviewed calendar, including uncertain dates."""
-    text = (ROOT / "config/market-calendar.ts").read_text(encoding="utf-8")
-    year = int(re.search(r"CALENDAR_YEAR = (\d{4})", text)[1])
-    holidays = text.split("export const KR_HOLIDAYS", 1)[1].split("};", 1)[0]
-    uncertain = text.split("export const KR_UNCONFIRMED", 1)[1].split("};", 1)[0]
-    return year, set(re.findall(r'"(\d{4}-\d{2}-\d{2})"', holidays)), set(re.findall(r'"(\d{4}-\d{2}-\d{2})"', uncertain))
-
-
 def completed_day(now=None):
-    now = now or datetime.now(KST)
-    year, holidays, uncertain = known_calendar()
-    day = now.date()
-    cutoff = (16, 30) if day.isoformat() == "2026-11-19" else (15, 30)
-    if (now.hour, now.minute) < cutoff:
-        day -= timedelta(days=1)
-    for _ in range(20):
-        if day.year != year:
-            raise ValueError("Reviewed KRX calendar must be updated")
-        if day.isoformat() in uncertain and day.isoformat() != "2026-11-19":
-            raise ValueError("Unverified exceptional KRX session: " + day.isoformat())
-        if day.weekday() < 5 and day.isoformat() not in holidays:
-            return day
-        day -= timedelta(days=1)
-    raise ValueError("No completed session in reviewed calendar")
+    return completed_session(now, cutoff=local_time(15, 30))

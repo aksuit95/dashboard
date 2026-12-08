@@ -1,5 +1,7 @@
-import { mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
+import { atomicJson } from "@/lib/atomic-json";
+import { krxCloseTime } from "@/config/market-calendar";
 import { minerviniUniverseIds } from "@/config/minervini";
 import { localDate } from "@/lib/market/market-hours";
 import type { MarketLiveArchiveFrame, MarketLiveArchiveResponse } from "@/lib/market/market-live-archive";
@@ -52,7 +54,7 @@ export function readMarketLivePublication(date: string): PublishedArchive | null
       saved.radar?.date !== date || saved.radar.baselineDate !== baseline || saved.radar.live !== false) {
     throw new Error("저장된 KRX 섹터 기록의 기준을 확인할 수 없습니다.");
   }
-  return saved;
+  return krxCloseTime(baseline) === "15:30" ? saved : null;
 }
 
 export async function marketLiveReplayNames(date?: string): Promise<Map<string, string>> {
@@ -68,7 +70,7 @@ export async function readSharedMarketLiveArchive(date?: string, includeLocal = 
   const local = includeLocal ? readMarketLiveArchive(date, undefined, await marketLiveReplayNames(date)) : { dates: [], day: null };
   const dates = [...new Set([...local.dates, ...publishedDates()])].sort().reverse();
   const selected = date ?? dates[0];
-  const day = local.day?.date === selected ? local.day : selected ? readMarketLivePublication(selected)?.day ?? null : null;
+  const day = local.day?.date === selected && local.day && krxCloseTime(local.day.baselineDate) === "15:30" ? local.day : selected ? readMarketLivePublication(selected)?.day ?? null : null;
   return { dates, day };
 }
 
@@ -83,7 +85,7 @@ export async function exportMarketLivePublication(directory: string, now = Date.
   if (!date) return null;
   const published = readMarketLivePublication(date);
   const { day } = readMarketLiveArchive(date, archiveFile, await marketLiveReplayNames(date));
-  if (!day) return null;
+  if (!day || krxCloseTime(day.baselineDate) !== "15:30") return null;
   const current = readMarketLiveRotationFrame(date, day.baselineDate, 0, now, archiveFile);
   if (!current) return null;
   const closingSnapshot = validMarketLiveClose(readMarketLiveClose(date, archiveFile), date, day.baselineDate) ??
@@ -93,10 +95,7 @@ export async function exportMarketLivePublication(directory: string, now = Date.
     radar: buildMarketLiveRadar(date, day.baselineDate, current, false, archiveFile),
     closingSnapshot,
   };
-  mkdirSync(directory, { recursive: true });
   const file = path.join(directory, `${date}.json`);
-  const temporary = `${file}.${process.pid}.tmp`;
-  writeFileSync(temporary, JSON.stringify(snapshot) + "\n", { flag: "wx" });
-  renameSync(temporary, file);
+  await atomicJson(file, snapshot);
   return file;
 }

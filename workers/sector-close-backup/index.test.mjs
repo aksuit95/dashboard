@@ -46,6 +46,20 @@ describe("regular-close backup dispatch", () => {
     expect(fetcher).toHaveBeenCalledTimes(2);
   });
 
+  it("checks a reviewed 2027 session and defers the unconfirmed opening day", async () => {
+    const jan4 = Date.parse("2027-01-04T16:20:00+09:00");
+    const jan5 = Date.parse("2027-01-05T16:20:00+09:00");
+    const fetcher = githubFixture({ dates: ["2027-01-05"] });
+    await expect(checkSectorClose(env, jan4, fetcher, jan4)).resolves.toEqual({
+      result: "calendar_unverified", date: "2027-01-04",
+    });
+    expect(fetcher).not.toHaveBeenCalled();
+    await expect(checkSectorClose(env, jan5, fetcher, jan5)).resolves.toMatchObject({
+      result: "already_published", date: "2027-01-05",
+    });
+    expect(didDispatch(fetcher)).toBe(false);
+  });
+
   it("rechecks publication if the branch advances", async () => {
     const fetcher = githubFixture({ moved: true, dates: ["2026-11-30", "2026-12-02"] });
     await expect(run(fetcher)).resolves.toMatchObject({ result: "already_published" });

@@ -1,25 +1,25 @@
-import { US_EARLY_CLOSE, US_HOLIDAYS, US_TREASURY_HOLIDAYS } from "@/config/market-calendar";
-import { localDate, shiftDate, zonedTime } from "@/lib/market/market-hours";
+import { KR_HOLIDAYS, krxCloseReadyAt, US_HOLIDAYS, US_TREASURY_HOLIDAYS } from "@/config/market-calendar";
+import { localDate, shiftDate, usRegularCloseAt, zonedTime } from "@/lib/market/market-hours";
 
-/** 마지막으로 지난 서울 16:00 갱신 시점. 장중·주말에는 직전 평일 종가까지만 허용한다. */
+export { usRegularCloseAt } from "@/lib/market/market-hours";
+
+function isKrxWeekday(date: string): boolean {
+  const weekday = new Date(date + "T12:00:00Z").getUTCDay();
+  return weekday !== 0 && weekday !== 6 && !KR_HOLIDAYS[date];
+}
+
+/** Latest KRX close eligible for the normal afternoon refresh. */
 export function closeDate(now = new Date()): string {
-  const seoul = new Date(now.getTime() + 9 * 60 * 60 * 1000);
-  if (seoul.getUTCHours() * 60 + seoul.getUTCMinutes() < 16 * 60) seoul.setUTCDate(seoul.getUTCDate() - 1);
-  while (seoul.getUTCDay() === 0 || seoul.getUTCDay() === 6) seoul.setUTCDate(seoul.getUTCDate() - 1);
-  return seoul.toISOString().slice(0, 10);
+  let date = localDate(now.getTime());
+  while (!isKrxWeekday(date) || now.getTime() < krxCloseReadyAt(date)) date = shiftDate(date, -1);
+  return date;
 }
 
 export function nextCloseDelay(now = new Date()): number {
-  const seoul = new Date(now.getTime() + 9 * 60 * 60 * 1000);
-  const next = new Date(Date.UTC(seoul.getUTCFullYear(), seoul.getUTCMonth(), seoul.getUTCDate(), 7, 0));
-  if (next.getTime() <= now.getTime()) next.setUTCDate(next.getUTCDate() + 1);
-  while (next.getUTCDay() === 0 || next.getUTCDay() === 6) next.setUTCDate(next.getUTCDate() + 1);
-  return next.getTime() - now.getTime();
+  let date = localDate(now.getTime());
+  while (!isKrxWeekday(date) || now.getTime() >= krxCloseReadyAt(date)) date = shiftDate(date, 1);
+  return krxCloseReadyAt(date) - now.getTime();
 }
-export function usRegularCloseAt(date: string): number {
-  return zonedTime(date, US_EARLY_CLOSE.has(date) ? 780 : 960, "America/New_York");
-}
-
 function isUsSession(date: string): boolean {
   const weekday = new Date(`${date}T12:00:00Z`).getUTCDay();
   return weekday !== 0 && weekday !== 6 && !US_HOLIDAYS[date];

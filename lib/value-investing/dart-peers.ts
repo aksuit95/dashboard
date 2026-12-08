@@ -1,6 +1,8 @@
+import { localDate } from "@/lib/market/market-hours";
 import fs from "node:fs/promises";
 import path from "node:path";
-import { atomicJson, corpCodes, DartApiError, dartRequest } from "@/lib/financials/source";
+import { atomicJson } from "@/lib/atomic-json";
+import { corpCodes, DartApiError, dartRequest } from "@/lib/financials/source";
 import { dartFetch } from "@/lib/events/dart-earnings";
 import { valueUniverse } from "@/config/value-investing";
 import type { ApiAccount } from "./dart-api";
@@ -27,7 +29,7 @@ async function cachedJson<T>(file: string, fetchValue: () => Promise<T>, maxAgeM
 
 export async function collectPeerFilings(code: string, corpCode: string, now: Date, key: string, options: CollectionOptions = {}): Promise<PeerFilings> {
   if (!/^\d{8}$/.test(corpCode)) throw new Error("DART 고유번호 미확인");
-  const today = new Date(now.getTime() + 9 * 3600000).toISOString().slice(0, 10).replaceAll("-", "");
+  const today = localDate(now.getTime()).replaceAll("-", "");
   const listFile = path.join(root, code, today + "-filings.json");
   const filings = await cachedJson(listFile, async () => {
     if (options.cachedOnly) throw new Error("저장된 DART 정기공시 목록 없음");

@@ -1,12 +1,11 @@
+import { rejectUnauthorizedCron } from "@/lib/cron-auth";
 import { loadDailyFearGreed } from "@/lib/sources/fear-greed-daily";
 
 export const dynamic = "force-dynamic";
 
 export async function GET(request: Request) {
-  const secret = process.env.CRON_SECRET;
-  if (!secret || request.headers.get("authorization") !== `Bearer ${secret}`) {
-    return Response.json({ error: "Unauthorized" }, { status: 401 });
-  }
+  const unauthorized = rejectUnauthorizedCron(request);
+  if (unauthorized) return unauthorized;
   try {
     const board = await loadDailyFearGreed();
     return Response.json({

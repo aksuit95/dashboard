@@ -1,3 +1,4 @@
+import { localDate } from "@/lib/market/market-hours";
 import { unstable_cache } from "next/cache";
 import { latestDataTime } from "@/lib/format";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
@@ -29,10 +30,6 @@ const foreignFutures = cached("foreign-futures", collectForeignFutures);
 const volatility = cached("volatility", collectVolatilityIndex);
 const putCall = cached("put-call", (date, volume) => collectPutCall({ date, optionVolume: Number(volume) }), 86_400);
 
-function kstDay(now: Date) {
-  return new Date(now.getTime() + 9 * 3_600_000).toISOString().slice(0, 10);
-}
-
 function usePublication() {
   return process.env.NODE_ENV === "production" || process.env.VERCEL === "1";
 }
@@ -47,7 +44,7 @@ function publishedKofia<T extends Dated>(name: string, series: PublishedSeries<T
 }
 
 export async function loadLiquidityFunds(now: Date) {
-  const through = kstDay(now), from = dateBefore(through, 400);
+  const through = localDate(now.getTime()), from = dateBefore(through, 400);
   if (usePublication()) {
     const saved = await readKofiaPublication() ?? await readBaseLiquidityPublication();
     const expected = kofiaReleaseWindow(now)?.expected;
@@ -58,7 +55,7 @@ export async function loadLiquidityFunds(now: Date) {
 }
 
 export async function loadEquityFunds(now: Date) {
-  const through = kstDay(now), from = dateBefore(through, 400), balanceFrom = dateBefore(through, 100);
+  const through = localDate(now.getTime()), from = dateBefore(through, 400), balanceFrom = dateBefore(through, 100);
   if (usePublication()) {
     const saved = await readKofiaPublication() ?? await readBaseLiquidityPublication();
     const expected = kofiaReleaseWindow(now)?.expected;

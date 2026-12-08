@@ -1,3 +1,5 @@
+import { localDate } from "@/lib/market/market-hours";
+
 export function latestDataTime(values: readonly (string | null | undefined)[]) {
   let latest: string | null = null;
   let latestTime = -Infinity;
@@ -60,10 +62,5 @@ export function formatWhen(iso: string | null): string {
 }
 
 export function seoulToday(now = new Date()): string {
-  return new Intl.DateTimeFormat("en-CA", {
-    timeZone: "Asia/Seoul",
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-  }).format(now);
+  return localDate(now.getTime());
 }

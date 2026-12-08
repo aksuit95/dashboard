@@ -1,3 +1,4 @@
+import { localDate, timeText } from "@/lib/market/market-hours";
 import { addDays, seoulDate, type MarketEvent } from "./calendar";
 
 export const SHOWMYTRADES_URL = "https://showmytrades.com/api/public/calendar/v1?currency=USD&impact=high,medium&days=30";
@@ -18,9 +19,8 @@ export function parseShowMyTrades(payload: unknown, now: Date): { events: Market
     if (!["scheduled", "moved", "tentative"].includes(raw.status)) throw new Error("알 수 없는 일정 상태입니다");
     const epoch = Date.parse(raw.time);
     if (!Number.isFinite(epoch) || !/(Z|[+-]\d{2}:\d{2})$/i.test(raw.time)) throw new Error("시간대가 있는 발표 시각이 필요합니다");
-    const local = new Date(epoch + 9 * 3600000).toISOString();
     const tentative = raw.status === "tentative" || raw.confidence === "sources_disagree";
-    events.push({ id:`smt-${raw.id}`, date:local.slice(0,10), time:local.slice(11,16), country:"US", category:"매크로", title:raw.title,
+    events.push({ id:`smt-${raw.id}`, date:localDate(epoch), time:timeText(epoch), country:"US", category:"매크로", title:raw.title,
       detail:[raw.status === "moved" ? "일정 변경됨" : "", typeof raw.period === "string" && raw.period ? `대상 기간 ${raw.period}` : "", tentative ? "제공처 일정 미확정 · 원문 확인 필요" : ""].filter(Boolean).join(" · ") || "시장 영향도 높음",
       source:SHOWMYTRADES_PAGE, sourceName:"ShowMyTrades", tentative, forecast:value(raw.forecast), actual:value(raw.actual), previous:value(raw.previous) });
   }

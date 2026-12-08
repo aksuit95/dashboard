@@ -1,3 +1,4 @@
+import { localDate } from "@/lib/market/market-hours";
 import { minerviniUniverseIds, type MinerviniUniverse } from "@/config/minervini";
 import type { AppDatabase } from "@/lib/db/client";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
@@ -29,7 +30,7 @@ export function readInvestorDaily(db: AppDatabase, universe: MinerviniUniverse, 
 export async function collectInvestorDaily(db: AppDatabase, now = new Date(), retryFailed = false, recoverPreviousSession = false) {
   initInvestorDaily(db);
   const asOf = minerviniSession(now);
-  const today = new Date(now.getTime() + 9 * 3600000).toISOString().slice(0, 10);
+  const today = localDate(now.getTime());
   if (asOf !== today && !recoverPreviousSession) return { ok: true, skipped: true, asOf };
   // A completed top-ten run needs one more claim for the new stock scope on the same date.
   db.prepare(`DELETE FROM investor_flow_daily_runs

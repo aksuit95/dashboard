@@ -1,3 +1,4 @@
+import { localDate } from "@/lib/market/market-hours";
 import { metricLabels, type Evidence, type FinancialReport, type Metric } from "./types";
 
 export type DartAccount = { rcept_no: string; reprt_code: string; bsns_year: string; corp_code: string; sj_div: string; account_id: string; account_nm: string; thstrm_amount?: string; thstrm_add_amount?: string; currency: string };
@@ -55,7 +56,7 @@ export function parseFinancialReport(rows: DartAccount[], input: { corpCode: str
   if (!rows.length || !/^\d{14}$/.test(receipt) || rows.some(r => r.corp_code !== input.corpCode || r.bsns_year !== String(input.year) || r.reprt_code !== codes[input.quarter] || r.rcept_no !== receipt)) throw new Error("DART 재무제표 회사·기간·접수번호 불일치");
   if (rows.some(r => ["BS", "CF", "IS", "CIS"].includes(r.sj_div) && r.currency !== "KRW")) throw new Error("원화 외 재무제표는 환산 검증이 필요합니다.");
   const filedAt = `${receipt.slice(0, 4)}-${receipt.slice(4, 6)}-${receipt.slice(6, 8)}`;
-  if (filedAt > new Date(input.now.getTime() + 9 * 3600000).toISOString().slice(0, 10)) throw new Error("미래 공시가 응답에 포함됐습니다.");
+  if (filedAt > localDate(input.now.getTime())) throw new Error("미래 공시가 응답에 포함됐습니다.");
   const values = {} as FinancialReport["values"], evidence: FinancialReport["evidence"] = {}, warnings: string[] = [];
   for (const metric of Object.keys(metricLabels) as Metric[]) {
     const map = mappings[metric];

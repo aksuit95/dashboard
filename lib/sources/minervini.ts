@@ -1,8 +1,9 @@
 import { type MinerviniBar, type MinerviniStock, screenMinervini } from "@/lib/market/minervini";
 import { minerviniUniverses, type MinerviniUniverse } from "@/config/minervini";
+import { krxCloseTime } from "@/config/market-calendar";
 import { fetchKrxDailyBars } from "@/lib/sources/krx-daily-prices";
 
-export const minerviniSnapshotVersion = 4;
+export const minerviniSnapshotVersion = 5;
 export type MinerviniSnapshot = { version: number; priceBasis: "KRX_REGULAR_CLOSE"; universe?: MinerviniUniverse; asOf: string; fetchedAt: string; membershipAt: string; universeSize: number; rankedSize: number; rows: ReturnType<typeof screenMinervini> };
 type FetchLike = typeof fetch;
 
@@ -64,6 +65,7 @@ export async function fetchIndexMembers(universe: MinerviniUniverse, fetchImpl: 
 }
 
 export async function fetchMinerviniSnapshot(asOf: string, fetchImpl: FetchLike = fetch, now = new Date(), universe: MinerviniUniverse = "kospi200"): Promise<MinerviniSnapshot> {
+  if (krxCloseTime(asOf) !== "15:30") throw new Error(`${asOf} KRX 15:30 종가 결측`);
   const stocks = await fetchIndexMembers(universe, fetchImpl);
   const inputs: { stock: MinerviniStock; bars: MinerviniBar[] }[] = [];
   // Bound parallel connections while collecting 360 completed KRX sessions per member.

@@ -1,9 +1,8 @@
-import { KR_CSAT_2026 } from "@/config/market-calendar";
+import { krxCloseReadyAt } from "@/config/market-calendar";
 import { reviewedCloseSession as minerviniSession } from "./reviewed-close-session";
 
 export function sectorPublicationClock(date: string): Date {
-  const hour = date === KR_CSAT_2026 ? "07:30" : "07:00";
-  return new Date(date + "T" + hour + ":00Z");
+  return new Date(krxCloseReadyAt(date));
 }
 
 export function sectorDateRange(now = new Date()) {

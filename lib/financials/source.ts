@@ -1,8 +1,11 @@
+import { localDate } from "@/lib/market/market-hours";
 import fs from "node:fs/promises";
+import { atomicJson } from "@/lib/atomic-json";
 import path from "node:path";
-import { inflateRawSync, crc32 } from "node:zlib";
+import { readDartZipMembers } from "@/lib/dart/zip";
 import { fetchIndexMembers } from "@/lib/sources/minervini";
-import { marketCapCloseTime, readMarketCaps, type ValuationMarketCaps } from "@/lib/valuation/market-caps";
+import { krxCloseTime } from "@/config/market-calendar";
+import { readMarketCaps, type ValuationMarketCaps } from "@/lib/valuation/market-caps";
 import { classifyFinancial, parseFinancialReport, type DartAccount } from "./parse";
 import { metricLabels, type FinancialCompany, type FinancialPublication, type FinancialUniverse } from "./types";
 
@@ -11,22 +14,6 @@ const cacheRoot = path.join(process.cwd(), "tmp", "financial-cache-v1");
 export const financialPublicationPath = path.join(root, "board.json");
 export type { FinancialUniverse } from "./types";
 export function financialPath(universe: FinancialUniverse) { return universe === "kospi200" ? financialPublicationPath : path.join(root, "kosdaq150.json"); }
-export async function atomicJson(file: string, value: unknown) {
-  await fs.mkdir(path.dirname(file), { recursive: true });
-  const tmp = `${file}.${process.pid}.tmp`;
-  try {
-    await fs.writeFile(tmp, JSON.stringify(value) + "\n", { flag: "wx" });
-    // Windows scanners/readers can briefly hold the destination open. Never delete the last good file.
-    for (let attempt = 0; ; attempt++) {
-      try { await fs.rename(tmp, file); break; }
-      catch (e) {
-        if (attempt >= 6 || !["EPERM", "EBUSY", "EACCES"].includes((e as NodeJS.ErrnoException).code ?? "")) throw e;
-        await new Promise(resolve => setTimeout(resolve, 100 * (attempt + 1)));
-      }
-    }
-  }
-  finally { await fs.unlink(tmp).catch(() => undefined); }
-}
 export async function readFinancialPublication(file = financialPublicationPath): Promise<FinancialPublication | null> {
   let parsed: FinancialPublication;
   try { parsed = JSON.parse(await fs.readFile(file, "utf8")); }
@@ -39,36 +26,21 @@ export async function readFinancialPublication(file = financialPublicationPath):
       if (r.currency !== "KRW" || !["CFS", "OFS"].includes(r.scope) || !r.values || Object.keys(metricLabels).some(k => !(k in r.values)) || Object.values(r.values).some(n => n !== null && !Number.isFinite(n))) throw new Error("재무 수치 검증 오류");
       if (![1, 2, 3, 4].includes(r.quarter) || r.periodEnd !== `${r.year}-${["03-31", "06-30", "09-30", "12-31"][r.quarter - 1]}` || !/^\d{14}$/.test(r.receipt) || !Number.isFinite(Date.parse(r.fetchedAt))) throw new Error("재무기간·접수번호 검증 오류");
     }
-    if (c.market && (c.market.exchange !== "KRX" || c.market.priceTime !== marketCapCloseTime(c.market.date).slice(0, 5) || !/^\d{4}-\d{2}-\d{2}$/.test(c.market.date) || !Number.isFinite(c.market.close) || c.market.close <= 0 || !Number.isFinite(c.market.marketCap) || c.market.marketCap <= 0)) throw new Error("KRX 가격 기준 검증 오류");
+    if (c.market && (c.market.exchange !== "KRX" || c.market.priceTime !== krxCloseTime(c.market.date) || !/^\d{4}-\d{2}-\d{2}$/.test(c.market.date) || !Number.isFinite(c.market.close) || c.market.close <= 0 || !Number.isFinite(c.market.marketCap) || c.market.marketCap <= 0)) throw new Error("KRX 가격 기준 검증 오류");
+    if (c.market && krxCloseTime(c.market.date) !== "15:30") c.market = null;
   }
   return parsed;
 }
 
-/** Read only the expected XML member, in memory. Never extract arbitrary ZIP paths. */
 export function extractCorpXml(zip: Buffer): string {
-  if (zip.length > 20_000_000) throw new Error("DART 고유번호 ZIP 크기 초과");
-  let end = -1;
-  for (let i = zip.length - 22; i >= Math.max(0, zip.length - 65557); i--) if (zip.readUInt32LE(i) === 0x06054b50) { end = i; break; }
-  if (end < 0) throw new Error("DART 고유번호 ZIP 형식 오류");
-  let offset = zip.readUInt32LE(end + 16);
-  const count = zip.readUInt16LE(end + 10);
-  for (let i = 0; i < count; i++) {
-    if (offset + 46 > zip.length || zip.readUInt32LE(offset) !== 0x02014b50) throw new Error("ZIP 디렉터리 오류");
-    const nameLength = zip.readUInt16LE(offset + 28), extra = zip.readUInt16LE(offset + 30), comment = zip.readUInt16LE(offset + 32);
-    const name = zip.subarray(offset + 46, offset + 46 + nameLength).toString("utf8");
-    if (name.toUpperCase() === "CORPCODE.XML") {
-      const method = zip.readUInt16LE(offset + 10), packed = zip.readUInt32LE(offset + 20), size = zip.readUInt32LE(offset + 24), local = zip.readUInt32LE(offset + 42), crc = zip.readUInt32LE(offset + 16);
-      if (size > 80_000_000 || (zip.readUInt16LE(offset + 8) & 1) || local + 30 > zip.length || zip.readUInt32LE(local) !== 0x04034b50) throw new Error("ZIP 멤버 검증 오류");
-      const start = local + 30 + zip.readUInt16LE(local + 26) + zip.readUInt16LE(local + 28);
-      if (start + packed > zip.length) throw new Error("ZIP 멤버 범위 오류");
-      const bytes = zip.subarray(start, start + packed);
-      const output = method === 0 ? bytes : method === 8 ? inflateRawSync(bytes, { maxOutputLength: 80_000_000 }) : null;
-      if (!output || output.length !== size || crc32(output) !== crc) throw new Error("ZIP 압축·무결성 검증 실패");
-      return output.toString("utf8");
-    }
-    offset += 46 + nameLength + extra + comment;
-  }
-  throw new Error("DART 고유번호 XML 없음");
+  const members = readDartZipMembers(zip, {
+    label: "DART 고유번호",
+    include: name => name.toUpperCase() === "CORPCODE.XML",
+    maxUnpackedBytes: 80_000_000,
+  });
+  const xml = members.next().value;
+  if (!xml) throw new Error("DART 고유번호 XML 없음");
+  return xml.toString("utf8");
 }
 export function parseCorpCodes(xml: string) {
   const entries = new Map<string, string>();
@@ -124,11 +96,12 @@ export async function corpCodes(refresh: boolean): Promise<Record<string, string
   });
 }
 export function reportRequests(now: Date) {
-  const kst = new Date(now.getTime() + 9 * 3600000), year = kst.getUTCFullYear();
+  const today = localDate(now.getTime());
+  const year = Number(today.slice(0, 4));
   const list: { year: number; quarter: 1 | 2 | 3 | 4 }[] = [];
   for (let y = year - 5; y < year; y++) list.push({ year: y, quarter: 4 });
   for (const y of [year - 1, year]) for (const q of [1, 2, 3] as const) {
-    if (`${y}-${["03-31", "06-30", "09-30"][q - 1]}` < kst.toISOString().slice(0, 10)) list.push({ year: y, quarter: q });
+    if (`${y}-${["03-31", "06-30", "09-30"][q - 1]}` < today) list.push({ year: y, quarter: q });
   }
   return list;
 }
@@ -155,7 +128,7 @@ async function collectReport(corpCode: string, year: number, quarter: 1 | 2 | 3 
 export function applyFinancialMarketCaps(publication: FinancialPublication, caps: ValuationMarketCaps | null): FinancialPublication {
   return { ...publication, companies: publication.companies.map(company => {
     const close = caps?.closes[company.code], marketCap = caps?.values[company.code];
-    const market = caps && close != null && marketCap != null ? { date: caps.asOf, exchange: "KRX" as const, priceTime: (caps.priceTime === "16:30 KST" ? "16:30" : "15:30") as "15:30" | "16:30", close, marketCap, fetchedAt: caps.fetchedAt } : null;
+    const market = caps?.priceTime === "15:30 KST" && krxCloseTime(caps.asOf) === "15:30" && close != null && marketCap != null ? { date: caps.asOf, exchange: "KRX" as const, priceTime: "15:30" as const, close, marketCap, fetchedAt: caps.fetchedAt } : null;
     return { ...company, market };
   }) };
 }
@@ -199,7 +172,7 @@ export async function collectFinancials(options: { universe?: FinancialUniverse;
       const ref = references.data?.stocks.find(s => s.code === member.code);
       if (ref && references.data) company.referenceFcf = { value: ref.values.fcf == null ? null : ref.values.fcf * 1e8, source: "QuantiWise E124260.M", compositionDate: references.data.compositionDate, sourceUpdatedAt: references.data.sourceUpdatedAt, definition: "기존 12개월 선행 조회표의 공급자 FCF. 상세 산식·예상기간 미검증. 공시 FCF와 혼합하지 않음" };
       const close = caps?.closes[member.code], marketCap = caps?.values[member.code];
-      if (caps && close != null && marketCap != null) company.market = { date: caps.asOf, exchange: "KRX", priceTime: caps.priceTime === "16:30 KST" ? "16:30" : "15:30", close, marketCap, fetchedAt: caps.fetchedAt };
+      if (caps?.priceTime === "15:30 KST" && krxCloseTime(caps.asOf) === "15:30" && close != null && marketCap != null) company.market = { date: caps.asOf, exchange: "KRX", priceTime: "15:30", close, marketCap, fetchedAt: caps.fetchedAt };
       else company.errors.push("KRX 종가·시가총액 저장 자료 없음");
       if (!company.corpCode) { company.errors.push("DART 고유번호 매핑 없음"); return company; }
       try {

@@ -1,5 +1,5 @@
 import type { AppDatabase } from "@/lib/db/client";
-import { CALENDAR_YEAR, KR_HOLIDAYS, KR_UNCONFIRMED } from "@/config/market-calendar";
+import { hasKrxCalendar, KR_HOLIDAYS, KR_UNCONFIRMED } from "@/config/market-calendar";
 
 type Row = Record<string, unknown>;
 export const krxOpenApiServices = {
@@ -49,7 +49,7 @@ export function openApiSessions(from: string, through: string): string[] {
   const dates: string[] = [];
   for (let i = 0; i < 366 && date.toISOString().slice(0, 10).replaceAll("-", "") <= through; i++, date.setUTCDate(date.getUTCDate() + 1)) {
     const iso = date.toISOString().slice(0, 10);
-    if (+iso.slice(0, 4) !== CALENDAR_YEAR) throw new Error("한국 거래 캘린더 업데이트 필요");
+    if (!hasKrxCalendar(iso)) throw new Error("한국 거래 캘린더 업데이트 필요");
     if (date.getUTCDay() === 0 || date.getUTCDay() === 6 || KR_HOLIDAYS[iso]) continue;
     if (KR_UNCONFIRMED[iso]) throw new Error(`${iso} 특별 운영시간 확인 필요`);
     dates.push(iso.replaceAll("-", ""));

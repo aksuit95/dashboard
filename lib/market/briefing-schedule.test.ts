@@ -21,6 +21,13 @@ describe("automatic briefing schedule", () => {
         .toMatchObject({ period: { end: "2026-11-20", base: "2026-11-13" } });
     }
   });
+  it("retains the verified daily and weekly reports during the New Year closure", () => {
+    const schedule = scheduledBriefings(new Date("2027-01-03T16:00:00+09:00"));
+    expect(schedule.map(item => [item.type, item.period.end])).toEqual([["daily", "2026-12-30"], ["weekly", "2026-12-30"]]);
+    expect(scheduledBriefings(new Date("2027-01-06T16:00:00+09:00"))[0]).toMatchObject({
+      type: "daily", period: { end: "2027-01-06", base: "2027-01-05" },
+    });
+  });
   it("keeps the regular-session timing on the 16:30 close date", () => {
     expect(scheduledBriefings(new Date("2026-11-18T07:00:00Z")).map(x => [x.type, x.period.end])).toEqual([["daily", "2026-11-18"], ["daily", "2026-11-17"], ["weekly", "2026-11-13"]]);
     expect(scheduledBriefings(new Date("2026-11-19T07:00:00Z")).find(x => x.type === "daily")?.period.end).toBe("2026-11-18");

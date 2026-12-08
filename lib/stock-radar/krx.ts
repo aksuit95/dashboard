@@ -15,11 +15,6 @@ export const radarHistoryLength = radarPeriods["52w"] + 1;
 export const radarCodePattern = /^[A-Z0-9]{6}$/;
 export const isoDatePattern = /^\d{4}-\d{2}-\d{2}$/;
 
-export function radarCloseTime(date: string) {
-  // The 2025 CSAT session can still fall inside the 252-session window.
-  return date === "2025-11-13" ? "16:30" : krxCloseTime(date);
-}
-
 function numeric(value: unknown) {
   if (typeof value !== "string" && typeof value !== "number") return NaN;
   const text = String(value).trim().replaceAll(",", "");

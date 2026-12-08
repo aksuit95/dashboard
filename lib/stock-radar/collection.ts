@@ -1,26 +1,24 @@
+import { krxCloseTime } from "@/config/market-calendar";
 import fs from "node:fs/promises";
 import path from "node:path";
-import { atomicJson } from "@/lib/financials/source";
+import { atomicJson } from "@/lib/atomic-json";
 import { localDate } from "@/lib/market/market-hours";
 import { createInvestorKrxWebQuery } from "@/lib/sources/investor-flow-krx-web";
 import { krxClient } from "@/lib/sources/krx-client";
 import { fetchKrxDailyCloses } from "@/lib/sources/krx-daily-prices";
 import { KrxOpenApiNoDataError, KrxOpenApiUnavailableError, requestKrxOpenApi } from "@/lib/sources/krx-openapi";
 import { fetchNaverKrxStockBatch, fetchNaverStockMinuteChart } from "@/lib/sources/naver-market-live";
-import { buildRadarSnapshot, isoDatePattern, marketCapFromNaverListedShares, parseNaverRadarQuote, parseRadarQuotes, parseRadarSecurities, radarCloseTime, radarHistoryLength, radarMarkets, type KrxRadarDay, type RadarSecurity } from "./krx";
+import { buildRadarSnapshot, isoDatePattern, marketCapFromNaverListedShares, parseNaverRadarQuote, parseRadarQuotes, parseRadarSecurities, radarHistoryLength, radarMarkets, type KrxRadarDay, type RadarSecurity } from "./krx";
+import { fetchKrxRadarQuotes, matchesKrxRadarBenchmark, radarBenchmarkCodes } from "./krx-quotes";
 import type { RadarMarket, RadarSnapshot } from "./model";
 
-const sources = {
-  KOSPI: { quotes: "sto/stk_bydd_trd", benchmark: "005930" },
-  KOSDAQ: { quotes: "sto/ksq_bydd_trd", benchmark: "086520" },
-} as const;
 type Benchmarks = Record<RadarMarket, Map<string, number | null>>;
 export const radarCacheDirectory = path.join(process.cwd(), "tmp", "stock-radar", "krx-v1");
 const queryKrxWeb = createInvestorKrxWebQuery(undefined, undefined, { allowInvalidRows: true });
 const webMarketIds = { KOSPI: "STK", KOSDAQ: "KSQ" } as const;
 
 function cachePath(date: string) {
-  return path.join(radarCacheDirectory, `${radarCloseTime(date).replace(":", "")}-${date}.json`);
+  return path.join(radarCacheDirectory, `${krxCloseTime(date).replace(":", "")}-${date}.json`);
 }
 
 function webMarketMatches(market: RadarMarket, value: unknown) {
@@ -50,7 +48,7 @@ export async function addMarketCapsToLegacyRadar(snapshot: RadarSnapshot): Promi
 
 async function collectBenchmarks(asOf: string): Promise<Benchmarks> {
   const read = async (market: RadarMarket) => {
-    const points = await fetchKrxDailyCloses(sources[market].benchmark, asOf, fetch, radarHistoryLength + 7);
+    const points = await fetchKrxDailyCloses(radarBenchmarkCodes[market], asOf, fetch, radarHistoryLength + 7);
     return new Map(points.map(point => [point.date, point.close]));
   };
   const [KOSPI, KOSDAQ] = await Promise.all([read("KOSPI"), read("KOSDAQ")]);
@@ -60,11 +58,11 @@ async function collectBenchmarks(asOf: string): Promise<Benchmarks> {
 function verifiedMarket(day: KrxRadarDay, market: RadarMarket, benchmarks: Benchmarks) {
   const current = day.markets?.[market];
   const reference = benchmarks[market].get(day.date);
-  return current && Object.keys(current).length >= 100 && reference != null && current[sources[market].benchmark]?.close === reference;
+  return current && Object.keys(current).length >= 100 && matchesKrxRadarBenchmark(market, current, reference);
 }
 
 async function collectOfficialDay(date: string, benchmarks: Benchmarks, useCache: boolean, allowVerifiedWeb = false): Promise<KrxRadarDay> {
-  const priceTime = radarCloseTime(date);
+  const priceTime = krxCloseTime(date);
   const file = cachePath(date);
   if (useCache) {
     try {
@@ -77,8 +75,7 @@ async function collectOfficialDay(date: string, benchmarks: Benchmarks, useCache
     }
   }
 
-  const get = async (market: RadarMarket) => parseRadarQuotes(await requestKrxOpenApi(sources[market].quotes, date.replaceAll("-", "")), market, date);
-  const [KOSPI, KOSDAQ] = await Promise.all([get("KOSPI"), get("KOSDAQ")]);
+  const [KOSPI, KOSDAQ] = await Promise.all(radarMarkets.map(market => fetchKrxRadarQuotes(market, date)));
   const day: KrxRadarDay = { date, source: "KRX_OPEN_API", priceTime, markets: { KOSPI, KOSDAQ } };
   for (const market of radarMarkets) {
     if (!verifiedMarket(day, market, benchmarks)) throw new Error(`${date} ${market} KRX ${priceTime} 종가 교차검증 실패`);
@@ -198,16 +195,16 @@ async function collectHistoricalDay(date: string, benchmarks: Benchmarks, useWeb
   try {
     return await collectOfficialDay(date, benchmarks, true, true);
   } catch (error) {
-    if (!useWebFallback || radarCloseTime(date) !== "15:30" || !(error instanceof KrxOpenApiUnavailableError)) throw error;
+    if (!useWebFallback || krxCloseTime(date) !== "15:30" || !(error instanceof KrxOpenApiUnavailableError)) throw error;
     return collectWebQuotes(date, benchmarks);
   }
 }
 
 export async function collectStockRadar(asOf: string, { force = false, useKrxWeb = false, useWebFallback = false } = {}) {
-  if (radarCloseTime(asOf) !== "15:30") throw new Error(`${asOf} 특별 운영일 KRX 15:30 종가 없음`);
+  if (krxCloseTime(asOf) !== "15:30") throw new Error(`${asOf} 특별 운영일 KRX 15:30 종가 없음`);
   const benchmarks = await collectBenchmarks(asOf);
   const dated = [...benchmarks.KOSPI.keys()];
-  const historyStart = dated.filter(date => radarCloseTime(date) === "15:30").at(-radarHistoryLength);
+  const historyStart = dated.filter(date => krxCloseTime(date) === "15:30").at(-radarHistoryLength);
   if (!historyStart) throw new Error("KRX 거래일 이력 부족");
   const dates = dated.filter(date => date >= historyStart);
   const kosdaqDates = [...benchmarks.KOSDAQ.keys()].filter(date => date >= historyStart);

@@ -79,20 +79,19 @@ describe("기초 종목 KRX 종가", () => {
     expect(board.names[0].changePct).toBeCloseTo(10);
     expect(board.names[0].products[0].price).toBe(100);
   });
-  it("특별 거래일 마감 후에는 KRX 16:30 정규장 종가와 전일 정규장 종가를 사용한다", async () => {
+  it("특별 거래일 마감 후에는 15:30 종가를 결측 처리한다", async () => {
     const board=await loadSingleStockBoard(fetcher([{tradingDateKst:"2026-11-19",regularMarketClosingPrice:"110"},{tradingDateKst:"2026-11-18",regularMarketClosingPrice:"100"}]),new Date("2026-11-19T16:30:00+09:00"));
-    expect(board.names[0]).toMatchObject({price:110,priceAsOf:"2026-11-19",priceBasis:"KRX_REGULAR_CLOSE"});
-    expect(board.names[0].changePct).toBeCloseTo(10);
+    expect(board.names[0]).toMatchObject({price:null,changePct:null,priceAsOf:"2026-11-19",priceBasis:"KRX_REGULAR_CLOSE"});
     expect(board.names[0].products[0].price).toBe(100);
   });
-  it("다음 거래일 15:30 종가를 수능일 16:30 종가와 비교한다", async () => {
+  it("다음 거래일 15:30 종가는 표시하되 수능일을 기준으로 등락률을 계산하지 않는다", async () => {
     const request = fetcher([
       { tradingDateKst: "2026-11-20", regularMarketClosingPrice: "110", closingPrice: "120" },
       { tradingDateKst: "2026-11-19", regularMarketClosingPrice: "100", closingPrice: "130" },
     ]);
     const board = await loadSingleStockBoard(request, new Date("2026-11-20T15:30:00+09:00"));
     expect(board.names[0]).toMatchObject({ price: 110, priceAsOf: "2026-11-20", priceBasis: "KRX_REGULAR_CLOSE" });
-    expect(board.names[0].changePct).toBeCloseTo(10);
+    expect(board.names[0].changePct).toBeNull();
   });
   it("기초 종목의 장중 시세가 없어도 ETF 시세는 표시한다", async () => {
     const board=await loadSingleStockBoard(fetcher([]),new Date("2026-11-20T10:00:00+09:00"));
@@ -105,6 +104,6 @@ describe("기초 종목 KRX 종가", () => {
       : Response.json({closePrice:"100",iNav:"100"}));
     const board=await loadSingleStockBoard(request,new Date("2026-11-20T10:00:01+09:00"));
     expect(board.names[0]).toMatchObject({price:110,changePct:null,priceBasis:"KRX_REGULAR_LIVE"});
-    expect(request.mock.calls.some(([url])=>String(url).includes("daily-prices"))).toBe(true);
+    expect(request.mock.calls.some(([url])=>String(url).includes("daily-prices"))).toBe(false);
   });
 });

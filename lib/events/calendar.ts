@@ -1,3 +1,5 @@
+import { localDate } from "@/lib/market/market-hours";
+
 export type MarketEvent = {
   id: string; date: string; time: string | null; country: "KR" | "US";
   category: "매크로" | "실적"; title: string; detail: string; source: string; sourceName: string; tentative?: boolean;
@@ -19,7 +21,7 @@ export const events: MarketEvent[] = [
 ];
 
 export function seoulDate(now: Date): string {
-  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).format(now);
+  return localDate(now.getTime());
 }
 export function addDays(date: string, days: number): string {
   const d = new Date(`${date}T00:00:00Z`);

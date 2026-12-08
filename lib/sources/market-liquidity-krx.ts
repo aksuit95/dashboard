@@ -1,6 +1,6 @@
-import { isKrxCashIndexSource } from "@/lib/sources/naver-cash-index";
+import { readKrxRows } from "./krx-response";
+import { readKrxCashIndexPublication } from "./krx-cash-index-publication";
 import { readFile } from "node:fs/promises";
-import path from "node:path";
 import { krxCloseTime } from "@/config/market-calendar";
 import type { IndexDay, IndexMarket, Point } from "@/lib/market/market-liquidity";
 import { krxDate, krxNumber, parseFuturesFlows } from "./investor-flow";
@@ -14,9 +14,7 @@ const daySession = { aggBasTpCd: "0" };
 const regular1530 = (date: string) => krxCloseTime(date) === "15:30";
 
 function rows(data: Row, key = "output"): Row[] {
-  const result = data[key];
-  if (!Array.isArray(result) || !result.length || result.some(row => !row || typeof row !== "object")) throw new Error("KRX 통계 자료 없음");
-  return result as Row[];
+  return readKrxRows(data, key, "KRX 통계 자료 없음");
 }
 
 function between<T extends { date: string }>(points: T[], from: string, through: string): T[] {
@@ -46,7 +44,6 @@ export async function collectCashIndex(market: IndexMarket, from: string, throug
 }
 
 export async function readPublishedCashIndex(market: IndexMarket, from: string, through: string): Promise<IndexDay[]> {
-  const base = path.join(process.cwd(), "public", "data", "market-indicators-live", market.toLowerCase());
   const universe = market === "KOSPI" ? "kospi200" : "kosdaq150";
   const turnoverFromPublication = readFile(investorPublicationPath, "utf8").then(raw => {
     const publication = validateInvestorPublication(JSON.parse(raw));
@@ -55,15 +52,11 @@ export async function readPublishedCashIndex(market: IndexMarket, from: string, 
     const saved = recent?.toss ? JSON.parse(recent.toss) : null;
     return saved?.market === market && !saved.turnoverError && Array.isArray(saved.turnover) ? saved.turnover as Point[] : [];
   }).catch(() => []);
-  const [prices, metadata, savedTurnover] = await Promise.all([
-    readFile(`${base}.json`, "utf8").then(text => JSON.parse(text) as Point[]),
-    readFile(`${base}.meta.json`, "utf8").then(text => JSON.parse(text)), turnoverFromPublication,
-  ]);
-  if (!isKrxCashIndexSource(metadata.source) || !/^KRX 정규장 (15:30|16:30) KST$/.test(metadata.basis) || !Array.isArray(prices) || metadata.asOf !== prices.at(-1)?.date) throw new Error("저장된 KRX 지수 종가 기준 확인 실패");
+  const [{ points }, savedTurnover] = await Promise.all([readKrxCashIndexPublication(market), turnoverFromPublication]);
   const turnover = new Map<string, number>();
   for (const point of savedTurnover) turnover.set(krxDate(point.date), nonNegative(point.value));
-  return between(prices.filter(point => regular1530(point.date)).map(point => ({
-    date: krxDate(point.date), close: positive(point.value), turnover: turnover.get(point.date) ?? null, marketCap: null,
+  return between(points.filter(point => regular1530(point.date)).map(point => ({
+    date: point.date, close: point.value, turnover: turnover.get(point.date) ?? null, marketCap: null,
   })), from, through);
 }
 

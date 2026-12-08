@@ -23,8 +23,12 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(str(completed_day(datetime(2026, 11, 8, 10, tzinfo=KST))), '2026-11-06')
         self.assertEqual(str(completed_day(datetime(2026, 11, 19, 16, 29, tzinfo=KST))), '2026-11-18')
         self.assertEqual(str(completed_day(datetime(2026, 11, 19, 16, 30, tzinfo=KST))), '2026-11-19')
+        self.assertEqual(str(completed_day(datetime(2027, 1, 1, 22, tzinfo=KST))), '2026-12-30')
+        self.assertEqual(str(completed_day(datetime(2027, 1, 5, 22, tzinfo=KST))), '2027-01-05')
+        with self.assertRaisesRegex(ValueError, '특별 운영시간'):
+            completed_day(datetime(2027, 1, 4, 22, tzinfo=KST))
         with self.assertRaises(ValueError):
-            completed_day(datetime(2027, 1, 5, 22, tzinfo=KST))
+            completed_day(datetime(2028, 1, 5, 22, tzinfo=KST))
 
     def test_null_and_zero_are_distinct(self):
         self.assertIsNone(number('-'))

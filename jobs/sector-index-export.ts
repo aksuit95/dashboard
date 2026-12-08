@@ -1,6 +1,6 @@
 import { loadEnv } from "@/lib/env";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
-import { atomicJson } from "@/lib/financials/source";
+import { atomicJson } from "@/lib/atomic-json";
 import { collectIndexPublication, indexPath, readIndexPublication } from "@/lib/sources/sector-index";
 async function main() {
   loadEnv();

@@ -7,7 +7,7 @@ import { krxClient } from "@/lib/sources/krx-client";
 import { KrxOpenApiNoDataError, requestKrxOpenApi } from "@/lib/sources/krx-openapi";
 import type { RadarSnapshot } from "./model";
 
-vi.mock("@/lib/financials/source", () => ({ atomicJson: vi.fn() }));
+vi.mock("@/lib/atomic-json", () => ({ atomicJson: vi.fn() }));
 vi.mock("@/lib/sources/krx-client", () => ({ krxClient: { query: vi.fn() } }));
 vi.mock("@/lib/sources/krx-daily-prices", () => ({ fetchKrxDailyCloses: vi.fn(), fetchKrxDailyObservations: vi.fn() }));
 vi.mock("@/lib/sources/krx-openapi", async importOriginal => ({

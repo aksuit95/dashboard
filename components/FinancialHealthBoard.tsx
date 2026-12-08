@@ -101,7 +101,7 @@ export function FinancialHealthBoard() {
       </div>
       <div className="text-xs leading-6 text-zinc-400">
         구성 확인 {kst(publication.membershipAt)} KST<br />
-        가격: {priceDates.length ? priceDates.join(", ") : "확보 실패"} · KRX 정규장 종가(통상 15:30, 2026-11-19은 16:30 KST). 기업 상세에 가격 수집 시각 별도 표시.<br />
+        가격: {priceDates.length ? priceDates.join(", ") : "확보 실패"} · KRX 15:30 정규장 종가. 기업 상세에 가격 수집 시각 별도 표시.<br />
         {period !== "latest" && <>2분기 보고서가 없는 기업은 결측으로 표시합니다. 시가총액과 FCF 수익률은 위 가격 기준일을 사용하며 2분기 당시 수치가 아닙니다.<br /></>}
         {publication.membershipSource}. 금융업은 일반기업 FCF 평가에서 제외합니다.
       </div>

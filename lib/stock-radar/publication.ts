@@ -1,6 +1,7 @@
+import { krxCloseTime } from "@/config/market-calendar";
 import fs from "node:fs/promises";
 import path from "node:path";
-import { isoDatePattern, radarCloseTime, radarCodePattern, radarHistoryLength, radarMarkets } from "./krx";
+import { isoDatePattern, radarCodePattern, radarHistoryLength, radarMarkets } from "./krx";
 import { radarPeriods, radarPriceBasis, type RadarPeriod, type RadarSnapshot } from "./model";
 
 export const stockRadarPath = path.join(process.cwd(), "data", "stock-radar", "board.json");
@@ -13,7 +14,7 @@ export async function readStockRadar(): Promise<RadarSnapshot | null> {
         (p.source === "KRX_OPEN_API" || p.source === "KRX_WEB_VERIFIED" ? p.universeAsOf !== p.asOf : p.source !== "NAVER_KRX_CLOSE" || p.universeAsOf > p.asOf) ||
         !Number.isFinite(Date.parse(p.fetchedAt)) || Date.parse(p.fetchedAt) < Date.parse(`${p.asOf}T15:30:00+09:00`) ||
         !Array.isArray(p.dates) || p.dates.length !== radarHistoryLength || p.dates.at(-1) !== p.asOf ||
-        p.dates.some((date, i) => !isoDatePattern.test(date) || radarCloseTime(date) !== "15:30" || (i > 0 && p.dates[i - 1] >= date)) ||
+        p.dates.some((date, i) => !isoDatePattern.test(date) || krxCloseTime(date) !== "15:30" || (i > 0 && p.dates[i - 1] >= date)) ||
         !Array.isArray(p.rows) || !radarMarkets.every(market => p.rows.some(row => row.market === market)) ||
         new Set(p.rows.map(row => row.code)).size !== p.rows.length ||
         p.rows.some(row => !radarCodePattern.test(row.code) || !row.name || !radarMarkets.includes(row.market) || !row.metrics ||

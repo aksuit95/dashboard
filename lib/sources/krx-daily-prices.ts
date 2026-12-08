@@ -1,3 +1,4 @@
+import { krxCloseTime } from "@/config/market-calendar";
 import type { MinerviniBar } from "@/lib/market/minervini";
 
 export type KrxDailyClose = { date: string; close: number | null };
@@ -14,7 +15,7 @@ async function requestPage(url: string, fetchImpl: typeof fetch): Promise<unknow
 }
 
 /** The legacy chart feed's close can include NXT. Never fall back to closingPrice. */
-export function parseKrxDailyPage(payload: unknown, through: string, pageSize = 100): { bars: KrxDailyClose[]; hasNext: boolean; dates: string[] } {
+export function parseKrxDailyPage(payload: unknown, through: string, pageSize = 100, standardCloseOnly = false): { bars: KrxDailyClose[]; hasNext: boolean; dates: string[] } {
   const data = payload as { items?: Record<string, unknown>[]; hasNext?: boolean };
   if (!Array.isArray(data?.items) || typeof data.hasNext !== "boolean" || (data.hasNext && data.items.length !== pageSize)) throw new Error("KRX 일별 시세 페이지 형식 오류");
   const bars: KrxDailyClose[] = [];
@@ -25,6 +26,10 @@ export function parseKrxDailyPage(payload: unknown, through: string, pageSize = 
     if (dates.length && dates.at(-1)! <= date) throw new Error("KRX 일별 시세 날짜 중복·순서 오류");
     dates.push(date);
     if (date > through) continue;
+    if (standardCloseOnly && krxCloseTime(date) !== "15:30") {
+      bars.push({ date, close: null });
+      continue;
+    }
     const raw = item.regularMarketClosingPrice;
     const close = typeof raw === "number" ? raw : typeof raw === "string" && /^\d+(?:\.\d+)?$/.test(raw) ? Number(raw) : NaN;
     // Newly listed shares can include an all-zero placeholder before first trading.
@@ -39,8 +44,9 @@ export function parseKrxDailyPage(payload: unknown, through: string, pageSize = 
   return { bars, hasNext: data.hasNext, dates };
 }
 
-async function fetchKrxDailyRows(code: string, through: string, fetchImpl: typeof fetch, count: number, pageSize = 100): Promise<KrxDailyRows> {
+async function fetchKrxDailyRows(code: string, through: string, fetchImpl: typeof fetch, count: number, pageSize = 100, standardCloseOnly = false): Promise<KrxDailyRows> {
   if (!Number.isInteger(count) || count < 1 || count > 1500) throw new Error("KRX 일봉 조회 개수 오류");
+  if (standardCloseOnly && krxCloseTime(through) !== "15:30") throw new Error(`${code} ${through} KRX 15:30 종가 결측`);
   const bars: KrxDailyClose[] = [];
   const items = new Map<string, Record<string, unknown>>();
   let previousDate: string | undefined;
@@ -48,7 +54,7 @@ async function fetchKrxDailyRows(code: string, through: string, fetchImpl: typeo
     let page: ReturnType<typeof parseKrxDailyPage>;
     try {
       const payload = await requestPage(`https://stock.naver.com/api/stockSecurity/items/v2/domestic/${code}/daily-prices/paged?size=${pageSize}&index=${index}`, fetchImpl);
-      page = parseKrxDailyPage(payload, through, pageSize);
+      page = parseKrxDailyPage(payload, through, pageSize, standardCloseOnly);
       for (const item of (payload as { items: Record<string, unknown>[] }).items) items.set(String(item.tradingDateKst), item);
     }
     catch (error) { throw new Error(`${code} ${(error as Error).message}`); }
@@ -65,6 +71,11 @@ async function fetchKrxDailyRows(code: string, through: string, fetchImpl: typeo
 
 export async function fetchKrxDailyCloses(code: string, through: string, fetchImpl: typeof fetch = fetch, count = 253): Promise<KrxDailyClose[]> {
   return (await fetchKrxDailyRows(code, through, fetchImpl, count)).closes;
+}
+
+/** Keep exceptional sessions in their original trading-day slots with a missing close. */
+export async function fetchKrx1530Closes(code: string, through: string, fetchImpl: typeof fetch = fetch, count = 253): Promise<KrxDailyClose[]> {
+  return (await fetchKrxDailyRows(code, through, fetchImpl, count, 100, true)).closes;
 }
 
 const numeric = (value: unknown) => typeof value === "number" ? value : typeof value === "string" && /^\d+(?:\.\d+)?$/.test(value) ? Number(value) : NaN;
@@ -87,9 +98,10 @@ export async function fetchKrxDailyObservations(code: string, through: string, f
 
 /** KRX daily OHLCV, with the explicit 15:30 close rather than the later closingPrice. */
 export async function fetchKrxDailyBars(code: string, through: string, fetchImpl: typeof fetch = fetch, count = 360): Promise<MinerviniBar[]> {
-  const { closes, items } = await fetchKrxDailyRows(code, through, fetchImpl, count);
+  const { closes, items } = await fetchKrxDailyRows(code, through, fetchImpl, count, 100, true);
   const bars: MinerviniBar[] = [];
   for (const { date, close } of closes) {
+    if (krxCloseTime(date) !== "15:30") continue; // No 15:30 candle was formed.
     if (close == null) {
       if (bars.length) throw new Error(`${code} ${date} KRX 일봉 중간 결측`);
       continue; // An all-zero placeholder before first listing is not an actual bar.

@@ -1,4 +1,4 @@
-import { CALENDAR_YEAR, KR_HOLIDAYS, KR_UNCONFIRMED, krxCloseTime } from "../../config/market-calendar.ts";
+import { hasKrxCalendar, KR_HOLIDAYS, KR_UNCONFIRMED, krxCloseTime } from "../../config/market-calendar.ts";
 
 const repository = "aksuit95/dashboard";
 const branch = "cursor/personal-dashboard-readme";
@@ -81,7 +81,7 @@ export async function checkSectorClose(env, scheduledTime, fetcher = fetch, now 
   if (currentDate !== date || weekday === 0 || weekday === 6 || KR_HOLIDAYS[date] || now < close) {
     return { result: "no_completed_session", date };
   }
-  if (!date.startsWith(`${CALENDAR_YEAR}-`) || KR_UNCONFIRMED[date]) return { result: "calendar_unverified", date };
+  if (!hasKrxCalendar(date) || KR_UNCONFIRMED[date]) return { result: "calendar_unverified", date };
 
   const token = env.GITHUB_WORKFLOW_TOKEN;
   if (!token) throw new Error("Missing GITHUB_WORKFLOW_TOKEN");

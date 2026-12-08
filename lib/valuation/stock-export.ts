@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
+import { atomicJson } from "@/lib/atomic-json";
 import path from "node:path";
-import { readWorkbookSheets } from "./xlsx";
+import { readStableWorkbook, readWorkbookSheets } from "./xlsx";
 import { parseStockValuation, type StockValuationSnapshot } from "./stocks";
 import { addStockSnapshot, type StockHistory } from "./stock-history";
 import { resolveHistoryDates, type SessionPublication } from "./stock-history-dates";
@@ -15,21 +16,12 @@ async function saveHistory(output: string, data: StockValuationSnapshot["data"],
   let publication: SessionPublication = {};
   try { publication = JSON.parse(await fs.readFile(path.resolve('data/sectors/board.json'), 'utf8')) as SessionPublication; }
   catch (error) { if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error; }
-  const historyTemp = `${historyPath}.${process.pid}.tmp`;
-  try {
-    await fs.writeFile(historyTemp, JSON.stringify(resolveHistoryDates(addStockSnapshot(history, data), publication)), { encoding: "utf8", flag: "wx" });
-    await fs.rename(historyTemp, historyPath);
-  } finally { await fs.unlink(historyTemp).catch(() => undefined); }
+  await atomicJson(historyPath, resolveHistoryDates(addStockSnapshot(history, data), publication), { trailingNewline: false });
 }
 
 export async function exportStockValuation(input: string, output: string, now = new Date(), indexCode = "IKS200") {
-  const before = await fs.stat(input);
-  if (before.size > 20 * 1024 * 1024) throw new Error("엑셀 파일은 20MB 이하여야 합니다.");
-  const bytes = await fs.readFile(input);
-  const sheets = await readWorkbookSheets(bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength) as ArrayBuffer);
-  const data = parseStockValuation(sheets, path.basename(input), before.mtime.toISOString(), indexCode);
-  const after = await fs.stat(input);
-  if (before.mtimeMs !== after.mtimeMs || before.size !== after.size) throw new Error("내보내는 도중 엑셀이 변경됐습니다. 저장 완료 후 다시 실행해 주세요.");
+  const data = await readStableWorkbook(input, async (buffer, name, savedAt) =>
+    parseStockValuation(await readWorkbookSheets(buffer), name, savedAt, indexCode));
   let previous: StockValuationSnapshot | null = null;
   try { previous = JSON.parse(await fs.readFile(output, "utf8")) as StockValuationSnapshot; }
   catch (error) { if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error; }
@@ -46,12 +38,7 @@ export async function exportStockValuation(input: string, output: string, now = 
     }
   }
   const snapshot: StockValuationSnapshot = { schemaVersion: 1, exportedAt: now.toISOString(), data };
-  await fs.mkdir(path.dirname(output), { recursive: true });
   await saveHistory(output, data, indexCode);
-  const temporary = `${output}.${process.pid}.tmp`;
-  try {
-    await fs.writeFile(temporary, `${JSON.stringify(snapshot, null, 2)}\n`, { encoding: "utf8", flag: "wx" });
-    await fs.rename(temporary, output);
-  } finally { await fs.unlink(temporary).catch(() => undefined); }
+  await atomicJson(output, snapshot, { indent: 2 });
   return { changed: true, snapshot };
 }

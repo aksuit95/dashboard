@@ -1,5 +1,4 @@
-import { mkdir, rename, rm, writeFile } from "node:fs/promises";
-import { dirname } from "node:path";
+import { atomicJson } from "@/lib/atomic-json";
 import { loadChangeBoard } from "@/lib/stock-changes/board";
 import { captureScoreDay, preferScoreDay, readScorePublication, retainTrendCoverage, scorePath } from "@/lib/stock-changes/publication";
 
@@ -16,14 +15,7 @@ async function main() {
   if (!preferScoreDay(day, saved)) return;
   publication.sessions = [...publication.sessions.filter(row => row.date !== day.date), retainTrendCoverage(day, saved)]
     .sort((a, b) => a.date.localeCompare(b.date)).slice(-10);
-  await mkdir(dirname(scorePath), { recursive: true });
-  const temporary = `${scorePath}.${process.pid}.tmp`;
-  try {
-    await writeFile(temporary, JSON.stringify(publication) + "\n", { flag: "wx" });
-    await rename(temporary, scorePath);
-  } finally {
-    await rm(temporary, { force: true });
-  }
+  await atomicJson(scorePath, publication);
 }
 
 main().catch(error => {

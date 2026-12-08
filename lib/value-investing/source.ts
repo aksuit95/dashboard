@@ -1,8 +1,10 @@
+import { localDate } from "@/lib/market/market-hours";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { krxCloseTime } from "@/config/market-calendar";
 import { dartFetch, extractDocuments } from "@/lib/events/dart-earnings";
-import { atomicJson, dartRequest, DartApiError } from "@/lib/financials/source";
+import { atomicJson } from "@/lib/atomic-json";
+import { dartRequest, DartApiError } from "@/lib/financials/source";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { readIndexBars } from "@/lib/sources/index-bars";
 import { fetchKrxDailyCloses } from "@/lib/sources/krx-daily-prices";
@@ -55,7 +57,7 @@ export function validateValuePublication(saved: ValuePublication, code: string):
 async function collectReports(now: Date, key: string, previous: ValuePublication | null, onProgress: (message: string) => void) {
   const profile = await dartRequest("company.json", { corp_code: shiftUp.corpCode });
   if (profile.stock_code !== shiftUp.code || profile.acc_mt !== "12") throw new Error("DART 시프트업 종목코드·결산월 불일치");
-  const end = new Date(now.getTime() + 9 * 3600000).toISOString().slice(0, 10);
+  const end = localDate(now.getTime());
   const firstYear = Math.max(2024, Number(end.slice(0, 4)) - 3);
   const response = await dartFetch("list.json", { corp_code: shiftUp.corpCode, bgn_de: `${firstYear}0101`, end_de: end.replaceAll("-", ""),
     pblntf_ty: "A", last_reprt_at: "Y", page_count: "100" }, key);

@@ -1,14 +1,24 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import { krxCloseTime } from "@/config/market-calendar";
 import { krxClient } from "@/lib/sources/krx-client";
-import { fetchValuationMarketCaps, marketCapCloseTime, readMarketCaps } from "@/lib/valuation/market-caps";
+import { fetchValuationMarketCaps, readMarketCaps } from "@/lib/valuation/market-caps";
 import { comparisonDate, emptyPublication, parseKrxHoldings, type Publication, type Snapshot } from "@/lib/etf/holdings";
 import { semiconductorEtfs } from "@/lib/etf/config";
 import { parseKrxFundMetrics } from "@/lib/etf/fund-metrics";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 export const publicationPath = path.join(process.cwd(), "data", "etf", "holdings.json");
 export async function readEtfPublication(): Promise<Publication> {
-  try { const p = JSON.parse(await fs.readFile(publicationPath, "utf8")) as Publication; if (![1, 2].includes(p.version) || !Array.isArray(p.snapshots)) throw new Error("ETF 저장 자료 형식 오류"); return p; }
+  try {
+    const p = JSON.parse(await fs.readFile(publicationPath, "utf8")) as Publication;
+    if (![1, 2].includes(p.version) || !Array.isArray(p.snapshots)) throw new Error("ETF 저장 자료 형식 오류");
+    for (const snapshot of p.snapshots) {
+      if (krxCloseTime(snapshot.asOf) === "15:30") continue;
+      snapshot.market = {};
+      delete snapshot.marketBasis;
+    }
+    return p;
+  }
   catch (e) { if ((e as NodeJS.ErrnoException).code === "ENOENT") return structuredClone(emptyPublication); throw e; }
 }
 async function save(p: Publication) { await fs.mkdir(path.dirname(publicationPath), { recursive: true }); const tmp = `${publicationPath}.${process.pid}.tmp`; try { await fs.writeFile(tmp, JSON.stringify(p, null, 2) + "\n"); await fs.rename(tmp, publicationPath); } finally { await fs.unlink(tmp).catch(() => undefined); } }
@@ -52,7 +62,7 @@ export async function collectEtf(now = new Date(), expected = reviewedCloseSessi
     } catch (e) { errors.push(`${etf.code} ETF 좌수·순자산: ${e instanceof Error ? e.message : "수집 실패"}`); }
   }
   const latest = p.snapshots.filter(s => s.asOf === expected && semiconductorEtfs.some(e => e.code === s.etfCode));
-  if (latest.some(s => s.marketBasis?.priceTime !== marketCapCloseTime(expected) || s.holdings.some(r => !s.market[r.code]))) {
+  if (krxCloseTime(expected) === "15:30" && latest.some(s => s.marketBasis?.priceTime !== "15:30 KST" || s.holdings.some(r => !s.market[r.code]))) {
     try {
       let caps = await readMarketCaps().catch(() => null);
       if (!caps || caps.asOf !== expected) caps = await fetchValuationMarketCaps(expected);

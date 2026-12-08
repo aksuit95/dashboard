@@ -1,8 +1,8 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { MarketLiveClosingSnapshot } from "@/lib/market/market-live";
 
-const date = "2026-11-20";
-const baselineDate = "2026-11-19";
+const date = "2026-11-27";
+const baselineDate = "2026-11-26";
 const closeStamp = `${date}T15:30:00+09:00`;
 const sources = vi.hoisted(() => ({
   fetchStocks: vi.fn(),
@@ -34,7 +34,7 @@ beforeEach(() => {
   vi.useFakeTimers();
   vi.stubEnv("VERCEL", "1");
   const codes = ["005930", "000660", "035420", "035720"];
-  sources.requestKrx.mockImplementation(async (service: string, day: string) => service === "sto/stk_bydd_trd" && day === "20261120"
+  sources.requestKrx.mockImplementation(async (service: string, day: string) => service === "sto/stk_bydd_trd" && day === "20261127"
     ? codes.map(code => ({ BAS_DD: day, ISU_CD: code, MKT_NM: "KOSPI", TDD_CLSPRC: "110" })) : []);
   sources.fetchRegularCloses.mockResolvedValue(new Map());
   sources.readCaps.mockResolvedValue({
@@ -78,7 +78,7 @@ describe("regular-session closing stock strength", () => {
   });
 
   it("reuses the verified snapshot and its previous-session capitalization on a non-trading day", async () => {
-    vi.setSystemTime(new Date("2026-11-21T10:00:00+09:00"));
+    vi.setSystemTime(new Date("2026-11-28T10:00:00+09:00"));
     sources.readCaps.mockResolvedValue(null);
     const closingSnapshot: MarketLiveClosingSnapshot = {
       date, baselineDate, basis: "KRX_REGULAR_CLOSE", verification: "KRX_1530_PRICE_VOLUME", collectedAt: `${date}T15:31:00+09:00`,

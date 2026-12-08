@@ -1,5 +1,4 @@
-import fs from "node:fs/promises";
-import path from "node:path";
+import { atomicJson } from "@/lib/atomic-json";
 import { krxCloseTime } from "@/config/market-calendar";
 import { loadEnv } from "@/lib/env";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
@@ -71,14 +70,8 @@ async function main() {
     balance, loans, including, excluding, principal, nav, KOSPI, KOSDAQ, totals, foreign, volatility, putCall,
   };
   validateLiquidityPublication(data);
-  const output = JSON.stringify(data) + "\n";
   if (previous && JSON.stringify(previous) === JSON.stringify(data)) return;
-  const temporary = `${liquidityPublicationPath}.${process.pid}.tmp`;
-  await fs.mkdir(path.dirname(liquidityPublicationPath), { recursive: true });
-  try {
-    await fs.writeFile(temporary, output, { flag: "wx" });
-    await fs.rename(temporary, liquidityPublicationPath);
-  } finally { await fs.unlink(temporary).catch(() => undefined); }
+  await atomicJson(liquidityPublicationPath, data);
 }
 
 main().catch(error => { console.error(error.message); process.exitCode = 1; });

@@ -1,23 +1,17 @@
-import { CALENDAR_YEAR, KR_CSAT_2026, KR_UNCONFIRMED, krxCloseTime } from "@/config/market-calendar";
-import { calendarNote, localDate, sessionsForDate, shiftDate, zonedTime } from "./market-hours";
+import { hasKrxCalendar, KR_CSAT_2026, KR_UNCONFIRMED, krxCloseAt, krxCloseTime } from "@/config/market-calendar";
+import { calendarNote, localDate, sessionsForDate, shiftDate } from "./market-hours";
 import type { MarketLiveBoardData } from "./market-live";
 
-const seoul = "Asia/Seoul";
 const exceptionalDay = KR_CSAT_2026;
 
 type MarketLiveWindow = { openAt: number; auctionAt: number; closeAt: number };
 type MarketLiveSession = Pick<MarketLiveBoardData, "state" | "note" | "date" | "baselineDate"> & MarketLiveWindow;
 
 function uncertain(date: string) {
-  return +date.slice(0, 4) !== CALENDAR_YEAR || (date !== exceptionalDay && Boolean(KR_UNCONFIRMED[date]));
+  return !hasKrxCalendar(date) || (date !== exceptionalDay && Boolean(KR_UNCONFIRMED[date]));
 }
 
 export function marketLiveTradingWindow(date: string): MarketLiveWindow | null {
-  if (date === exceptionalDay) return {
-    openAt: zonedTime(date, 10 * 60, seoul),
-    auctionAt: zonedTime(date, 16 * 60 + 20, seoul),
-    closeAt: zonedTime(date, 16 * 60 + 30, seoul),
-  };
   const sessions = sessionsForDate("krx", date);
   const continuous = sessions.find(session => session.phase === "regular");
   const auction = sessions.find(session => session.phase === "auction" && session.start === continuous?.end);
@@ -34,7 +28,7 @@ function previousSession(date: string) {
 }
 
 export function hasMarketLiveClosingBasis(date: string, closeAt: number) {
-  return closeAt === Date.parse(`${date}T${krxCloseTime(date)}:00+09:00`);
+  return closeAt === krxCloseAt(date);
 }
 
 export function marketLiveCloseBasis(date: string) {
@@ -43,8 +37,9 @@ export function marketLiveCloseBasis(date: string) {
 
 function baseline(date: string) {
   const previous = previousSession(date);
-  const window = previous && marketLiveTradingWindow(previous);
-  return previous && window && hasMarketLiveClosingBasis(previous, window.closeAt) ? previous : null;
+  if (!previous || krxCloseTime(previous) !== "15:30") return null;
+  const window = marketLiveTradingWindow(previous);
+  return window && hasMarketLiveClosingBasis(previous, window.closeAt) ? previous : null;
 }
 
 export function resolveMarketLiveSession(now: number): MarketLiveSession {

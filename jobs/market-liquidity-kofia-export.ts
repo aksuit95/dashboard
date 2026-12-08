@@ -1,4 +1,4 @@
-import fs from "node:fs/promises";
+import { atomicJson } from "@/lib/atomic-json";
 import { setTimeout as delay } from "node:timers/promises";
 import { localDate } from "@/lib/market/market-hours";
 import {
@@ -71,14 +71,6 @@ export async function refreshKofiaPublication(now: Date, retry: boolean, base?: 
     refresh("주식형 순자산", balanceFrom, () => collectFundBalance(balanceFrom, through, "nav", unit), previous?.nav),
   ]);
   const data = validateKofiaPublication({ version: 1, balance, loans, including, excluding, principal, nav });
-  if (JSON.stringify(saved) !== JSON.stringify(data)) {
-    const temporary = `${kofiaPublicationPath}.${process.pid}.tmp`;
-    try {
-      await fs.writeFile(temporary, JSON.stringify(data) + "\n", { flag: "wx" });
-      await fs.rename(temporary, kofiaPublicationPath);
-    } finally {
-      await fs.unlink(temporary).catch(() => undefined);
-    }
-  }
+  if (JSON.stringify(saved) !== JSON.stringify(data)) await atomicJson(kofiaPublicationPath, data);
   return data;
 }

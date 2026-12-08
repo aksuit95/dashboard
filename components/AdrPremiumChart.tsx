@@ -1,4 +1,5 @@
 "use client";
+import { krxCloseTime } from "@/config/market-calendar";
 
 import { useEffect, useState } from "react";
 import { RangeChart } from "@/components/RangeChart";
@@ -95,13 +96,13 @@ export function AdrPremiumChart() {
       </div>
       {latest ? (
         <p className="mt-2 text-xs text-zinc-400">
-          본주 {latest.date} {latest.date === "2026-11-19" ? "16:30" : "15:30"} KST · ₩{formatNumber(latest.commonKrw, 0)} · ADR 1주 환산 ₩{formatNumber(latest.adrPerShareKrw, 0)}
+          본주 {latest.date} {krxCloseTime(latest.date)} KST · ₩{formatNumber(latest.commonKrw, 0)} · ADR 1주 환산 ₩{formatNumber(latest.adrPerShareKrw, 0)}
           {latest.adrDate ? ` · ADR ${latest.adrDate} 미국 정규장 종가${adrUsd ? ` $${formatNumber(adrUsd, 2)}` : ""}` : ""}
           {latest.fxDate ? ` · USD/KRW ${latest.fxDate}${fxCloseAt ? ` ${timeText(Date.parse(fxCloseAt), "America/New_York")} ET` : " 일별 값"}${usdkrw ? ` ₩${formatNumber(usdkrw, 2)}` : ""}` : ""}
         </p>
       ) : null}
       {pending ? <p className="mt-2 text-xs text-amber-300">{expectedUsAsOf} 미국 정규장 ADR·환율 반영 대기 중입니다. 마지막 저장값을 표시합니다.</p> : null}
-      <p className="mt-2 text-xs text-zinc-500">한국 KRX 정규장 종가(통상 15:30, 2026-11-19은 16:30) · ADR 및 마감 시점 환율 Yahoo Finance · 미국 정규장 마감 25분 후 수집 예약 · 휴장일은 직전 완료 거래일 기준{krSource ? ` · 한국 종가 출처 ${krSource === "KRX_OPEN_API" ? "KRX Open API" : "네이버 KRX 정규장"}` : ""}{krFetchedAt ? ` · 한국 수집 ${new Date(krFetchedAt).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", hour12: false })} KST` : ""}{usFetchedAt ? ` · 미국·환율 수집 ${new Date(usFetchedAt).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", hour12: false })} KST` : ""}</p>
+      <p className="mt-2 text-xs text-zinc-500">한국 KRX 15:30 정규장 종가 · ADR 및 마감 시점 환율 Yahoo Finance · 미국 정규장 마감 25분 후 수집 예약 · 휴장일은 직전 완료 거래일 기준{krSource ? ` · 한국 종가 출처 ${krSource === "KRX_OPEN_API" ? "KRX Open API" : "네이버 KRX 정규장"}` : ""}{krFetchedAt ? ` · 한국 수집 ${new Date(krFetchedAt).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", hour12: false })} KST` : ""}{usFetchedAt ? ` · 미국·환율 수집 ${new Date(usFetchedAt).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", hour12: false })} KST` : ""}</p>
       <div className="mt-4">
         {points == null && !error ? <p className="py-8 text-sm text-zinc-500">괴리율 차트를 불러오는 중입니다.</p> : null}
         {error ? <p className="py-8 text-sm text-amber-300">{error}</p> : null}

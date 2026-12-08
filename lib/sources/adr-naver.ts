@@ -1,6 +1,7 @@
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
 import { fetchKrxDailyCloses, type KrxDailyClose } from "@/lib/sources/krx-daily-prices";
 import fs from "node:fs/promises";
+import { atomicJson } from "@/lib/atomic-json";
 import path from "node:path";
 
 export type AdrDay = { date: string; advancers: number; decliners: number; unchanged: number; value: number | null };
@@ -104,8 +105,7 @@ async function loadHistory(code: string, asOf: string, count: number, fetchImpl:
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
       const history = await fetchKrxDailyCloses(code, asOf, fetchImpl, count);
-      await fs.mkdir(dir, { recursive: true });
-      await fs.writeFile(file, JSON.stringify(history));
+      await atomicJson(file, history, { trailingNewline: false });
       return history;
     } catch (error) { last = error; }
   }
@@ -167,8 +167,6 @@ export async function readAdr(): Promise<AdrPublication | null> {
 }
 export async function exportAdr(options: { backfill5y?: boolean } = {}) {
   const result = await collectAdr(new Date(), fetch, options);
-  await fs.mkdir(path.dirname(adrPath), { recursive: true });
-  const temp = `${adrPath}.${process.pid}.tmp`;
-  try { await fs.writeFile(temp, JSON.stringify(result)); await fs.rename(temp, adrPath); } finally { await fs.unlink(temp).catch(() => undefined); }
+  await atomicJson(adrPath, result, { trailingNewline: false });
   return result;
 }

@@ -19,6 +19,15 @@ class TestMarketIndicators(unittest.TestCase):
         self.assertEqual(session.latest_session(dt.datetime(2026,10,5,8,0,tzinfo=utc)).isoformat(),'2026-10-02')
         self.assertEqual(session.latest_session(dt.datetime(2026,11,19,7,29,tzinfo=utc)).isoformat(),'2026-11-18')
         self.assertEqual(session.latest_session(dt.datetime(2026,11,19,7,30,tzinfo=utc)).isoformat(),'2026-11-19')
+    def test_krx_calendar_crosses_reviewed_years(self):
+        utc = dt.timezone.utc
+        self.assertEqual(session.latest_session(dt.datetime(2027, 1, 1, 7, tzinfo=utc)).isoformat(), '2026-12-30')
+        self.assertEqual(session.latest_session(dt.datetime(2027, 1, 4, 6, 59, tzinfo=utc)).isoformat(), '2026-12-30')
+        with self.assertRaisesRegex(ValueError, '특별 운영시간'):
+            session.latest_session(dt.datetime(2027, 1, 4, 7, tzinfo=utc))
+        self.assertEqual(session.latest_session(dt.datetime(2027, 1, 5, 7, tzinfo=utc)).isoformat(), '2027-01-05')
+        self.assertEqual(session.latest_session(dt.datetime(2027, 2, 9, 7, tzinfo=utc)).isoformat(), '2027-02-05')
+
     def test_krx_parses_only_explicit_web_close_and_checks_latest(self):
         start=dt.date(2026,1,1); end=dt.date(2026,1,25)
         rows=[{'TRD_DD':(start+dt.timedelta(days=i)).strftime('%Y/%m/%d'),'CLSPRC_IDX':str(1000+i)} for i in range(25)]

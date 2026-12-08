@@ -1,11 +1,9 @@
 "use client";
 import { DataFreshness, latestDataTime } from "@/components/DataFreshness";
+import { useQuoteBoard } from "@/components/useQuoteBoard";
 
-import { useEffect, useRef, useState } from "react";
 import { formatNumber, formatSigned } from "@/lib/format";
 import type { MarketBoard, MarketCard } from "@/lib/sources/futures-board";
-
-const REFRESH_MS = 60_000;
 
 function isBoard(value: unknown): value is MarketBoard {
   if (!value || typeof value !== "object") return false;
@@ -36,33 +34,7 @@ function sessionLabel(session: MarketCard["session"]): string {
 }
 
 export function FuturesBoard() {
-  const [board, setBoard] = useState<MarketBoard | null>(null);
-  const [problem, setProblem] = useState<string | null>(null);
-  const seq = useRef(0);
-
-  useEffect(() => {
-    let timer = 0;
-    async function load() {
-      if (document.hidden) return;
-      const id = ++seq.current;
-      try {
-        const response = await fetch("/api/futures/board");
-        const payload: unknown = await response.json();
-        if (id !== seq.current) return;
-        if (!response.ok || !isBoard(payload)) {
-          setProblem("시세를 갱신하지 못했습니다.");
-          return;
-        }
-        setBoard(payload);
-        setProblem(null);
-      } catch {
-        if (id === seq.current) setProblem("시세를 갱신하지 못했습니다.");
-      }
-    }
-    void load();
-    timer = window.setInterval(() => void load(), REFRESH_MS);
-    return () => window.clearInterval(timer);
-  }, []);
+  const { board, problem } = useQuoteBoard("/api/futures/board", isBoard);
 
   const available = board ? [...board.futures, ...board.asia, ...board.usIndices, ...board.europe, ...board.usIndicators, ...board.currencies, ...board.macro]
     .filter(card => card.price != null) : [];

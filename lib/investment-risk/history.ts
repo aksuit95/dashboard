@@ -1,9 +1,10 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import { krxCloseTime } from "@/config/market-calendar";
 import { createInvestorKrxWebQuery } from "@/lib/sources/investor-flow-krx-web";
 import { krxClient } from "@/lib/sources/krx-client";
 import { readMarketCaps } from "@/lib/valuation/market-caps";
-import { fetchKrxDailyCloses, fetchKrxDailyObservations } from "@/lib/sources/krx-daily-prices";
+import { fetchKrx1530Closes, fetchKrxDailyObservations } from "@/lib/sources/krx-daily-prices";
 import { dangerRules, priceThreshold, priceWindowLength, warningRules, type TradedClose } from "./scenarios";
 
 export type PriceDay = { date: string; closes: Record<string, TradedClose> };
@@ -18,10 +19,15 @@ export const riskPricePath = path.join(process.cwd(), "data", "investment-risk",
 export async function readRiskPrices(): Promise<RiskPriceHistory | null> {
   try {
     const p = JSON.parse(await fs.readFile(riskPricePath, "utf8")) as RiskPriceHistory;
-    if (p.version !== 1 || p.exchange !== "KRX" || p.priceTime !== (p.days?.at(-1)?.date === "2026-11-19" ? "16:30 KST" : "15:30 KST") || p.priceBasis !== "KRX_REGULAR_CLOSE" ||
+    if (p.version !== 1 || p.exchange !== "KRX" || p.priceBasis !== "KRX_REGULAR_CLOSE" ||
         !Number.isFinite(Date.parse(p.fetchedAt)) || !Array.isArray(p.days) || p.days.length !== priceWindowLength ||
         p.days.some((d, i) => !/^\d{4}-\d{2}-\d{2}$/.test(d.date) || (i > 0 && p.days[i - 1].date >= d.date) || !d.closes)) {
       throw new Error("KRX 급등 비교 자료 검증 실패");
+    }
+    if (krxCloseTime(p.days.at(-1)!.date) !== "15:30") return null;
+    if (p.priceTime !== "15:30 KST") throw new Error("KRX 급등 비교 종가 시각 오류");
+    for (const day of p.days) {
+      if (krxCloseTime(day.date) !== "15:30") day.closes = {};
     }
     return p;
   } catch (error) {
@@ -36,8 +42,8 @@ const positiveInt = (value: unknown) => {
 };
 
 export async function collectRiskPrices(asOf: string, previous: RiskPriceHistory | null): Promise<RiskPriceHistory> {
-  const sessions = await fetchKrxDailyCloses("005930", asOf, fetch, priceWindowLength);
-  if (sessions.length !== priceWindowLength || sessions.some(session => session.close == null)) throw new Error("KRX 거래일 이력 부족");
+  const sessions = await fetchKrx1530Closes("005930", asOf, fetch, priceWindowLength);
+  if (sessions.length !== priceWindowLength || sessions.some(session => session.close == null && krxCloseTime(session.date) === "15:30")) throw new Error("KRX 거래일 이력 부족");
   // During the evening session the display-price column can differ from the regular
   // close. Use the KRX capitalization per listed share only to shortlist rows.
   // Cross-check the market leaders and each shortlisted stock using the explicit
@@ -51,11 +57,15 @@ export async function collectRiskPrices(asOf: string, previous: RiskPriceHistory
       return { ...row, TDD_CLSPRC: cap && shares && cap % shares === 0 ? cap / shares : null };
     }) };
   },
-    (code, through) => fetchKrxDailyCloses(code, through, fetch, 1), { allowInvalidRows: true });
+    (code, through) => fetchKrx1530Closes(code, through, fetch, 1), { allowInvalidRows: true });
   const caps = await readMarketCaps().catch(() => null);
   const days: PriceDay[] = [];
   const latestMarket: RiskPriceHistory["latestMarket"] = {};
   for (const { date } of sessions) {
+    if (krxCloseTime(date) !== "15:30") {
+      days.push({ date, closes: {} });
+      continue;
+    }
     const saved = previous?.days.find(day => day.date === date);
     if (saved && date !== asOf) { days.push(saved); continue; }
     const closes: PriceDay["closes"] = {};
@@ -104,5 +114,5 @@ export async function collectRiskPrices(asOf: string, previous: RiskPriceHistory
     verifiedCandidates.push(...batch.filter(code => code !== null));
   }
   if (shortlist.length && !verifiedCandidates.length) throw new Error("급등 후보의 KRX 정규장 종가 교차검증 실패");
-  return { version: 1, exchange: "KRX", priceTime: asOf === "2026-11-19" ? "16:30 KST" : "15:30 KST", priceBasis: "KRX_REGULAR_CLOSE", fetchedAt: new Date().toISOString(), days, latestMarket, verifiedCandidates };
+  return { version: 1, exchange: "KRX", priceTime: "15:30 KST", priceBasis: "KRX_REGULAR_CLOSE", fetchedAt: new Date().toISOString(), days, latestMarket, verifiedCandidates };
 }

@@ -168,6 +168,18 @@ describe("선물·매크로 시세", () => {
     expect(usCashSession(new Date("2026-10-31T15:00:00Z"))).toBe("closed");
   });
 
+  it("미국 현물 지수는 제공처 구간과 공통 캘린더가 겹칠 때만 거래 중으로 표시한다", () => {
+    const period = (date: string) => ({
+      startMs: Date.parse(date + "T09:30:00-05:00"),
+      endMs: Date.parse(date + "T16:00:00-05:00"),
+    });
+    const us = "America/New_York";
+    expect(vendorCashSession(period("2026-11-26"), new Date("2026-11-26T10:00:00-05:00"), us)).toBe("closed");
+    expect(vendorCashSession(period("2026-11-27"), new Date("2026-11-27T12:59:59-05:00"), us)).toBe("open");
+    expect(vendorCashSession(period("2026-11-27"), new Date("2026-11-27T13:00:00-05:00"), us)).toBe("closed");
+    expect(vendorCashSession(period("2026-11-26"), new Date("2026-11-27T12:59:59-05:00"), us)).toBe("unknown");
+  });
+
   it("홍콩은 12~13시 점심휴장·16시 마감이고 인도는 점심휴장이 없다", () => {
     const hongKong = { startMs: Date.parse("2026-11-12T09:30:00+08:00"), endMs: Date.parse("2026-11-12T16:00:00+08:00") };
     for (const symbol of ["^HSI", "HSTECH.HK"]) {

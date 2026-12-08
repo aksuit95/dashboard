@@ -1,4 +1,4 @@
-import fs from "node:fs/promises";
+import { atomicWriteText } from "@/lib/atomic-json";
 import path from "node:path";
 import { gunzipSync, gzipSync } from "node:zlib";
 import { isMinerviniUniverse, type MinerviniUniverse } from "@/config/minervini";
@@ -6,6 +6,7 @@ import { getDb, type AppDatabase } from "@/lib/db/client";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
 import { collectInvestorDaily, initInvestorDaily, readInvestorDaily } from "./investor-flow-daily";
 import type { InvestorBoard } from "./investor-flow";
+import { readJsonPublication } from "@/lib/read-json-publication";
 
 type Run = { as_of: string; started_at: string; finished_at: string | null; error: string | null };
 type Snapshot = { as_of: string; universe: MinerviniUniverse; view: InvestorBoard["view"]; board: string; toss: string | null; error: string | null; tossEncoding?: "gzip+base64" };
@@ -41,8 +42,7 @@ export function validateInvestorPublication(value: unknown): Publication {
 }
 
 export async function readInvestorPublication(file = investorPublicationPath) {
-  try { return validateInvestorPublication(JSON.parse(await fs.readFile(file, "utf8"))); }
-  catch (e) { if ((e as NodeJS.ErrnoException).code === "ENOENT") return null; throw e; }
+  return readJsonPublication(file, validateInvestorPublication);
 }
 
 /** Static publication is shared by all deployment instances; reads never collect. */
@@ -87,9 +87,6 @@ export async function exportInvestorPublication(db: AppDatabase, now = new Date(
     ? { ...row, toss: gzipSync(row.toss).toString("base64"), tossEncoding: "gzip+base64" } : row);
   const contents = JSON.stringify(data) + "\n";
   if (previous && JSON.stringify(previous) + "\n" === contents) return { ...result, changed: false };
-  await fs.mkdir(path.dirname(file), { recursive: true });
-  const temporary = `${file}.${process.pid}.tmp`;
-  try { await fs.writeFile(temporary, contents, { flag: "wx" }); await fs.rename(temporary, file); }
-  finally { await fs.unlink(temporary).catch(() => undefined); }
+  await atomicWriteText(file, contents);
   return { ...result, changed: true };
 }

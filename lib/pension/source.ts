@@ -1,3 +1,4 @@
+import { localDate } from "@/lib/market/market-hours";
 import fs from "node:fs/promises";
 import path from "node:path";
 
@@ -36,7 +37,7 @@ export async function collectPension(month: string, now = new Date(), fetcher: t
   if (!/^\d{4}-\d{2}$/.test(month)) throw new Error("조회 월 오류");
   if (!key) throw new Error("DART_API_KEY 설정이 필요합니다.");
   const start = `${month.replace("-", "")}01`, last = new Date(Date.UTC(+month.slice(0,4), +month.slice(5,7), 0)).toISOString().slice(0,10).replaceAll("-", "");
-  const seoulToday = new Date(now.getTime() + 9 * 3600000).toISOString().slice(0,10).replaceAll("-", "");
+  const seoulToday = localDate(now.getTime()).replaceAll("-", "");
   const end = last < seoulToday ? last : seoulToday;
   if (end < start) throw new Error("미래 공시는 조회할 수 없습니다.");
   const rows: PensionRow[] = [];
@@ -67,7 +68,7 @@ export async function readPension(file = pensionFile): Promise<PensionPublicatio
   catch (e) { if ((e as NodeJS.ErrnoException).code === "ENOENT") return null; throw e; }
 }
 export async function exportPension(now = new Date(), file = pensionFile) {
-  const month = new Date(now.getTime()+9*3600000).toISOString().slice(0,7);
+  const month = localDate(now.getTime()).slice(0, 7);
   const result = await collectPension(month, now);
   const previous = await readPension(file);
   if (previous?.month === result.month && JSON.stringify(previous.rows) === JSON.stringify(result.rows)) return previous;

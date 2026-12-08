@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { krxCloseTime } from "@/config/market-calendar";
-import { atomicJson } from "@/lib/financials/source";
+import { atomicJson } from "@/lib/atomic-json";
 import { radarPriceBasis, type RadarMarket, type RadarSnapshot } from "@/lib/stock-radar/model";
 
 export type IndexBreadth = { above: number; eligible: number; high: number; low: number; eligible52w: number };

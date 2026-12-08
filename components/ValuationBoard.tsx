@@ -2,6 +2,7 @@
 import { DataFreshness } from "@/components/DataFreshness";
 
 import { ColorType, createChart, LineStyle, type LineData } from "lightweight-charts";
+import { observeChartWidth } from "@/components/observeChartWidth";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { ValuationData, ValuationSeries } from "@/lib/valuation/types";
 
@@ -117,9 +118,7 @@ function ValuationChart({ series, universe, allSeries, onSelect }: { series: Val
       setHover({ date, value: point.value });
     });
     chart.timeScale().fitContent();
-    const observer = new ResizeObserver(() => chart.applyOptions({ width: element.clientWidth }));
-    observer.observe(element);
-    return () => { observer.disconnect(); chart.remove(); };
+    return observeChartWidth(chart, element);
   }, [series, selected, mean]);
   const detail = hover ?? selected.at(-1);
   const pair = series.id === "per" || series.id === "perTtm" ? ["per", "perTtm"] : series.id === "pbr" || series.id === "pbrTtm" ? ["pbr", "pbrTtm"] : [];

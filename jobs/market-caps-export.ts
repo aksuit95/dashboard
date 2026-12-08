@@ -2,7 +2,7 @@ import { loadEnv } from "@/lib/env";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
 import { fetchValuationMarketCaps, marketCapsPath, readMarketCaps } from "@/lib/valuation/market-caps";
 import { fetchNaverValuationMarketCaps } from "@/lib/valuation/naver-market-caps";
-import { atomicJson } from "@/lib/financials/source";
+import { atomicJson } from "@/lib/atomic-json";
 async function main() {
   loadEnv();
   const asOf = minerviniSession(), previous = await readMarketCaps();
