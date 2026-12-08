@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "12776a6770fbcfe8b2a4",
-  "as_of": "2026-12-07",
-  "collected_at": "2026-12-08T09:23:12.557503+09:00",
+  "dataset_id": "b01a9a79bbb39da20c20",
+  "as_of": "2026-12-08",
+  "collected_at": "2026-12-08T20:32:20.213263+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-07",
+  "period_start": "2025-12-08",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -21,20 +21,6 @@
     "ratio": "percent_0_100"
   },
   "rows": [
-    {
-      "date": "2025-12-07",
-      "session_status": "no_observation",
-      "index_close": null,
-      "short_value": null,
-      "trading_value": null,
-      "short_volume": null,
-      "volume": null,
-      "short_value_ratio_pct": null,
-      "short_volume_ratio_pct": null,
-      "expected_count": null,
-      "observed_count": null,
-      "coverage": "unavailable"
-    },
     {
       "date": "2025-12-08",
       "session_status": "trading",
@@ -4882,7 +4868,7 @@
     {
       "date": "2026-11-19",
       "session_status": "trading",
-      "index_close": 1134.16,
+      "index_close": null,
       "short_value": 268056593640,
       "trading_value": 3428819301137,
       "short_volume": 6363801,
@@ -5141,6 +5127,20 @@
       "volume": 81189807,
       "short_value_ratio_pct": 5.823869658732186,
       "short_volume_ratio_pct": 5.667835865159773,
+      "expected_count": 150,
+      "observed_count": 150,
+      "coverage": "complete"
+    },
+    {
+      "date": "2026-12-08",
+      "session_status": "trading",
+      "index_close": 1199.73,
+      "short_value": 226662765457,
+      "trading_value": 3536951993973,
+      "short_volume": 4712519,
+      "volume": 94328724,
+      "short_value_ratio_pct": 6.408420748803928,
+      "short_volume_ratio_pct": 4.995847288255484,
       "expected_count": 150,
       "observed_count": 150,
       "coverage": "complete"
