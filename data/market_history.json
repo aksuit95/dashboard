@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "9b1fd17d7693a4e5fd79",
-  "as_of": "2026-12-08",
-  "collected_at": "2026-12-09T07:22:14.392385+09:00",
+  "dataset_id": "fe5f74f0fb967613e731",
+  "as_of": "2026-12-09",
+  "collected_at": "2026-12-09T20:22:21.460492+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-08",
+  "period_start": "2025-12-09",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kospi200",
   "membership_basis": "point_in_time",
@@ -21,20 +21,6 @@
     "ratio": "percent_0_100"
   },
   "rows": [
-    {
-      "date": "2025-12-08",
-      "session_status": "trading",
-      "index_close": 589.17,
-      "short_value": 748301462786,
-      "trading_value": 16862371046111,
-      "short_volume": 7673319,
-      "volume": 145554024,
-      "short_value_ratio_pct": 4.437700135643629,
-      "short_volume_ratio_pct": 5.2718013484807535,
-      "expected_count": 200,
-      "observed_count": 200,
-      "coverage": "complete"
-    },
     {
       "date": "2025-12-09",
       "session_status": "trading",
@@ -5141,6 +5127,20 @@
       "volume": 120432982,
       "short_value_ratio_pct": 5.578413906617611,
       "short_volume_ratio_pct": 6.296188862947859,
+      "expected_count": 201,
+      "observed_count": 201,
+      "coverage": "complete"
+    },
+    {
+      "date": "2026-12-09",
+      "session_status": "trading",
+      "index_close": 808.73,
+      "short_value": 851119136083,
+      "trading_value": 14809824791965,
+      "short_volume": 6878456,
+      "volume": 106121189,
+      "short_value_ratio_pct": 5.746989907299718,
+      "short_volume_ratio_pct": 6.481698956463822,
       "expected_count": 201,
       "observed_count": 201,
       "coverage": "complete"
