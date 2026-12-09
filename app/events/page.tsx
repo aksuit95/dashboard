@@ -1,5 +1,6 @@
 import { krxCloseTime } from "@/config/market-calendar";
 import { StockChartButton } from "@/components/StockChartProvider";
+import MarketEventCalendar from "@/components/MarketEventCalendar";
 import Link from "next/link";
 import { DataFreshness, latestDataTime } from "@/components/DataFreshness";
 import { readFile } from "node:fs/promises";
@@ -38,6 +39,25 @@ function title(event:MarketEvent) {
   const translated=event.country === "US" ? koreanEventTitle(event.title) : event.title;
   return <>{translated}{translated !== event.title && <span className="ml-2 text-xs font-normal text-zinc-400">{event.title}</span>}</>;
 }
+
+function EventDetails({event, now}: {event: MarketEvent; now: Date}) {
+  const past = !!event.actual || (!!event.time && Date.parse(`${event.date}T${event.time}:00+09:00`) <= now.getTime());
+  const showValues = event.sourceName === "ShowMyTrades" ||
+    (event.country === "KR" && (event.actual || event.forecast || event.previous));
+  return <article className="grid gap-2 rounded-lg border border-white/10 bg-[#151a22] p-3 sm:grid-cols-[86px_1fr_auto] sm:items-center sm:gap-4">
+    <p className={`text-xs font-medium tabular-nums ${event.time ? "text-zinc-300" : "text-amber-300"}`}>{event.time ? `${event.time} KST` : "시간 미확정"}</p>
+    <div>
+      <div className="flex flex-wrap items-center gap-2">
+        <span className={`rounded px-2 py-0.5 text-xs ${event.category === "실적" ? "bg-rose-950 text-rose-200" : "bg-sky-950 text-sky-200"}`}>{event.category}</span>
+        <h3 className="font-medium text-white">{title(event)}</h3>
+      </div>
+      <p className="mt-1 text-sm text-zinc-400">{event.detail}</p>
+      {showValues && values(event, past)}
+    </div>
+    <a href={event.source} target="_blank" rel="noreferrer" className="text-xs text-zinc-400 underline underline-offset-4 hover:text-white">{event.sourceName} ↗</a>
+  </article>;
+}
+
 export default async function EventsPage({searchParams}:{searchParams:Promise<{country?:string}>}) {
   const country=(await searchParams).country === "kr" ? "KR" : "US";
   const now=new Date(), today=seoulDate(now), end=addDays(today,27), snapshot=await loadSnapshot(), feeds=snapshot?.feeds ?? {};
@@ -54,6 +74,17 @@ export default async function EventsPage({searchParams}:{searchParams:Promise<{c
     ? krMacro.filter(e=>e.actual && e.date>=addDays(today,-6) && e.date<=today)
     : savedShow.filter(e=>e.time && e.date>=addDays(today,-7) && Date.parse(`${e.date}T${e.time}:00+09:00`)<=now.getTime() && !e.tentative))
     .sort((a,b)=>`${b.date}${b.time ?? ""}`.localeCompare(`${a.date}${a.time ?? ""}`));
+  const confirmed = new Map(items.map(event => [event.id, event]));
+  for (const event of recent) {
+    if (event.date === today) confirmed.set(event.id, event);
+  }
+  const calendarItems = upcomingEvents(today, [...confirmed.values()]);
+  const itemsByDate = new Map<string, MarketEvent[]>();
+  for (const event of calendarItems) {
+    const day = itemsByDate.get(event.date) ?? [];
+    day.push(event);
+    itemsByDate.set(event.date, day);
+  }
   const unknown=(feeds.dart?.companies ?? []).filter(c=>c.status==="확인되지 않음" || c.status==="공시 확인 필요");
   const showUndatedEarnings = country === "KR" && isKoreanEarningsSeason(today);
   const checkedEvents = country === "KR" ? [...manual, ...recent, ...(feeds.dart?.events ?? [])].filter(e => e.country === "KR") : [...recent, ...ism];
@@ -74,14 +105,16 @@ export default async function EventsPage({searchParams}:{searchParams:Promise<{c
     <div className="mb-6 rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-zinc-300">
       <p className="font-medium text-white">{today} ~ {end} <span className="ml-2 text-xs font-normal text-zinc-400">오늘 포함 28일</span></p>
     </div>
-    <div className="space-y-3">
-      {items.length===0 && <p className="rounded-xl border border-white/10 p-5 text-sm text-zinc-400">이 기간에 확인된 일정이 없습니다. 실제 일정이 없다는 뜻은 아닙니다.</p>}
-      {items.map(event=><article key={event.id} className="grid gap-3 rounded-xl border border-white/10 bg-[#151a22] p-4 sm:grid-cols-[130px_1fr_auto] sm:items-center">
-        <div><p className="font-semibold text-zinc-100">{event.date}</p><p className={`mt-1 text-sm ${event.time?"text-zinc-400":"text-amber-300"}`}>{event.time?`${event.time} KST`:"시간 미확정"}</p></div>
-        <div><div className="flex flex-wrap items-center gap-2"><span className="rounded bg-rose-950 px-2 py-0.5 text-xs text-rose-200">{event.category}</span><h2 className="font-medium text-white">{title(event)}</h2></div><p className="mt-2 text-sm text-zinc-400">{event.detail}</p>{(event.sourceName === "ShowMyTrades" || (event.country === "KR" && (event.forecast || event.previous))) && values(event,!!event.time && Date.parse(`${event.date}T${event.time}:00+09:00`)<=now.getTime())}</div>
-        <a href={event.source} target="_blank" rel="noreferrer" className="text-xs text-zinc-400 underline underline-offset-4 hover:text-white">{event.sourceName} ↗</a>
-      </article>)}
-    </div>
+    <MarketEventCalendar key={`${country}-${today}`} today={today} end={end}
+      entries={calendarItems.map(({id, date, time, title, category}) => ({
+        id, date, time, title: country === "US" ? koreanEventTitle(title) : title, category,
+      }))}
+      details={Object.fromEntries([...itemsByDate.entries()].map(([date, day]) => [date,
+        <div key={date} className="mt-3 space-y-2">
+          {day.map(event => <EventDetails key={event.id} event={event} now={now}/>)}
+        </div>,
+      ]))}
+    />
     <section className="mt-8 rounded-xl border border-white/10 bg-white/[0.03] p-4">
       <h2 className="font-semibold text-white">최근 발표 결과 · 7일</h2>
       <div className="mt-4 space-y-2">{recent.length === 0 ? <p className="text-sm text-zinc-400">수집된 최근 발표 결과가 없습니다.</p> : recent.map(event=><article key={event.id} className="rounded-md border border-white/10 p-3">
