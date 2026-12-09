@@ -80,9 +80,13 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
         {comparison.date !== board.date && <span className="ml-2 text-amber-200">최신 거래일 자료 수집 중</span>}</> :
         "두 거래일의 비교 가능한 KRX 점수 자료가 들어오면 순위를 표시합니다."}
     </p>
+    {comparison.fiveSessionDate && <p className="mb-3 text-xs text-zinc-400">
+      5거래일 전 비교일 {comparison.fiveSessionDate} · KRX 15:30 KST · 참고용 점수 변화
+      {comparison.fiveSessionReconstructed && " · 당시 저장 자료로 복원"}
+    </p>}
     <div className="grid gap-4 lg:grid-cols-2">
-      <RecommendationList side="buy" rows={shortlist("buy")} onlyConfirmed={onlyConfirmed} streakAvailable={comparison.streakAvailable} />
-      <RecommendationList side="sell" rows={shortlist("sell")} onlyConfirmed={onlyConfirmed} streakAvailable={comparison.streakAvailable} />
+      <RecommendationList side="buy" rows={shortlist("buy")} onlyConfirmed={onlyConfirmed} streakAvailable={comparison.streakAvailable} showFiveSession />
+      <RecommendationList side="sell" rows={shortlist("sell")} onlyConfirmed={onlyConfirmed} streakAvailable={comparison.streakAvailable} showFiveSession />
     </div>
     <details className="mt-5 rounded-xl border border-white/10 bg-[#151a22] px-4 py-3">
       <summary className="cursor-pointer text-sm font-medium text-zinc-200">점수 산정과 데이터 상태</summary>

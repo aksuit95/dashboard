@@ -10,6 +10,7 @@ export type Recommendation = {
   score: number;
   previousScore: number;
   scoreChange: number;
+  fiveSessionChange?: number;
   supportCount: number;
   stock: RankedStock;
   reasons: Signal[];
@@ -97,23 +98,31 @@ function scoreStock(stock: RankedStock | undefined, date: string, sources: Reado
   };
 }
 
-export function rankScoreChanges(current: ScoreDay | null, previous: ScoreDay | null) {
-  const results: Record<RecommendationSide, Recommendation[]> = { buy: [], sell: [] };
-  if (!current || !previous || current.previous !== previous.date || current.date <= previous.date) return results;
-  const previousRows = new Map(previous.rows.map(row => [row.code, row]));
+function sharedScoreSources(current: ScoreDay, previous: ScoreDay) {
   const dailySources = ["flow", "short", "lending", "activity"] as const;
   const common = current.available.filter(source => previous.available.includes(source) && !dailySources.some(daily => daily === source));
   const dailyCoverage = dailySources.map(source => {
     const prior = new Set(previous.coverage[source]);
     return { source, codes: new Set(current.coverage[source]?.filter(code => prior.has(code))) };
   });
+  return (code: string) => {
+    const sources = new Set(common);
+    for (const entry of dailyCoverage) if (entry.codes.has(code)) sources.add(entry.source);
+    return sources;
+  };
+}
+
+export function rankScoreChanges(current: ScoreDay | null, previous: ScoreDay | null) {
+  const results: Record<RecommendationSide, Recommendation[]> = { buy: [], sell: [] };
+  if (!current || !previous || current.previous !== previous.date || current.date <= previous.date) return results;
+  const previousRows = new Map(previous.rows.map(row => [row.code, row]));
+  const sourcesFor = sharedScoreSources(current, previous);
   const hasContinuousCloses = (code: string) => current.prices[code] && current.prices[code][0] === previous.prices[code]?.[1];
   const trends = compareRadarTrends(current.trends ?? {}, previous.trends ?? {}, hasContinuousCloses);
   for (const stock of current.rows) {
     const prices = current.prices[stock.code];
     if (!hasContinuousCloses(stock.code) || prices[1] !== stock.close) continue;
-    const sources = new Set(common);
-    for (const { source, codes } of dailyCoverage) if (codes.has(stock.code)) sources.add(source);
+    const sources = sourcesFor(stock.code);
     const score = scoreStock(stock, current.date, sources);
     if (!score?.eligible) continue;
     const previousScore = scoreStock(previousRows.get(stock.code), previous.date, sources)?.score ?? 0;
@@ -129,6 +138,30 @@ export function rankScoreChanges(current: ScoreDay | null, previous: ScoreDay | 
     rows.forEach((row, i) => { row.rank = i + 1; });
   }
   return results;
+}
+
+export function withFiveSessionChanges(
+  ranked: Record<RecommendationSide, Recommendation[]>, sessions: readonly ScoreDay[],
+) {
+  const [current] = sessions;
+  const older = sessions[5];
+  if (sessions.length !== 6 || sessions.slice(0, -1).some((day, i) =>
+    day.previous !== sessions[i + 1].date || day.date <= sessions[i + 1].date)) return ranked;
+
+  const earlierRows = new Map(older.rows.map(row => [row.code, row]));
+  const sourcesFor = sharedScoreSources(current, older);
+  const annotate = (row: Recommendation) => {
+    const { code } = row.stock;
+    if (!older.prices[code] || !sessions.slice(0, -1).every((day, i) =>
+      day.prices[code] && day.prices[code][0] === sessions[i + 1].prices[code]?.[1])) return row;
+    const sources = sourcesFor(code);
+    if (!sources.size) return row;
+    const currentScore = scoreStock(row.stock, current.date, sources)?.score;
+    if (currentScore === undefined) return row;
+    const earlierScore = scoreStock(earlierRows.get(code), older.date, sources)?.score ?? 0;
+    return { ...row, fiveSessionChange: Math.round((currentScore - earlierScore) * 10) / 10 };
+  };
+  return { buy: ranked.buy.map(annotate), sell: ranked.sell.map(annotate) };
 }
 
 export function comparisonCoverage(current: ScoreDay, previous: ScoreDay) {

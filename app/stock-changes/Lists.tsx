@@ -23,9 +23,9 @@ function Evidence({ signal }: { signal: Signal }) {
 
 type FollowUp = { basis: string; data: RecommendationPerformance };
 
-function Rows({ rows, followUp }: { rows: RecommendationView[]; followUp?: FollowUp }) {
+function Rows({ rows, followUp, showFiveSession }: { rows: RecommendationView[]; followUp?: FollowUp; showFiveSession: boolean }) {
   return <ol className="divide-y divide-white/10">
-    {rows.map(({ side, stock, rank, score, previousScore, scoreChange, supportCount, reasons, opposing, buyStretch, trend, streak }) => {
+    {rows.map(({ side, stock, rank, score, previousScore, scoreChange, fiveSessionChange, supportCount, reasons, opposing, buyStretch, trend, streak }) => {
       return <li key={stock.code} value={rank} className="grid grid-cols-[1.75rem_minmax(0,1fr)] gap-x-2 px-4 py-3.5 sm:px-5">
         <span aria-label={`${rank}위`} className="text-sm font-semibold tabular-nums text-zinc-400">{rank}</span>
         <div>
@@ -42,7 +42,11 @@ function Rows({ rows, followUp }: { rows: RecommendationView[]; followUp?: Follo
             <span>{stock.close != null ? `${number.format(stock.close)}원` : "종가 결측"}</span>
             {stock.change != null && <span className={colors[stock.change > 0 ? "up" : stock.change < 0 ? "down" : "neutral"]}>{signed(stock.change)}</span>}
             <span className="text-zinc-400">근거 영역 {supportCount}개</span>
-            <span>점수 {signed(previousScore, "")} → {signed(score, "")}</span>
+            <span>전일 점수 {signed(previousScore, "")} → {signed(score, "")}</span>
+            {showFiveSession && <span className={fiveSessionChange == null ? "text-zinc-400" :
+              colors[fiveSessionChange > 0 ? "up" : fiveSessionChange < 0 ? "down" : "neutral"]}>
+              5거래일 대비 {fiveSessionChange == null ? "자료 없음" : signed(fiveSessionChange, "점")}
+            </span>}
           </p>
           {buyStretch && <p className="mt-1 text-xs tabular-nums text-zinc-400">
             섹터 대비 {signed(buyStretch.sectorExcess, "%p")} · 급등 감점 {signed(-buyStretch.penalty, "점")} · 순위 점수 {signed(buyStretch.rankingScore, "점")}
@@ -83,9 +87,9 @@ function Rows({ rows, followUp }: { rows: RecommendationView[]; followUp?: Follo
   </ol>;
 }
 
-export function RecommendationList({ side, rows, onlyConfirmed, streakAvailable, followUp }: {
+export function RecommendationList({ side, rows, onlyConfirmed, streakAvailable, followUp, showFiveSession = false }: {
   side: RecommendationSide; rows: RecommendationView[]; onlyConfirmed: boolean; streakAvailable: boolean;
-  followUp?: FollowUp;
+  followUp?: FollowUp; showFiveSession?: boolean;
 }) {
   const label = side === "buy" ? "매수" : "매도";
   const recurring = rows.filter(row => row.streak).length;
@@ -94,7 +98,7 @@ export function RecommendationList({ side, rows, onlyConfirmed, streakAvailable,
       <h2 id={`recommendation-${side}`} className={`text-lg font-semibold ${side === "buy" ? colors.up : colors.down}`}>{label}</h2>
       <span className="text-xs tabular-nums text-zinc-400">{rows.length}종목 · {streakAvailable ? `연속 ${recurring}종목` : "연속 기록 대기"}</span>
     </div>
-    <Rows rows={rows} followUp={followUp} />
+    <Rows rows={rows} followUp={followUp} showFiveSession={showFiveSession} />
     {!rows.length && <p className={empty}>{onlyConfirmed ? "미너비니 추세 확인을 충족한 종목이 없습니다." : "점수 변화 기준을 충족한 종목이 없습니다."}</p>}
   </section>;
 }

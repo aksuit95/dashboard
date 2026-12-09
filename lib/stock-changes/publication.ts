@@ -9,10 +9,11 @@ import { closingActivity, closingTurnovers } from "./closing-activity";
 import { backfilledClosingActivity } from "./closing-activity-backfill";
 import { recentSessions } from "./prices";
 import { codePattern, finite, positive, turnoverSignal, type ScoreSource } from "./rank";
-import { comparisonCoverage, rankScoreChanges, withRecommendationStreaks, type ScoreDay } from "./recommendations";
+import { comparisonCoverage, rankScoreChanges, withFiveSessionChanges, withRecommendationStreaks, type ScoreDay } from "./recommendations";
 import { calculateSectorLeadership } from "./sector-leadership-data";
 
 export const scorePath = "data/stock-changes/scores.json";
+const fiveSessionBackfillPath = "data/stock-changes/five-session-backfill.json";
 export type ScorePublication = { version: 1; exchange: "KRX"; priceTime: "15:30 KST"; sessions: ScoreDay[] };
 
 const sourceLabels = [
@@ -37,10 +38,10 @@ export function captureScoreDay(board: ChangeBoard): ScoreDay | null {
     activityVerification: krxCloseVerification, available, trends: board.trends };
 }
 
-export async function readScorePublication(): Promise<ScorePublication> {
+export async function readScorePublication(file = scorePath): Promise<ScorePublication> {
   const empty = { version: 1, exchange: "KRX", priceTime: "15:30 KST", sessions: [] } satisfies ScorePublication;
   try {
-    const data = JSON.parse(await readFile(scorePath, "utf8")) as ScorePublication;
+    const data = JSON.parse(await readFile(file, "utf8")) as ScorePublication;
     if (data.version !== 1 || data.exchange !== "KRX" || data.priceTime !== "15:30 KST" || !Array.isArray(data.sessions)) throw new Error("점수 저장본 형식 오류");
     for (const session of data.sessions) {
       if (!/^\d{4}-\d{2}-\d{2}$/.test(session.date) || !session.previous || !/^\d{4}-\d{2}-\d{2}$/.test(session.previous) ||
@@ -142,13 +143,15 @@ export function scoreDaysAsOf(sessions: ScoreDay[], observedAt: Date) {
 }
 
 export async function loadScoreChanges(board: ChangeBoard) {
-  const [publication, sectorPublication] = await Promise.all([
+  const [publication, sectorPublication, fiveSessionBackfill] = await Promise.all([
     readScorePublication().catch(() => null), readSectorPublication().catch(() => null),
+    readScorePublication(fiveSessionBackfillPath).catch(() => null),
   ]);
   const now = new Date(board.generatedAt);
   const days = scoreDaysAsOf(publication?.sessions ?? [], now);
   const live = captureScoreDay(board);
   if (live && preferScoreDay(live, days.get(live.date))) days.set(live.date, retainTrendCoverage(live, days.get(live.date)));
+  const backfilled = scoreDaysAsOf(fiveSessionBackfill?.sessions ?? [], now);
   const dates = [...days.keys()].filter(date => board.date !== null && date <= board.date).sort().reverse();
   for (const date of dates) {
     const current = days.get(date)!;
@@ -158,12 +161,21 @@ export async function loadScoreChanges(board: ChangeBoard) {
     const recommendations = rank(current, previous);
     if (date === board.date && !recommendations.buy.length && !recommendations.sell.length &&
         !current.coverage.flow.length && !current.coverage.short.length && !current.coverage.lending?.length && dates.length > 1) continue;
+    const fiveSessionDates = recentSessions(date, 6);
+    const fiveSessionDays = fiveSessionDates.flatMap(day => {
+      const snapshot = days.get(day) ?? backfilled.get(day);
+      return snapshot ? [snapshot] : [];
+    });
+    const streaked = withRecommendationStreaks(recommendations, current, days, rank);
     return { date, previous: previous.date, capturedAt: current.capturedAt, reconstructed: Boolean(current.reconstructedAt),
+      fiveSessionDate: fiveSessionDates[5] ?? null,
+      fiveSessionReconstructed: fiveSessionDays.length === 6 && fiveSessionDays.slice(1).some(day => Boolean(day.reconstructedAt)),
       coverage: comparisonCoverage(current, previous),
       streakAvailable: previous.previous !== null && days.has(previous.previous),
       sectorLeadership: calculateSectorLeadership(sectorPublication, current, previous, recommendations, now),
-      recommendations: withRecommendationStreaks(recommendations, current, days, rank) };
+      recommendations: withFiveSessionChanges(streaked, fiveSessionDays) };
   }
   return { date: null, previous: null, capturedAt: null, reconstructed: false, streakAvailable: false, coverage: null,
+    fiveSessionDate: null, fiveSessionReconstructed: false,
     sectorLeadership: null, recommendations: rankScoreChanges(null, null) };
 }

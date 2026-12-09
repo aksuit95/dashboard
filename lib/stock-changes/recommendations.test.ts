@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Direction, RankedStock, Signal } from "./rank";
-import { rankScoreChanges, recommendationLimit, withRecommendationStreaks, type ScoreDay } from "./recommendations";
+import { rankScoreChanges, recommendationLimit, withFiveSessionChanges, withRecommendationStreaks, type ScoreDay } from "./recommendations";
 
 const yesterday = "2026-12-03";
 const today = "2026-12-04";
@@ -19,6 +19,25 @@ function day(date: string, rows: RankedStock[], codes = rows.map(row => row.code
 }
 
 describe("KRX recommendation score changes", () => {
+  it("adds a five-session change with common inputs and leaves the daily order intact", () => {
+    const code = "000001";
+    const dates = [today, yesterday, "2026-12-02", "2026-12-01", "2026-11-30", "2026-11-27"];
+    const sessions = dates.map((date, i) => ({
+      ...day(date, [stock(code, date, i === 5 ? "down" : "up", i === 0 ? 18 : 12)]),
+      previous: dates[i + 1] ?? "2026-11-26",
+    }));
+    const ranked = rankScoreChanges(sessions[0], sessions[1]);
+    const result = withFiveSessionChanges(ranked, sessions);
+    expect(result.buy).toEqual([{ ...ranked.buy[0], fiveSessionChange: 66 }]);
+    expect(ranked.buy[0]).toMatchObject({ rank: 1, scoreChange: 12 });
+    expect(withFiveSessionChanges(ranked, sessions.slice(0, 5))).toEqual(ranked);
+
+    const partial = sessions.map((session, i) => i === 5 ? { ...session, coverage: { flow: [], short: [] } } : session);
+    expect(withFiveSessionChanges(ranked, partial).buy[0].fiveSessionChange).toBe(30);
+    const interrupted = sessions.map((session, i) => i === 2 ? { ...session, prices: {} } : session);
+    expect(withFiveSessionChanges(ranked, interrupted)).toEqual(ranked);
+  });
+
   it("ranks each direction by the signed change before the current score", () => {
     const previous = day(yesterday, [
       stock("000001", yesterday, "up"), stock("000002", yesterday, "down"), stock("000004", yesterday, "up"),
