@@ -64,27 +64,21 @@ export default function MarketEventCalendar({today, end, entries, details}: Prop
               const isSelected = date === selected && inRange;
               const dayNumber = Number(date.slice(-2));
               const dayTone = col === 0 ? "text-rose-300" : col === 6 ? "text-sky-300" : "text-zinc-200";
-              return <td key={day} className="border-b border-r border-white/10 align-top last:border-r-0">
+              return <td key={day} className={`relative border-b border-r border-white/10 align-top last:border-r-0 ${isSelected ? "bg-sky-400/12 ring-1 ring-inset ring-sky-300/65" : inRange ? "hover:bg-white/[0.065]" : "bg-black/10"}`}>
                 {inRange ? <button type="button" aria-label={`${fullDate.format(utcDate(date))}, 일정 ${dayEntries.length}건`}
                   aria-pressed={isSelected} aria-current={isToday ? "date" : undefined} aria-controls="calendar-day-details"
                   onClick={() => setSelected(date)}
-                  className={`flex h-[4.25rem] w-full flex-col items-start overflow-hidden px-1 py-1.5 text-left focus-visible:outline-2 focus-visible:outline-sky-300 focus-visible:-outline-offset-2 sm:h-26 sm:px-2 ${isSelected ? "bg-sky-400/12 ring-1 ring-inset ring-sky-300/65" : "hover:bg-white/[0.065]"}`}>
+                  className="flex min-h-[4.25rem] w-full flex-col items-start px-0.5 py-1.5 text-left after:absolute after:inset-0 after:content-[''] focus-visible:outline-2 focus-visible:outline-sky-300 focus-visible:-outline-offset-2 sm:min-h-26 sm:px-2">
                   <span className={`inline-flex size-6 items-center justify-center rounded-md text-xs font-semibold tabular-nums ${isToday ? "bg-sky-300 text-slate-950" : dayTone}`}>{dayNumber}</span>
-                  {dayEntries.length > 0 && <>
-                    <span aria-hidden="true" className="mt-1 flex flex-wrap items-center gap-0.5 sm:hidden">
-                      {[...new Set(dayEntries.map(entry => entry.category))].map(category => <span key={category} className={`size-1.5 rounded-full ${dot(category)}`}/>)}
-                      <span className="text-[10px] tabular-nums text-zinc-300">{dayEntries.length}</span>
-                    </span>
-                    <span className="mt-0.5 hidden w-full space-y-0.5 sm:block">
-                      {dayEntries.slice(0, 2).map(entry => <span key={entry.id} title={entry.title} className="flex items-center gap-1 truncate rounded bg-white/[0.06] px-1 py-0.5 text-[11px] leading-4 text-zinc-200">
-                        <span aria-hidden="true" className={`size-1.5 shrink-0 rounded-full ${dot(entry.category)}`}/>
-                        {entry.time && <span className="hidden shrink-0 tabular-nums text-zinc-400 md:inline">{entry.time}</span>}
-                        <span className="truncate">{entry.title}</span>
-                      </span>)}
-                      {dayEntries.length > 2 && <span className="block px-1 text-[10px] leading-3 text-sky-200">+{dayEntries.length - 2}건</span>}
-                    </span>
-                  </>}
-                </button> : <span className="block h-[4.25rem] bg-black/10 px-2 py-2 text-xs tabular-nums text-zinc-500 sm:h-26">{dayNumber}</span>}
+                  {dayEntries.length > 0 && <span className="mt-1 w-full space-y-1">
+                    {dayEntries.slice(0, 2).map((entry, index) => <span key={entry.id} className={`rounded border-s-2 bg-white/[0.06] px-0.5 py-0.5 text-[11px] leading-[1.3] text-zinc-200 sm:px-1 ${entry.category === "실적" ? "border-rose-400" : "border-sky-400"} ${index === 0 ? "block" : "hidden sm:block"}`}>
+                      {entry.time && <span className="hidden text-[10px] tabular-nums text-zinc-400 sm:block">{entry.time}</span>}
+                      <span className="block whitespace-normal break-keep [overflow-wrap:anywhere]">{entry.title}</span>
+                    </span>)}
+                    {dayEntries.length > 1 && <span className="block px-1 text-[10px] leading-3 text-sky-200 sm:hidden">+{dayEntries.length - 1}건</span>}
+                    {dayEntries.length > 2 && <span className="hidden px-1 text-[10px] leading-3 text-sky-200 sm:block">+{dayEntries.length - 2}건</span>}
+                  </span>}
+                </button> : <span className="block min-h-[4.25rem] px-2 py-2 text-xs tabular-nums text-zinc-500 sm:min-h-26">{dayNumber}</span>}
               </td>;
             })}
           </tr>)}
