@@ -25,7 +25,7 @@ type FollowUp = { basis: string; data: RecommendationPerformance };
 
 function Rows({ rows, followUp }: { rows: RecommendationView[]; followUp?: FollowUp }) {
   return <ol className="divide-y divide-white/10">
-    {rows.map(({ side, stock, rank, score, previousScore, scoreChange, supportCount, reasons, opposing, trend, streak }) => {
+    {rows.map(({ side, stock, rank, score, previousScore, scoreChange, supportCount, reasons, opposing, buyStretch, trend, streak }) => {
       return <li key={stock.code} value={rank} className="grid grid-cols-[1.75rem_minmax(0,1fr)] gap-x-2 px-4 py-3.5 sm:px-5">
         <span aria-label={`${rank}위`} className="text-sm font-semibold tabular-nums text-zinc-400">{rank}</span>
         <div>
@@ -44,6 +44,9 @@ function Rows({ rows, followUp }: { rows: RecommendationView[]; followUp?: Follo
             <span className="text-zinc-400">근거 영역 {supportCount}개</span>
             <span>점수 {signed(previousScore, "")} → {signed(score, "")}</span>
           </p>
+          {buyStretch && <p className="mt-1 text-xs tabular-nums text-zinc-400">
+            섹터 대비 {signed(buyStretch.sectorExcess, "%p")} · 급등 감점 {signed(-buyStretch.penalty, "점")} · 순위 점수 {signed(buyStretch.rankingScore, "점")}
+          </p>}
           {followUp && <dl className="mt-2 grid grid-cols-2 gap-1 rounded-md bg-white/5 p-2 text-xs tabular-nums sm:grid-cols-4">
             {performanceColumns.map(({ key, label }) => {
               const value = followUp.data.byCode.get(stock.code)?.[key];

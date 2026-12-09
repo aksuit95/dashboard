@@ -4,6 +4,7 @@ import { krxCloseVerification } from "@/lib/market/market-live";
 import { readMarketLivePublication } from "@/lib/sources/market-live-publication";
 import { readSectorPublication } from "@/lib/sources/sector-publication";
 import type { ChangeBoard } from "./board";
+import { rankPublishedScoreChanges } from "./buy-stretch";
 import { closingActivity, closingTurnovers } from "./closing-activity";
 import { backfilledClosingActivity } from "./closing-activity-backfill";
 import { recentSessions } from "./prices";
@@ -153,14 +154,15 @@ export async function loadScoreChanges(board: ChangeBoard) {
     const current = days.get(date)!;
     const previous = current.previous ? days.get(current.previous) : null;
     if (!previous) continue;
-    const recommendations = rankScoreChanges(current, previous);
+    const rank = (day: ScoreDay, prior: ScoreDay) => rankPublishedScoreChanges(day, prior, sectorPublication);
+    const recommendations = rank(current, previous);
     if (date === board.date && !recommendations.buy.length && !recommendations.sell.length &&
         !current.coverage.flow.length && !current.coverage.short.length && !current.coverage.lending?.length && dates.length > 1) continue;
     return { date, previous: previous.date, capturedAt: current.capturedAt, reconstructed: Boolean(current.reconstructedAt),
       coverage: comparisonCoverage(current, previous),
       streakAvailable: previous.previous !== null && days.has(previous.previous),
       sectorLeadership: calculateSectorLeadership(sectorPublication, current, previous, recommendations, now),
-      recommendations: withRecommendationStreaks(recommendations, current, days) };
+      recommendations: withRecommendationStreaks(recommendations, current, days, rank) };
   }
   return { date: null, previous: null, capturedAt: null, reconstructed: false, streakAvailable: false, coverage: null,
     sectorLeadership: null, recommendations: rankScoreChanges(null, null) };

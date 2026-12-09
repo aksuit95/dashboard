@@ -7,6 +7,7 @@ import { loadChangeBoard } from "@/lib/stock-changes/board";
 import { groupLabels, type Group } from "@/lib/stock-changes/rank";
 import { shortlistRecommendations, type RecommendationSide } from "@/lib/stock-changes/recommendations";
 import { loadScoreChanges } from "@/lib/stock-changes/publication";
+import { buyStretchStartDate } from "@/lib/stock-changes/buy-stretch";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
@@ -74,6 +75,7 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
     </nav>
     <p role="status" className="mb-3 text-sm text-zinc-300">
       {comparison.date ? <>점수 기준 {comparison.previous} → {comparison.date} · KRX 15:30 KST
+        {comparison.date >= buyStretchStartDate && <span className="ml-2 text-zinc-400">매수 급등 감점 적용</span>}
         {comparison.reconstructed && <span className="ml-2 text-zinc-400">당시 저장 자료로 재계산</span>}
         {comparison.date !== board.date && <span className="ml-2 text-amber-200">최신 거래일 자료 수집 중</span>}</> :
         "두 거래일의 비교 가능한 KRX 점수 자료가 들어오면 순위를 표시합니다."}
@@ -84,7 +86,8 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
     </div>
     <details className="mt-5 rounded-xl border border-white/10 bg-[#151a22] px-4 py-3">
       <summary className="cursor-pointer text-sm font-medium text-zinc-200">점수 산정과 데이터 상태</summary>
-      <p className="my-3 text-xs leading-relaxed text-zinc-400">두 거래일 모두 확인된 자료로 방향 점수를 계산합니다. 기준일에 두 개 이상 영역이 같은 방향을 지지하고 전일 대비 점수가 그 방향으로 움직인 종목을 변화량순으로 표시합니다.</p>
+      <p className="my-3 text-xs leading-relaxed text-zinc-400">두 거래일 모두 확인된 자료로 방향 점수를 계산합니다. 기준일에 두 개 이상 영역이 같은 방향을 지지하고 전일 대비 점수가 그 방향으로 움직인 종목을 추천 후보로 봅니다. 매수 순위는 점수 변화량에서 급등 감점을 빼고 정하며, 매도 순위는 점수 하락폭으로 정합니다.</p>
+      <p className="my-3 text-xs leading-relaxed text-zinc-400">매수 후보의 KRX 15:30 등락률이 같은 시장·섹터의 비교 종목 중앙값보다 5%p 넘게 높으면, 초과분 1%p당 1.5점을 뺍니다. 비교 종목이 4개 이상일 때 적용하며 최대 12점을 감점합니다.</p>
       {comparison.coverage && <p className="my-3 text-xs leading-relaxed text-zinc-400">
         두 거래일 모두 점수에 쓸 수 있는 종목 · 정규장 거래대금 {number.format(comparison.coverage.activity)} · 공매도 {number.format(comparison.coverage.short)} · 대차잔고 {number.format(comparison.coverage.lending)}
       </p>}

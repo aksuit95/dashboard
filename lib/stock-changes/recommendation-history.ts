@@ -2,9 +2,10 @@ import { readFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
 import { atomicJson } from "@/lib/atomic-json";
 import { readSectorPublication } from "@/lib/sources/sector-publication";
+import { rankPublishedScoreChanges } from "./buy-stretch";
 import { codePattern, finite, positive } from "./rank";
 import {
-  comparisonCoverage, rankScoreChanges, recommendationLimit, shortlistRecommendations, withRecommendationStreaks,
+  comparisonCoverage, recommendationLimit, shortlistRecommendations, withRecommendationStreaks,
   type RecommendationSide, type RecommendationView, type ScoreDay,
 } from "./recommendations";
 import { validatedSectorBasis, validSectorLeadership, type SectorLeadership } from "./sector-leadership";
@@ -82,6 +83,7 @@ export async function saveRecommendationHistory(
     listRecommendationHistory(directory), readSectorPublication().catch(() => null),
   ]);
   const archived = new Set(archivedDates);
+  const rank = (day: ScoreDay, prior: ScoreDay) => rankPublishedScoreChanges(day, prior, sectors);
   const recent = [...days.keys()].sort().at(-1);
   const changed: string[] = [];
   for (const [date, current] of days) {
@@ -92,7 +94,7 @@ export async function saveRecommendationHistory(
     if (!previous) continue;
     const compared = comparisonCoverage(current, previous).prices;
     if (!compared) continue;
-    const ranked = rankScoreChanges(current, previous);
+    const ranked = rank(current, previous);
     const sectorLeadership = calculateSectorLeadership(sectors, current, previous, ranked, now);
     if (historical) {
       if (existing && sectorLeadership && existing.previous === sectorLeadership.previous) {
@@ -104,7 +106,7 @@ export async function saveRecommendationHistory(
       }
       continue;
     }
-    const withStreaks = withRecommendationStreaks(ranked, current, days);
+    const withStreaks = withRecommendationStreaks(ranked, current, days, rank);
     const shortlist = (side: RecommendationSide): RecommendationView[] => shortlistRecommendations(withStreaks[side], false)
       .map(({ stock: { code, name, market, sector, close, change, minervini }, ...row }) =>
         ({ ...row, stock: { code, name, market, sector, close, change, minervini } }));
