@@ -3,7 +3,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { expect, it } from "vitest";
 import type { Group, RankedStock } from "./rank";
-import { listRecommendationHistory, readRecommendationHistory, saveRecommendationHistory } from "./recommendation-history";
+import { listRecommendationHistory, readRecommendationHistory, saveFiveSessionRecommendationHistory, saveRecommendationHistory } from "./recommendation-history";
 import type { ScoreDay } from "./recommendations";
 
 const codes = Array.from({ length: 23 }, (_, i) => String(i + 1).padStart(6, "0"));
@@ -44,6 +44,31 @@ it("stores at most ten per side, refreshes the latest date, and preserves earlie
     expect(await saveRecommendationHistory(days, new Date(now.getTime() + 2000), directory)).toEqual([second.date]);
     expect(await readRecommendationHistory(first.date, directory)).toEqual(initial);
     expect((await readRecommendationHistory(second.date, directory))?.recommendations.buy[0].scoreChange).toBe(12);
+  } finally {
+    await rm(directory, { recursive: true, force: true });
+  }
+});
+
+it("stores a five-trading-session snapshot with market context and freezes it after the next session", async () => {
+  const directory = await mkdtemp(join(tmpdir(), "stock-radar-weekly-history-"));
+  try {
+    const dates = ["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09"];
+    const [start,,,,, first, second] = dates;
+    const sessions = dates.map((date, index) => session(date, dates[index - 1] ?? "2026-11-30", candidates(date, 9 + index)));
+    const days = new Map(sessions.slice(0, 6).map(day => [day.date, day]));
+    const fullContext = async () => [{ label: "KOSPI", value: "+2.00%", date: "2026-12-01 → 2026-12-08", basis: "KRX 15:30 KST", href: "/market-liquidity" }];
+    const now = new Date("2026-12-08T21:00:00+09:00");
+    expect(await saveFiveSessionRecommendationHistory(days, now, directory, fullContext)).toEqual([first]);
+    const saved = await readRecommendationHistory(first, directory);
+    expect(saved).toMatchObject({ period: "5", date: first, previous: start, context: await fullContext() });
+    expect(saved?.recommendations.buy).toHaveLength(10);
+    expect(saved?.recommendations.sell).toHaveLength(10);
+    const unavailable = async () => (await fullContext()).map(card => ({ ...card, value: "자료 없음" }));
+    expect(await saveFiveSessionRecommendationHistory(days, now, directory, unavailable)).toEqual([]);
+    days.set(second, sessions[6]);
+    expect(await saveFiveSessionRecommendationHistory(days, new Date("2026-12-09T21:00:00+09:00"), directory, fullContext)).toEqual([second]);
+    expect(await readRecommendationHistory(first, directory)).toEqual(saved);
+    expect(await listRecommendationHistory(directory)).toEqual([second, first]);
   } finally {
     await rm(directory, { recursive: true, force: true });
   }

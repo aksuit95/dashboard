@@ -2,16 +2,20 @@ import { readFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
 import { atomicJson } from "@/lib/atomic-json";
 import { readSectorPublication } from "@/lib/sources/sector-publication";
+import type { MarketContext } from "./board";
 import { rankPublishedScoreChanges } from "./buy-stretch";
+import { loadFiveSessionMarketContext } from "./five-session-market-context";
+import { fiveSessionSnapshots, publishedFiveSessionView, readFiveSessionBackfill } from "./publication";
 import { codePattern, finite, positive } from "./rank";
 import {
   comparisonCoverage, recommendationLimit, shortlistRecommendations, withRecommendationStreaks,
-  type RecommendationSide, type RecommendationView, type ScoreDay,
+  type Recommendation, type RecommendationSide, type RecommendationView, type ScoreDay,
 } from "./recommendations";
 import { validatedSectorBasis, validSectorLeadership, type SectorLeadership } from "./sector-leadership";
 import { calculateSectorLeadership } from "./sector-leadership-data";
 
 export const recommendationHistoryDirectory = "data/stock-changes/history";
+export const fiveSessionHistoryDirectory = join(recommendationHistoryDirectory, "five-session");
 const datePattern = /^\d{4}-\d{2}-\d{2}$/;
 const sides = ["buy", "sell"] as const;
 
@@ -20,6 +24,8 @@ export type RecommendationHistory = {
   capturedAt: string; savedAt: string; reconstructed: boolean; streakAvailable: boolean; compared: number;
   recommendations: Record<RecommendationSide, RecommendationView[]>;
   sectorLeadership?: SectorLeadership;
+  period?: "5";
+  context?: MarketContext[];
 };
 
 function validRows(rows: RecommendationView[], side: RecommendationSide) {
@@ -40,6 +46,9 @@ export async function readRecommendationHistory(date: string, directory = recomm
         !Number.isFinite(Date.parse(data.savedAt)) || Date.parse(data.savedAt) < Date.parse(data.capturedAt) ||
         !Number.isSafeInteger(data.compared) || data.compared <= 0 ||
         !sides.every(side => validRows(data.recommendations[side], side))) throw new Error("저장된 순위의 형식이 올바르지 않습니다.");
+    if (data.context && (!Array.isArray(data.context) || !data.context.every(row => row && typeof row.label === "string" &&
+        typeof row.value === "string" && typeof row.date === "string" && typeof row.basis === "string" &&
+        typeof row.href === "string" && /^\/(?![/\\])/.test(row.href)))) delete data.context;
     if (data.sectorLeadership && !validSectorLeadership(data.sectorLeadership, data.date, data.previous)) delete data.sectorLeadership;
     for (const row of data.sectorLeadership?.leaders ?? []) {
       if (!validatedSectorBasis(row)) delete row.basisStocks;
@@ -76,6 +85,13 @@ function restoreArchivedSectorBasis(saved: SectorLeadership, calculated: SectorL
   return leaders.every((row, index) => row === saved.leaders[index]) ? saved : { ...saved, leaders };
 }
 
+function archiveRankings(ranked: Record<RecommendationSide, Recommendation[]>) {
+  const shortlist = (side: RecommendationSide): RecommendationView[] => shortlistRecommendations(ranked[side], false)
+    .map(({ stock: { code, name, market, sector, close, change, minervini }, ...row }) =>
+      ({ ...row, stock: { code, name, market, sector, close, change, minervini } }));
+  return { buy: shortlist("buy"), sell: shortlist("sell") };
+}
+
 export async function saveRecommendationHistory(
   days: ReadonlyMap<string, ScoreDay>, now: Date, directory = recommendationHistoryDirectory,
 ) {
@@ -107,17 +123,52 @@ export async function saveRecommendationHistory(
       continue;
     }
     const withStreaks = withRecommendationStreaks(ranked, current, days, rank);
-    const shortlist = (side: RecommendationSide): RecommendationView[] => shortlistRecommendations(withStreaks[side], false)
-      .map(({ stock: { code, name, market, sector, close, change, minervini }, ...row }) =>
-        ({ ...row, stock: { code, name, market, sector, close, change, minervini } }));
     const data: RecommendationHistory = {
       version: 1, exchange: "KRX", priceTime: "15:30 KST", date, previous: previous.date,
       capturedAt: current.capturedAt, savedAt: now.toISOString(), reconstructed: Boolean(current.reconstructedAt),
       streakAvailable: previous.previous !== null && days.has(previous.previous),
-      compared, recommendations: { buy: shortlist("buy"), sell: shortlist("sell") },
+      compared, recommendations: archiveRankings(withStreaks),
     };
     const savedLeadership = sectorLeadership ?? existing?.sectorLeadership;
     if (savedLeadership && savedLeadership.previous === data.previous) data.sectorLeadership = savedLeadership;
+    if (existing && JSON.stringify({ ...existing, savedAt: data.savedAt }) === JSON.stringify(data)) continue;
+    await atomicJson(join(directory, `${date}.json`), data);
+    changed.push(date);
+  }
+  return changed;
+}
+
+export async function saveFiveSessionRecommendationHistory(
+  days: ReadonlyMap<string, ScoreDay>, now: Date, directory = fiveSessionHistoryDirectory,
+  loadContext = loadFiveSessionMarketContext,
+) {
+  const [archivedDates, sectors, backfilled] = await Promise.all([
+    listRecommendationHistory(directory), readSectorPublication().catch(() => null), readFiveSessionBackfill(now),
+  ]);
+  const archived = new Set(archivedDates);
+  const recent = [...days.keys()].sort().at(-1);
+  const changed: string[] = [];
+  for (const [date, current] of days) {
+    if (date !== recent && archived.has(date)) continue;
+    const { sessions } = fiveSessionSnapshots(date, days, backfilled);
+    const contextAt = date === recent ? now : new Date(current.capturedAt);
+    const view = publishedFiveSessionView(sessions, sectors, contextAt);
+    if (!view?.coverage.prices) continue;
+
+    const existing = archived.has(date) ? await readRecommendationHistory(date, directory) : null;
+    const savedContext = new Map(existing?.context?.map(card => [card.label, card]));
+    const context = (await loadContext(date, contextAt).catch(() => existing?.context ?? [])).map(card => {
+      const saved = savedContext.get(card.label);
+      return card.value === "자료 없음" && saved?.date === card.date && saved.value !== card.value ? saved : card;
+    });
+    const data: RecommendationHistory = {
+      version: 1, exchange: "KRX", priceTime: "15:30 KST", period: "5", date, previous: view.comparedDate,
+      capturedAt: current.capturedAt, savedAt: now.toISOString(),
+      reconstructed: date !== recent || sessions.some(day => Boolean(day.reconstructedAt)),
+      streakAvailable: false, compared: view.coverage.prices, recommendations: archiveRankings(view.ranked), context,
+    };
+    const leadership = view.sectorLeadership ?? existing?.sectorLeadership;
+    if (leadership?.previous === data.previous) data.sectorLeadership = leadership;
     if (existing && JSON.stringify({ ...existing, savedAt: data.savedAt }) === JSON.stringify(data)) continue;
     await atomicJson(join(directory, `${date}.json`), data);
     changed.push(date);

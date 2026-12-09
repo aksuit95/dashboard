@@ -3,7 +3,7 @@ import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { loadChangeBoard } from "@/lib/stock-changes/board";
 import { refreshPublishedPositioning } from "@/lib/stock-changes/positioning-refresh";
 import { captureScoreDay, preferScoreDay, readScorePublication, retainTrendCoverage, scoreDaysAsOf, scorePath } from "@/lib/stock-changes/publication";
-import { readRecommendationHistory, saveRecommendationHistory, type RecommendationHistory } from "@/lib/stock-changes/recommendation-history";
+import { readRecommendationHistory, saveFiveSessionRecommendationHistory, saveRecommendationHistory, type RecommendationHistory } from "@/lib/stock-changes/recommendation-history";
 import { comparisonCoverage, type ScoreDay } from "@/lib/stock-changes/recommendations";
 
 function premarketReadiness(
@@ -63,8 +63,12 @@ async function main() {
       }
     }
   }
-  const savedDates = await saveRecommendationHistory(scoreDaysAsOf(publication.sessions, now), now);
+  const days = scoreDaysAsOf(publication.sessions, now);
+  const [savedDates, savedWeeklyDates] = await Promise.all([
+    saveRecommendationHistory(days, now), saveFiveSessionRecommendationHistory(days, now),
+  ]);
   if (savedDates.length) console.log(`매수·매도 순위 저장 · ${savedDates.join(", ")}`);
+  if (savedWeeklyDates.length) console.log(`5거래일 매수·매도 순위 저장 · ${savedWeeklyDates.join(", ")}`);
 }
 
 main().catch(error => {

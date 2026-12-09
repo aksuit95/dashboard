@@ -2,6 +2,7 @@ import Link from "next/link";
 import { DataFreshness } from "@/components/DataFreshness";
 import { PageHeader } from "@/components/PageHeader";
 import { RecommendationList } from "./Lists";
+import { MarketContextCards } from "./MarketContextCards";
 import { SectorLeaders } from "./SectorLeaders";
 import { loadChangeBoard } from "@/lib/stock-changes/board";
 import { groupLabels, type Group } from "@/lib/stock-changes/rank";
@@ -61,13 +62,7 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
     {(!board.verified || board.error) && <p role="status" className="mb-4 rounded-lg border border-amber-400/25 bg-amber-400/5 p-3 text-sm text-amber-200">
       {board.error ?? "기준 거래일 KRX 15:30 종가 확인을 기다리는 중입니다."}
     </p>}
-    {context.length > 0 && <section aria-label={weekly ? "5거래일 시장 배경" : "시장 배경"} className="mb-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
-      {context.map(item => <Link href={item.href} key={item.label} className="rounded-lg border border-white/10 bg-[#151a22] px-3 py-2.5 hover:border-white/25">
-        <span className="block text-xs text-zinc-400">{item.label}</span>
-        <strong className="mt-0.5 block text-sm tabular-nums text-zinc-100">{item.value}</strong>
-        <span className="mt-0.5 block text-[11px] text-zinc-400">{item.date} · {item.basis}</span>
-      </Link>)}
-    </section>}
+    <MarketContextCards cards={context} weekly={weekly} />
     <SectorLeaders data={comparison.sectorLeadership} period={period} />
     <form action="/stock-changes" className="mb-4 flex flex-wrap items-end gap-2">
       {weekly && <input type="hidden" name="period" value={period} />}
@@ -90,7 +85,7 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
         </select>
       </label>
       <button className="h-10 rounded-lg bg-emerald-400 px-4 text-sm font-semibold text-[#092019] hover:bg-emerald-300">적용</button>
-      <Link href="/stock-changes/history" className="flex h-10 items-center rounded-lg border border-white/15 px-3 text-sm text-zinc-200 hover:border-white/30">{weekly ? "하루 순위 기록" : "날짜별 순위"}</Link>
+      <Link href={weekly ? "/stock-changes/history?period=5" : "/stock-changes/history"} className="flex h-10 items-center rounded-lg border border-white/15 px-3 text-sm text-zinc-200 hover:border-white/30">날짜별 순위</Link>
     </form>
     {comparison.coverage && <p className="mb-2 text-right text-xs text-zinc-400">
       {weekly ? "5거래일 종가 비교" : "두 거래일 종가 비교"} {number.format(comparison.coverage.prices)}종목

@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { krxCloseTime } from "@/config/market-calendar";
 import { krxCloseVerification } from "@/lib/market/market-live";
 import { readMarketLivePublication } from "@/lib/sources/market-live-publication";
-import { readSectorPublication } from "@/lib/sources/sector-publication";
+import { readSectorPublication, type SectorPublication } from "@/lib/sources/sector-publication";
 import type { ChangeBoard } from "./board";
 import { applyBuyStretch, rankPublishedScoreChanges } from "./buy-stretch";
 import { closingActivity, closingTurnovers } from "./closing-activity";
@@ -145,16 +145,41 @@ export function scoreDaysAsOf(sessions: ScoreDay[], observedAt: Date) {
     .map(day => [day.date, restoreClosingActivity(day, observedAt)]));
 }
 
+export async function readFiveSessionBackfill(now: Date) {
+  const publication = await readScorePublication(fiveSessionBackfillPath).catch(() => null);
+  return scoreDaysAsOf(publication?.sessions ?? [], now);
+}
+
+export function fiveSessionSnapshots(date: string, days: ReadonlyMap<string, ScoreDay>, backfilled: ReadonlyMap<string, ScoreDay>) {
+  const dates = recentSessions(date, 6);
+  const sessions = dates.flatMap(day => {
+    const snapshot = days.get(day) ?? backfilled.get(day);
+    return snapshot ? [snapshot] : [];
+  });
+  return { date: dates[5] ?? null, sessions };
+}
+
+export function publishedFiveSessionView(sessions: readonly ScoreDay[], sectors: SectorPublication | null, now: Date) {
+  const weekly = rankFiveSessionChanges(sessions);
+  if (!weekly) return null;
+  const current = sessions[0];
+  return {
+    coverage: weekly.coverage,
+    comparedDate: weekly.older.date,
+    ranked: applyBuyStretch(weekly.ranked, current, sectors),
+    sectorLeadership: calculateSectorLeadership(sectors, current, weekly.older, weekly.ranked, now, weekly.hasContinuousCloses),
+  };
+}
+
 export async function loadScoreChanges(board: ChangeBoard, period: RecommendationPeriod = "1") {
-  const [publication, sectorPublication, fiveSessionBackfill] = await Promise.all([
-    readScorePublication().catch(() => null), readSectorPublication().catch(() => null),
-    readScorePublication(fiveSessionBackfillPath).catch(() => null),
-  ]);
   const now = new Date(board.generatedAt);
+  const [publication, sectorPublication, backfilled] = await Promise.all([
+    readScorePublication().catch(() => null), readSectorPublication().catch(() => null),
+    readFiveSessionBackfill(now),
+  ]);
   const days = scoreDaysAsOf(publication?.sessions ?? [], now);
   const live = captureScoreDay(board);
   if (live && preferScoreDay(live, days.get(live.date))) days.set(live.date, retainTrendCoverage(live, days.get(live.date)));
-  const backfilled = scoreDaysAsOf(fiveSessionBackfill?.sessions ?? [], now);
   const dates = [...days.keys()].filter(date => board.date !== null && date <= board.date).sort().reverse();
   for (const date of dates) {
     const current = days.get(date)!;
@@ -164,22 +189,18 @@ export async function loadScoreChanges(board: ChangeBoard, period: Recommendatio
     const recommendations = rank(current, previous);
     if (date === board.date && !recommendations.buy.length && !recommendations.sell.length &&
         !current.coverage.flow.length && !current.coverage.short.length && !current.coverage.lending?.length && dates.length > 1) continue;
-    const fiveSessionDates = recentSessions(date, 6);
-    const fiveSessionDays = fiveSessionDates.flatMap(day => {
-      const snapshot = days.get(day) ?? backfilled.get(day);
-      return snapshot ? [snapshot] : [];
-    });
-    const weekly = period === "5" ? rankFiveSessionChanges(fiveSessionDays) : null;
+    const { date: fiveSessionDate, sessions: fiveSessionDays } = fiveSessionSnapshots(date, days, backfilled);
+    const weekly = period === "5" ? publishedFiveSessionView(fiveSessionDays, sectorPublication, now) : null;
     const ranked = period === "5"
-      ? weekly && weekly.coverage.prices ? applyBuyStretch(weekly.ranked, current, sectorPublication) : rankScoreChanges(null, null)
+      ? weekly && weekly.coverage.prices ? weekly.ranked : rankScoreChanges(null, null)
       : withFiveSessionChanges(withRecommendationStreaks(recommendations, current, days, rank), fiveSessionDays);
     return { date, previous: previous.date, capturedAt: current.capturedAt, reconstructed: Boolean(current.reconstructedAt),
-      fiveSessionDate: fiveSessionDates[5] ?? null,
+      fiveSessionDate,
       fiveSessionReconstructed: fiveSessionDays.length === 6 && fiveSessionDays.slice(1).some(day => Boolean(day.reconstructedAt)),
       coverage: period === "5" ? weekly?.coverage ?? null : comparisonCoverage(current, previous),
       streakAvailable: previous.previous !== null && days.has(previous.previous),
       sectorLeadership: period === "5"
-        ? weekly && calculateSectorLeadership(sectorPublication, current, weekly.older, weekly.ranked, now, weekly.hasContinuousCloses)
+        ? weekly?.sectorLeadership ?? null
         : calculateSectorLeadership(sectorPublication, current, previous, recommendations, now),
       recommendations: ranked };
   }

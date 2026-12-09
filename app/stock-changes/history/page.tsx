@@ -4,11 +4,12 @@ import { DataFreshness } from "@/components/DataFreshness";
 import { PageHeader } from "@/components/PageHeader";
 import { fetchKrxDailyObservationRange } from "@/lib/sources/krx-daily-prices";
 import { signed } from "@/lib/stock-changes/rank";
-import { listRecommendationHistory, readRecommendationHistory } from "@/lib/stock-changes/recommendation-history";
+import { fiveSessionHistoryDirectory, listRecommendationHistory, readRecommendationHistory } from "@/lib/stock-changes/recommendation-history";
 import {
   loadRecommendationPerformance, performanceColumns, performanceStatus, summarizePerformance, type RecommendationPerformance,
 } from "@/lib/stock-changes/recommendation-performance";
 import { RecommendationList } from "../Lists";
+import { MarketContextCards } from "../MarketContextCards";
 import { SectorLeaders } from "../SectorLeaders";
 import { SectorPerformance } from "./SectorPerformance";
 
@@ -61,18 +62,32 @@ function PerformanceSummary({ basis, data, buy, sell }: {
   </section>;
 }
 
-export default async function StockChangeHistoryPage({ searchParams }: { searchParams: Promise<{ date?: string }> }) {
-  const [query, dates] = await Promise.all([searchParams, listRecommendationHistory().catch(() => null)]);
+export default async function StockChangeHistoryPage({ searchParams }: { searchParams: Promise<{ date?: string; period?: string }> }) {
+  const query = await searchParams;
+  const period = query.period === "5" ? "5" : "1";
+  const weekly = period === "5";
+  const directory = weekly ? fiveSessionHistoryDirectory : undefined;
+  const dates = await listRecommendationHistory(directory).catch(() => null);
   const requested = typeof query.date === "string" ? query.date : undefined;
   const date = requested ?? dates?.[0];
-  const snapshot = date && dates?.includes(date) ? await readRecommendationHistory(date).catch(() => null) : null;
+  const snapshot = date && dates?.includes(date) ? await readRecommendationHistory(date, directory).catch(() => null) : null;
   const performance = snapshot && await loadRecommendationPerformance(snapshot, new Date(), cachedKrxRange);
   const followUp = snapshot && performance ? { basis: snapshot.date, data: performance } : undefined;
 
   return <div>
-    <Link href="/stock-changes" className="mb-3 inline-block text-sm text-zinc-300 hover:underline">종목 변화 레이더</Link>
+    <Link href={weekly ? "/stock-changes?period=5" : "/stock-changes"} className="mb-3 inline-block text-sm text-zinc-300 hover:underline">종목 변화 레이더</Link>
     <PageHeader title="날짜별 매수·매도 순위" description="각 거래일에 저장된 매수·매도 상위 10개와 추천 후 주가 변화를 확인합니다." />
+    <nav aria-label="저장 순위 비교 기간" className="mb-4 flex gap-2">
+      {([["1", "하루"], ["5", "5거래일"]] as const).map(([value, label]) =>
+        <Link key={value} href={value === "5" ? "/stock-changes/history?period=5" : "/stock-changes/history"}
+          aria-current={period === value ? "page" : undefined}
+          className={`rounded-md border px-4 py-2 text-sm font-medium ${period === value
+            ? "border-emerald-400/50 bg-emerald-400/15 text-emerald-200" : "border-white/15 text-zinc-300 hover:border-white/30"}`}>
+          {label}
+        </Link>)}
+    </nav>
     {dates && dates.length > 0 && <form action="/stock-changes/history" className="mb-4 flex flex-wrap items-end gap-2">
+      {weekly && <input type="hidden" name="period" value={period} />}
       <label className="grid min-w-40 gap-1 text-xs text-zinc-400">거래일
         <select name="date" defaultValue={date && dates.includes(date) ? date : dates[0]} className="h-10 rounded-lg border border-white/15 bg-[#0f151d] px-3 text-sm text-zinc-100">
           {dates.map(session => <option key={session} value={session}>{session}</option>)}
@@ -83,15 +98,16 @@ export default async function StockChangeHistoryPage({ searchParams }: { searchP
     {snapshot ? <>
       <DataFreshness basis={snapshot.date} updatedAt={snapshot.savedAt} basisDetail={`KRX 정규장 15:30 KST 종가 · 비교일 ${snapshot.previous}`}
         updateDetail={snapshot.reconstructed ? "검증된 저장 자료로 복원한 순위" : "순위 저장 시각"} />
-      <p className="mb-3 text-sm text-zinc-400">두 거래일 종가 비교 {number.format(snapshot.compared)}종목</p>
-      <SectorLeaders data={snapshot.sectorLeadership} />
+      <p className="mb-3 text-sm text-zinc-400">{weekly ? "5거래일 종가 비교" : "두 거래일 종가 비교"} {number.format(snapshot.compared)}종목</p>
+      {weekly && <MarketContextCards cards={snapshot.context ?? []} weekly />}
+      <SectorLeaders data={snapshot.sectorLeadership} period={period} />
       {snapshot.sectorLeadership && <SectorPerformance leadership={snapshot.sectorLeadership} performance={performance} />}
       {performance ? <PerformanceSummary basis={snapshot.date} data={performance}
         buy={snapshot.recommendations.buy.map(row => row.stock.code)} sell={snapshot.recommendations.sell.map(row => row.stock.code)} />
         : <p role="status" className="mb-3 text-sm text-zinc-400">성과 기준 거래일을 확인할 수 없습니다.</p>}
       <div className="grid gap-4 lg:grid-cols-2">
-        <RecommendationList side="buy" rows={snapshot.recommendations.buy} onlyConfirmed={false} streakAvailable={snapshot.streakAvailable} followUp={followUp} />
-        <RecommendationList side="sell" rows={snapshot.recommendations.sell} onlyConfirmed={false} streakAvailable={snapshot.streakAvailable} followUp={followUp} />
+        <RecommendationList side="buy" rows={snapshot.recommendations.buy} onlyConfirmed={false} streakAvailable={snapshot.streakAvailable} followUp={followUp} period={period} />
+        <RecommendationList side="sell" rows={snapshot.recommendations.sell} onlyConfirmed={false} streakAvailable={snapshot.streakAvailable} followUp={followUp} period={period} />
       </div>
     </> : <p role="status" className="rounded-lg border border-white/10 px-4 py-3 text-sm text-zinc-300">
       {!dates || (date && dates.includes(date)) ? "저장된 순위를 불러올 수 없습니다." :
