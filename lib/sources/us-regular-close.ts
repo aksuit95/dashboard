@@ -60,12 +60,15 @@ export function parseFxAtUsClose(payload: unknown, date: string, now: Date): Clo
   return close == null ? null : { date, close };
 }
 
-export async function fetchFxAtUsClose(date: string, now: Date): Promise<CloseBar | null> {
-  const query = "/v8/finance/chart/KRW%3DX?interval=5m&range=5d";
+export async function fetchFxAtUsClose(date: string, now: Date, historical = false): Promise<CloseBar | null> {
+  const closeTime = usRegularCloseAt(date) / 1000;
+  const window = historical ? `period1=${closeTime - 2700}&period2=${closeTime + 300}` : "range=5d";
+  const query = `/v8/finance/chart/KRW%3DX?interval=5m&${window}`;
   for (const host of ["query1.finance.yahoo.com", "query2.finance.yahoo.com"]) {
     try {
       const response = await fetch(`https://${host}${query}`, {
-        cache: "no-store", headers: { "user-agent": "Mozilla/5.0" }, signal: AbortSignal.timeout(15_000),
+        ...(historical ? { next: { revalidate: 86400 } } : { cache: "no-store" }),
+        headers: { "user-agent": "Mozilla/5.0" }, signal: AbortSignal.timeout(historical ? 3500 : 15_000),
       });
       const close = response.ok ? parseFxAtUsClose(await response.json(), date, now) : null;
       if (close) return close;

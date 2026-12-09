@@ -53,4 +53,17 @@ describe("주도 섹터", () => {
     for (let i = 0; i < 7; i++) delete current.prices[`q${i}`];
     expect(rankLeadingSectors(universe, current, previous, { buy: [], sell: [] }, new Map(), new Map())).toBeNull();
   });
+
+  it("uses five-session endpoints for both returns and turnover when a close chain is supplied", () => {
+    const groups = members("s", "반도체");
+    const { universe, current, previous } = sample(groups, groups.map(() => 140));
+    const older = { ...previous, date: "2026-11-30" };
+    for (const { code } of groups) current.prices[code][0] = 130;
+    const latestTrades = new Map(groups.map(({ code }) => [code, { price: 140, turnover: 180 }]));
+    const olderTrades = new Map(groups.map(({ code }) => [code, { price: 100, turnover: 90 }]));
+    const result = rankLeadingSectors(universe, current, older, { buy: [], sell: [] }, latestTrades, olderTrades, () => true);
+    expect(result?.leaders[0].move).toBeCloseTo(40);
+    expect(result?.leaders[0]).toMatchObject({ turnoverMultiple: 2, rising: 5, turnoverCompared: 5 });
+    expect(rankLeadingSectors(universe, current, older, { buy: [], sell: [] }, latestTrades, olderTrades)).toBeNull();
+  });
 });

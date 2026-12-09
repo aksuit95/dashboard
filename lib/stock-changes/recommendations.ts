@@ -159,7 +159,8 @@ export function rankFiveSessionChanges(sessions: readonly ScoreDay[]) {
   const window = fiveSessionWindow(sessions);
   if (!window) return null;
   const { current, older, hasContinuousCloses } = window;
-  return { ranked: rankChanges(current, older, hasContinuousCloses), coverage: comparisonCoverage(current, older, hasContinuousCloses) };
+  return { older, hasContinuousCloses, ranked: rankChanges(current, older, hasContinuousCloses),
+    coverage: comparisonCoverage(current, older, hasContinuousCloses) };
 }
 
 export function withFiveSessionChanges(

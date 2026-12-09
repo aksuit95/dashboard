@@ -178,7 +178,9 @@ export async function loadScoreChanges(board: ChangeBoard, period: Recommendatio
       fiveSessionReconstructed: fiveSessionDays.length === 6 && fiveSessionDays.slice(1).some(day => Boolean(day.reconstructedAt)),
       coverage: period === "5" ? weekly?.coverage ?? null : comparisonCoverage(current, previous),
       streakAvailable: previous.previous !== null && days.has(previous.previous),
-      sectorLeadership: calculateSectorLeadership(sectorPublication, current, previous, recommendations, now),
+      sectorLeadership: period === "5"
+        ? weekly && calculateSectorLeadership(sectorPublication, current, weekly.older, weekly.ranked, now, weekly.hasContinuousCloses)
+        : calculateSectorLeadership(sectorPublication, current, previous, recommendations, now),
       recommendations: ranked };
   }
   return { date: null, previous: null, capturedAt: null, reconstructed: false, streakAvailable: false, coverage: null,

@@ -8,6 +8,7 @@ import { groupLabels, type Group } from "@/lib/stock-changes/rank";
 import { shortlistRecommendations, type RecommendationSide, type RecommendationPeriod } from "@/lib/stock-changes/recommendations";
 import { loadScoreChanges } from "@/lib/stock-changes/publication";
 import { buyStretchStartDate } from "@/lib/stock-changes/buy-stretch";
+import { loadFiveSessionMarketContext } from "@/lib/stock-changes/five-session-market-context";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
@@ -26,6 +27,7 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
   const period = filters.period === "5" ? "5" : "1";
   const weekly = period === "5";
   const comparison = await loadScoreChanges(board, period);
+  const context = weekly ? await loadFiveSessionMarketContext(comparison.date ?? board.date, new Date(board.generatedAt)) : board.context;
   const referenceDate = weekly ? comparison.fiveSessionDate : comparison.previous;
   const periodHref = (target: RecommendationPeriod) => {
     const params = new URLSearchParams();
@@ -59,14 +61,14 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
     {(!board.verified || board.error) && <p role="status" className="mb-4 rounded-lg border border-amber-400/25 bg-amber-400/5 p-3 text-sm text-amber-200">
       {board.error ?? "기준 거래일 KRX 15:30 종가 확인을 기다리는 중입니다."}
     </p>}
-    {board.context.length > 0 && <section aria-label="시장 배경" className="mb-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
-      {board.context.map(item => <Link href={item.href} key={item.label} className="rounded-lg border border-white/10 bg-[#151a22] px-3 py-2.5 hover:border-white/25">
+    {context.length > 0 && <section aria-label={weekly ? "5거래일 시장 배경" : "시장 배경"} className="mb-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
+      {context.map(item => <Link href={item.href} key={item.label} className="rounded-lg border border-white/10 bg-[#151a22] px-3 py-2.5 hover:border-white/25">
         <span className="block text-xs text-zinc-400">{item.label}</span>
         <strong className="mt-0.5 block text-sm tabular-nums text-zinc-100">{item.value}</strong>
         <span className="mt-0.5 block text-[11px] text-zinc-400">{item.date} · {item.basis}</span>
       </Link>)}
     </section>}
-    <SectorLeaders data={comparison.sectorLeadership} />
+    <SectorLeaders data={comparison.sectorLeadership} period={period} />
     <form action="/stock-changes" className="mb-4 flex flex-wrap items-end gap-2">
       {weekly && <input type="hidden" name="period" value={period} />}
       <label className="grid min-w-36 flex-1 gap-1 text-xs text-zinc-400">종목명·코드

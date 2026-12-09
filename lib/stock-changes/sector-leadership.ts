@@ -33,8 +33,9 @@ export const minimumSectorComparison = (members: number) => Math.max(minimumMemb
 
 export function rankLeadingSectors(
   members: Member[], current: Prices, previous: Prices, ranked: Ranked, today: Trades, prior: Trades,
+  spanCloses?: (code: string) => boolean,
 ) {
-  if (current.previous !== previous.date || current.date <= previous.date) return null;
+  if (current.date <= previous.date || (!spanCloses && current.previous !== previous.date)) return null;
   const marketMembers = { kospi200: 0, kosdaq150: 0 };
   const marketMoves: Record<MinerviniUniverse, number[]> = { kospi200: [], kosdaq150: [] };
   const sectorMembers = new Map<Sector, number>();
@@ -45,10 +46,11 @@ export function rankLeadingSectors(
     marketMembers[universe]++;
     sectorMembers.set(sector, (sectorMembers.get(sector) ?? 0) + 1);
     const pair = current.prices[code];
-    if (!pair || !positive(pair[0]) || !positive(pair[1]) || pair[0] !== previous.prices[code]?.[1]) continue;
-    const [base, close] = pair;
+    const base = previous.prices[code]?.[1];
+    const close = pair?.[1];
+    if (!positive(base) || !positive(close) || !(spanCloses ? spanCloses(code) : pair[0] === base)) continue;
     const change = percent(close, base);
-    if (Math.abs(change) > 30.1) continue;
+    if (!spanCloses && Math.abs(change) > 30.1) continue;
     const todayTrade = today.get(code), priorTrade = prior.get(code);
     const turnoverMultiple = todayTrade?.price === close && priorTrade?.price === base &&
       positive(todayTrade.turnover) && positive(priorTrade.turnover) ? todayTrade.turnover / priorTrade.turnover : null;
