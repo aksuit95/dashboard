@@ -12,13 +12,14 @@ const classifiedSectors = new Set<string>(sectorNames.filter(sector => sector !=
 export function rankPublishedScoreChanges(
   current: ScoreDay, previous: ScoreDay, publication: SectorPublication | null,
 ) {
-  return applyBuyStretch(rankScoreChanges(current, previous), current, publication);
+  const ranked = rankScoreChanges(current, previous);
+  return current.date < buyStretchStartDate ? ranked : applyBuyStretch(ranked, current, publication);
 }
 
 export function applyBuyStretch(
   ranked: Record<RecommendationSide, Recommendation[]>, current: ScoreDay, publication: SectorPublication | null,
 ) {
-  if (!publication || current.date < buyStretchStartDate || !ranked.buy.length) return ranked;
+  if (!publication || !ranked.buy.length) return ranked;
 
   const earliest = shiftDate(current.date, -30);
   const cutoff = Date.parse(current.capturedAt);
