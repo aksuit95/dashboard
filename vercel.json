@@ -1,4 +1,7 @@
 {
+  "functions": {
+    "app/api/market-live/route.ts": { "regions": ["icn1"] }
+  },
   "crons": [
     { "path": "/api/cron/fear-greed", "schedule": "0 23 * * *" }
   ]
