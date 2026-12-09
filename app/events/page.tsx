@@ -8,6 +8,7 @@ import { addDays, events, isKoreanEarningsSeason, reviewedAt, seoulDate, upcomin
 import type { Feed, Snapshot } from "@/lib/events/refresh";
 import { koreanEventTitle } from "@/lib/events/showmytrades";
 import { KOREAN_MACRO_FEEDS } from "@/lib/events/korean-macro";
+import { mergeUsEarnings } from "@/lib/events/us-earnings";
 import type { MarketEvent } from "@/lib/events/calendar";
 
 export const dynamic = "force-dynamic";
@@ -40,6 +41,14 @@ function title(event:MarketEvent) {
   return <>{translated}{translated !== event.title && <span className="ml-2 text-xs font-normal text-zinc-400">{event.title}</span>}</>;
 }
 
+function EarningsForecast({event}: {event: MarketEvent}) {
+  if (event.country !== "US" || event.category !== "실적" || !event.forecast) return null;
+  return <p className="mt-2 text-xs text-zinc-300">
+    EPS 컨센서스 {event.forecast}
+    {event.forecastSource && <> · <a className="underline underline-offset-2" href={event.forecastSource} target="_blank" rel="noreferrer">Nasdaq ↗</a></>}
+  </p>;
+}
+
 function EventDetails({event, now}: {event: MarketEvent; now: Date}) {
   const past = !!event.actual || (!!event.time && Date.parse(`${event.date}T${event.time}:00+09:00`) <= now.getTime());
   const showValues = event.sourceName === "ShowMyTrades" ||
@@ -53,6 +62,7 @@ function EventDetails({event, now}: {event: MarketEvent; now: Date}) {
       </div>
       <p className="mt-1 text-sm text-zinc-400">{event.detail}</p>
       {showValues && values(event, past)}
+      <EarningsForecast event={event} />
     </div>
     <a href={event.source} target="_blank" rel="noreferrer" className="text-xs text-zinc-400 underline underline-offset-4 hover:text-white">{event.sourceName} ↗</a>
   </article>;
@@ -68,7 +78,8 @@ export default async function EventsPage({searchParams}:{searchParams:Promise<{c
   const savedShow=feeds.show?.events ?? [];
   const ism=feeds.ism?.events ?? [];
   const show=savedShow.filter(e=>!ism.some(i=>i.id===e.id));
-  const all=upcomingEvents(today,[...manual,...show,...ism,...krMacro.filter(e=>!e.actual),...(feeds.dart?.events ?? [])]).filter(e=>e.country===country);
+  const usEarnings=mergeUsEarnings(feeds.usEarnings?.events ?? [], today);
+  const all=upcomingEvents(today,[...manual,...show,...ism,...krMacro.filter(e=>!e.actual),...(feeds.dart?.events ?? []),...usEarnings]).filter(e=>e.country===country);
   const items=all.filter(e=>!e.tentative), tentative=all.filter(e=>e.tentative);
   const recent=(country === "KR"
     ? krMacro.filter(e=>e.actual && e.date>=addDays(today,-6) && e.date<=today)
@@ -90,7 +101,7 @@ export default async function EventsPage({searchParams}:{searchParams:Promise<{c
   const checkedEvents = country === "KR" ? [...manual, ...recent, ...(feeds.dart?.events ?? [])].filter(e => e.country === "KR") : [...recent, ...ism];
   const lastEvent = latestDataTime(checkedEvents.filter(e => !e.tentative && e.date <= today).map(e =>
     e.time ? `${e.date}T${e.time}:00+09:00` : e.date).filter(time => Date.parse(time) <= now.getTime()));
-  const updatedAt = latestDataTime(country === "KR" ? [feeds.dart?.updatedAt, ...krMacroFeeds.map(({feed}) => feed?.updatedAt)] : [feeds.show?.updatedAt, feeds.ism?.updatedAt]);
+  const updatedAt = latestDataTime(country === "KR" ? [feeds.dart?.updatedAt, ...krMacroFeeds.map(({feed}) => feed?.updatedAt)] : [feeds.show?.updatedAt, feeds.ism?.updatedAt, feeds.usEarnings?.updatedAt]);
   return <div>
     <header className="mb-6">
       <p className="mb-2 text-xs font-semibold tracking-widest text-rose-300">MARKET CALENDAR</p>
@@ -132,7 +143,7 @@ export default async function EventsPage({searchParams}:{searchParams:Promise<{c
         <div className="mt-3 flex flex-wrap gap-2">{unknown.map(c=><span key={c.code} className="rounded border border-white/10 px-3 py-2 text-sm text-zinc-200"><StockChartButton code={c.code} name={c.name} /> <span className="text-xs text-amber-300">{c.status}</span>{c.source && <> · <a href={c.source} target="_blank" rel="noreferrer" className="underline">DART</a></>}</span>)}</div>
       </>}
       {(country === "US" || tentative.length > 0) && <><p className="mt-2 text-xs leading-5 text-zinc-400">발표 날짜나 시각을 확인 중인 일정입니다.</p>
-        <div className="mt-4 space-y-2">{tentative.length===0 ? <p className="text-sm text-zinc-400">현재 확인된 미확정 예정 일정이 없습니다.</p> : tentative.map(event=><div key={event.id} className="rounded-md border border-white/10 p-3 text-sm"><span className="font-medium text-white">{title(event)}</span><span className="ml-2 text-amber-300">미확정</span><p className="mt-1 text-zinc-400">예상 {event.date} {event.time ? `${event.time} KST` : "· 시간 미확정"} · {event.detail}</p>{event.country === "KR" && (event.forecast || event.previous) && values(event,false)}<a className="mt-1 inline-block text-xs text-zinc-400 underline" href={event.source} target="_blank" rel="noreferrer">{event.sourceName} ↗</a></div>)}</div>
+        <div className="mt-4 space-y-2">{tentative.length===0 ? <p className="text-sm text-zinc-400">현재 확인된 미확정 예정 일정이 없습니다.</p> : tentative.map(event=><div key={event.id} className="rounded-md border border-white/10 p-3 text-sm"><span className="font-medium text-white">{title(event)}</span><span className="ml-2 text-amber-300">미확정</span><p className="mt-1 text-zinc-400">예상 {event.date}{event.dateThrough && ` ~ ${event.dateThrough}`} {event.time ? `${event.time} KST` : "KST · 시간 미확정"} · {event.detail}</p>{event.country === "KR" && (event.forecast || event.previous) && values(event,false)}<EarningsForecast event={event} /><a className="mt-1 inline-block text-xs text-zinc-400 underline" href={event.source} target="_blank" rel="noreferrer">{event.sourceName} ↗</a></div>)}</div>
       </>}
     </section>}
     <div className="mt-8 rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-zinc-300">
@@ -144,8 +155,9 @@ export default async function EventsPage({searchParams}:{searchParams:Promise<{c
         {feedStatus("컨센서스 · Myfxbook",feeds.krConsensus)}
         <p className="mt-2 text-xs leading-5 text-zinc-400">공시예고가 없으면 날짜를 추측하지 않습니다. 공시와 IR 설명회는 별개이며 정정·취소될 수 있습니다. 발표일이 4주 밖인 일정은 목록에 표시되지 않습니다.</p>
       </> : <>
-        <p className="mt-2 text-xs leading-5 text-zinc-400">미국 주요 매크로와 ISM은 ShowMyTrades에서 매일 02:30 KST에 수집합니다. 기업 실적은 수동 확인 ({reviewedAt}) 자료이며 실적 예상치·실제치는 아직 자동 제공하지 않습니다.</p>
+        <p className="mt-2 text-xs leading-5 text-zinc-400">미국 주요 매크로와 ISM은 ShowMyTrades에서, 주요 기업 실적 예정일과 EPS 컨센서스는 Nasdaq에서 매일 02:30 KST에 수집합니다. 기업 공식 발표문으로 확인한 실적은 달력에, 추정 일정은 미확정 목록에 표시합니다.</p>
         {feedStatus("ShowMyTrades",feeds.show)}{feedStatus("ISM · ShowMyTrades",feeds.ism)}
+        {feedStatus("미국 실적 · Nasdaq",feeds.usEarnings)}
         <p className="mt-2 text-xs text-zinc-400">예상치는 제공처의 컨센서스입니다. 실제치는 수집 시점에 제공된 값을 표시합니다. 최근 7일 결과에는 저장된 발표만 표시하며, 제공처의 조회 범위를 벗어난 실제치는 비어 있을 수 있습니다. <a className="underline" href="https://showmytrades.com/tools/economic-calendar" target="_blank" rel="noreferrer">Economic calendar by ShowMyTrades ↗</a></p>
       </>}
       <p className="mt-2 text-xs text-amber-300">모든 일정이 포함되는 것은 아니며, 원문을 확인해 주세요.</p>

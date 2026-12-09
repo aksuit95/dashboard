@@ -1,7 +1,7 @@
 export const calendarCollectionTime = { hour: 2, minute: 30 } as const;
 const kstOffsetMs = 9 * 3_600_000;
 
-const calendarFeeds = ["show", "ism", "dart", "krRate", "krCpi", "krJobs", "krIndustry", "krGdp", "krExports", "krConsensus"];
+const calendarFeeds = ["show", "ism", "dart", "krRate", "krCpi", "krJobs", "krIndustry", "krGdp", "krExports", "krConsensus", "usEarnings"];
 type FeedStatus = { updatedAt: string | null; error: string | null };
 
 export function calendarCollectionRound(now: number) {

@@ -3,6 +3,7 @@ import { localDate } from "@/lib/market/market-hours";
 export type MarketEvent = {
   id: string; date: string; time: string | null; country: "KR" | "US";
   category: "매크로" | "실적"; title: string; detail: string; source: string; sourceName: string; tentative?: boolean;
+  dateThrough?: string;
   forecast?: string; actual?: string; previous?: string;
   forecastSource?: string; forecastLabel?: string;
 };
@@ -44,7 +45,7 @@ export function isKoreanEarningsSeason(today: string): boolean {
 
 export function upcomingEvents(today: string, all = events): MarketEvent[] {
   const end = addDays(today, 27);
-  return all.filter(event => event.date >= today && event.date <= end).sort((a, b) => a.date.localeCompare(b.date) || (a.time ?? "99:99").localeCompare(b.time ?? "99:99"));
+  return all.filter(event => (event.dateThrough ?? event.date) >= today && event.date <= end).sort((a, b) => a.date.localeCompare(b.date) || (a.time ?? "99:99").localeCompare(b.time ?? "99:99"));
 }
 
 // Only add an undated event when there is evidence of a forthcoming event.
