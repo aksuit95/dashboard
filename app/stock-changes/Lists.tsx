@@ -2,7 +2,7 @@ import Link from "next/link";
 import { StockChartButton } from "@/components/StockChartProvider";
 import { signed, type Signal } from "@/lib/stock-changes/rank";
 import { performanceColumns, performanceStatus, type RecommendationPerformance } from "@/lib/stock-changes/recommendation-performance";
-import type { RecommendationView, RecommendationSide } from "@/lib/stock-changes/recommendations";
+import type { RecommendationView, RecommendationSide, RecommendationPeriod } from "@/lib/stock-changes/recommendations";
 
 const number = new Intl.NumberFormat("ko-KR");
 const time = new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", dateStyle: "short", timeStyle: "short" });
@@ -23,7 +23,9 @@ function Evidence({ signal }: { signal: Signal }) {
 
 type FollowUp = { basis: string; data: RecommendationPerformance };
 
-function Rows({ rows, followUp, showFiveSession }: { rows: RecommendationView[]; followUp?: FollowUp; showFiveSession: boolean }) {
+function Rows({ rows, followUp, showFiveSession, period }: {
+  rows: RecommendationView[]; followUp?: FollowUp; showFiveSession: boolean; period: RecommendationPeriod;
+}) {
   return <ol className="divide-y divide-white/10">
     {rows.map(({ side, stock, rank, score, previousScore, scoreChange, fiveSessionChange, supportCount, reasons, opposing, buyStretch, trend, streak }) => {
       return <li key={stock.code} value={rank} className="grid grid-cols-[1.75rem_minmax(0,1fr)] gap-x-2 px-4 py-3.5 sm:px-5">
@@ -42,7 +44,7 @@ function Rows({ rows, followUp, showFiveSession }: { rows: RecommendationView[];
             <span>{stock.close != null ? `${number.format(stock.close)}원` : "종가 결측"}</span>
             {stock.change != null && <span className={colors[stock.change > 0 ? "up" : stock.change < 0 ? "down" : "neutral"]}>{signed(stock.change)}</span>}
             <span className="text-zinc-400">근거 영역 {supportCount}개</span>
-            <span>전일 점수 {signed(previousScore, "")} → {signed(score, "")}</span>
+            <span>{period === "5" ? "5거래일 전 점수" : "전일 점수"} {signed(previousScore, "")} → {signed(score, "")}</span>
             {showFiveSession && <span className={fiveSessionChange == null ? "text-zinc-400" :
               colors[fiveSessionChange > 0 ? "up" : fiveSessionChange < 0 ? "down" : "neutral"]}>
               5거래일 대비 {fiveSessionChange == null ? "자료 없음" : signed(fiveSessionChange, "점")}
@@ -87,18 +89,20 @@ function Rows({ rows, followUp, showFiveSession }: { rows: RecommendationView[];
   </ol>;
 }
 
-export function RecommendationList({ side, rows, onlyConfirmed, streakAvailable, followUp, showFiveSession = false }: {
+export function RecommendationList({ side, rows, onlyConfirmed, streakAvailable, followUp, showFiveSession = false, period = "1" }: {
   side: RecommendationSide; rows: RecommendationView[]; onlyConfirmed: boolean; streakAvailable: boolean;
-  followUp?: FollowUp; showFiveSession?: boolean;
+  followUp?: FollowUp; showFiveSession?: boolean; period?: RecommendationPeriod;
 }) {
   const label = side === "buy" ? "매수" : "매도";
   const recurring = rows.filter(row => row.streak).length;
   return <section aria-labelledby={`recommendation-${side}`} className={panel}>
     <div className="flex items-baseline justify-between gap-3 border-b border-white/10 px-4 py-3.5 sm:px-5">
       <h2 id={`recommendation-${side}`} className={`text-lg font-semibold ${side === "buy" ? colors.up : colors.down}`}>{label}</h2>
-      <span className="text-xs tabular-nums text-zinc-400">{rows.length}종목 · {streakAvailable ? `연속 ${recurring}종목` : "연속 기록 대기"}</span>
+      <span className="text-xs tabular-nums text-zinc-400">{rows.length}종목
+        {period === "1" && (streakAvailable ? ` · 연속 ${recurring}종목` : " · 연속 기록 대기")}
+      </span>
     </div>
-    <Rows rows={rows} followUp={followUp} showFiveSession={showFiveSession} />
+    <Rows rows={rows} followUp={followUp} showFiveSession={showFiveSession} period={period} />
     {!rows.length && <p className={empty}>{onlyConfirmed ? "미너비니 추세 확인을 충족한 종목이 없습니다." : "점수 변화 기준을 충족한 종목이 없습니다."}</p>}
   </section>;
 }

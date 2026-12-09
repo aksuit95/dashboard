@@ -2,7 +2,7 @@ import { sectorNames } from "@/config/sectors";
 import { shiftDate } from "@/lib/market/market-hours";
 import type { SectorPublication } from "@/lib/sources/sector-publication";
 import { codePattern, median, percent } from "./rank";
-import { rankScoreChanges, type ScoreDay } from "./recommendations";
+import { rankScoreChanges, type Recommendation, type RecommendationSide, type ScoreDay } from "./recommendations";
 
 // Keep rankings before the first revised KRX session on their original rule.
 export const buyStretchStartDate = "2026-12-08";
@@ -12,7 +12,12 @@ const classifiedSectors = new Set<string>(sectorNames.filter(sector => sector !=
 export function rankPublishedScoreChanges(
   current: ScoreDay, previous: ScoreDay, publication: SectorPublication | null,
 ) {
-  const ranked = rankScoreChanges(current, previous);
+  return applyBuyStretch(rankScoreChanges(current, previous), current, publication);
+}
+
+export function applyBuyStretch(
+  ranked: Record<RecommendationSide, Recommendation[]>, current: ScoreDay, publication: SectorPublication | null,
+) {
   if (!publication || current.date < buyStretchStartDate || !ranked.buy.length) return ranked;
 
   const earliest = shiftDate(current.date, -30);

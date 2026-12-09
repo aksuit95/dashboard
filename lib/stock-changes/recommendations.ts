@@ -4,6 +4,7 @@ import { compareRadarTrends, confirmRadarTrend, type RadarTrend, type TrendConfi
 
 export const recommendationLimit = 10;
 export type RecommendationSide = "buy" | "sell";
+export type RecommendationPeriod = "1" | "5";
 export type Recommendation = {
   rank: number;
   side: RecommendationSide;
@@ -113,11 +114,14 @@ function sharedScoreSources(current: ScoreDay, previous: ScoreDay) {
 }
 
 export function rankScoreChanges(current: ScoreDay | null, previous: ScoreDay | null) {
+  if (!current || !previous || current.previous !== previous.date || current.date <= previous.date) return { buy: [], sell: [] };
+  return rankChanges(current, previous, code => current.prices[code] && current.prices[code][0] === previous.prices[code]?.[1]);
+}
+
+function rankChanges(current: ScoreDay, previous: ScoreDay, hasContinuousCloses: (code: string) => boolean) {
   const results: Record<RecommendationSide, Recommendation[]> = { buy: [], sell: [] };
-  if (!current || !previous || current.previous !== previous.date || current.date <= previous.date) return results;
   const previousRows = new Map(previous.rows.map(row => [row.code, row]));
   const sourcesFor = sharedScoreSources(current, previous);
-  const hasContinuousCloses = (code: string) => current.prices[code] && current.prices[code][0] === previous.prices[code]?.[1];
   const trends = compareRadarTrends(current.trends ?? {}, previous.trends ?? {}, hasContinuousCloses);
   for (const stock of current.rows) {
     const prices = current.prices[stock.code];
@@ -140,20 +144,35 @@ export function rankScoreChanges(current: ScoreDay | null, previous: ScoreDay | 
   return results;
 }
 
+function fiveSessionWindow(sessions: readonly ScoreDay[]) {
+  const [current] = sessions;
+  const older = sessions[5];
+  const comparisons = sessions.slice(0, -1);
+  if (sessions.length !== 6 || comparisons.some((day, i) =>
+    day.previous !== sessions[i + 1].date || day.date <= sessions[i + 1].date)) return null;
+  const hasContinuousCloses = (code: string) => Boolean(older.prices[code]) && comparisons.every((day, i) =>
+    day.prices[code] && day.prices[code][0] === sessions[i + 1].prices[code]?.[1]);
+  return { current, older, hasContinuousCloses };
+}
+
+export function rankFiveSessionChanges(sessions: readonly ScoreDay[]) {
+  const window = fiveSessionWindow(sessions);
+  if (!window) return null;
+  const { current, older, hasContinuousCloses } = window;
+  return { ranked: rankChanges(current, older, hasContinuousCloses), coverage: comparisonCoverage(current, older, hasContinuousCloses) };
+}
+
 export function withFiveSessionChanges(
   ranked: Record<RecommendationSide, Recommendation[]>, sessions: readonly ScoreDay[],
 ) {
-  const [current] = sessions;
-  const older = sessions[5];
-  if (sessions.length !== 6 || sessions.slice(0, -1).some((day, i) =>
-    day.previous !== sessions[i + 1].date || day.date <= sessions[i + 1].date)) return ranked;
-
+  const window = fiveSessionWindow(sessions);
+  if (!window) return ranked;
+  const { current, older, hasContinuousCloses } = window;
   const earlierRows = new Map(older.rows.map(row => [row.code, row]));
   const sourcesFor = sharedScoreSources(current, older);
   const annotate = (row: Recommendation) => {
     const { code } = row.stock;
-    if (!older.prices[code] || !sessions.slice(0, -1).every((day, i) =>
-      day.prices[code] && day.prices[code][0] === sessions[i + 1].prices[code]?.[1])) return row;
+    if (!hasContinuousCloses(code)) return row;
     const sources = sourcesFor(code);
     if (!sources.size) return row;
     const currentScore = scoreStock(row.stock, current.date, sources)?.score;
@@ -164,8 +183,10 @@ export function withFiveSessionChanges(
   return { buy: ranked.buy.map(annotate), sell: ranked.sell.map(annotate) };
 }
 
-export function comparisonCoverage(current: ScoreDay, previous: ScoreDay) {
-  const comparable = Object.keys(current.prices).filter(code => current.prices[code][0] === previous.prices[code]?.[1]);
+export function comparisonCoverage(current: ScoreDay, previous: ScoreDay,
+  hasContinuousCloses = (code: string) => current.prices[code][0] === previous.prices[code]?.[1],
+) {
+  const comparable = Object.keys(current.prices).filter(hasContinuousCloses);
   const shared = (source: "activity" | "short" | "lending") => {
     const today = new Set(current.coverage[source]), prior = new Set(previous.coverage[source]);
     return comparable.filter(code => today.has(code) && prior.has(code)).length;

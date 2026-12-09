@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Direction, RankedStock, Signal } from "./rank";
-import { rankScoreChanges, recommendationLimit, withFiveSessionChanges, withRecommendationStreaks, type ScoreDay } from "./recommendations";
+import { rankFiveSessionChanges, rankScoreChanges, recommendationLimit, withFiveSessionChanges, withRecommendationStreaks, type ScoreDay } from "./recommendations";
 
 const yesterday = "2026-12-03";
 const today = "2026-12-04";
@@ -36,6 +36,33 @@ describe("KRX recommendation score changes", () => {
     expect(withFiveSessionChanges(ranked, partial).buy[0].fiveSessionChange).toBe(30);
     const interrupted = sessions.map((session, i) => i === 2 ? { ...session, prices: {} } : session);
     expect(withFiveSessionChanges(ranked, interrupted)).toEqual(ranked);
+  });
+
+  it("ranks weekly candidates independently and skips symbols with a broken close series", () => {
+    const codes = ["000001", "000002", "000003"];
+    const dates = [today, yesterday, "2026-12-02", "2026-12-01", "2026-11-30", "2026-11-27"];
+    const sessions = dates.map((date, i) => {
+      const stocks = i === 5 ? [stock(codes[0], date, "down"), stock(codes[2], date, "up")] : [
+        stock(codes[0], date, "up", i === 0 ? 18 : 12),
+        stock(codes[1], date, "up", 18),
+        stock(codes[2], date, "down", 18),
+      ];
+      return { ...day(date, stocks, codes), previous: dates[i + 1] ?? "2026-11-26" };
+    });
+    const daily = rankScoreChanges(sessions[0], sessions[1]);
+    expect(daily.buy.map(row => row.stock.code)).toEqual([codes[0]]);
+    expect(daily.sell).toEqual([]);
+    const weekly = rankFiveSessionChanges(sessions);
+    expect(weekly?.ranked.buy.map(row => [row.stock.code, row.scoreChange])).toEqual([[codes[0], 66], [codes[1], 39]]);
+    expect(weekly?.ranked.sell.map(row => [row.stock.code, row.scoreChange])).toEqual([[codes[2], -66]]);
+    expect(weekly?.coverage.prices).toBe(3);
+    expect(rankFiveSessionChanges(sessions.slice(0, 5))).toBeNull();
+
+    sessions[2].prices[codes[1]] = [100, 110];
+    const interrupted = rankFiveSessionChanges(sessions);
+    expect(interrupted?.coverage.prices).toBe(2);
+    expect(interrupted?.ranked.buy.map(row => row.stock.code)).toEqual([codes[0]]);
+    expect(rankScoreChanges(sessions[0], sessions[1])).toEqual(daily);
   });
 
   it("ranks each direction by the signed change before the current score", () => {

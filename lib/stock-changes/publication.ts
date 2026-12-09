@@ -4,12 +4,15 @@ import { krxCloseVerification } from "@/lib/market/market-live";
 import { readMarketLivePublication } from "@/lib/sources/market-live-publication";
 import { readSectorPublication } from "@/lib/sources/sector-publication";
 import type { ChangeBoard } from "./board";
-import { rankPublishedScoreChanges } from "./buy-stretch";
+import { applyBuyStretch, rankPublishedScoreChanges } from "./buy-stretch";
 import { closingActivity, closingTurnovers } from "./closing-activity";
 import { backfilledClosingActivity } from "./closing-activity-backfill";
 import { recentSessions } from "./prices";
 import { codePattern, finite, positive, turnoverSignal, type ScoreSource } from "./rank";
-import { comparisonCoverage, rankScoreChanges, withFiveSessionChanges, withRecommendationStreaks, type ScoreDay } from "./recommendations";
+import {
+  comparisonCoverage, rankFiveSessionChanges, rankScoreChanges, withFiveSessionChanges, withRecommendationStreaks,
+  type RecommendationPeriod, type ScoreDay,
+} from "./recommendations";
 import { calculateSectorLeadership } from "./sector-leadership-data";
 
 export const scorePath = "data/stock-changes/scores.json";
@@ -142,7 +145,7 @@ export function scoreDaysAsOf(sessions: ScoreDay[], observedAt: Date) {
     .map(day => [day.date, restoreClosingActivity(day, observedAt)]));
 }
 
-export async function loadScoreChanges(board: ChangeBoard) {
+export async function loadScoreChanges(board: ChangeBoard, period: RecommendationPeriod = "1") {
   const [publication, sectorPublication, fiveSessionBackfill] = await Promise.all([
     readScorePublication().catch(() => null), readSectorPublication().catch(() => null),
     readScorePublication(fiveSessionBackfillPath).catch(() => null),
@@ -166,14 +169,17 @@ export async function loadScoreChanges(board: ChangeBoard) {
       const snapshot = days.get(day) ?? backfilled.get(day);
       return snapshot ? [snapshot] : [];
     });
-    const streaked = withRecommendationStreaks(recommendations, current, days, rank);
+    const weekly = period === "5" ? rankFiveSessionChanges(fiveSessionDays) : null;
+    const ranked = period === "5"
+      ? weekly && weekly.coverage.prices ? applyBuyStretch(weekly.ranked, current, sectorPublication) : rankScoreChanges(null, null)
+      : withFiveSessionChanges(withRecommendationStreaks(recommendations, current, days, rank), fiveSessionDays);
     return { date, previous: previous.date, capturedAt: current.capturedAt, reconstructed: Boolean(current.reconstructedAt),
       fiveSessionDate: fiveSessionDates[5] ?? null,
       fiveSessionReconstructed: fiveSessionDays.length === 6 && fiveSessionDays.slice(1).some(day => Boolean(day.reconstructedAt)),
-      coverage: comparisonCoverage(current, previous),
+      coverage: period === "5" ? weekly?.coverage ?? null : comparisonCoverage(current, previous),
       streakAvailable: previous.previous !== null && days.has(previous.previous),
       sectorLeadership: calculateSectorLeadership(sectorPublication, current, previous, recommendations, now),
-      recommendations: withFiveSessionChanges(streaked, fiveSessionDays) };
+      recommendations: ranked };
   }
   return { date: null, previous: null, capturedAt: null, reconstructed: false, streakAvailable: false, coverage: null,
     fiveSessionDate: null, fiveSessionReconstructed: false,
