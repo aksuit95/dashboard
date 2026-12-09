@@ -30,8 +30,8 @@ export function publishIndexBreadth(snapshot: RadarSnapshot) {
   return atomicJson(file, data);
 }
 
-export async function readIndexBreadth(): Promise<IndexBreadthPublication | null> {
-  const data = JSON.parse(await readFile(file, "utf8")) as IndexBreadthPublication;
+export async function readIndexBreadth(publicationPath = file): Promise<IndexBreadthPublication | null> {
+  const data = JSON.parse(await readFile(publicationPath, "utf8")) as IndexBreadthPublication;
   if (data.version !== 1 || data.exchange !== "KRX" || data.priceBasis !== radarPriceBasis ||
     (data.source !== "KRX_OPEN_API" && data.source !== "KRX_WEB_VERIFIED" && data.source !== "NAVER_KRX_CLOSE") || krxCloseTime(data.asOf) !== "15:30" ||
     !Number.isFinite(Date.parse(`${data.asOf}T15:30:00+09:00`)) || !Number.isFinite(Date.parse(data.fetchedAt)) ||

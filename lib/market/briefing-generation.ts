@@ -5,6 +5,7 @@ import { promisify } from "node:util";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { briefingDirectories } from "./briefing-archive";
 import { buildBriefing } from "./briefing-report";
+import { summarizeClosingBriefing } from "./briefing-insights";
 
 const run = promisify(execFile);
 type Report = Awaited<ReturnType<typeof buildBriefing>>;
@@ -19,7 +20,8 @@ export async function buildLocalBriefing(type: Report["type"], date: string, roo
       if (available) Object.assign(report[key][i], available);
     }
   }
-  return report;
+  report.breadth ??= fallbacks.find(candidate => candidate.breadth)?.breadth ?? null;
+  return { ...report, closingInsights: summarizeClosingBriefing(report) };
 }
 
 export function fillMissingBriefingFlows(saved: Report, current: Report): Report | null {
@@ -28,9 +30,9 @@ export function fillMissingBriefingFlows(saved: Report, current: Report): Report
   const flows = saved.flows.map(flow => flow.error
     ? current.flows.find(item => item.universe === flow.universe && !item.error) ?? flow
     : flow);
-  return flows.some((flow, i) => flow !== saved.flows[i])
-    ? { ...saved, flows, createdAt: current.createdAt }
-    : null;
+  if (!flows.some((flow, i) => flow !== saved.flows[i])) return null;
+  const updated = { ...saved, flows, createdAt: current.createdAt };
+  return { ...updated, closingInsights: summarizeClosingBriefing(updated) };
 }
 
 async function briefingPython() {

@@ -50,4 +50,24 @@ describe("briefing index closes", () => {
       expect(fetchNaverCashIndex).not.toHaveBeenCalled();
     });
   });
+
+  it("uses the dashboard breadth publication only for the report date and after it was collected", async () => {
+    await withPublishedIndex("2026-11-20", async root => {
+      const directory = path.join(root, "data", "index-technical");
+      const metrics = { above: 8, eligible: 10, high: 2, low: 1, eligible52w: 10 };
+      await fs.mkdir(directory, { recursive: true });
+      await fs.writeFile(path.join(directory, "breadth.json"), JSON.stringify({
+        version: 1, exchange: "KRX", priceBasis: "KRX_REGULAR_CLOSE_1530", source: "KRX_OPEN_API",
+        asOf: "2026-11-23", fetchedAt: "2026-11-24T00:00:00Z", markets: { KOSPI: metrics, KOSDAQ: metrics },
+      }));
+      vi.mocked(fetchNaverCashIndex).mockResolvedValue([]);
+      const beforePublication = await buildBriefing("daily", "2026-11-23", root, new Date("2026-11-23T10:00:00Z"));
+      const afterPublication = await buildBriefing("daily", "2026-11-23", root, new Date("2026-11-24T01:00:00Z"));
+      const anotherDay = await buildBriefing("daily", "2026-11-24", root, new Date("2026-11-25T00:00:00Z"));
+      expect(beforePublication.breadth).toBeNull();
+      expect(afterPublication.breadth?.asOf).toBe("2026-11-23");
+      expect(afterPublication.closingInsights.some(item => item.lines.some(line => line.includes("80.0%")))).toBe(true);
+      expect(anotherDay.breadth).toBeNull();
+    });
+  });
 });

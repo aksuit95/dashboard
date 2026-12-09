@@ -36,6 +36,11 @@ def table(rows,widths=None):
 flow=[]
 p=data['period']; weekly=data['type']=='weekly'
 flow += [para('MK RESEARCH  /  MARKET BRIEFING',small),para(('주간' if weekly else '일간')+' 시장 브리핑',title),para((f"주간 {p['start']} ~ {p['weekEnd']} · 실제 거래일 {p['days'][0]} ~ {p['end']}" if weekly else f"기준일 {p['end']}")+f" · 비교 {p['base']}",small),para('국내 가격: KRX 정규장 '+close_time(p['end'])+' KST · 작성 '+stamp(data['createdAt']),small)]
+insights = data.get('closingInsights', []) if not weekly else []
+if insights:
+    flow.append(para('데이터로 본 장 마감', heading))
+    for insight in insights:
+        flow.append(KeepTogether([para(insight['title'], small)] + [para(line) for line in insight['lines']]))
 flow += [para('01 시장 요약',heading),para('출처: KRX 정보데이터시스템 · 비교일과 기준일 모두 KRX 종가',small)]
 rows=[[para('시장'),para('종가'),para('등락'),para('등락률'),para('수집 시각')]]
 for x in data['indices']: rows.append([para('코스피' if x['id']=='kospi' else '코스닥'),para(f"{x['close']:,.2f}" if x['close'] is not None else '결측'),signed(x['change']),signed(x['percent'],suffix='%'),para(stamp(x['fetchedAt']),small)])

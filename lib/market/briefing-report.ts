@@ -5,10 +5,15 @@ import { resolvePeriod } from "@/lib/market/briefing";
 import { readSectorPublication } from "@/lib/sources/sector-publication";
 import { readInvestorPublication } from "@/lib/sources/investor-flow-publication";
 import { summarizeBriefingMovers } from "@/lib/market/briefing-movers";
+import { summarizeClosingBriefing } from "@/lib/market/briefing-insights";
+import { readIndexBreadth } from "@/lib/sources/index-breadth";
 import { krxCloseTime } from "@/config/market-calendar";
 
 export async function buildBriefing(type: "daily" | "weekly", selected: string, root = process.cwd(), now = new Date()) {
     const period = resolvePeriod(type, selected, now);
+    const breadthPublication = type === "daily"
+      ? readIndexBreadth(path.join(root, "data", "index-technical", "breadth.json")).catch(() => null)
+      : Promise.resolve(null);
     const indices = await Promise.all((["kospi", "kosdaq"] as const).map(async (id) => {
       try {
         const published = await readKrxCashIndexPublication(id, root).catch(() => null);
@@ -59,5 +64,9 @@ export async function buildBriefing(type: "daily" | "weekly", selected: string, 
       const missing = period.days.filter(date => !points.some(x => x.date === date && [x.individual, x.foreign, x.institution].every(v => typeof v === "number" && Number.isFinite(v))));
       return { universe, points, collectedAt: data.collectedAt, updatedAt: data.latestUpdatedAt, missing, error: missing.length ? "일부 거래일 수급이 결측입니다." : null };
     })).catch(() => ["kospi200", "kosdaq150"].map(universe => ({ universe, points: [], collectedAt: null, updatedAt: null, missing: period.days, error: "수급 자료를 읽거나 검증할 수 없습니다." })));
-    return { type, period, indices, sectors, flows, createdAt: now.toISOString() };
+    const publishedBreadth = await breadthPublication;
+    const breadth = publishedBreadth?.asOf === period.end && Date.parse(publishedBreadth.fetchedAt) <= now.getTime()
+      ? publishedBreadth : null;
+    const report = { type, period, indices, sectors, flows, breadth, createdAt: now.toISOString() };
+    return { ...report, closingInsights: summarizeClosingBriefing(report) };
 }

@@ -15,8 +15,9 @@ if (-not (Test-Path -LiteralPath (Join-Path $runner '.git'))) { throw '브리핑
 if (-not (Test-Path -LiteralPath $source)) { Write-Output '게시할 브리핑이 없습니다.'; exit 0 }
 function Test-FlowRepair($Previous, $Report) {
   if (@($Previous.flows).Count -ne @($Report.flows).Count) { return $false }
-  $oldFields = @($Previous.PSObject.Properties.Name | Where-Object { $_ -notin 'createdAt', 'flows' })
-  $newFields = @($Report.PSObject.Properties.Name | Where-Object { $_ -notin 'createdAt', 'flows' })
+  $derivedFields = @('createdAt', 'flows', 'closingInsights')
+  $oldFields = @($Previous.PSObject.Properties.Name | Where-Object { $_ -notin $derivedFields })
+  $newFields = @($Report.PSObject.Properties.Name | Where-Object { $_ -notin $derivedFields })
   if (Compare-Object $oldFields $newFields -CaseSensitive) { return $false }
   foreach ($field in $oldFields) {
     if ((ConvertTo-Json -Depth 50 -Compress -InputObject $Previous.$field) -cne
