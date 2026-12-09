@@ -8,10 +8,12 @@ import { fiveSessionHistoryDirectory, listRecommendationHistory, readRecommendat
 import {
   loadRecommendationPerformance, performanceColumns, performanceStatus, summarizePerformance, type RecommendationPerformance,
 } from "@/lib/stock-changes/recommendation-performance";
+import { loadVerificationReport } from "@/lib/stock-changes/verification-report";
 import { RecommendationList } from "../Lists";
 import { MarketContextCards } from "../MarketContextCards";
 import { SectorLeaders } from "../SectorLeaders";
 import { SectorPerformance } from "./SectorPerformance";
+import { VerifiedPerformance } from "./VerifiedPerformance";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
@@ -29,7 +31,7 @@ function PerformanceSummary({ basis, data, buy, sell }: {
   basis: string; data: RecommendationPerformance; buy: string[]; sell: string[];
 }) {
   return <section aria-labelledby="performance-title" className="mb-4 rounded-xl border border-white/10 bg-[#151a22] p-4">
-    <h2 id="performance-title" className="font-semibold">추천 후 주가 변화</h2>
+    <h2 id="performance-title" className="font-semibold">보관 순위의 추천일 기준 주가 변화</h2>
     <p className="mt-1 text-xs text-zinc-400">추천일 KRX 정규장 15:30 종가 대비 등락률 · 최신 완료 거래일 {data.asOf}</p>
     <div className="mt-3 overflow-x-auto">
       <table aria-labelledby="performance-title" className="w-full min-w-[32rem] text-left text-xs tabular-nums">
@@ -70,8 +72,13 @@ export default async function StockChangeHistoryPage({ searchParams }: { searchP
   const dates = await listRecommendationHistory(directory).catch(() => null);
   const requested = typeof query.date === "string" ? query.date : undefined;
   const date = requested ?? dates?.[0];
-  const snapshot = date && dates?.includes(date) ? await readRecommendationHistory(date, directory).catch(() => null) : null;
-  const performance = snapshot && await loadRecommendationPerformance(snapshot, new Date(), cachedKrxRange);
+  const now = new Date();
+  const snapshotPromise = date && dates?.includes(date) ? readRecommendationHistory(date, directory).catch(() => null) : Promise.resolve(null);
+  const [snapshot, performance, verification] = await Promise.all([
+    snapshotPromise,
+    snapshotPromise.then(value => value && loadRecommendationPerformance(value, now, cachedKrxRange)),
+    loadVerificationReport(period, date, now).catch(() => null),
+  ]);
   const followUp = snapshot && performance ? { basis: snapshot.date, data: performance } : undefined;
 
   return <div>
@@ -95,6 +102,7 @@ export default async function StockChangeHistoryPage({ searchParams }: { searchP
       </label>
       <button className="h-10 rounded-lg bg-emerald-400 px-4 text-sm font-semibold text-[#092019] hover:bg-emerald-300">조회</button>
     </form>}
+    <VerifiedPerformance report={verification} date={date} reconstructed={snapshot?.reconstructed} now={now} />
     {snapshot ? <>
       <DataFreshness basis={snapshot.date} updatedAt={snapshot.savedAt} basisDetail={`KRX 정규장 15:30 KST 종가 · 비교일 ${snapshot.previous}`}
         updateDetail={snapshot.reconstructed ? "검증된 저장 자료로 복원한 순위" : "순위 저장 시각"} />

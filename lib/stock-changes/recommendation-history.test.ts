@@ -1,4 +1,4 @@
-import { mkdtemp, rm } from "node:fs/promises";
+import { mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { expect, it } from "vitest";
@@ -39,11 +39,21 @@ it("stores at most ten per side, refreshes the latest date, and preserves earlie
     expect(initial?.recommendations.buy).toHaveLength(10);
     expect(initial?.recommendations.sell).toHaveLength(10);
     expect(initial?.recommendations.buy[0].stock).not.toHaveProperty("signals");
+    expect(initial?.verificationVersion).toBeUndefined();
+    expect((await readRecommendationHistory(second.date, directory))?.verificationVersion).toBe(1);
     expect(await saveRecommendationHistory(days, new Date(now.getTime() + 1000), directory)).toEqual([]);
     days.set(first.date, { ...first, rows: candidates(first.date, 12) });
     expect(await saveRecommendationHistory(days, new Date(now.getTime() + 2000), directory)).toEqual([second.date]);
     expect(await readRecommendationHistory(first.date, directory)).toEqual(initial);
     expect((await readRecommendationHistory(second.date, directory))?.recommendations.buy[0].scoreChange).toBe(12);
+    expect((await readRecommendationHistory(second.date, directory))?.verificationVersion).toBe(1);
+
+    const old = (await readRecommendationHistory(second.date, directory))!;
+    const { verificationVersion: _version, ...legacy } = old;
+    await writeFile(join(directory, `${second.date}.json`), JSON.stringify(legacy));
+    days.set(second.date, { ...second, rows: candidates(second.date, 20) });
+    expect(await saveRecommendationHistory(days, new Date(now.getTime() + 3000), directory)).toEqual([second.date]);
+    expect((await readRecommendationHistory(second.date, directory))?.verificationVersion).toBeUndefined();
   } finally {
     await rm(directory, { recursive: true, force: true });
   }
@@ -60,7 +70,7 @@ it("stores a five-trading-session snapshot with market context and freezes it af
     const now = new Date("2026-12-08T21:00:00+09:00");
     expect(await saveFiveSessionRecommendationHistory(days, now, directory, fullContext)).toEqual([first]);
     const saved = await readRecommendationHistory(first, directory);
-    expect(saved).toMatchObject({ period: "5", date: first, previous: start, context: await fullContext() });
+    expect(saved).toMatchObject({ period: "5", date: first, previous: start, context: await fullContext(), verificationVersion: 1 });
     expect(saved?.recommendations.buy).toHaveLength(10);
     expect(saved?.recommendations.sell).toHaveLength(10);
     const unavailable = async () => (await fullContext()).map(card => ({ ...card, value: "자료 없음" }));
@@ -69,6 +79,19 @@ it("stores a five-trading-session snapshot with market context and freezes it af
     expect(await saveFiveSessionRecommendationHistory(days, new Date("2026-12-09T21:00:00+09:00"), directory, fullContext)).toEqual([second]);
     expect(await readRecommendationHistory(first, directory)).toEqual(saved);
     expect(await listRecommendationHistory(directory)).toEqual([second, first]);
+  } finally {
+    await rm(directory, { recursive: true, force: true });
+  }
+});
+
+it("does not enroll an old rank when it is the newest underlying data available", async () => {
+  const directory = await mkdtemp(join(tmpdir(), "stock-radar-stale-history-"));
+  try {
+    const base = session("2026-12-03", "2026-12-02", candidates("2026-12-03", 10));
+    const stale = session("2026-12-04", base.date, candidates("2026-12-04", 18));
+    const now = new Date("2026-12-08T18:00:00+09:00");
+    expect(await saveRecommendationHistory(new Map([[base.date, base], [stale.date, stale]]), now, directory)).toEqual([stale.date]);
+    expect((await readRecommendationHistory(stale.date, directory))?.verificationVersion).toBeUndefined();
   } finally {
     await rm(directory, { recursive: true, force: true });
   }

@@ -2,6 +2,7 @@ import { readFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
 import { atomicJson } from "@/lib/atomic-json";
 import { readSectorPublication } from "@/lib/sources/sector-publication";
+import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import type { MarketContext } from "./board";
 import { rankPublishedScoreChanges } from "./buy-stretch";
 import { loadFiveSessionMarketContext } from "./five-session-market-context";
@@ -19,6 +20,11 @@ export const fiveSessionHistoryDirectory = join(recommendationHistoryDirectory, 
 const datePattern = /^\d{4}-\d{2}-\d{2}$/;
 const sides = ["buy", "sell"] as const;
 
+function verificationDate(now: Date) {
+  try { return reviewedCloseSession(now, 0); }
+  catch { return null; }
+}
+
 export type RecommendationHistory = {
   version: 1; exchange: "KRX"; priceTime: "15:30 KST"; date: string; previous: string;
   capturedAt: string; savedAt: string; reconstructed: boolean; streakAvailable: boolean; compared: number;
@@ -26,6 +32,7 @@ export type RecommendationHistory = {
   sectorLeadership?: SectorLeadership;
   period?: "5";
   context?: MarketContext[];
+  verificationVersion?: 1;
 };
 
 function validRows(rows: RecommendationView[], side: RecommendationSide) {
@@ -36,24 +43,28 @@ function validRows(rows: RecommendationView[], side: RecommendationSide) {
       finite(row.score) && finite(row.previousScore) && finite(row.scoreChange) && Array.isArray(row.reasons));
 }
 
+export function parseRecommendationHistory(contents: string, date: string) {
+  const data = JSON.parse(contents) as RecommendationHistory;
+  if (data.version !== 1 || data.exchange !== "KRX" || data.priceTime !== "15:30 KST" ||
+      data.date !== date || !datePattern.test(data.previous) || data.date <= data.previous ||
+      !Number.isFinite(Date.parse(data.capturedAt)) || Date.parse(data.capturedAt) < Date.parse(`${date}T15:30:00+09:00`) ||
+      !Number.isFinite(Date.parse(data.savedAt)) || Date.parse(data.savedAt) < Date.parse(data.capturedAt) ||
+      !Number.isSafeInteger(data.compared) || data.compared <= 0 ||
+      !sides.every(side => validRows(data.recommendations[side], side))) throw new Error("저장된 순위의 형식이 올바르지 않습니다.");
+  if (data.context && (!Array.isArray(data.context) || !data.context.every(row => row && typeof row.label === "string" &&
+      typeof row.value === "string" && typeof row.date === "string" && typeof row.basis === "string" &&
+      typeof row.href === "string" && /^\/(?![/\\])/.test(row.href)))) delete data.context;
+  if (data.sectorLeadership && !validSectorLeadership(data.sectorLeadership, data.date, data.previous)) delete data.sectorLeadership;
+  for (const row of data.sectorLeadership?.leaders ?? []) {
+    if (!validatedSectorBasis(row)) delete row.basisStocks;
+  }
+  return data;
+}
+
 export async function readRecommendationHistory(date: string, directory = recommendationHistoryDirectory) {
   if (!datePattern.test(date)) return null;
   try {
-    const data = JSON.parse(await readFile(join(directory, `${date}.json`), "utf8")) as RecommendationHistory;
-    if (data.version !== 1 || data.exchange !== "KRX" || data.priceTime !== "15:30 KST" ||
-        data.date !== date || !datePattern.test(data.previous) || data.date <= data.previous ||
-        !Number.isFinite(Date.parse(data.capturedAt)) || Date.parse(data.capturedAt) < Date.parse(`${date}T15:30:00+09:00`) ||
-        !Number.isFinite(Date.parse(data.savedAt)) || Date.parse(data.savedAt) < Date.parse(data.capturedAt) ||
-        !Number.isSafeInteger(data.compared) || data.compared <= 0 ||
-        !sides.every(side => validRows(data.recommendations[side], side))) throw new Error("저장된 순위의 형식이 올바르지 않습니다.");
-    if (data.context && (!Array.isArray(data.context) || !data.context.every(row => row && typeof row.label === "string" &&
-        typeof row.value === "string" && typeof row.date === "string" && typeof row.basis === "string" &&
-        typeof row.href === "string" && /^\/(?![/\\])/.test(row.href)))) delete data.context;
-    if (data.sectorLeadership && !validSectorLeadership(data.sectorLeadership, data.date, data.previous)) delete data.sectorLeadership;
-    for (const row of data.sectorLeadership?.leaders ?? []) {
-      if (!validatedSectorBasis(row)) delete row.basisStocks;
-    }
-    return data;
+    return parseRecommendationHistory(await readFile(join(directory, `${date}.json`), "utf8"), date);
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code === "ENOENT") return null;
     throw error;
@@ -101,6 +112,7 @@ export async function saveRecommendationHistory(
   const archived = new Set(archivedDates);
   const rank = (day: ScoreDay, prior: ScoreDay) => rankPublishedScoreChanges(day, prior, sectors);
   const recent = [...days.keys()].sort().at(-1);
+  const prospective = verificationDate(now);
   const changed: string[] = [];
   for (const [date, current] of days) {
     const existing = archived.has(date) ? await readRecommendationHistory(date, directory) : null;
@@ -131,6 +143,7 @@ export async function saveRecommendationHistory(
     };
     const savedLeadership = sectorLeadership ?? existing?.sectorLeadership;
     if (savedLeadership && savedLeadership.previous === data.previous) data.sectorLeadership = savedLeadership;
+    if (existing?.verificationVersion === 1 || (!existing && date === recent && date === prospective && !data.reconstructed)) data.verificationVersion = 1;
     if (existing && JSON.stringify({ ...existing, savedAt: data.savedAt }) === JSON.stringify(data)) continue;
     await atomicJson(join(directory, `${date}.json`), data);
     changed.push(date);
@@ -147,6 +160,7 @@ export async function saveFiveSessionRecommendationHistory(
   ]);
   const archived = new Set(archivedDates);
   const recent = [...days.keys()].sort().at(-1);
+  const prospective = verificationDate(now);
   const changed: string[] = [];
   for (const [date, current] of days) {
     if (date !== recent && archived.has(date)) continue;
@@ -169,6 +183,7 @@ export async function saveFiveSessionRecommendationHistory(
     };
     const leadership = view.sectorLeadership ?? existing?.sectorLeadership;
     if (leadership?.previous === data.previous) data.sectorLeadership = leadership;
+    if (existing?.verificationVersion === 1 || (!existing && date === recent && date === prospective && !data.reconstructed)) data.verificationVersion = 1;
     if (existing && JSON.stringify({ ...existing, savedAt: data.savedAt }) === JSON.stringify(data)) continue;
     await atomicJson(join(directory, `${date}.json`), data);
     changed.push(date);

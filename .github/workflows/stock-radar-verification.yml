@@ -1,0 +1,84 @@
+name: Verify published KRX radar candidates
+
+on:
+  status:
+  schedule:
+    - cron: '55 21 * * 0-4' # 06:55 KST after the morning data check
+    - cron: '10 10 * * 1-5' # 19:10 KST after the regular close
+  workflow_dispatch:
+    inputs:
+      retry_older:
+        description: Retry older missing return observations
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  statuses: read
+
+concurrency:
+  group: stock-radar-verification-${{ github.event_name == 'status' && 'publication' || 'collection' }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: >-
+      github.ref_name == github.event.repository.default_branch &&
+      (github.event_name != 'status' ||
+       (github.event.context == 'Vercel' && github.event.state == 'success' && github.event.sender.id == 35613825 &&
+        contains(github.event.branches.*.name, github.event.repository.default_branch)))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 1
+          filter: blob:none
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Reconcile Vercel publication and eligible KRX closes
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.event.repository.default_branch }}
+          OWNER: ${{ github.repository_owner }}
+          OWNER_ID: ${{ github.event.repository.owner.id }}
+          RETRY_OLDER: ${{ inputs.retry_older || false }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            production_ref="refs/remotes/origin/$BRANCH"
+            refspec="refs/heads/$BRANCH:$production_ref"
+            depth=()
+            if [[ "$(git rev-parse --is-shallow-repository)" == 'true' ]]; then depth+=(--depth=1); fi
+            git fetch --no-tags "${depth[@]}" origin "$refspec"
+            git switch --detach "$production_ref"
+            needs_history=$(npx tsx jobs/stock-radar-published.ts --needs-history)
+            if [[ "$needs_history" == 'yes' ]]; then
+              if [[ "$(git rev-parse --is-shallow-repository)" == 'true' ]]; then
+                git fetch --unshallow --filter=blob:none --no-tags origin "$refspec"
+                git switch --detach "$production_ref"
+              fi
+              npx tsx jobs/stock-radar-published.ts
+            elif [[ "$needs_history" != 'no' ]]; then
+              exit 1
+            fi
+            if [[ "$GITHUB_EVENT_NAME" != "status" ]]; then
+              args=()
+              if [[ "$RETRY_OLDER" == "true" ]]; then args+=(--retry-older); fi
+              npx tsx jobs/stock-radar-performance.ts "${args[@]}"
+            fi
+            for directory in data/stock-changes/verified-publications data/stock-changes/verified-performance; do
+              if [[ -d "$directory" ]]; then git add -- "$directory"; fi
+            done
+            if git diff --cached --quiet; then exit 0; fi
+            git commit --author="$OWNER <$OWNER_ID+$OWNER@users.noreply.github.com>" -m 'chore(data): record verified KRX radar performance'
+            if git push origin "HEAD:refs/heads/$BRANCH"; then exit 0; fi
+            if [[ "$attempt" == "3" ]]; then exit 1; fi
+            sleep 5
+          done
