@@ -22,6 +22,7 @@ const nextConfig: NextConfig = {
     "/api/briefing": ["./public/data/market-indicators-live/kospi*.json", "./public/data/market-indicators-live/kosdaq*.json", "./data/sectors/board.json", "./data/investor-flow/board.json", "./data/index-technical/breadth.json", "./data/market-liquidity/board.json", "./data/market-liquidity/kofia.json"],
     "/api/briefing/automatic": ["./public/data/briefing-archive/*.json"],
     "/api/briefing/automatic/pdf": ["./public/data/briefing-archive/*.json"],
+    "/health": ["./data/sectors/board.json", "./data/investor-flow/board.json"],
     "/api/market-live": ["./data/sectors/board.json", "./data/valuation/market-caps.json", "./data/market-live-publication/*.json", "./public/data/market-indicators-live/kospi*.json", "./public/data/market-indicators-live/kosdaq*.json"],
     "/api/market-live/archive": ["./data/sectors/board.json", "./data/sectors/market-caps.json", "./data/valuation/market-caps.json", "./data/market-live-publication/*.json", "./public/data/market-indicators-live/kospi*.json", "./public/data/market-indicators-live/kosdaq*.json"],
     "/api/rising": ["./data/sectors/board.json", "./data/sectors/market-caps.json"],

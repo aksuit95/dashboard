@@ -4,6 +4,7 @@ import { loadMarketLiveBoard } from "@/lib/sources/market-live";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
+export const preferredRegion = "icn1";
 
 const noStore = { "Cache-Control": "no-store" };
 
