@@ -52,11 +52,16 @@ export function verifiedVercelTimes(statuses: readonly unknown[]): string[] {
   }).sort();
 }
 
+export function hasRankedCandidates(recommendations: Record<RecommendationSide, readonly unknown[]>) {
+  return recommendations.buy.length > 0 || recommendations.sell.length > 0;
+}
+
 export function publicationFromHistory(
   history: RecommendationHistory, period: RecommendationPeriod, commit: string, verifiedTimes: readonly string[],
 ): VerifiedPublication | null {
   if (history.verificationVersion !== 1 || history.reconstructed !== false || (history.period ?? "1") !== period ||
-    !validDate(history.date) || !hasKrxCalendar(history.date) || krxCloseTime(history.date) !== "15:30" || !commitPattern.test(commit)) return null;
+    !hasRankedCandidates(history.recommendations) || !validDate(history.date) || !hasKrxCalendar(history.date) ||
+    krxCloseTime(history.date) !== "15:30" || !commitPattern.test(commit)) return null;
   const savedAt = timestamp(history.savedAt);
   if (!(savedAt >= krxCloseAt(history.date))) return null;
   const publishedAt = verifiedTimes.find(time => timestamp(time) >= savedAt);
@@ -82,23 +87,26 @@ function validatePublication(value: unknown, period: RecommendationPeriod, date:
   return record;
 }
 
+async function readVerifiedPublication(file: string, period: RecommendationPeriod, date: string) {
+  return validatePublication(JSON.parse(await readFile(file, "utf8")), period, date);
+}
+
 export async function listVerifiedPublications(period: RecommendationPeriod, root = process.cwd()): Promise<VerifiedPublication[]> {
   const directory = join(root, verifiedPublicationDirectory, period);
   const files = await readdir(directory, { withFileTypes: true }).catch((error: NodeJS.ErrnoException) => {
     if (error.code === "ENOENT") return [];
     throw error;
   });
-  const dates = files.flatMap(file => file.isFile() && /^\d{4}-\d{2}-\d{2}\.json$/.test(file.name) ? [file.name.slice(0, -5)] : []);
-  return Promise.all(dates.sort().reverse().map(async date =>
-    validatePublication(JSON.parse(await readFile(join(directory, `${date}.json`), "utf8")), period, date)));
+  const records = await Promise.all(files.flatMap(file => {
+    const date = file.isFile() && /^(\d{4}-\d{2}-\d{2})(?:\.qualified)?\.json$/.exec(file.name)?.[1];
+    return date ? [readVerifiedPublication(join(directory, file.name), period, date)] : [];
+  }));
+  const ranked = records.filter(record => hasRankedCandidates(record.recommendations))
+    .sort((a, b) => b.date.localeCompare(a.date) || timestamp(a.publishedAt) - timestamp(b.publishedAt));
+  return ranked.filter((record, index) => record.date !== ranked[index - 1]?.date);
 }
 
-export async function saveVerifiedPublication(record: VerifiedPublication, root = process.cwd()): Promise<boolean> {
-  if (record.period !== "1" && record.period !== "5") throw new Error("검증 순위 기간 미확인");
-  validatePublication(record, record.period, record.date);
-  const directory = join(root, verifiedPublicationDirectory, record.period);
-  await mkdir(directory, { recursive: true });
-  const target = join(directory, `${record.date}.json`);
+async function writeFirstPublication(target: string, record: VerifiedPublication): Promise<boolean> {
   // This file is only published once the private checkout has a complete commit.
   const handle = await open(target, "wx").catch((error: NodeJS.ErrnoException) => {
     if (error.code === "EEXIST") return null;
@@ -114,4 +122,18 @@ export async function saveVerifiedPublication(record: VerifiedPublication, root 
     await unlink(target).catch(() => undefined);
     throw error;
   }
+}
+
+export async function saveVerifiedPublication(record: VerifiedPublication, root = process.cwd()): Promise<boolean> {
+  if (record.period !== "1" && record.period !== "5") throw new Error("검증 순위 기간 미확인");
+  validatePublication(record, record.period, record.date);
+  if (!hasRankedCandidates(record.recommendations)) return false;
+  const directory = join(root, verifiedPublicationDirectory, record.period);
+  await mkdir(directory, { recursive: true });
+  const target = join(directory, `${record.date}.json`);
+  if (await writeFirstPublication(target, record)) return true;
+  const existing = await readVerifiedPublication(target, record.period, record.date);
+  if (hasRankedCandidates(existing.recommendations)) return false;
+  // Preserve an older empty observation while reserving one file for the first ranked publication.
+  return writeFirstPublication(join(directory, `${record.date}.qualified.json`), record);
 }

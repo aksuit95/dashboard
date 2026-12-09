@@ -1,9 +1,9 @@
-import { mkdtemp, rm } from "node:fs/promises";
+import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import type { RecommendationHistory } from "./recommendation-history";
-import { listVerifiedPublications, publicationFromHistory, saveVerifiedPublication, verifiedVercelTimes } from "./verified-publication";
+import { listVerifiedPublications, publicationFromHistory, saveVerifiedPublication, verifiedPublicationDirectory, verifiedVercelTimes } from "./verified-publication";
 
 const sha = "1".repeat(40);
 const lateSha = "2".repeat(40);
@@ -58,6 +58,46 @@ describe("verified radar publication", () => {
       expect(await saveVerifiedPublication(five, root)).toBe(true);
       expect(await listVerifiedPublications("1", root)).toEqual([initial]);
       expect(await listVerifiedPublications("5", root)).toEqual([five]);
+    } finally {
+      await rm(root, { recursive: true, force: true });
+    }
+  });
+
+  it("excludes an empty publication and freezes the first ranked revision beside the legacy record", async () => {
+    const root = await mkdtemp(join(tmpdir(), "stock-radar-empty-publication-"));
+    try {
+      const empty = { buy: [], sell: [] };
+      expect(publicationFromHistory({ ...day, recommendations: empty }, "1", sha, [verified])).toBeNull();
+      const initial = publicationFromHistory(day, "1", lateSha, [revised])!;
+      const legacy = { ...initial, commit: sha, publishedAt: verified, recommendations: empty };
+      expect(await saveVerifiedPublication(legacy, root)).toBe(false);
+
+      const directory = join(root, verifiedPublicationDirectory, "1");
+      await mkdir(directory, { recursive: true });
+      const legacyPath = join(directory, `${day.date}.json`);
+      const contents = JSON.stringify(legacy) + "\n";
+      await writeFile(legacyPath, contents);
+      expect(await listVerifiedPublications("1", root)).toEqual([]);
+      expect(await saveVerifiedPublication(initial, root)).toBe(true);
+      const subsequent = { ...initial, commit: "3".repeat(40), publishedAt: "2026-12-09T13:00:00.000Z" };
+      expect(await saveVerifiedPublication(subsequent, root)).toBe(false);
+      expect(await listVerifiedPublications("1", root)).toEqual([initial]);
+      expect(await readFile(legacyPath, "utf8")).toBe(contents);
+      expect(JSON.parse(await readFile(join(directory, `${day.date}.qualified.json`), "utf8"))).toEqual(initial);
+    } finally {
+      await rm(root, { recursive: true, force: true });
+    }
+  });
+
+  it("counts one ranked publication per date and keeps the earliest recorded publication", async () => {
+    const root = await mkdtemp(join(tmpdir(), "stock-radar-duplicate-publication-"));
+    try {
+      const first = publicationFromHistory(day, "1", sha, [verified])!;
+      const later = publicationFromHistory(day, "1", lateSha, [revised])!;
+      expect(await saveVerifiedPublication(first, root)).toBe(true);
+      const directory = join(root, verifiedPublicationDirectory, "1");
+      await writeFile(join(directory, `${day.date}.qualified.json`), JSON.stringify(later));
+      expect(await listVerifiedPublications("1", root)).toEqual([first]);
     } finally {
       await rm(root, { recursive: true, force: true });
     }

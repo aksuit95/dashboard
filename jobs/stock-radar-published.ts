@@ -5,7 +5,9 @@ import {
   readRecommendationHistory, recommendationHistoryDirectory, type RecommendationHistory,
 } from "@/lib/stock-changes/recommendation-history";
 import type { RecommendationPeriod } from "@/lib/stock-changes/recommendations";
-import { listVerifiedPublications, publicationFromHistory, saveVerifiedPublication, verifiedVercelTimes } from "@/lib/stock-changes/verified-publication";
+import {
+  hasRankedCandidates, listVerifiedPublications, publicationFromHistory, saveVerifiedPublication, verifiedVercelTimes,
+} from "@/lib/stock-changes/verified-publication";
 
 const repository = "aksuit95/dashboard";
 const productionRef = "refs/remotes/origin/cursor/personal-dashboard-readme";
@@ -93,7 +95,7 @@ async function main() {
     let earliest: ReturnType<typeof publicationFromHistory> = null;
     for (const sha of parents.slice(parentPositions.get(first)!)) {
       if (changed.has(sha)) snapshot = archive.revisions.get(sha);
-      if (!snapshot || snapshot.verificationVersion !== 1 || snapshot.reconstructed ||
+      if (!snapshot || snapshot.verificationVersion !== 1 || snapshot.reconstructed || !hasRankedCandidates(snapshot.recommendations) ||
         (earliest && Date.parse(snapshot.savedAt) >= Date.parse(earliest.publishedAt))) continue;
       const evidence = publicationFromHistory(snapshot, archive.period, sha, await publicationTimes(sha));
       if (evidence && (!earliest || evidence.publishedAt < earliest.publishedAt)) earliest = evidence;
