@@ -6,7 +6,10 @@ import { readSectorPublication } from "@/lib/sources/sector-publication";
 import { readInvestorPublication } from "@/lib/sources/investor-flow-publication";
 import { summarizeBriefingMovers } from "@/lib/market/briefing-movers";
 import { summarizeClosingBriefing } from "@/lib/market/briefing-insights";
+import { summarizeBriefingDerivatives } from "@/lib/market/briefing-derivatives";
+import { summarizeBriefingFunding } from "@/lib/market/briefing-funding";
 import { readIndexBreadth } from "@/lib/sources/index-breadth";
+import { readBaseLiquidityPublication, readKofiaPublication } from "@/lib/sources/market-liquidity-publication";
 import { krxCloseTime } from "@/config/market-calendar";
 
 export async function buildBriefing(type: "daily" | "weekly", selected: string, root = process.cwd(), now = new Date()) {
@@ -14,6 +17,10 @@ export async function buildBriefing(type: "daily" | "weekly", selected: string, 
     const breadthPublication = type === "daily"
       ? readIndexBreadth(path.join(root, "data", "index-technical", "breadth.json")).catch(() => null)
       : Promise.resolve(null);
+    const liquidityPublications = Promise.all([
+      readBaseLiquidityPublication(path.join(root, "data", "market-liquidity", "board.json")).catch(() => null),
+      readKofiaPublication(path.join(root, "data", "market-liquidity", "kofia.json")).catch(() => null),
+    ]);
     const indices = await Promise.all((["kospi", "kosdaq"] as const).map(async (id) => {
       try {
         const published = await readKrxCashIndexPublication(id, root).catch(() => null);
@@ -64,9 +71,11 @@ export async function buildBriefing(type: "daily" | "weekly", selected: string, 
       const missing = period.days.filter(date => !points.some(x => x.date === date && [x.individual, x.foreign, x.institution].every(v => typeof v === "number" && Number.isFinite(v))));
       return { universe, points, collectedAt: data.collectedAt, updatedAt: data.latestUpdatedAt, missing, error: missing.length ? "일부 거래일 수급이 결측입니다." : null };
     })).catch(() => ["kospi200", "kosdaq150"].map(universe => ({ universe, points: [], collectedAt: null, updatedAt: null, missing: period.days, error: "수급 자료를 읽거나 검증할 수 없습니다." })));
-    const publishedBreadth = await breadthPublication;
+    const [publishedBreadth, [liquidity, kofia]] = await Promise.all([breadthPublication, liquidityPublications]);
     const breadth = publishedBreadth?.asOf === period.end && Date.parse(publishedBreadth.fetchedAt) <= now.getTime()
       ? publishedBreadth : null;
-    const report = { type, period, indices, sectors, flows, breadth, createdAt: now.toISOString() };
+    const derivatives = summarizeBriefingDerivatives(liquidity, period, now);
+    const funding = summarizeBriefingFunding(kofia, liquidity, period.end, now);
+    const report = { type, period, indices, sectors, flows, breadth, derivatives, funding, createdAt: now.toISOString() };
     return { ...report, closingInsights: summarizeClosingBriefing(report) };
 }

@@ -79,6 +79,17 @@ for f in data['flows']:
     items.append(table(rows,[130,110,110,110]))
     if f['missing']: items.append(para('결측 거래일: '+', '.join(f['missing']),small))
     flow.append(KeepTogether(items))
+for key, label, caption in (
+    ('derivatives', '05 파생시장과 변동성', 'KRX 파생상품 주간 정규장 · V-KOSPI 200 통상 15:45 KST · 풋/콜은 코스피200 옵션 거래량 기준'),
+    ('funding', '06 증시 대기자금과 신용', '금융투자협회 FreeSIS · 각 잔액의 공표 기준일과 직전 공표 잔액 대비 변화'),
+):
+    metrics = data.get(key, [])
+    if not metrics: continue
+    rows = [[para('지표'), para('수치'), para('기준 및 비교'), para('수집 시각')]]
+    for metric in metrics:
+        basis = ' · '.join(filter(None, (metric['basis'], metric['comparison'])))
+        rows.append([para(metric['label']), para(metric['value'] or '결측'), para(basis or '—', small), para(stamp(metric['collectedAt']), small)])
+    flow.append(KeepTogether([para(label, heading), para(caption, small), table(rows, [120, 78, 162, 110])]))
 def page(canvas,doc):
     canvas.setFont('Malgun',7)
     canvas.setFillColor(colors.HexColor('#61717c'))

@@ -5,12 +5,24 @@ import { BriefingJudgment } from "@/components/BriefingJudgment";
 import { StockChartButton } from "@/components/StockChartProvider";
 import { DataFreshness, krxCloseDetail, latestDataTime } from "@/components/DataFreshness";
 import { summarizeClosingBriefing, type ClosingInsight } from "@/lib/market/briefing-insights";
+import type { BriefingMetric } from "@/lib/market/briefing-funding";
 import type { readIndexBreadth } from "@/lib/sources/index-breadth";
 import { useEffect, useMemo, useState } from "react";
 
 type Period = { selected: string; start: string; end: string; base: string; days: string[]; weekEnd: string };
 type Movers = { total: number; up: number; down: number; flat: number; missing: number; leaders: {code: string; name: string; sector: string; value: number}[]; laggards: {code: string; name: string; sector: string; value: number}[] };
-type Report = { type: "daily" | "weekly"; period: Period; createdAt: string; indices: { id: string; close: number | null; change: number | null; percent: number | null; fetchedAt: string | null; error: string | null; values: {date: string; value: number | null}[] }[]; sectors: { universe: string; rows: {name: string; total: number; valid: number; value: number | null}[]; movers?: Movers; hasMissing?: boolean; fetchedAt: string | null; error: string | null }[]; flows: {universe: string; points: {date: string; individual: number | null; foreign: number | null; institution: number | null}[]; collectedAt: string | null; updatedAt: string | null; missing: string[]; error: string | null}[]; closingInsights?: ClosingInsight[]; breadth?: Awaited<ReturnType<typeof readIndexBreadth>> };
+type Report = {
+  type: "daily" | "weekly";
+  period: Period;
+  createdAt: string;
+  indices: { id: string; close: number | null; change: number | null; percent: number | null; fetchedAt: string | null; error: string | null; values: {date: string; value: number | null}[] }[];
+  sectors: { universe: string; rows: {name: string; total: number; valid: number; value: number | null}[]; movers?: Movers; hasMissing?: boolean; fetchedAt: string | null; error: string | null }[];
+  flows: {universe: string; points: {date: string; individual: number | null; foreign: number | null; institution: number | null}[]; collectedAt: string | null; updatedAt: string | null; missing: string[]; error: string | null}[];
+  closingInsights?: ClosingInsight[];
+  breadth?: Awaited<ReturnType<typeof readIndexBreadth>>;
+  derivatives?: BriefingMetric[];
+  funding?: BriefingMetric[];
+};
 const KEY = "market-briefing-snapshots-v1";
 const num = (x: number | null, digits = 2) => x == null ? "결측" : x.toLocaleString("ko-KR", { minimumFractionDigits: digits, maximumFractionDigits: digits });
 function Signed({ value, digits = 2, suffix = "" }: { value: number | null; digits?: number; suffix?: string }) {
@@ -48,6 +60,22 @@ function ClosingSummary({ report }: { report: Report }) {
         {insight.lines.map((line, i) => <p key={i} className="mt-1 text-sm leading-6 text-zinc-300">{line}</p>)}
       </li>)}
     </ul>
+  </section>;
+}
+
+function BriefingMetrics({ title, description, metrics }: { title: string; description: string; metrics?: BriefingMetric[] }) {
+  return <section>
+    <h3 className="briefing-section-title text-lg font-bold">{title}</h3>
+    <p className="mt-0.5 text-xs text-zinc-400">{description}</p>
+    {metrics?.length ? <dl className="mt-2 grid gap-2 sm:grid-cols-2 xl:grid-cols-3">
+      {metrics.map(metric => <div key={metric.label} className="briefing-card rounded-xl border border-white/[0.09] bg-white/[0.035] p-3">
+        <dt className="text-sm font-semibold">{metric.label}</dt>
+        <dd className="mt-1 text-lg font-bold tabular-nums">{metric.value ?? "결측"}</dd>
+        {metric.basis && <dd className="mt-1 text-xs text-zinc-400">기준 {metric.basis}</dd>}
+        {metric.comparison && <dd className="mt-1 text-xs text-zinc-300">{metric.comparison}</dd>}
+        {metric.collectedAt && <dd className="mt-1 text-xs text-zinc-500">수집 {stamp(metric.collectedAt)}</dd>}
+      </div>)}
+    </dl> : <p className="mt-2 text-sm text-zinc-400">이전 저장본입니다. 이 항목을 보려면 자료를 새로 확인해 주세요.</p>}
   </section>;
 }
 
@@ -166,6 +194,8 @@ export function BriefingBoard() {
     ...freshnessReport.sectors.map(item => item.fetchedAt),
     ...freshnessReport.flows.map(item => item.collectedAt),
     freshnessReport.breadth?.fetchedAt,
+    ...(freshnessReport.derivatives ?? []).map(item => item.collectedAt),
+    ...(freshnessReport.funding ?? []).map(item => item.collectedAt),
   ]) : null;
   return <section>
     <div className="briefing-controls space-y-5">
@@ -226,6 +256,10 @@ export function BriefingBoard() {
       <section><h3 className="briefing-section-title text-lg font-bold">02 섹터 흐름</h3><p className="mt-0.5 text-xs text-zinc-400">구성종목 동일가중 평균 · 공식 섹터 지수가 아니며 현재 구성과 분류를 과거에 적용합니다.</p><div className="mt-2 grid gap-2 sm:grid-cols-2">{report.sectors.map(s => <div key={s.universe} className="briefing-card rounded-xl border border-white/[0.09] bg-white/[0.035] p-3"><h4 className="font-semibold">{market(s.universe)}</h4>{s.error ? <p className="mt-1 text-sm">결측 · {s.error}</p> : <><div className="mt-1 grid grid-cols-2 gap-x-4">{([["상위 3", s.rows.slice(0, 3)], ["하위 3", s.rows.slice(-3).reverse()]] as const).map(([label, rows]) => <div key={label}><p className="mb-1 text-xs text-zinc-400">{label}</p>{rows.map(r => <div key={r.name} className="flex justify-between gap-2 py-0.5 text-sm leading-tight"><span>{r.name}</span><span className="whitespace-nowrap font-semibold"><Signed value={r.value} suffix="%" /></span></div>)}</div>)}</div>{(s.hasMissing || s.rows.some(r => r.valid < r.total)) && <p className="mt-1 text-xs text-amber-300">일부 구성종목 가격 결측</p>}<p className="mt-1 text-xs text-zinc-500">기준 {report.period.end} · 수집 {stamp(s.fetchedAt)}</p></>}</div>)}</div></section>
       <section><h3 className="briefing-section-title text-lg font-bold">03 상승·하락 종목</h3><p className="mt-0.5 text-xs text-zinc-400">코스피200·코스닥150 구성종목 기준 · {report.type === "daily" ? "전 거래일" : "주간 첫 거래일의 직전 거래일"} 대비 KRX 종가 · 현재 구성 적용</p><div className="mt-2 grid gap-2 sm:grid-cols-2">{report.sectors.map(s => <div key={s.universe} className="briefing-card rounded-xl border border-white/[0.09] bg-white/[0.035] p-3"><h4 className="font-semibold">{market(s.universe)}</h4>{!s.movers ? <p className="mt-1 text-sm">{s.error ? `결측 · ${s.error}` : "이전 저장본에는 이 항목이 없습니다. 새로 자료를 확인해 주세요."}</p> : <><p className="mt-1 text-sm"><span className="briefing-value-up font-semibold">상승 {s.movers.up}</span> · <span className="briefing-value-down font-semibold">하락 {s.movers.down}</span> · 보합 {s.movers.flat} · 결측 {s.movers.missing} <span className="text-zinc-500">/ 전체 {s.movers.total}종목</span></p><div className="mt-2 grid grid-cols-2 gap-x-4">{([["상승 상위", s.movers.leaders], ["하락 상위", s.movers.laggards]] as const).map(([label, rows]) => <div key={label}><p className="mb-1 text-xs text-zinc-400">{label}</p>{rows.length ? rows.map(r => <div key={r.code} className="py-0.5 text-sm leading-tight"><div className="flex justify-between gap-2"><StockChartButton code={r.code} name={r.name} /><span className="whitespace-nowrap font-semibold"><Signed value={r.value} suffix="%" /></span></div><p className="text-xs text-zinc-500">{r.code} · {r.sector}</p></div>) : <p className="text-sm text-zinc-500">해당 종목 없음</p>}</div>)}</div><p className="mt-1 text-xs text-zinc-500">기준 {report.period.end} · 수집 {stamp(s.fetchedAt)}</p></>}</div>)}</div></section>
       <section><h3 className="briefing-section-title text-lg font-bold">04 투자자 수급</h3><p className="mt-0.5 text-xs text-zinc-400">출처: 토스증권 · 단위 억 원 · 매수 − 매도. 수급은 KRX·NXT 합산으로 KRX 종가와 거래 범위가 다릅니다.</p>{report.flows.map(f => <div key={f.universe} className="briefing-card mt-2 rounded-xl border border-white/[0.09] bg-white/[0.035] p-3"><h4 className="font-semibold">{f.universe === "kospi200" ? "코스피 시장" : "코스닥 시장"}</h4>{f.points.length > 0 && <div className="overflow-x-auto"><table className="briefing-flow-table mt-1 w-full text-left text-sm"><thead><tr><th>거래일</th><th>개인</th><th>외국인</th><th>기관</th></tr></thead><tbody>{f.points.map(p => <tr key={p.date}><td>{p.date}</td>{([p.individual,p.foreign,p.institution]).map((v,i) => <td key={i}><Signed value={v === null ? null : v / 100000000} digits={0} /></td>)}</tr>)}{report.type === "weekly" && <tr><th>주간 합계</th>{(["individual","foreign","institution"] as const).map(k => <td key={k}>{f.missing.length ? "결측" : <Signed value={f.points.reduce((sum,p) => sum + (p[k] ?? 0), 0) / 100000000} digits={0} />}</td>)}</tr>}</tbody></table></div>}{f.error && <p className="mt-2 text-sm">{f.error} {f.missing.join(", ")}</p>}<p className="mt-1 text-xs text-zinc-500">원본 갱신 {stamp(f.updatedAt)} · 수집 {stamp(f.collectedAt)}</p></div>)}</section>
+      <BriefingMetrics title="05 파생시장과 변동성" description="KRX 파생상품 주간 정규장 · V-KOSPI 200 통상 15:45 KST · 풋/콜은 코스피200 옵션 거래량 기준"
+        metrics={report.derivatives} />
+      <BriefingMetrics title="06 증시 대기자금과 신용" description="금융투자협회 FreeSIS · 각 잔액의 공표 기준일과 직전 공표 잔액 대비 변화를 표시합니다."
+        metrics={report.funding} />
       <p className="border-t border-white/10 pt-4 text-xs text-zinc-500">정보 제공 및 개인 리서치용입니다. 투자 권유나 매매 신호가 아닙니다.</p>
     </article>}
     <section className={`${panel} briefing-controls mt-6`} aria-labelledby="automatic-briefings">

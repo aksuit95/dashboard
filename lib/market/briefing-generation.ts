@@ -6,6 +6,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { briefingDirectories } from "./briefing-archive";
 import { buildBriefing } from "./briefing-report";
 import { summarizeClosingBriefing } from "./briefing-insights";
+import { freshestBriefingMetric } from "./briefing-funding";
 
 const run = promisify(execFile);
 type Report = Awaited<ReturnType<typeof buildBriefing>>;
@@ -21,6 +22,11 @@ export async function buildLocalBriefing(type: Report["type"], date: string, roo
     }
   }
   report.breadth ??= fallbacks.find(candidate => candidate.breadth)?.breadth ?? null;
+  report.derivatives = report.derivatives.map((metric, i) => {
+    if (metric.value !== null) return metric;
+    return fallbacks.map(candidate => candidate.derivatives[i]).find(item => item.value !== null) ?? metric;
+  });
+  report.funding = report.funding.map((metric, i) => freshestBriefingMetric(metric, fallbacks.map(candidate => candidate.funding[i])));
   return { ...report, closingInsights: summarizeClosingBriefing(report) };
 }
 

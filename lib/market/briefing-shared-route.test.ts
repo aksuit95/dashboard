@@ -81,7 +81,7 @@ describe("shared briefing routes", () => {
     const request = (method: string, origin = "http://127.0.0.1:3000") =>
       new Request(url, { method, headers: { host: "127.0.0.1:3000", origin } });
     const report = {
-      type: "weekly" as const, createdAt: "2026-11-24T00:00:00Z", indices: [], sectors: [], flows: [], breadth: null, closingInsights: [],
+      type: "weekly" as const, createdAt: "2026-11-24T00:00:00Z", indices: [], sectors: [], flows: [], breadth: null, closingInsights: [], derivatives: [], funding: [],
       period: { selected: "2026-11-20", start: "2026-11-16", end: "2026-11-20", base: "2026-11-13", days: ["2026-11-20"], weekEnd: "2026-11-22" },
     };
     vi.stubEnv("__NEXT_PRIVATE_ORIGIN", "http://127.0.0.1:3000");
