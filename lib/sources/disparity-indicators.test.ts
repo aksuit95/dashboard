@@ -6,8 +6,9 @@ vi.mock("node:fs/promises", () => ({ readFile: vi.fn() }));
 const dates = Array.from({ length: 60 }, (_, i) => ({ date: new Date(Date.UTC(2026, 0, 1 + i)).toISOString().slice(0, 10), value: 100 }));
 
 describe("disparity publications", () => {
-  it("explains missing moving averages and a chart ending before the CSAT late-close session", async () => {
+  it("includes the verified CSAT regular close in both moving averages and the complete chart", async () => {
     const points = Array.from({ length: 100 }, (_, i) => ({ date: new Date(Date.UTC(2026, 8, 1 + i)).toISOString().slice(0, 10), value: 100 }));
+    points.find(point => point.date === "2026-11-19")!.value = 200;
     const last = points.at(-1)!.date;
     vi.mocked(readFile).mockImplementation(async file => {
       const name = String(file), kr = name.includes("kospi") || name.includes("kosdaq");
@@ -16,13 +17,15 @@ describe("disparity publications", () => {
     });
     const result = await loadDisparityIndicators(new Date("2026-12-10T12:00:00+09:00"));
     for (const market of result.slice(0, 2)) {
-      expect(market).toMatchObject({ error: false, asOf: last, latest25: null, latest50: null });
-      expect(market.warning).toContain("2026-11-19(KRX 16:30 마감)");
-      expect(market.warning).toContain("25일·50일");
-      expect(market.warning).toContain("2026-11-18");
-      expect(market.series50.at(-1)?.date).toBe("2026-11-18");
+      expect(market).toMatchObject({ error: false, asOf: last, warning: null });
+      expect(market.latest25).toBeCloseTo(100 / 104 * 100);
+      expect(market.latest50).toBeCloseTo(100 / 102 * 100);
+      expect(market.basis).toContain("수능일 16:30");
+      expect(market.series50.at(-1)?.date).toBe(last);
+      expect(market.series50.some(point => point.date === "2026-11-19")).toBe(true);
+      expect(market.series50).toHaveLength(51);
     }
-    expect(result[2]).toMatchObject({ latest25: 100, latest50: 100, warning: null });
+    expect(result[2].latest50).toBeCloseTo(100 / 102 * 100);
   });
   it("calculates all four series and rejects an incorrect Korean price basis", async () => {
     vi.mocked(readFile).mockImplementation(async file => {

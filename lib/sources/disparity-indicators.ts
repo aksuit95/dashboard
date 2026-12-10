@@ -1,7 +1,6 @@
 import { readKrxCashIndexPublication } from "./krx-cash-index-publication";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
-import { krxCloseTime } from "@/config/market-calendar";
 import { disparity, disparitySeries } from "@/lib/market/series";
 import { usCloseDate, usRefreshDate } from "@/lib/market/daily-close";
 
@@ -43,21 +42,18 @@ export async function loadDisparityIndicators(now = new Date()) {
         ? { ...await readUsDisparityPublication(market, completedUsClose), source: market.source }
         : { ...await readKrxCashIndexPublication(market.id), status: "ok" };
       if (publication.points.length < 50) throw new Error("insufficient index history");
-      const bars = publication.points.map(({ date, value }) => ({
-        date, close: isUs || krxCloseTime(date) === "15:30" ? value : NaN,
-      }));
+      // Disparity uses verified KRX regular-session closes, including the
+      // exchange's official CSAT late close (user-authorized exception here only).
+      const bars = publication.points.map(({ date, value }) => ({ date, close: value }));
       const closes = bars.map(bar => bar.close);
       const latest25 = disparity(closes, 25);
       const latest50 = disparity(closes, 50);
       const series50 = disparitySeries(bars, 50);
-      const excluded = bars.slice(-50).filter(bar => !Number.isFinite(bar.close));
-      const missingWindows = [latest25 == null ? "25일" : null, latest50 == null ? "50일" : null].filter(Boolean);
-      const warning = !isUs && excluded.length
-        ? `계산 제외일 ${excluded.map(bar => `${bar.date}(KRX ${krxCloseTime(bar.date)} 마감)`).join(", ")} · 해당 날짜의 15:30 종가가 없어 ${missingWindows.join("·")} 이격도는 결측입니다.${series50.length ? ` 50일 차트의 마지막 유효일은 ${series50.at(-1)!.date}입니다.` : ""}`
-        : isUs && publication.asOf < expectedUsClose
+      const warning = isUs && publication.asOf < expectedUsClose
         ? expectedUsClose + " 종가 갱신 " + (publication.status === "error" ? "지연" : "대기") + " · 마지막으로 확인된 종가를 표시합니다."
         : null;
-      return { ...market, source: publication.source, asOf: publication.asOf, fetchedAt: publication.fetchedAt,
+      return { ...market, basis: isUs ? market.basis : "KRX 정규장 종가 · 통상 15:30 KST, 수능일 16:30",
+        source: publication.source, asOf: publication.asOf, fetchedAt: publication.fetchedAt,
         latest25, latest50, series50, error: false, warning };
     } catch {
       return { ...market, asOf: null, fetchedAt: null, latest25: null, latest50: null, series50: [], error: true, warning: null };
