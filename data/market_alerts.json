@@ -2,7 +2,7 @@
   "schema_version": "market-alerts.v2",
   "source": "네이버페이 증권 관리·거래정지·시장경보 목록",
   "source_url": "https://stock.naver.com/market/stock/kr/management/investmentAlert",
-  "observed_at": "2026-12-10T10:28:04.605886+09:00",
+  "observed_at": "2026-12-10T21:30:49.382566+09:00",
   "alerts": {
     "006840": [
       "투자주의"
@@ -945,6 +945,12 @@
       "거래정지"
     ],
     "265690": [
+      "거래정지"
+    ],
+    "050110": [
+      "거래정지"
+    ],
+    "355390": [
       "거래정지"
     ]
   },
@@ -2072,6 +2078,14 @@
     "265690": {
       "name": "ACE 러시아MSCI(합성)",
       "market": "KOSPI"
+    },
+    "050110": {
+      "name": "캠시스",
+      "market": "KOSDAQ"
+    },
+    "355390": {
+      "name": "크라우드웍스",
+      "market": "KOSDAQ"
     }
   }
 }
