@@ -71,6 +71,9 @@ function convertCandles(candles: Candle[], unit: "KRW" | "USD", rate: number | n
 export function ProxyBoard() {
   const { board, problem } = useQuoteBoard("/api/proxy/board", isBoard);
   const [kimchiOn, setKimchiOn] = useState(true);
+  const [venue, setVenue] = useState<ProxyVenue>("naver");
+  const [chartOpen, setChartOpen] = useState(false);
+  const [range, setRange] = useState<ProxyRange>("1D");
 
   const [livePrices, setLivePrices] = useState<Record<string, { price: number; at: number }>>({});
   const [socketStatus, setSocketStatus] = useState("연결 중");
@@ -174,7 +177,19 @@ export function ProxyBoard() {
       {board ? (
         <div className="grid gap-3 lg:grid-cols-2">
           {displayNames?.map((name) => (
-            <ProxyCard key={name.id} name={name} kimchiOn={kimchiOn} rate={rate} onToggleKimchi={() => setKimchiOn((value) => !value)} />
+            <ProxyCard
+              key={name.id}
+              name={name}
+              venue={venue}
+              onVenue={setVenue}
+              chartOpen={chartOpen}
+              onToggleChart={() => setChartOpen((value) => !value)}
+              range={range}
+              onRange={setRange}
+              kimchiOn={kimchiOn}
+              rate={rate}
+              onToggleKimchi={() => setKimchiOn((value) => !value)}
+            />
           ))}
           <SamsungPreferredChart />
           <AdrPremiumChart />
@@ -191,19 +206,28 @@ export function ProxyBoard() {
 
 function ProxyCard({
   name,
+  venue,
+  onVenue,
+  chartOpen,
+  onToggleChart,
+  range,
+  onRange,
   kimchiOn,
   rate,
   onToggleKimchi,
 }: {
   name: ProxyNameQuote;
+  venue: ProxyVenue;
+  onVenue: (venue: ProxyVenue) => void;
+  chartOpen: boolean;
+  onToggleChart: () => void;
+  range: ProxyRange;
+  onRange: (range: ProxyRange) => void;
   kimchiOn: boolean;
   rate: number | null;
   onToggleKimchi: () => void;
 }) {
-  const [venue, setVenue] = useState<ProxyVenue>("naver");
   const [menuOpen, setMenuOpen] = useState(false);
-  const [chartOpen, setChartOpen] = useState(false);
-  const [range, setRange] = useState<ProxyRange>("1D");
   const menuRef = useRef<HTMLDivElement>(null);
   const venueLabel = venues.find((item) => item.id === venue)?.label ?? venue;
   const symbol = venue === "binance" ? name.binanceSymbol : venue === "hyperliquid" ? name.hyperliquidCoin : `KRX · ${name.code}`;
@@ -243,7 +267,7 @@ function ProxyCard({
                       role="option"
                       aria-selected={item.id === venue}
                       onClick={() => {
-                        setVenue(item.id);
+                        onVenue(item.id);
                         setMenuOpen(false);
                       }}
                       className={`block w-full px-3 py-1.5 text-left ${item.id === venue ? "text-zinc-100" : "text-zinc-400 hover:bg-white/5"}`}
@@ -258,7 +282,7 @@ function ProxyCard({
           <button
             type="button"
             aria-pressed={chartOpen}
-            onClick={() => setChartOpen((value) => !value)}
+            onClick={onToggleChart}
             className={`rounded-full border px-2.5 py-1 text-xs ${chartOpen ? "border-white/40 text-zinc-100" : "border-white/15 text-zinc-400"}`}
           >
             {chartOpen ? "차트 닫기" : "차트"}
@@ -270,7 +294,7 @@ function ProxyCard({
       ) : (
         <PerpBody name={name} venue={venue} kimchiOn={kimchiOn} rate={rate} onToggleKimchi={onToggleKimchi} />
       )}
-      {chartOpen ? <ChartPanel id={name.id} venue={venue} range={range} onRange={setRange} rate={rate} /> : null}
+      {chartOpen ? <ChartPanel key={`${venue}:${range}`} id={name.id} venue={venue} range={range} onRange={onRange} rate={rate} /> : null}
     </article>
   );
 }
@@ -460,6 +484,7 @@ function ChartPanel({
           <button
             key={item}
             type="button"
+            aria-pressed={range === item}
             onClick={() => onRange(item)}
             className={`rounded px-2 py-1 text-xs ${range === item ? "bg-white/15 text-white" : "text-zinc-500"}`}
           >
