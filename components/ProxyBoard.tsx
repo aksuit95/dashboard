@@ -1,5 +1,6 @@
 "use client";
 import { DataFreshness, latestDataTime } from "@/components/DataFreshness";
+import { liveQuoteUntil, useReportLiveMenu } from "@/components/LiveMenuStatus";
 import { useQuoteBoard } from "@/components/useQuoteBoard";
 
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -24,6 +25,9 @@ const rangeLabel: Record<ProxyRange, string> = {
   "3M": "3달",
   "1Y": "1년",
 };
+
+const binanceFreshnessMs = 15_000;
+const hyperliquidFreshnessMs = 60_000;
 
 function isBoard(value: unknown): value is ProxyBoard {
   if (!value || typeof value !== "object") return false;
@@ -126,12 +130,19 @@ export function ProxyBoard() {
     return () => { stopped = true; window.clearTimeout(retry); window.clearInterval(heartbeat); if (socket) { socket.onclose = null; socket.close(); } };
   }, []);
 
+  const streamLiveUntil = Math.max(
+    0,
+    ...Object.values(livePrices).map(({ at }) => liveQuoteUntil(at, clock, binanceFreshnessMs)),
+    ...Object.values(hyperLive).map(({ at }) => liveQuoteUntil(at, clock, hyperliquidFreshnessMs)),
+  );
+  useReportLiveMenu("/proxy", streamLiveUntil);
+
   const displayNames = board?.names.map(name => {
     const live = livePrices[name.binanceSymbol];
     const hyper = hyperLive[name.hyperliquidCoin];
-    const binance = live && clock - live.at <= 15_000 && live.at <= clock + 10_000
+    const binance = live && liveQuoteUntil(live.at, clock, binanceFreshnessMs) >= clock
       ? { ...(name.binance ?? { symbol: name.binanceSymbol, quoteVolumeUsd: null, openInterest: null, fundingHourly: null }), markUsd: live.price } : name.binance;
-    const hyperliquid = hyper && clock - hyper.at <= 60_000 ? hyper.quote : name.hyperliquid;
+    const hyperliquid = hyper && clock - hyper.at <= hyperliquidFreshnessMs ? hyper.quote : name.hyperliquid;
     return { ...name, binance, hyperliquid };
   });
   const rate = board ? fxRate(board.fx, kimchiOn) : null;

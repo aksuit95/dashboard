@@ -1,5 +1,6 @@
 "use client";
 import { DataFreshness, latestDataTime } from "@/components/DataFreshness";
+import { liveQuoteUntil, useReportLiveMenu } from "@/components/LiveMenuStatus";
 import { useQuoteBoard } from "@/components/useQuoteBoard";
 
 import { formatNumber, formatSigned } from "@/lib/format";
@@ -38,6 +39,13 @@ export function FuturesBoard() {
 
   const available = board ? [...board.futures, ...board.asia, ...board.usIndices, ...board.europe, ...board.usIndicators, ...board.currencies, ...board.macro]
     .filter(card => card.price != null) : [];
+  const receivedAt = Date.parse(board?.asOf ?? "");
+  const liveUntil = available.reduce((latest, card) => {
+    if (card.delayed || (card.session !== "open" && card.session !== "live")) return latest;
+    const until = Math.min(liveQuoteUntil(card.tradedAt, receivedAt), card.openUntil ?? Infinity);
+    return Math.max(latest, until);
+  }, 0);
+  useReportLiveMenu("/futures", problem ? 0 : liveUntil);
   const lastTrade = latestDataTime(available.map(card => card.tradedAt));
   const lastCard = available.find(card => card.tradedAt === lastTrade);
   return (

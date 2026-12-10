@@ -2,6 +2,8 @@
 import { StockChartButton } from "@/components/StockChartProvider";
 import { DataFreshness, krxCloseDetail, latestDataTime } from "@/components/DataFreshness";
 import { useQuoteBoard } from "@/components/useQuoteBoard";
+import { liveQuoteUntil, useReportLiveMenu } from "@/components/LiveMenuStatus";
+import { marketLiveTradingWindow } from "@/lib/market/market-live-session";
 
 import { useEffect, useMemo, useState } from "react";
 import { formatClock, formatHm, seoulMinutes, seoulSession, sessionLabels, sessionSpans, type SessionKind } from "@/lib/market/kr-session";
@@ -41,6 +43,14 @@ export function SingleStockBoard() {
   }, []);
 
   const underlying = board?.names.filter(group => group.price != null) ?? [];
+  const receivedAt = Date.parse(board?.asOf ?? "");
+  const liveUntil = underlying.reduce((latest, group) => {
+    if (group.priceBasis !== "KRX_REGULAR_LIVE") return latest;
+    const session = marketLiveTradingWindow(group.priceAsOf);
+    if (!session) return latest;
+    return Math.max(latest, Math.min(liveQuoteUntil(group.priceTime, receivedAt), session.closeAt));
+  }, 0);
+  useReportLiveMenu("/single-stock", problem ? 0 : liveUntil);
   const liveTime = latestDataTime(underlying.map(group => group.priceTime));
   const priceDate = latestDataTime(underlying.filter(group => group.priceBasis === "KRX_REGULAR_CLOSE").map(group => group.priceAsOf));
   return (
