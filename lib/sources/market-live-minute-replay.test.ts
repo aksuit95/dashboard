@@ -11,7 +11,8 @@ const request = (search = "") => new Request(`https://dashboard.example/api/mark
 
 vi.mock("./market-live", () => ({
   loadMarketLiveMembers: async () => ({
-    members: ["005930", "000660"].map(code => ({ code, market: "KOSPI", sector: "반도체" })),
+    members: [{ code: "005930", name: "삼성전자" }, { code: "000660", name: "SK하이닉스" }]
+      .map(stock => ({ ...stock, market: "KOSPI", sector: "반도체" })),
     warnings: [],
   }),
   loadMarketLiveBoard: async () => {
@@ -68,6 +69,13 @@ function chart(code: string) {
   };
 }
 
+function krxHalt(code: string, localTradedAt = `${tradeDate}T10:00:00+09:00`) {
+  return {
+    itemCode: code, stockExchangeType: "KOSPI", stockEndType: "stock", currencyType: "KRW",
+    tradableStatus: "halt", localTradedAt,
+  };
+}
+
 afterEach(() => {
   vi.unstubAllEnvs();
   vi.unstubAllGlobals();
@@ -80,6 +88,7 @@ describe("공유 KRX 섹터 분봉 API", () => {
     vi.useFakeTimers({ toFake: ["Date"] });
     vi.setSystemTime(at("10:01:10"));
     const upstream = vi.fn<typeof fetch>().mockImplementation(async url => {
+      if (String(url).includes("domesticKrxCodes=")) return Response.json({ domesticKrx: {} });
       const code = new URL(String(url)).pathname.split("/").at(-1);
       if (!code || !codes.includes(code)) throw new Error("unexpected symbol URL");
       return Response.json(chart(code));
@@ -105,7 +114,7 @@ describe("공유 KRX 섹터 분봉 API", () => {
 
     expect((await (await GET(request("?date=2026-11-17"))).json()).day.date).toBe(baselineDate);
     expect((await GET(request("?variant=random"))).status).toBe(400);
-    expect(upstream).toHaveBeenCalledTimes(2);
+    expect(upstream).toHaveBeenCalledTimes(3);
   });
 
   it("마감 확정 전에는 이전 장중 비교를 숨기고 이후에는 공식 종가로 세 구간을 고정한다", async () => {
@@ -113,6 +122,7 @@ describe("공유 KRX 섹터 분봉 API", () => {
     vi.useFakeTimers({ toFake: ["Date"] });
     vi.setSystemTime(at("15:30:05"));
     const upstream = vi.fn<typeof fetch>().mockImplementation(async url => {
+      if (String(url).includes("domesticKrxCodes=")) return Response.json({ domesticKrx: {} });
       const code = new URL(String(url)).pathname.split("/").at(-1)!;
       const previousDay = chart(code).priceInfos;
       return Response.json({
@@ -124,7 +134,7 @@ describe("공유 KRX 섹터 분봉 API", () => {
     const pending = await (await GET(request())).json();
     expect(pending.radar).toBeNull();
     expect(pending.warning).toContain("종가 반영");
-    expect(upstream).not.toHaveBeenCalled();
+    expect(upstream).toHaveBeenCalledTimes(1);
 
     vi.setSystemTime(at("17:00:00"));
     const closed = await (await GET(request())).json();
@@ -138,7 +148,7 @@ describe("공유 KRX 섹터 분봉 API", () => {
     expect(Object.keys(closed.radar.windows)).toEqual(["10", "30", "60"]);
     expect(Object.values(closed.radar.windows).map(window => (window as { to: string }).to)).toEqual([closeAt, closeAt, closeAt]);
     expect(closed.radar.windows["10"].rows[0].changePp).toBeCloseTo(5);
-    expect(upstream).toHaveBeenCalledTimes(2);
+    expect(upstream).toHaveBeenCalledTimes(4);
   });
 
   it("거래소 식별값과 직전 15:30 확인이 틀리면 시간외 값을 비교 기준으로 쓰지 않는다", async () => {
@@ -157,6 +167,7 @@ describe("공유 KRX 섹터 분봉 API", () => {
     vi.setSystemTime(at("10:05:10"));
     const attempts = new Map<string, number>();
     vi.stubGlobal("fetch", vi.fn<typeof fetch>().mockImplementation(async url => {
+      if (String(url).includes("domesticKrxCodes=")) return Response.json({ domesticKrx: {} });
       const code = new URL(String(url)).pathname.split("/").at(-1)!;
       attempts.set(code, (attempts.get(code) ?? 0) + 1);
       if (code === codes[0] && attempts.get(code) === 1) throw new DOMException("Timed out", "TimeoutError");
@@ -177,6 +188,9 @@ describe("공유 KRX 섹터 분봉 API", () => {
     vi.setSystemTime(at("10:09:10"));
     let limited = true;
     const fetcher = vi.fn<typeof fetch>().mockImplementation(async url => {
+      if (String(url).includes("domesticKrxCodes=")) return Response.json({ domesticKrx: {
+        [codes[0]]: krxHalt(codes[0], `${baselineDate}T15:30:00+09:00`),
+      }, domesticNxt: { [codes[0]]: krxHalt(codes[0]) } });
       const code = new URL(String(url)).pathname.split("/").at(-1)!;
       if (code === codes[0]) {
         if (limited) return new Response(null, { status: 429 });
@@ -188,12 +202,41 @@ describe("공유 KRX 섹터 분봉 API", () => {
 
     const missingChart = await (await GET(request())).json();
     expect(missingChart.warning).toBe("KRX 장중 분봉 미확인 1/2종목");
-    expect(fetcher).toHaveBeenCalledTimes(2);
+    expect(missingChart.tradingHalts).toBeUndefined();
+    expect(fetcher).toHaveBeenCalledTimes(3);
 
     limited = false;
     vi.setSystemTime(at("10:13:10"));
     const missingClose = await (await GET(request())).json();
     expect(missingClose.warning).toBe("KRX 15:30 비교 종가 미확인 1/2종목");
-    expect(fetcher).toHaveBeenCalledTimes(4);
+    expect(fetcher).toHaveBeenCalledTimes(6);
+  });
+
+  it("당일 KRX 거래정지를 별도 제공하고 분봉이 없는 거래정지 종목만 분봉 집계에서 제외한다", async () => {
+    vi.stubEnv("VERCEL", "1");
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(at("10:17:10"));
+    let hasEarlierTrades = false;
+    vi.stubGlobal("fetch", vi.fn<typeof fetch>().mockImplementation(async url => {
+      if (String(url).includes("domesticKrxCodes=")) return Response.json({ domesticKrx: { [codes[0]]: krxHalt(codes[0]) } });
+      const code = new URL(String(url)).pathname.split("/").at(-1)!;
+      const payload = chart(code);
+      if (code === codes[0]) payload.priceInfos = hasEarlierTrades ? payload.priceInfos.slice(0, 3) : [];
+      return Response.json(payload);
+    }));
+
+    const result = await (await GET(request())).json();
+    expect(result.warning).toBeUndefined();
+    expect(result.coverage).toEqual({ compared: 1, total: 1 });
+    expect(result.tradingHalts).toEqual({ date: tradeDate, stocks: [{ code: codes[0], name: "삼성전자", market: "KOSPI" }] });
+    expect(result.day.frames.at(-1).sectors[0]).toMatchObject({ compared: 1, total: 2 });
+
+    hasEarlierTrades = true;
+    vi.setSystemTime(at("10:21:10"));
+    const intradayHalt = await (await GET(request())).json();
+    expect(intradayHalt.warning).toBeUndefined();
+    expect(intradayHalt.tradingHalts).toEqual(result.tradingHalts);
+    expect(intradayHalt.coverage).toEqual({ compared: 2, total: 2 });
+    expect(marketLiveReplaySectorStocks(intradayHalt.day.stockTape, at("09:30:00"), "반도체").map(stock => stock.price)).toEqual([103, 103]);
   });
 });

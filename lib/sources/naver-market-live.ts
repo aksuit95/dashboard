@@ -117,6 +117,23 @@ export async function fetchNaverKrxStockBatch(codes: string[], fetcher: typeof f
   return krx;
 }
 
+function isKrxStock(row: Record<string, unknown>, code: string) {
+  return row.itemCode === code && row.stockEndType === "stock" && row.currencyType === "KRW" &&
+    (row.stockExchangeType === "KOSPI" || row.stockExchangeType === "KOSDAQ");
+}
+
+export async function fetchNaverKrxTradingHalts(codes: string[], session: Session, fetcher: typeof fetch = fetch) {
+  const batches = [];
+  for (let start = 0; start < codes.length; start += STOCK_BATCH_SIZE) {
+    const batch = codes.slice(start, start + STOCK_BATCH_SIZE);
+    batches.push(fetchNaverKrxStockBatch(batch, fetcher).then(rows => batch.filter(code => {
+      const row = record(rows[code]);
+      return isKrxStock(row, code) && row.tradableStatus === "halt" && sessionTime(row.localTradedAt, session) !== null;
+    })));
+  }
+  return (await Promise.allSettled(batches)).flatMap(batch => batch.status === "fulfilled" ? batch.value : []);
+}
+
 export async function fetchNaverRegularClosingStocks(codes: string[], session: Session, fetcher: typeof fetch = fetch) {
   if (session.now < session.closeAt || krxCloseTime(session.date) !== "15:30") return [];
   const batches = [];
@@ -125,9 +142,7 @@ export async function fetchNaverRegularClosingStocks(codes: string[], session: S
     batches.push(fetchNaverKrxStockBatch(batch, fetcher).then(rows => batch.flatMap(code => {
       const row = record(rows[code]);
       const stamp = typeof row.localTradedAt === "string" ? Date.parse(row.localTradedAt) : NaN;
-      if (row.itemCode !== code || row.stockEndType !== "stock" || row.currencyType !== "KRW" ||
-          (row.stockExchangeType !== "KOSPI" && row.stockExchangeType !== "KOSDAQ") ||
-          !Number.isFinite(stamp) || stamp < session.closeAt || stamp > Date.now()) return [];
+      if (!isKrxStock(row, code) || !Number.isFinite(stamp) || stamp < session.closeAt || stamp > Date.now()) return [];
       const price = positive(row.currentPrice), volume = positive(row.accumulatedTradingVolume);
       const turnover = positive(row.accumulatedTradingValue);
       return price !== null && volume !== null && turnover !== null && [price, volume, turnover].every(Number.isSafeInteger)
@@ -159,8 +174,7 @@ async function stockBatch(codes: string[], session: Session, fetcher: typeof fet
   const quotes: StockQuote[] = [];
   for (const code of codes) {
     const row = record(krx[code]);
-    if (row.itemCode !== code || row.stockEndType !== "stock" || row.tradableStatus !== "tradable" ||
-        (row.stockExchangeType !== "KOSPI" && row.stockExchangeType !== "KOSDAQ") || row.currencyType !== "KRW") continue;
+    if (!isKrxStock(row, code) || row.tradableStatus !== "tradable") continue;
     // The explicitly selected KRX group also carries an NXT quote inside overMarketPriceInfo.
     const price = positive(row.currentPrice);
     const openPrice = positive(row.openPrice);

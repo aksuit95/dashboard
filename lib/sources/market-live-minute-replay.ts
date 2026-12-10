@@ -5,23 +5,36 @@ import {
   MARKET_LIVE_SECTOR_REFRESH_SECONDS, packMarketLiveReplayStocks, summarizeMarketLiveArchiveSectors,
   type MarketLiveArchiveFrame, type MarketLiveSectorResponse,
 } from "@/lib/market/market-live-archive";
+import { localDate } from "@/lib/market/market-hours";
 import { calculateMarketLiveRadar } from "@/lib/market/market-live-rotation";
 import type { MarketLiveMember, MarketLiveRotationStock } from "@/lib/market/market-live";
 import { loadMarketLiveMembers, type resolveMarketLiveSession } from "./market-live";
 import {
-  fetchNaverStockMinuteChart, isRetryableNaverStockMinuteError, naverStockPreviousKrxClose, parseNaverStockMinutes,
+  fetchNaverKrxTradingHalts, fetchNaverStockMinuteChart, isRetryableNaverStockMinuteError, naverStockPreviousKrxClose, parseNaverStockMinutes,
 } from "./naver-market-live";
 import { readSectorPublication } from "./sector-publication";
 
 type Session = ReturnType<typeof resolveMarketLiveSession> & { baselineDate: string };
 type Track = { member: MarketLiveMember; close: number; prices: Map<number, number> };
-type Replay = Pick<MarketLiveSectorResponse, "day" | "radar" | "coverage" | "warning">;
+type Replay = Pick<MarketLiveSectorResponse, "day" | "radar" | "coverage" | "tradingHalts" | "warning">;
 const minute = 60_000;
 const concurrency = 8;
 const retryConcurrency = 4;
 const requestSpacingMs = 12;
 const refreshMs = MARKET_LIVE_SECTOR_REFRESH_SECONDS * 1000;
 let cache: { key: string; until: number; value: Promise<Replay> } | undefined;
+
+export async function loadMarketLiveTradingHalts(session: Session, now: number, members?: MarketLiveMember[]) {
+  if (session.date !== localDate(now)) return undefined;
+  const universe = members ?? (await loadMarketLiveMembers(session.date, readSectorPublication().catch(() => null))).members;
+  const byCode = new Map(universe.map(member => [member.code, member]));
+  const codes = await fetchNaverKrxTradingHalts([...byCode.keys()], { ...session, now });
+  const stocks = codes.flatMap(code => {
+    const member = byCode.get(code);
+    return member ? [{ code, name: member.name, market: member.market }] : [];
+  });
+  return stocks.length ? { date: session.date, stocks } : undefined;
+}
 
 function buildMarketLiveMinuteReplay(
   session: Session,
@@ -80,6 +93,8 @@ async function collectReplay(session: Session, now: number, closing?: MarketLive
   const signal = AbortSignal.timeout(25_000);
   const window = { ...session, now };
   const tracks: Track[] = [];
+  const charted = new Set<MarketLiveMember>();
+  const halts = loadMarketLiveTradingHalts(session, now, members).catch(() => undefined);
   let missingCloses = 0;
   let nextStart = performance.now();
 
@@ -99,6 +114,7 @@ async function collectReplay(session: Session, now: number, closing?: MarketLive
           const chart = await fetchNaverStockMinuteChart(member.code, window, signal);
           const prices = parseNaverStockMinutes(chart, window);
           if (!prices.size) continue;
+          charted.add(member);
           const close = officialCloses.get(member.code) ?? naverStockPreviousKrxClose(chart, session.baselineDate);
           if (close === null) missingCloses++;
           else tracks.push({ member, close, prices });
@@ -113,20 +129,21 @@ async function collectReplay(session: Session, now: number, closing?: MarketLive
   const retry = await fetchTracks(members, concurrency);
   // Retry transient misses once, after the first wave has drained.
   await fetchTracks(retry, retryConcurrency);
-  if (!closing && tracks.length < members.length / 2) throw new Error("KRX 분봉 및 비교 종가 확보 종목 부족");
+  const tradingHalts = await halts;
+  const haltedCodes = new Set(tradingHalts?.stocks.map(stock => stock.code));
+  // Retain usable morning bars for a stock halted later in the session.
+  const total = members.filter(member => charted.has(member) || !haltedCodes.has(member.code)).length;
+  const detail = { coverage: { compared: tracks.length, total }, tradingHalts };
+  const replayWarnings = [...warnings];
+  const missingCharts = total - charted.size;
+  if (missingCharts) replayWarnings.push(`KRX 장중 분봉 미확인 ${missingCharts}/${total}종목`);
+  if (missingCloses) replayWarnings.push(`KRX ${krxCloseTime(session.baselineDate)} 비교 종가 미확인 ${missingCloses}/${total}종목`);
+  const warning = replayWarnings.join(" · ") || undefined;
+  if (!closing && tracks.length < total / 2) return { day: null, radar: null, ...detail, warning };
   // Restore membership order so concurrent response timing cannot affect the aggregates.
   tracks.sort((a, b) => a.member.code.localeCompare(b.member.code));
   const result = buildMarketLiveMinuteReplay(session, members, tracks, now, new Date().toISOString(), closing);
-  if (!result.day) throw new Error("비교 가능한 KRX 분봉 없음");
-  const replayWarnings = [...warnings];
-  const missingCharts = members.length - tracks.length - missingCloses;
-  if (missingCharts) replayWarnings.push(`KRX 장중 분봉 미확인 ${missingCharts}/${members.length}종목`);
-  if (missingCloses) replayWarnings.push(`KRX ${krxCloseTime(session.baselineDate)} 비교 종가 미확인 ${missingCloses}/${members.length}종목`);
-  return {
-    ...result,
-    coverage: { compared: tracks.length, total: members.length },
-    warning: replayWarnings.join(" · ") || undefined,
-  };
+  return { ...result, ...detail, warning: warning ?? (result.day || total === 0 ? undefined : "당일 KRX 분봉을 충분히 확인하지 못했습니다.") };
 }
 
 export function loadMarketLiveMinuteReplay(session: Session, now: number, closing?: MarketLiveArchiveFrame) {

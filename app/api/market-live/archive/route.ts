@@ -8,7 +8,7 @@ import { calculateMarketLiveCloseRadar } from "@/lib/market/market-live-rotation
 import { marketLiveTradingWindow, resolveMarketLiveSession } from "@/lib/market/market-live-session";
 import { loadMarketLiveBoard } from "@/lib/sources/market-live";
 import { isMarketLiveArchiveDate, readMarketLiveRotationFrame } from "@/lib/sources/market-live-archive";
-import { loadMarketLiveMinuteReplay } from "@/lib/sources/market-live-minute-replay";
+import { loadMarketLiveMinuteReplay, loadMarketLiveTradingHalts } from "@/lib/sources/market-live-minute-replay";
 import { buildMarketLiveRadar, readMarketLivePublication, readSharedMarketLiveArchive } from "@/lib/sources/market-live-publication";
 import { readHeatmapSectorCapitalization } from "@/lib/sources/sector-market-caps";
 
@@ -49,7 +49,10 @@ async function closingArchive(
   const ttl = Math.min(MARKET_LIVE_SECTOR_REFRESH_SECONDS, untilBoundary);
   const board = await loadMarketLiveBoard(now).catch(() => null);
   const closing = board && marketLiveClosingFrame(board, session);
-  if (!closing) return cached({ ...saved, day, radar: null, warning: "KRX 정규장 종가 반영을 기다리는 중입니다." }, Math.min(ttl, 60));
+  if (!closing) {
+    const tradingHalts = await loadMarketLiveTradingHalts(session, now).catch(() => undefined);
+    return cached({ ...saved, day, radar: null, tradingHalts, warning: "KRX 정규장 종가 반영을 기다리는 중입니다." }, Math.min(ttl, 60));
+  }
 
   const closeAt = closing.minuteAt;
   const names = new Map(board?.sectorStocks?.map(stock => [stock.code, stock.name]));
@@ -58,7 +61,8 @@ async function closingArchive(
     ? { ...buildMarketLiveRadar(date, baselineDate, closing, false), closeAt }
     : { date, baselineDate, live: false, closeAt, windows: {} });
   if (day && marketLiveRotationWindows.every(minutes => archiveRadar.windows[minutes])) {
-    return cached({ ...saved, day: appendMarketLiveClosingFrame(day, closing, session.openAt, names), radar: archiveRadar }, ttl);
+    const tradingHalts = await loadMarketLiveTradingHalts(session, now).catch(() => undefined);
+    return cached({ ...saved, day: appendMarketLiveClosingFrame(day, closing, session.openAt, names), radar: archiveRadar, tradingHalts }, ttl);
   }
 
   const pending = loadMarketLiveMinuteReplay(session, now, closing);
@@ -66,6 +70,7 @@ async function closingArchive(
   const replay = day ?? rebuilt.day ?? { date, baselineDate, frames: [] };
   const maxAge = Math.floor((pending.until - Date.now()) / 1000);
   return cached({
+    ...rebuilt,
     dates: [...new Set([date, ...saved.dates])].sort().reverse(),
     day: appendMarketLiveClosingFrame(replay, closing, session.openAt, names),
     radar: { ...archiveRadar, windows: { ...rebuilt.radar?.windows, ...archiveRadar.windows } },
@@ -104,10 +109,12 @@ export async function GET(request: Request) {
     }
 
     if (day && baselineDate && day.baselineDate === baselineDate) {
-      return cached({ ...saved, radar: archivedRadar(day, now, includeLocal, live) }, ttl);
+      const tradingHalts = await loadMarketLiveTradingHalts({ ...session, baselineDate }, now).catch(() => undefined);
+      return cached({ ...saved, radar: archivedRadar(day, now, includeLocal, live), tradingHalts }, ttl);
     }
 
     let warning: string | undefined;
+    let tradingHalts: MarketLiveSectorResponse["tradingHalts"];
     if (session.date === today && session.state !== "unconfirmed" && now >= session.openAt + 60_000) {
       if (baselineDate) {
         const pending = loadMarketLiveMinuteReplay({ ...session, baselineDate }, now);
@@ -118,6 +125,7 @@ export async function GET(request: Request) {
           return cached({ ...rebuilt, dates: [...new Set([today, ...dates])].sort().reverse() }, Math.min(maxAge, maxThroughClose));
         }
         warning = rebuilt.warning;
+        tradingHalts = rebuilt.tradingHalts;
       } else {
         warning = "직전 거래일 KRX 15:30 비교 종가가 결측입니다.";
       }
@@ -126,7 +134,7 @@ export async function GET(request: Request) {
     const earlierDates = dates.filter(date => date < session.date);
     const fallback = earlierDates.length ? (await readSharedMarketLiveArchive(earlierDates[0], includeLocal)).day : null;
     return cached({
-      dates: earlierDates, day: fallback, warning,
+      dates: earlierDates, day: fallback, warning, tradingHalts,
       radar: fallback ? archivedRadar(fallback, now, includeLocal, false) : null,
     }, live && now < session.openAt + 60_000 ? 30 : ttl);
   } catch {

@@ -1,4 +1,4 @@
-import { marketLiveChange, type MarketLiveBoardData, type MarketLiveRadar, type MarketLiveRotationStock, type MarketLiveSector, type MarketLiveSectorStock } from "./market-live";
+import { marketLiveChange, type MarketLiveBoardData, type MarketLiveMember, type MarketLiveRadar, type MarketLiveRotationStock, type MarketLiveSector, type MarketLiveSectorStock } from "./market-live";
 
 export const MARKET_LIVE_SECTOR_REFRESH_SECONDS = 180;
 
@@ -157,5 +157,6 @@ export function appendMarketLiveClosingFrame(
 export type MarketLiveSectorResponse = MarketLiveArchiveResponse & {
   radar: MarketLiveRadar | null;
   coverage?: { compared: number; total: number };
+  tradingHalts?: { date: string; stocks: Pick<MarketLiveMember, "code" | "name" | "market">[] };
   warning?: string;
 };

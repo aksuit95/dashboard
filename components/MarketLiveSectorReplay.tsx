@@ -5,6 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { MarketLiveRotation } from "@/components/MarketLiveRotation";
 import { MarketLiveRotationHeatmap } from "@/components/MarketLiveRotationHeatmap";
 import { MarketLiveSectorStocks, MarketLiveSectorToggle } from "@/components/MarketLiveSectorStocks";
+import { StockChartButton } from "@/components/StockChartProvider";
 import { sectorNames } from "@/config/sectors";
 import { formatSigned } from "@/lib/format";
 import {
@@ -58,7 +59,7 @@ function useArchive(date: string | null, refresh: number, live: boolean, closed 
         if (!Array.isArray(value?.dates) || (value.day !== null && !Array.isArray(value.day?.frames))) throw new Error("기록 형식 오류");
         if (mounted) {
           setArchive(previous => !date && value.warning && previous?.day &&
-            previous.day.date > (value.day?.date ?? "") ? { ...previous, warning: value.warning } : value);
+            previous.day.date > (value.day?.date ?? "") ? { ...previous, warning: value.warning, tradingHalts: value.tradingHalts } : value);
           setFailed(false);
         }
       } catch {
@@ -177,6 +178,7 @@ export function MarketLiveSectorPanels({ live = false, closed = false }: { live?
   const slot = selected == null ? null : timeline?.byMinute.get(selected);
   const warning = latest.failed ? "섹터 데이터를 갱신하지 못했습니다." : latest.archive?.warning;
   const radar = latest.archive?.radar;
+  const tradingHalts = archive?.tradingHalts;
   return (
     <>
     {warning && <p className="text-xs text-amber-200" role="status">{warning}</p>}
@@ -205,6 +207,22 @@ export function MarketLiveSectorPanels({ live = false, closed = false }: { live?
         </div>
       </div>
       {!useLatest && failed && <p className="mt-3 text-xs text-amber-200" role="status">저장된 섹터 기록을 갱신하지 못했습니다.</p>}
+      {tradingHalts && (!date || date === tradingHalts.date) && (
+        <div className="mt-3 rounded-lg border border-white/10 bg-white/[0.025] px-3 py-2.5 text-xs">
+          <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+            <h3 className="font-semibold text-zinc-200">거래정지 {tradingHalts.stocks.length}종목</h3>
+            <span className="tabular-nums text-zinc-400">{tradingHalts.date} KRX 정규장</span>
+          </div>
+          <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-2">
+            {tradingHalts.stocks.map(stock => (
+              <li key={stock.code} className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                <StockChartButton code={stock.code} name={stock.name} className="font-medium text-zinc-100" />
+                <span className="rounded bg-amber-300/10 px-1.5 py-0.5 text-amber-200">거래정지</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       {!day || !timeline || selected == null ? (
         <p className="mt-3 rounded-lg border border-white/[0.07] bg-white/[0.025] px-3 py-3 text-xs text-zinc-400">
           {busy ? "섹터 흐름을 불러오는 중입니다." : "이 거래일의 섹터 기록이 없습니다."}
