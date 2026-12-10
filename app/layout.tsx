@@ -11,12 +11,24 @@ export const metadata: Metadata = {
 
 export const dynamic = "force-dynamic";
 
+function sectorArtifactUrl() {
+  const configured = process.env.CLAUDE_SECTOR_ARTIFACT_URL;
+  if (!configured) return undefined;
+  try {
+    const url = new URL(configured);
+    if (url.origin === "https://claude.ai" && !url.username && !url.password && /^\/artifact\/[\w-]+\/?$/.test(url.pathname)) {
+      return url.href;
+    }
+  } catch { /* Ignore a malformed setting. */ }
+  return undefined;
+}
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="ko">
       <body>
         <MarketLiveProvider>
-          <StockChartProvider><Shell>{children}</Shell></StockChartProvider>
+          <StockChartProvider><Shell sectorArtifactHref={sectorArtifactUrl()}>{children}</Shell></StockChartProvider>
         </MarketLiveProvider>
       </body>
     </html>

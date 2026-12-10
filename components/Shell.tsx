@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useCallback, useEffect, useState } from "react";
+import { Fragment, useCallback, useEffect, useState } from "react";
 import { useMarketLiveBoard } from "@/components/MarketLiveProvider";
 import { LiveMenuReporter, liveQuoteUntil, type QuoteMenu } from "@/components/LiveMenuStatus";
 import { marketLiveTradingWindow } from "@/lib/market/market-live-session";
@@ -92,7 +92,7 @@ function LiveBadge({ until, label }: { until: number; label: string }) {
   );
 }
 
-export function Shell({ children }: { children: React.ReactNode }) {
+export function Shell({ children, sectorArtifactHref }: { children: React.ReactNode; sectorArtifactHref?: string }) {
   const pathname = usePathname();
   const compactValuePage = isActive(pathname, "/value-investing");
   const [lang, setLang] = useState<"ko" | "en">("ko");
@@ -172,12 +172,29 @@ export function Shell({ children }: { children: React.ReactNode }) {
                   const until = item.href === "/market-live" ? marketLiveUntil
                     : quoteLive?.href === item.href && active ? quoteLive.until : 0;
                   return (
-                    <li key={item.href}>
-                      <Link href={item.href} onClick={() => setMenuOpen(false)} aria-current={active ? "page" : undefined} className={`relative flex items-center gap-2 rounded-lg px-3 py-2 text-[13px] leading-5 transition focus-visible:outline-2 focus-visible:outline-emerald-400 md:py-1 ${active ? "bg-emerald-400/10 font-semibold text-emerald-300 before:absolute before:bottom-1 before:left-0 before:top-1 before:w-0.5 before:rounded-full before:bg-emerald-400" : "text-zinc-300 hover:bg-white/[0.05] hover:text-zinc-100"}`}>
-                        <span>{item[lang]}</span>
-                        {until > 0 && <LiveBadge until={until} label={lang === "ko" ? "실시간" : "Live"} />}
-                      </Link>
-                    </li>
+                    <Fragment key={item.href}>
+                      <li>
+                        <Link href={item.href} onClick={() => setMenuOpen(false)} aria-current={active ? "page" : undefined} className={`relative flex items-center gap-2 rounded-lg px-3 py-2 text-[13px] leading-5 transition focus-visible:outline-2 focus-visible:outline-emerald-400 md:py-1 ${active ? "bg-emerald-400/10 font-semibold text-emerald-300 before:absolute before:bottom-1 before:left-0 before:top-1 before:w-0.5 before:rounded-full before:bg-emerald-400" : "text-zinc-300 hover:bg-white/[0.05] hover:text-zinc-100"}`}>
+                          <span>{item[lang]}</span>
+                          {until > 0 && <LiveBadge until={until} label={lang === "ko" ? "실시간" : "Live"} />}
+                        </Link>
+                      </li>
+                      {item.href === "/valuation/sectors" && sectorArtifactHref && (
+                        <li>
+                          <a
+                            href={sectorArtifactHref}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            onClick={() => setMenuOpen(false)}
+                            className="flex items-center justify-between gap-2 rounded-lg px-3 py-2 text-[13px] leading-5 text-zinc-300 transition hover:bg-white/[0.05] hover:text-zinc-100 focus-visible:outline-2 focus-visible:outline-emerald-400 md:py-1"
+                          >
+                            <span>{lang === "ko" ? "미국/일본/중국 섹터 등락률" : "US / Japan / China sectors"}</span>
+                            <span aria-hidden="true" className="text-zinc-500">↗</span>
+                            <span className="sr-only">{lang === "ko" ? "새 탭에서 열기" : "Opens in a new tab"}</span>
+                          </a>
+                        </li>
+                      )}
+                    </Fragment>
                   );
                 })}
               </ul>
