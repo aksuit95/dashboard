@@ -4,7 +4,7 @@ import { loadEnv } from "@/lib/env";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { dateBefore, type Dated } from "@/lib/sources/market-liquidity-kofia";
 import { fetchNaverCashIndex } from "@/lib/sources/naver-cash-index";
-import { collectDerivativeTotals, collectForeignFutures, collectPutCallSeries, collectVolatilityIndex } from "@/lib/sources/market-liquidity-krx";
+import { collectCashIndexDay, collectDerivativeTotals, collectForeignFutures, collectPutCallSeries, collectVolatilityIndex } from "@/lib/sources/market-liquidity-krx";
 import { liquidityPublicationPath, readBaseLiquidityPublication, validateLiquidityPublication, type LiquidityPublication, type PublishedSeries } from "@/lib/sources/market-liquidity-publication";
 import { refreshKofiaPublication } from "./market-liquidity-kofia-export";
 
@@ -43,11 +43,12 @@ async function main() {
   async function cashIndex(market: "KOSPI" | "KOSDAQ") {
     const bars = await fetchNaverCashIndex(market, cashFrom, cashSession);
     const old = new Map((previous?.[market]?.value ?? []).map(row => [row.date, row]));
-    return bars.filter(row => krxCloseTime(row.date) === "15:30").map(row => {
+    return Promise.all(bars.map(row => {
       const saved = old.get(row.date);
-      // Volume/amount and capitalization are independent from the index close.
-      return saved?.close === row.close ? saved : { date: row.date, close: row.close, turnover: null, marketCap: null };
-    });
+      if (saved?.close === row.close && (krxCloseTime(row.date) === "15:30" || saved.turnover != null)) return saved;
+      if (krxCloseTime(row.date) !== "15:30") return collectCashIndexDay(market, row.date, row.close);
+      return { date: row.date, close: row.close, turnover: null, marketCap: null };
+    }));
   }
   const krx = Promise.all([
     refresh("코스피", () => cashIndex("KOSPI"), previous?.KOSPI),
@@ -66,7 +67,7 @@ async function main() {
     return ratio;
   }, previous?.putCall);
   const data: LiquidityPublication = {
-    version: 1, priceBasis: "KRX_REGULAR_CLOSE_1530", derivativeSession: "KRX_DAY",
+    version: 1, priceBasis: "KRX_REGULAR_CLOSE", derivativeSession: "KRX_DAY",
     balance, loans, including, excluding, principal, nav, KOSPI, KOSDAQ, totals, foreign, volatility, putCall,
   };
   validateLiquidityPublication(data);

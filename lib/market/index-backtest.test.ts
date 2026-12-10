@@ -64,7 +64,7 @@ describe("지수 과거 신호 검증", () => {
 
   it("A에서 계산한 이격도 상태를 사용하며 미완성 봉과 특별 운영일을 검증에서 제외한다", () => {
     const dates = ["2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23"];
-    const data = dates.map((day, i) => ({ date: day, close: 100 + i, regular1530: i !== 3, incomplete: i === 5 }));
+    const data = dates.map((day, i) => ({ date: day, close: 100 + i, regularSession: i !== 3, incomplete: i === 5 }));
     const analysis = calculateIndexTechnical(data)!;
     expect(analysis.completed.map(point => point.date)).toEqual(dates.filter((_, i) => i !== 3 && i !== 5));
     const window = ["미확인", "과열", "중립", "침체"].map((status, i) => ({ ...analysis.completed[i],

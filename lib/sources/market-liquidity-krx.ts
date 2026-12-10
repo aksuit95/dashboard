@@ -6,6 +6,7 @@ import type { IndexDay, IndexMarket, Point } from "@/lib/market/market-liquidity
 import { krxDate, krxNumber, parseFuturesFlows } from "./investor-flow";
 import { investorPublicationPath, validateInvestorPublication } from "./investor-flow-publication";
 import { krxClient } from "./krx-client";
+import { requestKrxCashIndexDay } from "./krx-openapi";
 
 type Row = Record<string, unknown>;
 const compact = (date: string) => date.replaceAll("-", "");
@@ -35,12 +36,19 @@ function positive(raw: unknown): number {
   return number;
 }
 
-/** KRX 개별지수 시세 추이. Cash close is KRX 15:30 and money=1 requests won. */
+export async function collectCashIndexDay(market: IndexMarket, date: string, verifiedClose: number): Promise<IndexDay> {
+  const row = await requestKrxCashIndexDay(market, date);
+  const close = positive(row.CLSPRC_IDX);
+  if (close !== verifiedClose) throw new Error(`${date} ${market} KRX 종가 불일치`);
+  return { date, close, turnover: nonNegative(row.ACC_TRDVAL), marketCap: nonNegative(row.MKTCAP) };
+}
+
+/** KRX 개별지수 종가, 거래대금 및 시가총액. */
 export async function collectCashIndex(market: IndexMarket, from: string, through: string): Promise<IndexDay[]> {
   const data = await krxClient.query("MDCSTAT00301", { indIdx: market === "KOSPI" ? "1" : "2", indIdx2: "001", ...terms(from, through) });
   return between(rows(data).map(row => ({
     date: krxDate(row.TRD_DD), close: positive(row.CLSPRC_IDX), turnover: nonNegative(row.ACC_TRDVAL), marketCap: nonNegative(row.MKTCAP),
-  })).filter(row => regular1530(row.date)), from, through);
+  })), from, through);
 }
 
 export async function readPublishedCashIndex(market: IndexMarket, from: string, through: string): Promise<IndexDay[]> {
@@ -55,7 +63,7 @@ export async function readPublishedCashIndex(market: IndexMarket, from: string, 
   const [{ points }, savedTurnover] = await Promise.all([readKrxCashIndexPublication(market), turnoverFromPublication]);
   const turnover = new Map<string, number>();
   for (const point of savedTurnover) turnover.set(krxDate(point.date), nonNegative(point.value));
-  return between(points.filter(point => regular1530(point.date)).map(point => ({
+  return between(points.map(point => ({
     date: point.date, close: point.value, turnover: turnover.get(point.date) ?? null, marketCap: null,
   })), from, through);
 }

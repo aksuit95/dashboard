@@ -51,6 +51,7 @@ jobs:
         id: investment-risk
         continue-on-error: true
         env:
+          KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
         run: npx tsx jobs/investment-risk-export.ts
@@ -119,6 +120,7 @@ jobs:
         id: index-bars
         continue-on-error: true
         env:
+          KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
         run: npx tsx jobs/index-bars-export.ts

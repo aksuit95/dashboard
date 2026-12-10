@@ -17,7 +17,7 @@ export type KofiaPublication = {
   nav: PublishedSeries<FundBalance>;
 };
 export type LiquidityPublication = KofiaPublication & {
-  priceBasis: "KRX_REGULAR_CLOSE_1530";
+  priceBasis: "KRX_REGULAR_CLOSE" | "KRX_REGULAR_CLOSE_1530";
   derivativeSession: "KRX_DAY";
   KOSPI: PublishedSeries<IndexDay>;
   KOSDAQ: PublishedSeries<IndexDay>;
@@ -57,7 +57,7 @@ function validateSeries(data: Partial<LiquidityPublication>, keys: readonly (key
       if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || date <= previous || date > collectionDay) {
         throw new Error(`배포용 시장지표 기준일 오류 · ${key}`);
       }
-      if ((key === "KOSPI" || key === "KOSDAQ") && (krxCloseTime(date) !== "15:30" || (row.close as number) <= 0)) {
+      if ((key === "KOSPI" || key === "KOSDAQ") && ((data.priceBasis !== "KRX_REGULAR_CLOSE" && krxCloseTime(date) !== "15:30") || (row.close as number) <= 0)) {
         throw new Error(`배포용 시장지표 정규장 종가 오류 · ${key}`);
       }
       const nullable = (field: string) => field === "forcedSalePct" ||
@@ -72,7 +72,7 @@ function validateSeries(data: Partial<LiquidityPublication>, keys: readonly (key
 
 export function validateLiquidityPublication(value: unknown): LiquidityPublication {
   const data = value as LiquidityPublication;
-  if (data?.version !== 1 || data.priceBasis !== "KRX_REGULAR_CLOSE_1530" || data.derivativeSession !== "KRX_DAY") {
+  if (data?.version !== 1 || (data.priceBasis !== "KRX_REGULAR_CLOSE_1530" && data.priceBasis !== "KRX_REGULAR_CLOSE") || data.derivativeSession !== "KRX_DAY") {
     throw new Error("배포용 시장지표의 KRX 기준 오류");
   }
   validateSeries(data, Object.keys(fields) as (keyof typeof fields)[]);

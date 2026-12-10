@@ -148,8 +148,8 @@ function Levels({ analysis, rules, timeframe }: { analysis: IndexTechnicalAnalys
   </div>;
 }
 
-export function IndexTechnicalBoard({ indices, asOf, specialSession }: {
-  indices: IndexTechnicalMarket[]; asOf: string | null; specialSession: boolean;
+export function IndexTechnicalBoard({ indices, asOf }: {
+  indices: IndexTechnicalMarket[]; asOf: string | null;
 }) {
   const [selected, setSelected] = useState(indices[0].id);
   const [settings, setSettings] = useState(() => restoreIndexSettings(null));
@@ -176,13 +176,13 @@ export function IndexTechnicalBoard({ indices, asOf, specialSession }: {
     maSlot, rsiLower, rsiUpper, proximityPct, cooldownBars, horizons,
   }) : null, [analysis, rules, maSlot, rsiLower, rsiUpper, proximityPct, cooldownBars, horizons]);
   const backtest = backtests?.[backtestOptions.event];
-  const completed = useMemo(() => resampleIndexSessions(market.sessions, timeframe).filter(point => point.regular1530 && !point.incomplete && point.close !== null), [market.sessions, timeframe]);
+  const completed = useMemo(() => resampleIndexSessions(market.sessions, timeframe).filter(point => point.regularSession && !point.incomplete && point.close !== null), [market.sessions, timeframe]);
   const suggestedIndex = Math.min(completed.length - 2, Math.max(Math.floor(completed.length * 0.7), rules.maPeriods[2] + indexPercentileSampleMin(timeframe, rules.pctlLookback) - 2));
   const bounds = completed.length ? { first: completed[0].date, latest: completed.at(-1)!.date } : null;
   const date = market.daily?.date;
   const updatedAt = latestDataTime([market.fetchedAt, market.candlesAt]);
-  const notice = asOf === null ? "최근 완료된 KRX 거래일을 확인할 수 없습니다." : specialSession ? `${asOf} 특별 운영일의 KRX 15:30 종가는 결측입니다.` :
-    date !== asOf ? `${asOf} ${market.name} KRX 15:30 종가가 아직 확인되지 않았습니다.` : null;
+  const notice = asOf === null ? "최근 완료된 KRX 거래일을 확인할 수 없습니다." :
+    date !== asOf ? `${asOf} ${market.name} ${krxCloseDetail(asOf)}가 아직 확인되지 않았습니다.` : null;
 
   return <div className="space-y-4">
     <DataFreshness basis={date} updatedAt={updatedAt} basisDetail={`${market.name} · ${krxCloseDetail(date)}`}
@@ -225,7 +225,7 @@ export function IndexTechnicalBoard({ indices, asOf, specialSession }: {
         <summary className="w-fit cursor-pointer font-medium text-zinc-200">이동평균 값 · 기간 등락률 · 계산 기준</summary>
         <p className="mt-2 flex flex-wrap gap-x-4 tabular-nums">{Object.keys(analysis.latest.averages).map(Number).map(period => <span key={period}>{period}{timeframe === "day" ? "일" : "봉"}선 <strong className="text-zinc-200">{format(analysis.latest.averages[period])}</strong></span>)}</p>
         <p className="mt-2 flex flex-wrap gap-x-4 tabular-nums">{indexReturnPeriods.slice(1).map((period, i) => <span key={period}>{period}{timeframe === "day" ? "일" : "봉"} 등락률 <strong className={tones[direction(analysis.returns[i + 1])]}>{signed(analysis.returns[i + 1])}</strong></span>)}</p>
-        <p className="mt-2">이격도는 종가 ÷ 단순이동평균 × 100입니다. 주·월봉의 미완성 봉은 차트에만 표시합니다. 밴드폭 스퀴즈는 해당 주기의 과거 밴드폭 분포 하위 10%를 기준으로 봅니다.</p>
+        <p className="mt-2">이격도는 종가 ÷ 단순이동평균 × 100입니다. 지수 가격과 일봉은 KRX 정규장 기준이며 수능일의 실제 16:30 마감을 포함합니다. 주·월봉의 미완성 봉은 차트에만 표시합니다. 밴드폭 스퀴즈는 해당 주기의 과거 밴드폭 분포 하위 10%를 기준으로 봅니다.</p>
         <p className="mt-2">ADR은 비교일과 전 거래일 모두 KRX 15:30 종가가 있는 일별 등락 집계 20개를 사용합니다. 20일선 위 종목 비율과 52주 신고가·신저가는 검증된 이력이 있는 보통주를 기준으로 계산합니다. 같은 기준일 자료가 없으면 —로 표시합니다.</p>
       </details>
     </> : <p className={`${panel} py-10 text-center text-sm text-zinc-400`}>검증된 KRX 종가 이력이 게시되면 기술적 지표를 표시합니다.</p>}

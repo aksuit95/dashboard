@@ -1,5 +1,6 @@
 "use client";
 
+import { krxCloseTimeKst } from "@/config/market-calendar";
 import { createChart, ColorType, type Time } from "lightweight-charts";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { indexTurnoverProfile, type IndexDay, type IndexMarket, type Point } from "@/lib/market/market-liquidity";
@@ -72,15 +73,15 @@ export function LiquidityChart({ series, comparison }: { series: LiquiditySeries
       </div> : null}
     </div>
     <div className="mt-4 flex flex-wrap items-center justify-between gap-2 text-xs text-zinc-400">
-      <span>{current ? <>{current.date} · <span className="text-emerald-300">{display(current.value)} {item.unit}</span>{market && index ? <span className="ml-3 text-blue-300">{markets[market]} {display(index.value)} pt</span> : null}</> : "표시할 관측값이 없습니다."}</span>
-      {comparison ? <label className="flex items-center gap-2">KRX 15:30 종가 비교
+      <span>{current ? <>{current.date} · <span className="text-emerald-300">{display(current.value)} {item.unit}</span>{market && index ? <span className="ml-3 text-blue-300">{markets[market]} {display(index.value)} pt · {krxCloseTimeKst(index.date)}</span> : null}</> : "표시할 관측값이 없습니다."}</span>
+      {comparison ? <label className="flex items-center gap-2">KRX 정규장 종가 비교
         <select className="rounded border border-white/10 bg-[#10151c] px-2 py-1" value={market} onChange={event => setMarket(event.target.value as IndexMarket | "")}>
           <option value="">끄기</option><option value="KOSPI">코스피</option><option value="KOSDAQ">코스닥</option>
         </select>
       </label> : null}
     </div>
     {points.length ? <div className="mt-3 w-full" ref={host} role="img" aria-label={`${item.name} 일별 추이`} /> : null}
-    {market && !reference.length ? <p className="mt-2 text-xs text-zinc-400">이 기간에 기준일이 일치하는 KRX 15:30 종가가 없습니다.</p> : null}
+    {market && !reference.length ? <p className="mt-2 text-xs text-zinc-400">이 기간에 기준일이 일치하는 KRX 정규장 종가가 없습니다.</p> : null}
     {points.length ? <p className="mt-2 text-xs text-zinc-500">{points[0].date} ~ {points.at(-1)?.date} · {points.length}개 관측값{reference.length ? " · 지수 왼쪽 축" : ""}</p> : null}
   </div>;
 }
@@ -97,7 +98,7 @@ export function IndexTurnoverChart({ market, rows }: { market: IndexMarket; rows
       </div>
     </div>
     {result && result.total > 0 ? <>
-      <p className="mt-2 text-sm text-zinc-300">{result.through} KRX 15:30 종가 <span className="font-semibold text-emerald-300">{display(result.lastClose)} pt</span></p>
+      <p className="mt-2 text-sm text-zinc-300">{result.through} KRX {krxCloseTimeKst(result.through)} 종가 <span className="font-semibold text-emerald-300">{display(result.lastClose)} pt</span></p>
       <p className="mt-1 text-xs text-zinc-400">{result.from} ~ {result.through} · 거래대금 확인 {result.coveredDays}/{result.priceDays}일</p>
       <ol className="mt-4 space-y-1.5 text-xs" aria-label="지수 구간별 거래대금">
         {result.bins.map((bin, i) => ({ ...bin, i })).reverse().map(bin => {

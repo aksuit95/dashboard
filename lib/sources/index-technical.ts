@@ -41,11 +41,10 @@ function readIndexSessions(
   let asOf = "";
   for (const point of publication.points) {
     if (point.date > through) continue;
-    const regular1530 = krxCloseTime(point.date) === "15:30";
     const bar = byDate.get(point.date);
-    timeline.set(point.date, { date: point.date, regular1530, close: regular1530 ? point.value : null,
-      bar: regular1530 && bar?.close === point.value ? bar : undefined });
-    if (regular1530) asOf = point.date;
+    timeline.set(point.date, { date: point.date, regularSession: true, close: point.value,
+      bar: bar?.close === point.value ? bar : undefined });
+    asOf = point.date;
   }
   if (!asOf) return null;
 
@@ -56,7 +55,7 @@ function readIndexSessions(
     const date = day.toISOString().slice(0, 10);
     const weekday = day.getUTCDay();
     if (weekday !== 0 && weekday !== 6 && !KR_HOLIDAYS[date] && !timeline.has(date)) {
-      timeline.set(date, { date, close: null, regular1530: krxCloseTime(date) === "15:30" });
+      timeline.set(date, { date, close: null, regularSession: true });
     }
   }
 

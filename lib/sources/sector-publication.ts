@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { atomicJson } from "@/lib/atomic-json";
-import { krxCloseTime } from "@/config/market-calendar";
+import { krxCloseTime, krxCloseTimeKst } from "@/config/market-calendar";
 import { minerviniUniverseIds, minerviniUniverses, type MinerviniUniverse } from "@/config/minervini";
 import { calculateReturns } from "@/lib/market/sector-returns";
 import { resolveSectorDate, sectorDateRange } from "@/lib/market/sector-date";
@@ -27,12 +27,13 @@ export function validateSectorPublication(value: unknown, allowLegacy = false): 
     dates = keys;
     for (const [asOf, snapshot] of Object.entries(snapshots)) {
       const spec = minerviniUniverses[universe];
-      if (snapshot.asOf !== asOf || snapshot.universe !== universe || snapshot.priceBasis !== "KRX_REGULAR_CLOSE" || (snapshot.version !== sectorSnapshotVersion && (!allowLegacy || snapshot.version !== 4)) || !Array.isArray(snapshot.rows) || snapshot.rows.length < spec.minSize || snapshot.rows.length > spec.maxSize || new Set(snapshot.rows.map(row => row.code)).size !== snapshot.rows.length) throw new Error(`${universe} ${asOf} 배포 스냅샷 검증 실패`);
+      if (snapshot.asOf !== asOf || snapshot.universe !== universe || snapshot.priceBasis !== "KRX_REGULAR_CLOSE" || (snapshot.version !== sectorSnapshotVersion && (!allowLegacy || (snapshot.version !== 4 && snapshot.version !== 5))) || !Array.isArray(snapshot.rows) || snapshot.rows.length < spec.minSize || snapshot.rows.length > spec.maxSize || new Set(snapshot.rows.map(row => row.code)).size !== snapshot.rows.length) throw new Error(`${universe} ${asOf} 배포 스냅샷 검증 실패`);
+      if (snapshot.version === sectorSnapshotVersion && snapshot.priceTime !== krxCloseTimeKst(asOf)) throw new Error("섹터 종가 시각 오류");
       for (const row of snapshot.rows) {
         if (row.price !== null && (!Number.isFinite(row.price) || row.price <= 0)) throw new Error("배포 종가 오류");
         const returns = Object.values(row.returns);
         if (returns.some(value => value !== null && !Number.isFinite(value))) throw new Error("배포 등락률 오류");
-        if (krxCloseTime(asOf) !== "15:30" && (row.price !== null || returns.some(value => value !== null))) throw new Error(`${asOf} KRX 15:30 종가 결측`);
+        if (snapshot.version < sectorSnapshotVersion && krxCloseTime(asOf) !== "15:30" && (row.price !== null || returns.some(value => value !== null))) throw new Error(`${asOf} KRX 15:30 종가 결측`);
       }
     }
   }
@@ -44,6 +45,7 @@ export async function readSectorPublication(file = sectorPublicationPath): Promi
     // Version 4 confirms the day's close but can contain returns based on a special-session close.
     for (const universe of minerviniUniverseIds) {
       for (const snapshot of Object.values(data.snapshots?.[universe] ?? {})) {
+        if (snapshot.version === 5) data.needsRefresh = true;
         if (snapshot.version !== 4 || snapshot.priceBasis !== "KRX_REGULAR_CLOSE" || !Array.isArray(snapshot.rows)) continue;
         data.needsRefresh = true;
         for (const row of snapshot.rows) {

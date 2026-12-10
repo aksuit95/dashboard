@@ -30,6 +30,7 @@ jobs:
         id: collect
         continue-on-error: true
         env:
+          KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
         run: npx tsx jobs/market-liquidity-export.ts --krx-only

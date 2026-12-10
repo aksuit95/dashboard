@@ -1,4 +1,3 @@
-import { krxCloseTime } from "@/config/market-calendar";
 import type { AppDatabase } from "@/lib/db/client";
 import type { MinerviniUniverse } from "@/config/minervini";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
@@ -40,7 +39,6 @@ export async function loadSectors(db: AppDatabase, now = new Date(), fetchImpl: 
   let expectedDate: string;
   try { expectedDate = minerviniSession(now); }
   catch (error) { return { snapshot: readSectors(db, universe), stale: true, expectedDate: null, error: (error as Error).message }; }
-  if (krxCloseTime(expectedDate) !== "15:30") return { snapshot: null, stale: true, expectedDate, error: expectedDate + " KRX 15:30 종가 결측" };
   const saved = readSectors(db, universe);
   if (saved?.asOf === expectedDate) return { snapshot: saved, stale: false, expectedDate, error: null };
 

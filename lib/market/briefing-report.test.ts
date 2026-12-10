@@ -43,11 +43,17 @@ describe("briefing index closes", () => {
     });
   });
 
-  it("requires the verified 16:30 source for the delayed session", async () => {
+  it("calculates the briefing index change with the verified 16:30 regular close", async () => {
     await withPublishedIndex("2026-11-18", async root => {
+      vi.mocked(fetchNaverCashIndex).mockResolvedValue([{ date: "2026-11-19", open: 100, high: 110, low: 99, close: 105, volume: 1000 }]);
       const report = await buildBriefing("daily", "2026-11-19", root, new Date("2026-11-19T17:00:00+09:00"));
-      expect(report.indices.every(index => index.error?.includes("16:30"))).toBe(true);
-      expect(fetchNaverCashIndex).not.toHaveBeenCalled();
+      for (const index of report.indices) {
+        expect(index).toMatchObject({ close: 105, change: 5, error: null });
+        expect(index.percent).toBeCloseTo(5);
+      }
+      vi.mocked(fetchNaverCashIndex).mockResolvedValue([]);
+      const missing = await buildBriefing("daily", "2026-11-19", root, new Date("2026-11-19T17:00:00+09:00"));
+      expect(missing.indices.every(index => index.error?.includes("16:30"))).toBe(true);
     });
   });
 

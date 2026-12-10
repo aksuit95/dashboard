@@ -5,7 +5,7 @@ import { calculateIndexDisparities, defaultIndexRules, restoreIndexSettings } fr
 import { resampleIndexSessions, type IndexSession } from "./index-timeframe";
 
 const row = (date: string, close: number, open = close, high = close + 1, low = close - 1, volume = 10): IndexSession => ({
-  date, close, regular1530: true, bar: { date, open, high, low, close, volume },
+  date, close, regularSession: true, bar: { date, open, high, low, close, volume },
 });
 
 describe("지수 기술적 분석 규칙", () => {
@@ -52,7 +52,7 @@ describe("지수 기술적 분석 규칙", () => {
 
   it("KRX 15:30 일봉으로 주·월봉을 집계하고 남은 거래일이 있는 봉을 구분한다", () => {
     const daily = [row("2026-11-16", 100, 98, 102, 95), row("2026-11-18", 105, 100, 109, 99, 20),
-      { ...row("2026-11-19", 999), regular1530: false }, row("2026-11-20", 103), row("2026-11-23", 107)];
+      { ...row("2026-11-19", 999), regularSession: false }, row("2026-11-20", 103), row("2026-11-23", 107)];
     const week = resampleIndexSessions(daily, "week");
     expect(week).toMatchObject([
       { date: "2026-11-20", incomplete: false, bar: { open: 98, high: 109, low: 95, close: 103, volume: 40 } },
@@ -66,7 +66,7 @@ describe("지수 기술적 분석 규칙", () => {
   });
 
   it("일반 거래일 OHLC가 결측이면 해당 기간 전체 캔들을 만들지 않는다", () => {
-    const rows = [row("2026-11-16", 100), { date: "2026-11-17", close: 101, regular1530: true }, row("2026-11-20", 110)];
+    const rows = [row("2026-11-16", 100), { date: "2026-11-17", close: 101, regularSession: true }, row("2026-11-20", 110)];
     const week = resampleIndexSessions(rows, "week");
     expect(week[0]).toMatchObject({ close: 110, date: "2026-11-20", incomplete: false });
     expect(week[0].bar).toBeUndefined();

@@ -20,12 +20,13 @@ describe("KRX stock returns", () => {
     expect(p.markets.kospi[1].returns["1d"]).toBeNull();
     expect(p.markets.kosdaq).toHaveLength(10);
   });
-  it("excludes a special session both as the requested close and as an exact comparison date", () => {
+  it("uses an actual special-session close as the current or exact comparison date", () => {
     const special = { ...snapshot("2026-11-19"), priceTime: "16:30 KST" as const };
     const current = snapshot("2026-11-20");
     const result = buildStockReturns(current, { [special.asOf]: special }, { ...bases, "1d": special.asOf });
-    expect(result.markets.kospi[0].returns["1d"]).toBeNull();
-    expect(() => buildStockReturns(special, {}, bases)).toThrow("KRX 15:30 종가 결측");
+    expect(result.markets.kospi[0].returns["1d"]).toBe(0);
+    expect(buildStockReturns(special, {}, bases).priceTime).toBe("16:30 KST");
+    expect(() => buildStockReturns(snapshot("2026-11-19"), {}, bases)).toThrow("KRX 정규장 종가 시각 오류");
   });
   it("rejects a legacy list without market and names", () => {
     const p = snapshot("2026-11-11"); delete p.securities;

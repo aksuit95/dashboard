@@ -27,23 +27,19 @@ export async function buildBriefing(type: "daily" | "weekly", selected: string, 
         const savedCloses = new Map(published?.points.map(point => [point.date, point.value]));
         const required = [period.base, ...period.days];
         const missing = required.filter(date => savedCloses.get(date) == null);
-        const missingSpecial = missing.find(date => krxCloseTime(date) !== "15:30");
-        if (missingSpecial) throw new Error(missingSpecial + " KRX 정규장 " + krxCloseTime(missingSpecial) + " 지수 종가가 없습니다.");
         const backup = missing.length ? await fetchNaverCashIndex(id === "kospi" ? "KOSPI" : "KOSDAQ", missing[0], missing.at(-1)!) : [];
         const points = required.map(date => {
           const value = savedCloses.get(date);
           if (value != null) return { date, value, fetchedAt: published?.fetchedAt ?? null };
           const close = backup.find(bar => bar.date === date)?.close;
-          if (close == null) throw new Error(date + " 네이버 KRX 정규장 지수 종가가 없습니다.");
+          if (close == null) throw new Error(date + " 네이버 KRX 정규장 " + krxCloseTime(date) + " 지수 종가가 없습니다.");
           return { date, value: close, fetchedAt: new Date().toISOString() };
         });
         const base = points[0].value, close = points.at(-1)!.value;
         const fetchedAt = points.flatMap(point => point.fetchedAt ? [point.fetchedAt] : [])
           .sort((a, b) => Date.parse(b) - Date.parse(a))[0] ?? null;
         const values = points.map(({ date, value }) => ({ date, value }));
-        const comparisonDate = [period.base, period.end].find(date => krxCloseTime(date) !== "15:30");
-        return { id, values, close, change: comparisonDate ? null : close - base, percent: comparisonDate ? null : (close / base - 1) * 100,
-          fetchedAt, error: comparisonDate ? comparisonDate + " KRX 15:30 비교 종가가 결측입니다." : null };
+        return { id, values, close, change: close - base, percent: (close / base - 1) * 100, fetchedAt, error: null };
       } catch (error) { return { id, values: [], close: null, change: null, percent: null, fetchedAt: null, error: (error as Error).message }; }
     }));
     const sectors = await readSectorPublication(path.join(root, "data/sectors/board.json")).then(pub => ["kospi200", "kosdaq150"].map(universe => {

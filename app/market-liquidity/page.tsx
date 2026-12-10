@@ -140,8 +140,8 @@ async function Profile({ now }: { now: Date }) {
   const lagging = markets.filter(market => indices[market].value?.at(-1)?.date !== indices.through);
   return <>
     <LiquidityFreshness sources={markets.map(market => indices[market])} />
-    <Note>일봉 종가 기준 추정입니다. 각 KRX 거래일의 시장 거래대금 전액을 그날의 15:30 종가가 속한 지수 구간에 배정합니다. 가로 막대는 구간별 거래대금 비중입니다.</Note>
-    {lagging.length ? <Notices errors={[`${indices.through} KRX 15:30 종가 미확인 · ${lagging.map(market => market === "KOSPI" ? "코스피" : "코스닥").join(", ")}`]} /> : null}
+    <Note>일봉 종가 기준 추정입니다. 각 KRX 거래일의 시장 거래대금 전액을 그날의 정규장 종가가 속한 지수 구간에 배정합니다. 가로 막대는 구간별 거래대금 비중입니다.</Note>
+    {lagging.length ? <Notices errors={[`${indices.through} KRX 정규장 종가 미확인 · ${lagging.map(market => market === "KOSPI" ? "코스피" : "코스닥").join(", ")}`]} /> : null}
     <div className="grid gap-4 xl:grid-cols-2">
       {markets.map(market => <IndexTurnoverChart key={market} market={market} rows={indices[market].value ?? []} />)}
     </div>

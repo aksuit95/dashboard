@@ -44,6 +44,14 @@ export async function requestKrxOpenApi(service: KrxOpenApiService, basDd: strin
   return data.OutBlock_1 as Row[];
 }
 
+export async function requestKrxCashIndexDay(market: "KOSPI" | "KOSDAQ", date: string) {
+  const name = market === "KOSPI" ? "코스피" : "코스닥";
+  const rows = await requestKrxOpenApi(market === "KOSPI" ? "idx/kospi_dd_trd" : "idx/kosdaq_dd_trd", date.replaceAll("-", ""));
+  const matches = rows.filter(row => row.IDX_NM === name);
+  if (matches.length !== 1) throw new Error(`${date} ${name} KRX 지수 종가 확인 실패`);
+  return matches[0];
+}
+
 export function openApiSessions(from: string, through: string): string[] {
   const date = new Date(`${from.slice(0, 4)}-${from.slice(4, 6)}-${from.slice(6, 8)}T00:00:00Z`);
   const dates: string[] = [];

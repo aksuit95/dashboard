@@ -1,5 +1,5 @@
 import { isMinerviniUniverse } from "@/config/minervini";
-import { krxCloseTime } from "@/config/market-calendar";
+import { krxCloseTime, krxCloseTimeKst } from "@/config/market-calendar";
 import { resolveSectorDate, sectorDateRange, sectorPublicationClock } from "@/lib/market/sector-date";
 import { readSectorPublication } from "@/lib/sources/sector-publication";
 import { readIndexPublication } from "@/lib/sources/sector-index";
@@ -24,8 +24,11 @@ export async function GET(request: Request) {
   const indices = await readIndexPublication().catch(() => null);
   const standardClose = krxCloseTime(session) === "15:30";
   const index = indices?.series[universe]?.[session];
-  const indexDaily = standardClose && index && krxCloseTime(index.previousDate) === "15:30" ? index : null;
+  const indexDaily = index && (standardClose && krxCloseTime(index.previousDate) === "15:30" ||
+    indices?.source === "NAVER_KRX_INDEX" && index.priceTime === `${krxCloseTime(session)} KST`) ? index : null;
   const caps = await readSectorCaps().catch(() => null);
-  const marketCaps = standardClose ? matchingCaps(snapshot.rows, caps?.dates[session]) : {};
-  return Response.json({ snapshot, indexDaily, marketCaps, marketCapsPriceTime: standardClose ? caps?.priceTimeByDate?.[session] ?? null : null, stale: publication.needsRefresh === true, expectedDate: session, error: standardClose ? (publication.needsRefresh ? "KRX 15:30 기준 등락률 재수집을 기다리고 있습니다." : null) : `${session} KRX 15:30 종가는 결측입니다.`, ...range, requestedDate: date ?? range.latestDate, publishedAt: publication.publishedAt }, { headers: { "Cache-Control": "no-store" } });
+  const hasRegularClose = standardClose || snapshot.priceTime === krxCloseTimeKst(session);
+  const capsPriceTime = caps?.priceTimeByDate?.[session] ?? null;
+  const marketCaps = standardClose || capsPriceTime === krxCloseTimeKst(session) ? matchingCaps(snapshot.rows, caps?.dates[session]) : {};
+  return Response.json({ snapshot, indexDaily, marketCaps, marketCapsPriceTime: capsPriceTime, stale: publication.needsRefresh === true, expectedDate: session, error: hasRegularClose ? (publication.needsRefresh ? "KRX 정규장 기준 등락률 재수집을 기다리고 있습니다." : null) : `${session} KRX 정규장 종가가 없습니다.`, ...range, requestedDate: date ?? range.latestDate, publishedAt: publication.publishedAt }, { headers: { "Cache-Control": "no-store" } });
 }

@@ -34,10 +34,10 @@ export function calculateIndexTechnical(daily: readonly IndexSession[], timefram
   const closes: number[] = [];
   const eligible: IndexTechnicalPoint[] = [];
   const momentum = createIndexIndicators();
-  const points = sessions.map(({ date, close, regular1530, bar, incomplete = false }): IndexTechnicalPoint => {
-    const price = regular1530 ? close : null;
+  const points = sessions.map(({ date, close, regularSession, bar, incomplete = false }): IndexTechnicalPoint => {
+    const price = regularSession ? close : null;
     const candle = price !== null && bar?.date === date && bar.close === price ? bar : null;
-    const completed = regular1530 && !incomplete;
+    const completed = regularSession && !incomplete;
     if (completed) closes.push(price ?? NaN);
     const averages = Object.fromEntries(periods.map(period => {
       const average = completed && price !== null && closes.length >= period ? mean(closes.slice(-period)) : NaN;
@@ -73,7 +73,7 @@ export function calculateIndexTechnical(daily: readonly IndexSession[], timefram
     completed: eligible,
     latest, chartLatest,
     levels: calculateIndexLevels(eligible, chartLatest.close ?? latest.close, rules,
-      daily.slice(-65).filter(item => item.regular1530 && !item.incomplete).map(item => ({ ...item, bar: item.bar ?? null }))),
+      daily.slice(-65).filter(item => item.regularSession && !item.incomplete).map(item => ({ ...item, bar: item.bar ?? null }))),
     returns: indexReturnPeriods.map(period => indexChange(latest.close, points[lastIndex - period]?.close)),
     disparities: rules.maPeriods.map(period => ({ period, ...latest.disparity[period] })),
     bandwidthThreshold,

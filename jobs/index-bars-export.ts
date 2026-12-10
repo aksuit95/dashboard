@@ -1,13 +1,11 @@
 import { loadEnv } from "@/lib/env";
 import { atomicJson } from "@/lib/atomic-json";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
-import { krxCloseTime } from "@/config/market-calendar";
 import { collectIndexBars, indexBarsPath, readIndexBars } from "@/lib/sources/index-bars";
 
 async function main() {
   loadEnv();
   const asOf = reviewedCloseSession();
-  if (krxCloseTime(asOf) !== "15:30") return;
   const previous = await readIndexBars();
   const result = await collectIndexBars(asOf, previous);
   if (result !== previous) await atomicJson(indexBarsPath, result);

@@ -8,7 +8,7 @@ export const timeframeLabels: Record<IndexTimeframe, string> = { day: "일봉", 
 export type IndexSession = {
   date: string;
   close: number | null;
-  regular1530: boolean;
+  regularSession: boolean;
   bar?: IndexBar;
   incomplete?: boolean;
 };
@@ -41,7 +41,7 @@ export function resampleIndexSessions(sessions: readonly IndexSession[], timefra
 
   const periods = new Map<string, IndexSession[]>();
   for (const session of sessions) {
-    if (!session.regular1530) continue;
+    if (!session.regularSession) continue;
     const key = periodKey(session.date, timeframe);
     const group = periods.get(key);
     if (group) group.push(session);
@@ -57,7 +57,7 @@ export function resampleIndexSessions(sessions: readonly IndexSession[], timefra
       date, open: bars[0].open, high: Math.max(...bars.map(item => item.high)), low: Math.min(...bars.map(item => item.low)),
       close: bars.at(-1)!.close, volume: bars.reduce((sum, item) => sum + item.volume, 0),
     } : undefined;
-    return { date, close: group.at(-1)!.close, bar, regular1530: true,
+    return { date, close: group.at(-1)!.close, bar, regularSession: true,
       incomplete: i === groups.length - 1 && isIndexPeriodIncomplete(date, timeframe) };
   });
 }

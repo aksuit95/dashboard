@@ -1,13 +1,13 @@
-import { loadEnv } from "@/lib/env";
 import { krxCloseTime } from "@/config/market-calendar";
+import { loadEnv } from "@/lib/env";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
 import { atomicJson } from "@/lib/atomic-json";
 import { collectStockReturns, readStockReturns, stockReturnsPath } from "@/lib/stock-returns/publication";
 async function main() {
   loadEnv();
   const asOf = minerviniSession(), previous = await readStockReturns();
-  if (krxCloseTime(asOf) !== "15:30") { console.log(`${asOf} KRX 15:30 종가 결측`); return; }
-  if (previous?.asOf === asOf && !process.argv.includes("--force")) { console.log(`${asOf} 종목 등락률 유지`); return; }
+  const needsBackfill = previous?.version === 1 && Object.values(previous.baseDates).some(date => krxCloseTime(date) !== "15:30");
+  if (previous?.asOf === asOf && !needsBackfill && !process.argv.includes("--force")) { console.log(`${asOf} 종목 등락률 유지`); return; }
   if (previous && previous.asOf > asOf) throw new Error("KRX 기준일 역행");
   const publication = await collectStockReturns(asOf);
   await atomicJson(stockReturnsPath, publication);

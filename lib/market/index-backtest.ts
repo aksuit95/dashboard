@@ -134,7 +134,7 @@ function backtestFromStates(points: readonly EventPoint[], states: readonly Even
   return { events, horizons, start: first >= 0 ? points[first].date : null, end: points.at(-1)?.date ?? null };
 }
 
-/** Points contain completed KRX 15:30 slots, including any regular-session gaps. */
+/** Points contain completed KRX regular-session slots, including any regular-session gaps. */
 export function calculateIndexBacktest(points: readonly EventPoint[], rules: IndexRules, settings: IndexBacktestSettings) {
   return backtestFromStates(points, indexEventStates(points, rules, settings), settings);
 }

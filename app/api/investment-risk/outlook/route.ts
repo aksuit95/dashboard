@@ -1,5 +1,4 @@
 import { NextResponse } from "next/server";
-import { krxCloseTime } from "@/config/market-calendar";
 import { financialPath, readFinancialPublication } from "@/lib/financials/source";
 import { financialMarkets, type FinancialMarket } from "@/lib/financials/types";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
@@ -16,7 +15,6 @@ async function priceOutlook(): Promise<RiskOutlook["price"]> {
   if (!history?.latestMarket || !latest || !Array.isArray(history.verifiedCandidates)) return null;
   let expectedAsOf: string | null = null;
   try { expectedAsOf = minerviniSession(); } catch { /* Exceptional trading date not confirmed. */ }
-  if (expectedAsOf && krxCloseTime(expectedAsOf) !== "15:30") return null;
   const dates = history.days.map(day => day.date);
   const cutoff = Object.values(history.latestMarket).flatMap(stock => stock.cap ?? []).sort((a, b) => b - a)[99];
   if (cutoff == null) return null;

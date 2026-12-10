@@ -1,12 +1,12 @@
 import type { MinerviniUniverse } from "@/config/minervini";
-import { krxCloseTime } from "@/config/market-calendar";
+import { krxCloseTimeKst } from "@/config/market-calendar";
 import { classifySector } from "@/config/sectors";
 import { calculateReturns, type SectorStock } from "@/lib/market/sector-returns";
 import { fetchIndexMembers } from "@/lib/sources/minervini";
-import { fetchKrx1530Closes } from "./krx-daily-prices";
+import { fetchKrxDailyCloses } from "./krx-daily-prices";
 
-export const sectorSnapshotVersion = 5;
-export type SectorSnapshot = { version: number; priceBasis: "KRX_REGULAR_CLOSE"; universe: MinerviniUniverse; asOf: string; fetchedAt: string; rows: SectorStock[] };
+export const sectorSnapshotVersion = 6;
+export type SectorSnapshot = { version: number; priceBasis: "KRX_REGULAR_CLOSE"; universe: MinerviniUniverse; asOf: string; priceTime?: ReturnType<typeof krxCloseTimeKst>; fetchedAt: string; rows: SectorStock[] };
 async function request(url: string, fetchImpl: typeof fetch) {
   for (let attempt = 0; ; attempt++) {
     try {
@@ -35,8 +35,6 @@ export async function fetchSectorSnapshots(dates: string[], universe: MinerviniU
   const sessions = [...new Set(dates)].sort();
   const asOf = sessions.at(-1);
   if (!asOf || sessions.some(d => !/^\d{4}-\d{2}-\d{2}$/.test(d)) || Date.parse(`${asOf}T00:00:00Z`) - Date.parse(`${sessions[0]}T00:00:00Z`) > 40 * 86400000) throw new Error("섹터 과거 조회 범위 오류");
-  const through = sessions.findLast(date => krxCloseTime(date) === "15:30");
-  if (!through) throw new Error(`${asOf} KRX 15:30 종가 결측`);
   const [stocks, groups] = await Promise.all([
     fetchIndexMembers(universe, fetchImpl),
     request("https://m.stock.naver.com/api/stocks/industry?page=1&pageSize=100", fetchImpl).then(r => r.json()).then(parseIndustryGroups),
@@ -45,7 +43,7 @@ export async function fetchSectorSnapshots(dates: string[], universe: MinerviniU
   for (let i = 0; i < stocks.length; i += 4) {
     const batch = await Promise.all(stocks.slice(i, i + 4).map(async stock => {
       const [bars, info] = await Promise.all([
-        fetchKrx1530Closes(stock.code, through, fetchImpl, sessions.length > 1 ? 300 : 253),
+        fetchKrxDailyCloses(stock.code, asOf, fetchImpl, sessions.length > 1 ? 300 : 253),
         request(`https://m.stock.naver.com/api/stock/${stock.code}/integration`, fetchImpl).then(r => r.json()) as Promise<{ itemCode?: string; industryCode?: string }>,
       ]);
       if (info.itemCode !== stock.code) throw new Error(`${stock.code} 업종 종목코드 불일치`);
@@ -58,5 +56,5 @@ export async function fetchSectorSnapshots(dates: string[], universe: MinerviniU
     }));
     for (const stock of batch) for (const entry of stock) rows.get(entry.date)!.push(entry.row);
   }
-  return sessions.map(asOf => ({ version: sectorSnapshotVersion, priceBasis: "KRX_REGULAR_CLOSE", universe, asOf, fetchedAt: now.toISOString(), rows: rows.get(asOf)! }));
+  return sessions.map(asOf => ({ version: sectorSnapshotVersion, priceBasis: "KRX_REGULAR_CLOSE", universe, asOf, priceTime: krxCloseTimeKst(asOf), fetchedAt: now.toISOString(), rows: rows.get(asOf)! }));
 }

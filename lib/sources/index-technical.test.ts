@@ -17,7 +17,7 @@ describe("지수 기술적 분석", () => {
     const date = new Date(Date.UTC(2024, 0, i + 1)).toISOString().slice(0, 10);
     const close = value(i);
     const bar: IndexBar = { date, open: close, high: close + 1, low: close - 1, close, volume: 1000 };
-    return { date, close, bar, regular1530: true };
+    return { date, close, bar, regularSession: true };
   });
 
   it("이동평균과 등락률, Wilder 지표 및 모멘텀을 계산한다", () => {
@@ -53,11 +53,11 @@ describe("지수 기술적 분석", () => {
     expect(data.levels.profile?.bins.reduce((sum, bin) => sum + bin.volume, 0)).toBe(60_000);
   });
 
-  it("특별 운영일의 종가를 제외하고 미수집 일반 거래일은 계산에 대입하지 않는다", () => {
+  it("검증된 수능일 종가를 포함하고 미수집 거래일은 결측으로 유지한다", () => {
     const complete = readIndexTechnicalHistory(points, meta, through)!;
-    expect(complete.points.find(p => p.date === "2026-11-19")?.close).toBeNull();
-    expect(complete.returns[0]).toBeNull();
-    expect(complete.latest.averages[5]).toBe(104);
+    expect(complete.points.find(p => p.date === "2026-11-19")?.close).toBe(999);
+    expect(complete.returns[0]).toBeCloseTo((108 / 999 - 1) * 100);
+    expect(complete.latest.averages[5]).toBe((102 + 104 + 106 + 999 + 108) / 5);
 
     const missing = readIndexTechnicalHistory(points.filter(p => p.date !== "2026-11-17"), meta, through)!;
     expect(missing.points.find(p => p.date === "2026-11-17")?.close).toBeNull();
@@ -69,14 +69,14 @@ describe("지수 기술적 분석", () => {
       loadIndexTechnical(new Date(`${date}:00+09:00`))));
     expect(checks.map(result => result.asOf)).toEqual(["2026-11-23", "2026-11-24", through, "2026-11-19"]);
     expect(checks[3].specialSession).toBe(true);
-    expect(readIndexTechnicalHistory(points, meta, "2026-11-19")?.latest.date).toBe("2026-11-18");
+    expect(readIndexTechnicalHistory(points, meta, "2026-11-19")?.latest.date).toBe("2026-11-19");
     expect(readIndexTechnicalHistory(points, { ...meta, source: "통합 시세" }, through)).toBeNull();
   });
 
-  it("KRX 일봉 응답의 OHLC와 거래량을 검증하고 과거 수능일 봉을 제외한다", () => {
+  it("KRX 일봉 응답의 OHLC와 거래량을 검증하고 수능일 봉도 읽는다", () => {
     const raw = { TRD_DD: "2024/11/15", OPNPRC_IDX: "2,500.00", HGPRC_IDX: "2,600.00", LWPRC_IDX: "2,450.00", CLSPRC_IDX: "2,550.00", ACC_TRDVOL: "123,456" };
     const bars = parseIndexBars({ output: [raw, { ...raw, TRD_DD: "2024/11/14" }] }, "2024-11-14", "2024-11-15");
-    expect(bars).toEqual([{ date: "2024-11-15", open: 2500, high: 2600, low: 2450, close: 2550, volume: 123456 }]);
+    expect(bars.map(bar => [bar.date, bar.close, bar.volume])).toEqual([["2024-11-14", 2550, 123456], ["2024-11-15", 2550, 123456]]);
     expect(() => parseIndexBars({ output: [{ ...raw, HGPRC_IDX: "2,400.00" }] }, "2024-11-15", "2024-11-15")).toThrow();
     const mismatched = readIndexTechnicalHistory(points, meta, through, [{ ...bars[0], date: through }]);
     expect(mismatched?.latest.bar).toBeNull();
@@ -85,7 +85,7 @@ describe("지수 기술적 분석", () => {
 
   it("ADR은 특별 운영일 종가를 비교에 사용한 일별 집계를 제외한다", () => {
     const participants = makeSessions(27, () => 100).map((session, i) => ({
-      ...session, date: new Date(Date.UTC(2026, 10, i + 1)).toISOString().slice(0, 10), regular1530: i !== 18,
+      ...session, date: new Date(Date.UTC(2026, 10, i + 1)).toISOString().slice(0, 10), regularSession: i !== 18,
     }));
     const history = calculateIndexTechnical(participants)!.points;
     const days = participants.map((item, i) => ({ date: item.date, advancers: i === 18 || i === 19 ? 100 : 2, decliners: 1, unchanged: 0, value: null }));

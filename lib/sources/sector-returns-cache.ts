@@ -1,4 +1,3 @@
-import { krxCloseTime } from "@/config/market-calendar";
 import { unstable_cache } from "next/cache";
 import type { MinerviniUniverse } from "@/config/minervini";
 import { getDb } from "@/lib/db/client";
@@ -39,7 +38,6 @@ export async function loadDailySectors(universe: MinerviniUniverse): Promise<Sec
   let session: string;
   try { session = minerviniSession(); }
   catch (error) { return { snapshot: readSectors(getDb(), universe), stale: true, expectedDate: null, error: (error as Error).message }; }
-  if (krxCloseTime(session) !== "15:30") return { snapshot: null, stale: true, expectedDate: session, error: session + " KRX 15:30 종가 결측" };
   return refreshDaily({
     universe,
     session,
