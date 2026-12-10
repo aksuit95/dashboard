@@ -6,6 +6,24 @@ vi.mock("node:fs/promises", () => ({ readFile: vi.fn() }));
 const dates = Array.from({ length: 60 }, (_, i) => ({ date: new Date(Date.UTC(2026, 0, 1 + i)).toISOString().slice(0, 10), value: 100 }));
 
 describe("disparity publications", () => {
+  it("explains missing moving averages and a chart ending before the CSAT late-close session", async () => {
+    const points = Array.from({ length: 100 }, (_, i) => ({ date: new Date(Date.UTC(2026, 8, 1 + i)).toISOString().slice(0, 10), value: 100 }));
+    const last = points.at(-1)!.date;
+    vi.mocked(readFile).mockImplementation(async file => {
+      const name = String(file), kr = name.includes("kospi") || name.includes("kosdaq");
+      if (!name.endsWith(".meta.json")) return JSON.stringify(points) as never;
+      return JSON.stringify({ status: "ok", source: kr ? "KRX 정보데이터시스템" : name.includes("nasdaq") ? "Yahoo Finance ^IXIC" : "Yahoo Finance ^GSPC", basis: kr ? "KRX 정규장 15:30 KST" : "미국 정규장 종가 · 뉴욕 거래일 (ET)", asOf: last, fetchedAt: `${last}T08:00:00Z` }) as never;
+    });
+    const result = await loadDisparityIndicators(new Date("2026-12-10T12:00:00+09:00"));
+    for (const market of result.slice(0, 2)) {
+      expect(market).toMatchObject({ error: false, asOf: last, latest25: null, latest50: null });
+      expect(market.warning).toContain("2026-11-19(KRX 16:30 마감)");
+      expect(market.warning).toContain("25일·50일");
+      expect(market.warning).toContain("2026-11-18");
+      expect(market.series50.at(-1)?.date).toBe("2026-11-18");
+    }
+    expect(result[2]).toMatchObject({ latest25: 100, latest50: 100, warning: null });
+  });
   it("calculates all four series and rejects an incorrect Korean price basis", async () => {
     vi.mocked(readFile).mockImplementation(async file => {
       const name = String(file);

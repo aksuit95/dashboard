@@ -47,11 +47,18 @@ export async function loadDisparityIndicators(now = new Date()) {
         date, close: isUs || krxCloseTime(date) === "15:30" ? value : NaN,
       }));
       const closes = bars.map(bar => bar.close);
-      const warning = isUs && publication.asOf < expectedUsClose
+      const latest25 = disparity(closes, 25);
+      const latest50 = disparity(closes, 50);
+      const series50 = disparitySeries(bars, 50);
+      const excluded = bars.slice(-50).filter(bar => !Number.isFinite(bar.close));
+      const missingWindows = [latest25 == null ? "25일" : null, latest50 == null ? "50일" : null].filter(Boolean);
+      const warning = !isUs && excluded.length
+        ? `계산 제외일 ${excluded.map(bar => `${bar.date}(KRX ${krxCloseTime(bar.date)} 마감)`).join(", ")} · 해당 날짜의 15:30 종가가 없어 ${missingWindows.join("·")} 이격도는 결측입니다.${series50.length ? ` 50일 차트의 마지막 유효일은 ${series50.at(-1)!.date}입니다.` : ""}`
+        : isUs && publication.asOf < expectedUsClose
         ? expectedUsClose + " 종가 갱신 " + (publication.status === "error" ? "지연" : "대기") + " · 마지막으로 확인된 종가를 표시합니다."
         : null;
       return { ...market, source: publication.source, asOf: publication.asOf, fetchedAt: publication.fetchedAt,
-        latest25: disparity(closes, 25), latest50: disparity(closes, 50), series50: disparitySeries(bars, 50), error: false, warning };
+        latest25, latest50, series50, error: false, warning };
     } catch {
       return { ...market, asOf: null, fetchedAt: null, latest25: null, latest50: null, series50: [], error: true, warning: null };
     }
