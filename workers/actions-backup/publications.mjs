@@ -51,7 +51,7 @@ async function headerDate(file, path, header, date) {
   if (!response) return false;
   const match = header.exec(await readWindow(response));
   if (!match) throw new Error(`Unexpected snapshot header: ${path}`);
-  return currentDate(match[1], date);
+  return match.slice(1).every(value => currentDate(value, date));
 }
 
 export async function publicationCurrent(check, round, file, now) {
@@ -76,7 +76,7 @@ export async function publicationCurrent(check, round, file, now) {
     }
     case "radar": {
       const board = await headerDate(file, "data/stock-radar/board.json",
-        /^\s*\{\s*"version"\s*:\s*2\s*,\s*"exchange"\s*:\s*"KRX"\s*,\s*"priceBasis"\s*:\s*"KRX_REGULAR_CLOSE_1530"\s*,\s*"priceTime"\s*:\s*"(?:15|16):30 KST"\s*,\s*"asOf"\s*:\s*"([^"]+)"/, check.date);
+        /^\s*\{\s*"version"\s*:\s*2\s*,\s*"exchange"\s*:\s*"KRX"\s*,\s*"priceBasis"\s*:\s*"KRX_REGULAR_CLOSE_1530"\s*,\s*"priceTime"\s*:\s*"(?:15|16):30 KST"\s*,\s*"asOf"\s*:\s*"([^"]+)"\s*,\s*"fetchedAt"\s*:\s*"[^"]+"\s*,\s*"universeAsOf"\s*:\s*"([^"]+)"/, check.date);
       if (!board) return false;
       const breadth = await json("data/index-technical/breadth.json");
       if (!breadth) return false;

@@ -123,17 +123,23 @@ async function collectWebQuotes(date: string, benchmarks: Benchmarks) {
   const day: KrxRadarDay = { date, source: "KRX_WEB_VERIFIED", priceTime: "15:30", markets: { KOSPI: {}, KOSDAQ: {} } };
   const trdDd = date.replaceAll("-", "");
   await Promise.all(radarMarkets.map(async market => {
-    const daily = await queryKrxWeb("MDCSTAT01501", { trdDd, mktId: webMarketIds[market] });
-    if (!Array.isArray(daily.OutBlock_1)) throw new Error(`${date} ${market} KRX 웹 일별시세 누락`);
-    const records = daily.OutBlock_1.map(row => {
-      if (!webMarketMatches(market, row.MKT_NM)) throw new Error(`${date} ${market} KRX 웹 일별시세 시장 불일치`);
-      return { ...row, ISU_CD: row.ISU_SRT_CD, BAS_DD: trdDd, MKT_NM: market };
-    });
+    const records = (await collectWebSessionRows(date, market)).map(row => ({
+      ...row, ISU_CD: row.ISU_SRT_CD, BAS_DD: trdDd, MKT_NM: market,
+    }));
     day.markets[market] = parseRadarQuotes(records, market, date);
     if (!verifiedMarket(day, market, benchmarks)) throw new Error(`${date} ${market} KRX 웹 15:30 종가 교차검증 실패`);
   }));
   await atomicJson(cachePath(date), day);
   return day;
+}
+
+async function collectWebSessionRows(date: string, market: RadarMarket): Promise<Record<string, unknown>[]> {
+  const daily = await queryKrxWeb("MDCSTAT01501", { trdDd: date.replaceAll("-", ""), mktId: webMarketIds[market] });
+  if (!Array.isArray(daily.OutBlock_1) || daily.OutBlock_1.length < 100) throw new Error(`${date} ${market} KRX 웹 일별시세 누락`);
+  if (daily.OutBlock_1.some(row => !webMarketMatches(market, row.MKT_NM))) {
+    throw new Error(`${date} ${market} KRX 웹 일별시세 시장 불일치`);
+  }
+  return daily.OutBlock_1;
 }
 
 async function recoverDelistedListings(date: string, market: RadarMarket, missingCodes: Set<string>) {
@@ -154,41 +160,47 @@ async function recoverDelistedListings(date: string, market: RadarMarket, missin
   });
 }
 
+async function collectWebMarketUniverse(date: string, market: RadarMarket, sessionCodes: Set<string>) {
+  const listings = await krxClient.query("MDCSTAT01901", { mktId: webMarketIds[market] });
+  if (!Array.isArray(listings.OutBlock_1)) throw new Error(`${date} ${market} KRX 웹 종목기본정보 누락`);
+  const matched = listings.OutBlock_1.filter(row => sessionCodes.has(row.ISU_SRT_CD));
+  const matchedCodes = new Set(matched.map(row => row.ISU_SRT_CD));
+  const missingCodes = new Set([...sessionCodes].filter(code => !matchedCodes.has(code)));
+  const recovered = missingCodes.size ? await recoverDelistedListings(date, market, missingCodes) : [];
+  const recoveredCodes = new Set(recovered.map(row => row.ISU_SRT_CD));
+  const missing = [...missingCodes].filter(code => !recoveredCodes.has(code));
+  if (missing.length) throw new Error(`${date} ${market} KRX 웹 종목기본정보 ${missing.length}종목 누락 · ${missing.slice(0, 30).join(", ")}`);
+  const securities = parseListings([...matched, ...recovered], market, date);
+  if (securities.length < 100) throw new Error(`${date} ${market} KRX 웹 보통주 목록 누락`);
+  if (recovered.length) console.log(`${date} ${market} KRX 상장폐지 이력으로 ${recovered.length}종목 확인 · ${[...recoveredCodes].join(", ")}`);
+  return securities;
+}
+
 async function collectWebUniverse(day: KrxRadarDay) {
-  const { date } = day;
-  const results = await Promise.all(radarMarkets.map(async market => {
-    const listings = await krxClient.query("MDCSTAT01901", { mktId: webMarketIds[market] });
-    if (!Array.isArray(listings.OutBlock_1)) throw new Error(`${date} ${market} KRX 웹 종목기본정보 누락`);
-    const matched = listings.OutBlock_1.filter(row => Object.hasOwn(day.markets[market], row.ISU_SRT_CD));
-    const matchedCodes = new Set(matched.map(row => row.ISU_SRT_CD));
-    const missingCodes = new Set(Object.keys(day.markets[market]).filter(code => !matchedCodes.has(code)));
-    const recovered = missingCodes.size ? await recoverDelistedListings(date, market, missingCodes) : [];
-    const recoveredCodes = new Set(recovered.map(row => row.ISU_SRT_CD));
-    const missing = [...missingCodes].filter(code => !recoveredCodes.has(code));
-    if (missing.length) throw new Error(`${date} ${market} KRX 웹 종목기본정보 ${missing.length}종목 누락 · ${missing.slice(0, 30).join(", ")}`);
-    const securities = parseListings([...matched, ...recovered], market, date);
-    if (securities.length < 100) throw new Error(`${date} ${market} KRX 웹 보통주 목록 누락`);
-    if (recovered.length) console.log(`${date} ${market} KRX 상장폐지 이력으로 ${recovered.length}종목 확인 · ${[...recoveredCodes].join(", ")}`);
-    return securities;
-  }));
+  const results = await Promise.all(radarMarkets.map(market =>
+    collectWebMarketUniverse(day.date, market, new Set(Object.keys(day.markets[market])))));
   const securities = results.flat();
   if (new Set(securities.map(item => item.code)).size !== securities.length) throw new Error("KRX 웹 보통주 목록 중복");
   return securities;
 }
 
-export async function collectDatedRadarUniverse(date: string, benchmarks: Benchmarks) {
-  try {
-    const groups = await Promise.all(radarMarkets.map(async market => {
+export async function collectDatedRadarUniverse(date: string) {
+  const groups = await Promise.all(radarMarkets.map(async market => {
+    try {
       const service = market === "KOSPI" ? "sto/stk_isu_base_info" : "sto/ksq_isu_base_info";
       const listings = await requestKrxOpenApi(service, date.replaceAll("-", ""));
-      return parseListings(listings, market, date);
-    }));
-    return groups.flat();
-  } catch (error) {
-    // Match the dated quotes to current listings and listings delisted after that session.
-    console.log(`${date} KRX 날짜별 종목 목록 확인 보류 · ${(error as Error).message}`);
-    return collectWebUniverse(await collectWebQuotes(date, benchmarks));
-  }
+      const securities = parseListings(listings, market, date);
+      if (securities.length < 100) throw new Error("KRX Open API 보통주 목록 누락");
+      return securities;
+    } catch (error) {
+      console.log(`${date} ${market} KRX 날짜별 종목 목록 확인 보류 · ${(error as Error).message}`);
+      // The session rows are verified against Naver regular closes by queryKrxWeb.
+      // Only the codes are used for membership. Prices and volumes are collected separately.
+      const session = await collectWebSessionRows(date, market);
+      return collectWebMarketUniverse(date, market, new Set(session.map(row => String(row.ISU_SRT_CD))));
+    }
+  }));
+  return groups.flat();
 }
 
 async function collectHistoricalDay(date: string, benchmarks: Benchmarks, useWebFallback: boolean) {

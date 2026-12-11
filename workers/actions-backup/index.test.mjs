@@ -202,4 +202,14 @@ describe("published snapshot checks", () => {
     expect(await publicationCurrent(check, {}, failed, time("21:00"))).toBe(false);
     expect(await publicationCurrent(check, {}, async () => Response.json({ asOf: date, status: "ok" }), time("21:00"))).toBe(true);
   });
+
+  it("keeps the radar backup eligible when closing prices are current but the listings are stale", async () => {
+    const check = { kind: "radar", date };
+    const file = (universeAsOf) => async (path) => Response.json(path.endsWith("/board.json") ? {
+      version: 2, exchange: "KRX", priceBasis: "KRX_REGULAR_CLOSE_1530", priceTime: "15:30 KST",
+      asOf: date, fetchedAt: new Date(time("18:00")).toISOString(), universeAsOf,
+    } : { exchange: "KRX", priceBasis: "KRX_REGULAR_CLOSE_1530", asOf: date });
+    expect(await publicationCurrent(check, {}, file("2026-12-01"), time("18:20"))).toBe(false);
+    expect(await publicationCurrent(check, {}, file(date), time("18:20"))).toBe(true);
+  });
 });

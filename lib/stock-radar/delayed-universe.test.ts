@@ -18,8 +18,6 @@ vi.mock("@/lib/sources/krx-openapi", async importOriginal => ({
 const date = "2026-12-02";
 const previousDate = "2026-12-01";
 const markets = ["KOSPI", "KOSDAQ"] as const;
-const benchmarks = { KOSPI: new Map([[date, 100]]), KOSDAQ: new Map([[date, 100]]) };
-
 function listing(code: string, market: typeof markets[number], listedOn = "2020/01/01") {
   return { ISU_SRT_CD: code, MKT_TP_NM: market, ISU_ABBRV: code, LIST_DD: listedOn, SECUGRP_NM: "주권", KIND_STKCERT_TP_NM: "보통주" };
 }
@@ -34,12 +32,13 @@ function quotes(market: typeof markets[number]) {
   }));
 }
 
-function webResponses({ omit = false, delistedOn = "", delistedMarket = "KOSDAQ" } = {}) {
+function webResponses({ omit = false, delistedOn = "", delistedMarket = "KOSDAQ", missingTurnover = false } = {}) {
   vi.mocked(krxClient.query).mockImplementation(async (bld, { mktId, trdDd, strtDd, endDd, isuCd }) => {
     const market = mktId === "STK" ? "KOSPI" : "KOSDAQ";
     const daily = quotes(market);
     if (bld === "MDCSTAT01501") {
       expect(trdDd).toBe("20261202");
+      if (missingTurnover) daily[0].ACC_TRDVAL = "-";
       return { OutBlock_1: daily };
     }
     if (bld === "dbms/MDC/STAT/issue/MDCSTAT23801") {
@@ -69,19 +68,38 @@ describe("delayed radar listing refresh", () => {
 
   it("matches the requested trading day's listings after midnight, excluding newer listings", async () => {
     webResponses();
-    const companyList = await collectDatedRadarUniverse(date, benchmarks);
+    const companyList = await collectDatedRadarUniverse(date);
     expect(companyList).toHaveLength(200);
     expect(companyList.some(row => row.code.endsWith("99999"))).toBe(false);
   });
 
+  it("uses verified web codes only for the unavailable market without requiring benchmark turnover", async () => {
+    webResponses({ missingTurnover: true });
+    vi.mocked(requestKrxOpenApi).mockImplementation(async service => {
+      if (service === "sto/stk_isu_base_info") {
+        return quotes("KOSPI").map(row => listing(row.ISU_SRT_CD, "KOSPI"));
+      }
+      throw new KrxOpenApiNoDataError("코스닥 종목기본정보 미반영");
+    });
+    await expect(collectDatedRadarUniverse(date)).resolves.toHaveLength(200);
+    expect(krxClient.query).toHaveBeenCalledWith("MDCSTAT01501", { trdDd: "20261202", mktId: "KSQ" });
+    expect(vi.mocked(krxClient.query).mock.calls.every(([, params]) => params.mktId === "KSQ")).toBe(true);
+  });
+
+  it("does not date the web universe if regular closes do not corroborate the requested session", async () => {
+    webResponses();
+    vi.mocked(fetchKrxDailyCloses).mockResolvedValue([{ date: previousDate, close: 100 }]);
+    await expect(collectDatedRadarUniverse(date)).rejects.toThrow("KRX 정규장 종가 교차검증 실패");
+  });
+
   it("rejects the fallback when the current master omits a security traded on the requested date", async () => {
     webResponses({ omit: true });
-    await expect(collectDatedRadarUniverse(date, benchmarks)).rejects.toThrow("종목기본정보 1종목 누락");
+    await expect(collectDatedRadarUniverse(date)).rejects.toThrow("종목기본정보 1종목 누락");
   });
 
   it("recovers a missing security from the official delisting history for the next day", async () => {
     webResponses({ omit: true, delistedOn: "2026/12/03" });
-    const companyList = await collectDatedRadarUniverse(date, benchmarks);
+    const companyList = await collectDatedRadarUniverse(date);
     expect(companyList).toHaveLength(200);
     expect(companyList).toContainEqual({ code: "Q00098", name: "정리매매종목", listedOn: "2020-01-01", market: "KOSDAQ" });
   });
@@ -90,7 +108,7 @@ describe("delayed radar listing refresh", () => {
     "rejects a delisting record outside the date window or market (%s, %s)",
     async (delistedOn, delistedMarket) => {
       webResponses({ omit: true, delistedOn, delistedMarket });
-      await expect(collectDatedRadarUniverse(date, benchmarks)).rejects.toThrow("종목기본정보 1종목 누락");
+      await expect(collectDatedRadarUniverse(date)).rejects.toThrow("종목기본정보 1종목 누락");
     },
   );
 

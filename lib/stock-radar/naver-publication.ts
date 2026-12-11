@@ -36,10 +36,10 @@ export function extendRadarSeries(previous: Pick<RadarSnapshot, "asOf" | "series
   return { prices: prices.slice(-radarHistoryLength), adjustedFrom };
 }
 
-async function currentUniverse(asOf: string, previous: RadarSnapshot, benchmarks: Parameters<typeof collectDatedRadarUniverse>[1]) {
+async function currentUniverse(asOf: string, previous: RadarSnapshot) {
   if (previous.universeAsOf === asOf) return null;
   try {
-    const securities = await collectDatedRadarUniverse(asOf, benchmarks);
+    const securities = await collectDatedRadarUniverse(asOf);
     for (const market of radarMarkets) {
       const count = securities.filter(row => row.market === market).length;
       const before = previous.rows.filter(row => row.market === market).length;
@@ -74,10 +74,7 @@ export async function collectNaverStockRadar(asOf: string, previous: RadarSnapsh
       priorDates.some((date, index) => date !== previous.dates.at(index - priorDates.length))) {
     throw new Error("레이더 KRX 거래일 순서 불일치");
   }
-  const refreshed = await currentUniverse(asOf, previous, {
-    KOSPI: new Map(kospi.map(point => [point.date, point.close])),
-    KOSDAQ: new Map(kosdaq.map(point => [point.date, point.close])),
-  });
+  const refreshed = await currentUniverse(asOf, previous);
   if (refreshUniverseOnly && asOf === previous.asOf) {
     if (!refreshed) return previous;
     const savedRows = new Map(previous.rows.map(row => [row.code, row]));
