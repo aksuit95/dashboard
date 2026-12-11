@@ -2,7 +2,7 @@
   "schema_version": "market-alerts.v2",
   "source": "네이버페이 증권 관리·거래정지·시장경보 목록",
   "source_url": "https://stock.naver.com/market/stock/kr/management/investmentAlert",
-  "observed_at": "2026-12-11T13:21:28.390492+09:00",
+  "observed_at": "2026-12-11T21:30:59.312981+09:00",
   "alerts": {
     "083790": [
       "투자주의",
@@ -923,6 +923,9 @@
       "거래정지"
     ],
     "265690": [
+      "거래정지"
+    ],
+    "069330": [
       "거래정지"
     ]
   },
@@ -2018,6 +2021,10 @@
     "265690": {
       "name": "ACE 러시아MSCI(합성)",
       "market": "KOSPI"
+    },
+    "069330": {
+      "name": "유아이디",
+      "market": "KOSDAQ"
     }
   }
 }
