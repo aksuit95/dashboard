@@ -108,7 +108,8 @@ export async function publicationCurrent(check, round, file, now) {
     case "liquidity": {
       const data = await json("data/market-liquidity/board.json");
       if (!data) return false;
-      if (data.version !== 1 || data.priceBasis !== "KRX_REGULAR_CLOSE_1530" || data.derivativeSession !== "KRX_DAY") {
+      if (data.version !== 1 || !["KRX_REGULAR_CLOSE", "KRX_REGULAR_CLOSE_1530"].includes(data.priceBasis) ||
+          data.derivativeSession !== "KRX_DAY") {
         throw new Error("Unexpected KRX market liquidity snapshot");
       }
       return ["KOSPI", "KOSDAQ", "totals", "foreign", "volatility", "putCall"].every(key => {

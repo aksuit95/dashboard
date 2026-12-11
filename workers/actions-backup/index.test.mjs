@@ -13,7 +13,7 @@ const short = (asOf, universe = "kospi200") => ({
   schema_version: "short-selling.krx-close.v1", universe, is_sample: false, as_of: asOf,
 });
 
-function stub({ current = false, status, busy, previous, changeHead, badSnapshot, failGroups } = {}) {
+function stub({ current = false, status, busy, previous, changeHead, badSnapshot, failGroups, liquidity } = {}) {
   const posts = [];
   const requests = [];
   let headReads = 0;
@@ -22,6 +22,7 @@ function stub({ current = false, status, busy, previous, changeHead, badSnapshot
     requests.push(url);
     if (url.hostname === "raw.githubusercontent.com") {
       expect(init.headers?.authorization).toBeUndefined();
+      if (url.pathname.endsWith("/data/market-liquidity/board.json") && liquidity) return Response.json(liquidity);
       const universe = url.pathname.includes("short-selling-kosdaq150") ? "kosdaq150" : "kospi200";
       if (!url.pathname.endsWith("/summary.json")) return new Response(null, { status: 404 });
       return Response.json(badSnapshot ? { as_of: date } : short(current ? date : "2026-12-01", universe));
@@ -116,6 +117,27 @@ describe("Cloudflare workflow calendars", () => {
 });
 
 describe("backup dispatch safety", () => {
+  it.each([
+    ["KRX_REGULAR_CLOSE", "2026-12-01", undefined, "dispatch_accepted"],
+    ["KRX_REGULAR_CLOSE_1530", "2026-12-01", undefined, "dispatch_accepted"],
+    ["KRX_REGULAR_CLOSE", date, undefined, "already_published"],
+    ["KRX_REGULAR_CLOSE", "2026-12-01", "queued", "workflow_active"],
+    ["KRX_REGULAR_CLOSE", "2026-12-01", "in_progress", "workflow_active"],
+    ["NXT_CLOSE", "2026-12-01", undefined, "verification_failed"],
+  ])("checks derivatives backups with %s and latest date %s (%s)", async (priceBasis, latestOptionsDate, status, expected) => {
+    const publishedSeries = { value: [{ date }] };
+    const liquidity = {
+      version: 1, priceBasis, derivativeSession: "KRX_DAY",
+      KOSPI: publishedSeries, KOSDAQ: publishedSeries, totals: publishedSeries,
+      foreign: publishedSeries, volatility: publishedSeries, putCall: { value: [{ date: latestOptionsDate }] },
+    };
+    const github = stub({ liquidity, status });
+    const runs = await run(github, "18:50");
+    expect(runs.find(round => round.workflow === "market-liquidity-daily.yml")?.result).toBe(expected);
+    expect(github.posts.filter(post => post.workflow === "market-liquidity-daily.yml")).toEqual(expected === "dispatch_accepted"
+      ? [{ workflow: "market-liquidity-daily.yml", body: { ref: "cursor/personal-dashboard-readme" } }] : []);
+  });
+
   it("dispatches the same full calendar workflow only during its backup window", async () => {
     const github = stub();
     expect(await run(github, "02:45")).toEqual([]);
