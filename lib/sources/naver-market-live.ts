@@ -210,14 +210,34 @@ function parseBreadth(value: unknown): IndexBreadth | null {
 }
 
 function parseIndexQuote(payload: unknown, symbol: IndexSymbol, session: Session) {
+  const data = indexQuoteData(payload, symbol);
+  if (!data) return null;
+  const price = positive(data.price.currentPrice);
+  const asOf = sessionTime(data.price.localTradedAt, session);
+  if (price === null || !asOf) return null;
+  return { price, asOf, turnover: nonNegative(data.price.tradingValue), breadth: parseBreadth(data.breadth) };
+}
+
+function indexQuoteData(payload: unknown, symbol: IndexSymbol) {
   const row = record(record(record(payload).domesticIndex)[symbol]);
   const meta = record(row.meta);
   if (row.itemCode !== symbol || meta.exchangeCode !== "KRX" || meta.marketCode !== symbol || meta.zoneId !== "Asia/Seoul") return null;
-  const data = record(row.price);
-  const price = positive(data.currentPrice);
-  const asOf = sessionTime(data.localTradedAt, session);
-  if (price === null || !asOf) return null;
-  return { price, asOf, turnover: nonNegative(data.tradingValue), breadth: parseBreadth(row.breadth) };
+  return { price: record(row.price), breadth: row.breadth };
+}
+
+export async function fetchNaverKrxIndexCloseTurnover(symbol: IndexSymbol, date: string, verifiedClose: number, fetcher: typeof fetch = fetch) {
+  const payload = await readJson(`${NAVER_MARKET_API}/integration/v1/indicators?domesticIndexCodes=${symbol}`, fetcher);
+  const quote = indexQuoteData(payload, symbol)?.price;
+  const stamp = typeof quote?.localTradedAt === "string" ? quote.localTradedAt : "";
+  const close = Date.parse(`${date}T${krxCloseTime(date)}:00+09:00`);
+  const tradedAt = Date.parse(stamp);
+  const turnover = positive(quote?.tradingValue);
+  if (quote?.marketStatus !== "CLOSE" || stamp.slice(0, 10) !== date || !stamp.endsWith("+09:00") ||
+      !Number.isFinite(tradedAt) || tradedAt < close || positive(quote.currentPrice) !== verifiedClose ||
+      turnover === null || !Number.isSafeInteger(turnover)) {
+    throw new Error(`${symbol} 네이버 KRX 정규장 마감 거래대금 미확인`);
+  }
+  return turnover;
 }
 
 function indexPoints(prices: unknown, session: Session): IndexPoint[] {

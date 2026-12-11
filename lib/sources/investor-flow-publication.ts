@@ -73,6 +73,8 @@ export async function exportInvestorPublication(db: AppDatabase, now = new Date(
   for (const row of previous?.snapshots ?? []) db.prepare(`INSERT INTO investor_flow_daily_snapshots(as_of, universe, view, board, toss, error) VALUES (?, ?, ?, ?, ?, ?)
     ON CONFLICT(as_of, universe, view) DO UPDATE SET board=excluded.board, toss=excluded.toss, error=excluded.error
     WHERE (json_extract(investor_flow_daily_snapshots.board, '$.stockScope') IS NULL AND json_extract(excluded.board, '$.stockScope') IS NOT NULL) OR
+      (excluded.view = 'index' AND excluded.error IS NULL AND json_extract(excluded.toss, '$.turnoverError') IS NULL
+        AND json_extract(excluded.toss, '$.turnoverCollectedAt') > coalesce(json_extract(investor_flow_daily_snapshots.toss, '$.turnoverCollectedAt'), '')) OR
       ((investor_flow_daily_snapshots.error IS NOT NULL OR investor_flow_daily_snapshots.toss IS NULL) AND excluded.error IS NULL AND excluded.toss IS NOT NULL
         AND (json_extract(investor_flow_daily_snapshots.board, '$.stockScope') IS NULL OR json_extract(excluded.board, '$.stockScope') IS NOT NULL))`)
     .run(row.as_of, row.universe, row.view, row.board, readSnapshotToss(row), row.error);

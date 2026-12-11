@@ -1,12 +1,34 @@
 import type { MinerviniUniverse } from "@/config/minervini";
 import type { AppDatabase } from "@/lib/db/client";
 import type { InvestorBoard } from "./investor-flow";
-import { indexParams } from "./investor-flow";
 import { loadTossInvestorFlows, loadTossMarketFlow, type TossMarketFlow, type TossStockFlow } from "./toss-investor-flow";
-import { createInvestorKrxWebQuery } from "./investor-flow-krx-web";
-import { parseMarketTurnover } from "@/lib/market/market-turnover";
+import { fetchNaverKrxIndexCloseTurnover } from "./naver-market-live";
 
-type MarketTurnover = { turnover?: ReturnType<typeof parseMarketTurnover>; turnoverCollectedAt?: string | null };
+export type MarketTurnoverPoint = { date: string; value: number; source?: "NAVER_KRX_CLOSE" | "KRX_CLOSE_REPORT"; sourceUrl?: string };
+type MarketTurnover = { turnover?: MarketTurnoverPoint[]; turnoverError?: string | null; turnoverCollectedAt?: string | null };
+export type MarketFlowWithTurnover = TossMarketFlow & MarketTurnover;
+
+export function appendInvestorTurnover<T extends MarketFlowWithTurnover>(data: T, point: MarketTurnoverPoint) {
+  const dates = new Set(data.points.map(row => row.date));
+  if (point.date !== data.asOf || !dates.has(point.date) || !Number.isSafeInteger(point.value) || point.value <= 0) {
+    throw new Error(`${data.market} 시장 거래대금 기준일·금액 불일치`);
+  }
+  const turnover = (data.turnover ?? []).filter(row => dates.has(row.date) && row.date !== point.date);
+  turnover.push(point);
+  return { ...data, turnover, turnoverError: null, turnoverCollectedAt: new Date().toISOString() };
+}
+
+export async function refreshInvestorTurnover<T extends MarketFlowWithTurnover>(data: T, board: InvestorBoard): Promise<T & MarketTurnover> {
+  try {
+    const close = board.equity?.prices.find(point => point.date === data.asOf)?.value;
+    if (board.asOf !== data.asOf || !close) throw new Error(`${data.market} 네이버 KRX 지수 종가 미확인`);
+    const value = await fetchNaverKrxIndexCloseTurnover(data.market, data.asOf, close);
+    return appendInvestorTurnover(data, { date: data.asOf, value, source: "NAVER_KRX_CLOSE" });
+  } catch (error) {
+    const turnoverError = error instanceof Error ? error.message : "거래대금 조회 실패";
+    return { ...data, turnoverError };
+  }
+}
 
 /** Called only by the scheduled daily collector. */
 export async function collectInvestorToss(db: AppDatabase, universe: MinerviniUniverse, view: InvestorBoard["view"], board: InvestorBoard) {
@@ -23,11 +45,10 @@ export async function collectInvestorToss(db: AppDatabase, universe: MinerviniUn
       } catch { /* Ignore unusable older snapshots. */ }
     }
     const data = await loadTossMarketFlow(universe, board.asOf, fetch, previous);
-    const spec = indexParams[universe], dates = data.points.map(point => point.date.replaceAll("-", ""));
     const wanted = new Set(data.points.map(point => point.date));
     let prices: { date: string; value: number }[] = [], priceError: string | null = null;
-    let turnover = previous?.turnover?.filter(point => wanted.has(point.date)) ?? [];
-    let turnoverError: string | null = null, turnoverCollectedAt = previous?.turnoverCollectedAt ?? null;
+    const turnover = previous?.turnover?.filter(point => wanted.has(point.date)) ?? [];
+    const turnoverCollectedAt = previous?.turnoverCollectedAt ?? null;
     try {
       if (!board.equity) throw new Error(board.equityError ?? "네이버 KRX 지수 이력 없음");
       const marketPrices = board.equity.prices.filter(point => wanted.has(point.date));
@@ -37,16 +58,7 @@ export async function collectInvestorToss(db: AppDatabase, universe: MinerviniUn
       prices = marketPrices;
     } catch (error) { priceError = error instanceof Error ? error.message : "네이버 KRX 지수 이력 조회 실패"; }
 
-    // Market turnover is a separate KRX series and its availability does not gate the flow snapshot.
-    try {
-      const query = createInvestorKrxWebQuery();
-      const result = await query("MDCSTAT00301", { indIdx: spec.indIdx, indIdx2: spec.indIdx2, marketIndex: data.market, strtDd: dates[0], endDd: board.asOf.replaceAll("-", ""), sessionDates: JSON.stringify(dates) });
-      const latest = parseMarketTurnover(result, board.asOf).filter(point => wanted.has(point.date));
-      if (latest.length !== wanted.size) throw new Error("수급 거래일의 KRX 거래대금 누락");
-      turnover = latest;
-      turnoverCollectedAt = new Date().toISOString();
-    } catch (error) { turnoverError = error instanceof Error ? error.message : "거래대금 조회 실패"; }
-    return { ...data, prices, priceError, turnover, turnoverError, turnoverCollectedAt };
+    return refreshInvestorTurnover({ ...data, prices, priceError, turnover, turnoverCollectedAt }, board);
   }
   if (!board.equity) throw new Error(board.equityError ?? "기준일 KRX 구성종목 조회 실패");
   const saved = db.prepare(`SELECT toss FROM investor_flow_daily_snapshots

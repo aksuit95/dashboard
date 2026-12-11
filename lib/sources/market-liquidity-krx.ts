@@ -58,7 +58,7 @@ export async function readPublishedCashIndex(market: IndexMarket, from: string, 
     const recent = publication.snapshots.filter(s => s.universe === universe && s.view === "index" && s.as_of <= through && s.toss)
       .sort((a, b) => b.as_of.localeCompare(a.as_of))[0];
     const saved = recent?.toss ? JSON.parse(recent.toss) : null;
-    return saved?.market === market && !saved.turnoverError && Array.isArray(saved.turnover) ? saved.turnover as Point[] : [];
+    return saved?.market === market && Array.isArray(saved.turnover) ? saved.turnover as Point[] : [];
   }).catch(() => []);
   const [{ points }, savedTurnover] = await Promise.all([readKrxCashIndexPublication(market), turnoverFromPublication]);
   const turnover = new Map<string, number>();

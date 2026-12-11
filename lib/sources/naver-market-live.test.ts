@@ -1,5 +1,27 @@
 import { describe, expect, it, vi } from "vitest";
-import { fetchNaverLiveIndex, fetchNaverLiveStocks, fetchNaverRegularClosingStocks } from "./naver-market-live";
+import { fetchNaverKrxIndexCloseTurnover, fetchNaverLiveIndex, fetchNaverLiveStocks, fetchNaverRegularClosingStocks } from "./naver-market-live";
+
+describe("네이버 KRX 지수 마감 거래대금", () => {
+  const meta = { exchangeCode: "KRX", marketCode: "KOSPI", zoneId: "Asia/Seoul" };
+  const price = { currentPrice: "5351.09", tradingValue: "19859063000000", marketStatus: "CLOSE", localTradedAt: "2026-12-10T15:30:00+09:00" };
+
+  it("reads won only from the matching confirmed closing quote", async () => {
+    const fetcher = vi.fn<typeof fetch>().mockResolvedValue(Response.json({ domesticIndex: { KOSPI: { itemCode: "KOSPI", meta, price } } }));
+    await expect(fetchNaverKrxIndexCloseTurnover("KOSPI", "2026-12-10", 5351.09, fetcher)).resolves.toBe(19_859_063_000_000);
+  });
+
+  it.each([
+    { meta: { ...meta, exchangeCode: "NXT" } },
+    { price: { ...price, marketStatus: "OPEN" } },
+    { price: { ...price, localTradedAt: "2026-12-11T15:30:00+09:00" } },
+    { price: { ...price, localTradedAt: "2026-12-10T15:29:00+09:00" } },
+    { price: { ...price, currentPrice: "5351.01" } },
+    { price: { ...price, tradingValue: "" } },
+  ])("rejects an unverified quote %#", async override => {
+    const fetcher = vi.fn<typeof fetch>().mockResolvedValue(Response.json({ domesticIndex: { KOSPI: { itemCode: "KOSPI", meta, price, ...override } } }));
+    await expect(fetchNaverKrxIndexCloseTurnover("KOSPI", "2026-12-10", 5351.09, fetcher)).rejects.toThrow("정규장 마감 거래대금 미확인");
+  });
+});
 
 const date = "2026-11-18";
 const openAt = Date.parse(`${date}T09:00:00+09:00`);

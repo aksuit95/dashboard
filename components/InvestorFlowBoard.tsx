@@ -10,6 +10,7 @@ import { observeChartWidth } from "@/components/observeChartWidth";
 import { minerviniUniverses, type MinerviniUniverse } from "@/config/minervini";
 import { alignFlows, buyingStreak, cumulativeFlows, investorColors, investorNames, investors, rankNetBuyers, rollingFlows, windowSum, type FlowPeriod, type Investor, type InvestorPoint, type NetBuyGroup } from "@/lib/market/investor-flow";
 import type { InvestorBoard } from "@/lib/sources/investor-flow";
+import type { MarketTurnoverPoint } from "@/lib/sources/investor-flow-toss";
 import type { TossMarketFlow as MarketFlowData, TossStockFlow } from "@/lib/sources/toss-investor-flow";
 import { PageHeader } from "./PageHeader";
 import { MarketTurnoverChart } from "./MarketTurnoverChart";
@@ -90,7 +91,7 @@ function DailyTable({ points, divisor = 1e8, unit }: { points: InvestorPoint[]; 
 type MarketFlow = MarketFlowData & {
   prices: { date: string; value: number }[];
   priceError: string | null;
-  turnover?: { date: string; value: number }[];
+  turnover?: MarketTurnoverPoint[];
   turnoverError?: string | null;
   turnoverCollectedAt?: string | null;
 };

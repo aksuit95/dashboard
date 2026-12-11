@@ -3,7 +3,7 @@ import { minerviniUniverseIds, type MinerviniUniverse } from "@/config/minervini
 import type { AppDatabase } from "@/lib/db/client";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
 import { loadInvestorBoard, type InvestorBoard } from "./investor-flow";
-import { collectInvestorToss } from "./investor-flow-toss";
+import { collectInvestorToss, refreshInvestorTurnover } from "./investor-flow-toss";
 
 export function initInvestorDaily(db: AppDatabase) {
   db.exec(`CREATE TABLE IF NOT EXISTS investor_flow_daily_runs (
@@ -26,7 +26,7 @@ export function readInvestorDaily(db: AppDatabase, universe: MinerviniUniverse, 
   return { board: JSON.parse(row.board) as InvestorBoard, toss: row.toss ? JSON.parse(row.toss) : null, error: row.error, expected };
 }
 
-/** Keep completed successes; scheduled recovery can retry only a finished failed run. */
+/** Scheduled recovery retries incomplete tabs and checks market turnover separately. */
 export async function collectInvestorDaily(db: AppDatabase, now = new Date(), retryFailed = false, recoverPreviousSession = false) {
   initInvestorDaily(db);
   const asOf = minerviniSession(now);
@@ -34,10 +34,13 @@ export async function collectInvestorDaily(db: AppDatabase, now = new Date(), re
   if (asOf !== today && !recoverPreviousSession) return { ok: true, skipped: true, asOf };
   // A completed top-ten run needs one more claim for the new stock scope on the same date.
   db.prepare(`DELETE FROM investor_flow_daily_runs
-    WHERE as_of = ? AND finished_at IS NOT NULL AND ((? AND error IS NOT NULL) OR EXISTS (
+    WHERE as_of = ? AND finished_at IS NOT NULL AND ((? AND (error IS NOT NULL OR EXISTS (
+      SELECT 1 FROM investor_flow_daily_snapshots WHERE as_of = ? AND view = 'index'
+        AND json_extract(toss, '$.turnoverError') IS NOT NULL
+    ))) OR EXISTS (
       SELECT 1 FROM investor_flow_daily_snapshots WHERE as_of = ? AND view = 'stocks'
         AND json_extract(toss, '$.membershipBasis') = 'MARKET_CAP_AS_OF'
-    ))`).run(asOf, Number(retryFailed), asOf);
+    ))`).run(asOf, Number(retryFailed), asOf, asOf);
   const claim = db.prepare("INSERT OR IGNORE INTO investor_flow_daily_runs(as_of, started_at) VALUES (?, ?)").run(asOf, now.toISOString());
   if (!claim.changes) {
     const run = db.prepare("SELECT error FROM investor_flow_daily_runs WHERE as_of = ?").get(asOf) as { error: string | null };
@@ -48,10 +51,19 @@ export async function collectInvestorDaily(db: AppDatabase, now = new Date(), re
     for (const universe of minerviniUniverseIds) {
       for (const view of ["index", "stocks"] as const) {
         try {
-          const saved = db.prepare(`SELECT error, toss IS NOT NULL AS has_toss, json_extract(toss, '$.membershipBasis') AS membership_basis
+          const saved = db.prepare(`SELECT board, toss, error, json_extract(toss, '$.membershipBasis') AS membership_basis,
+              json_extract(toss, '$.turnoverError') AS turnover_error
             FROM investor_flow_daily_snapshots WHERE as_of = ? AND universe = ? AND view = ?`)
-            .get(asOf, universe, view) as { error: string | null; has_toss: number; membership_basis: string | null } | undefined;
-          if (saved?.has_toss && !saved.error && saved.membership_basis !== "MARKET_CAP_AS_OF") continue;
+            .get(asOf, universe, view) as { board: string; toss: string | null; error: string | null; membership_basis: string | null; turnover_error: string | null } | undefined;
+          if (saved?.toss && !saved.error && saved.membership_basis !== "MARKET_CAP_AS_OF") {
+            if (retryFailed && view === "index" && saved.turnover_error) {
+              const data = await refreshInvestorTurnover(JSON.parse(saved.toss), JSON.parse(saved.board));
+              if (data.turnoverError) console.warn(`${asOf} ${universe}: ${data.turnoverError}`);
+              db.prepare("UPDATE investor_flow_daily_snapshots SET toss = ? WHERE as_of = ? AND universe = ? AND view = ?")
+                .run(JSON.stringify(data), asOf, universe, view);
+            }
+            continue;
+          }
           const board = await loadInvestorBoard(db, universe, view, now);
           let toss: Awaited<ReturnType<typeof collectInvestorToss>> | null = null;
           let error: string | null = null;

@@ -2,10 +2,10 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { openDatabase, type AppDatabase } from "@/lib/db/client";
 import { collectInvestorDaily, readInvestorDaily } from "./investor-flow-daily";
 import { loadInvestorBoard } from "./investor-flow";
-import { collectInvestorToss } from "./investor-flow-toss";
+import { collectInvestorToss, refreshInvestorTurnover } from "./investor-flow-toss";
 
 vi.mock("./investor-flow", () => ({ loadInvestorBoard: vi.fn() }));
-vi.mock("./investor-flow-toss", () => ({ collectInvestorToss: vi.fn() }));
+vi.mock("./investor-flow-toss", () => ({ collectInvestorToss: vi.fn(), refreshInvestorTurnover: vi.fn() }));
 let db: AppDatabase;
 const at = (clock: string) => new Date(`2026-11-03T${clock}:00+09:00`);
 beforeEach(() => {
@@ -79,6 +79,18 @@ describe("scheduled investor flow snapshots", () => {
     await Promise.all([collectInvestorDaily(db, at("17:00")), collectInvestorDaily(db, at("17:00"))]);
     expect(vi.mocked(loadInvestorBoard).mock.calls.map(([, universe, view]) => [universe, view])).toEqual([["kospi200", "stocks"], ["kosdaq150", "stocks"]]);
     expect((await collectInvestorDaily(db, at("18:00"))).skipped).toBe(true);
+  });
+  it("retries only the missing market turnover after a successful flow run", async () => {
+    await collectInvestorDaily(db, at("16:00"));
+    db.prepare(`UPDATE investor_flow_daily_snapshots SET toss = json_set(toss, '$.turnoverError', '미확인') WHERE view = 'index' AND universe = 'kospi200'`).run();
+    vi.mocked(refreshInvestorTurnover).mockImplementation(async data => ({ ...data, turnoverError: null,
+      turnover: [{ date: data.asOf, value: 5_000_000, source: "NAVER_KRX_CLOSE" }], turnoverCollectedAt: at("17:00").toISOString() }));
+    await Promise.all([collectInvestorDaily(db, at("17:00"), true), collectInvestorDaily(db, at("17:00"), true)]);
+    expect(refreshInvestorTurnover).toHaveBeenCalledTimes(1);
+    expect(collectInvestorToss).toHaveBeenCalledTimes(4);
+    expect(readInvestorDaily(db, "kospi200", "index", at("17:00")).toss.turnover).toEqual([
+      { date: "2026-11-03", value: 5_000_000, source: "NAVER_KRX_CLOSE" },
+    ]);
   });
   it("rejects unauthenticated scheduled calls", async () => {
     const { GET } = await import("@/app/api/cron/investor-flow/route");
