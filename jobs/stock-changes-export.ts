@@ -50,7 +50,7 @@ async function main() {
     if (savedForRefresh) {
       const previous = observed.find(day => day.date === savedForRefresh.previous);
       const refreshed = await refreshPublishedPositioning(savedForRefresh, previous, now);
-      console.log(`${refreshed.date} 공매도·대차 갱신 확인 · 공매도 ${refreshed.coverage.short.length} · 대차 ${refreshed.coverage.lending?.length ?? 0} · ${refreshed === savedForRefresh ? "점수 입력 변화 없음" : "점수 재계산"}`);
+      console.log(`${refreshed.date} 포지션 갱신 확인 · 수급 ${refreshed.coverage.flow.length} · 공매도 ${refreshed.coverage.short.length} · 대차 ${refreshed.coverage.lending?.length ?? 0} · ${refreshed === savedForRefresh ? "점수 입력 변화 없음" : "점수 재계산"}`);
       if (refreshed !== savedForRefresh) await store(refreshed);
     } else if (!positioningOnly || refreshDate === reviewedCloseSession(now, 0)) {
       const savedPrices = new Map(observed.map(day => [day.date, day.prices]));
@@ -60,6 +60,11 @@ async function main() {
         console.log(`${day.date} KRX 15:30 · ${Object.keys(day.prices).length}/${board.universe} 종목 종가 비교 · 거래대금 ${day.coverage.activity?.length ?? 0} · 공매도 ${day.coverage.short.length} · 대차 ${day.coverage.lending?.length ?? 0}`);
         const saved = publication.sessions.find(row => row.date === day.date);
         if (preferScoreDay(day, saved)) await store(retainTrendCoverage(day, saved));
+        else if (saved) {
+          const previous = observed.find(item => item.date === saved.previous);
+          const refreshed = await refreshPublishedPositioning(saved, previous, now);
+          if (refreshed !== saved) await store(refreshed);
+        }
       }
     }
   }

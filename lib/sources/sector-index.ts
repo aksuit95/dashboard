@@ -86,6 +86,19 @@ export async function collectIndexPublication(through: string, previous?: IndexP
     fetchedAt: new Date().toISOString(), series,
   };
 }
+
+export async function fetchNaverSectorIndex(universe: MinerviniUniverse, through: string) {
+  const path = "index/" + naverIndices[universe].code;
+  const [basic, sessions, ...pages] = await Promise.all([
+    readNaverSectorJson(path + "/basic"),
+    fetchKrxDailyCloses("005930", through, fetch, 121).then(rows => rows.map(row => row.date)),
+    ...[1, 2, 3].map(page => readNaverSectorJson(`${path}/price?pageSize=60&page=${page}`)),
+  ]);
+  if (pages.some(page => !Array.isArray(page))) throw new Error("네이버 KRX 지수 이력 없음");
+  const series = parseNaverSectorIndex(universe, basic, pages.flat(), through, sessions, {});
+  if (Object.keys(series).length !== sessions.length - 1) throw new Error(`${through} 네이버 KRX 지수 이력 누락`);
+  return series;
+}
 export async function readIndexPublication(): Promise<IndexPublication | null> {
   try {
     const p = JSON.parse(await fs.readFile(indexPath, "utf8")) as IndexPublication;

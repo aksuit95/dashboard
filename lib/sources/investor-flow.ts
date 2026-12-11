@@ -4,14 +4,14 @@ import { minerviniUniverses } from "@/config/minervini";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
 import { aggregateFlows, alignFlows, type InvestorPoint } from "@/lib/market/investor-flow";
 import type { AppDatabase } from "@/lib/db/client";
-import { createInvestorKrxWebQuery } from "./investor-flow-krx-web";
+import { collectNaverInvestorEquity } from "./investor-flow-naver";
 
 type Row = Record<string, unknown>;
 type Query = (bld: string, params: Record<string, string>) => Promise<Row>;
 export type FlowStock = { code: string; name: string; marketCap: number; price?: number; points: InvestorPoint[]; error: string | null };
 export type EquityFlow = { sessions: string[]; prices: { date: string; value: number }[]; points: InvestorPoint[]; stocks: FlowStock[]; memberCount: number; collectedCount: number; error: string | null };
 export type FuturesFlow = { asOf: string; flowDate: string | null; contract: { code: string; name: string; close: number } | null; points: InvestorPoint[]; error: string | null; scope: "ALL_CONTRACTS"; session: "KRX_DAY" };
-export type InvestorBoard = { version: 1; universe: MinerviniUniverse; view: "index" | "stocks"; asOf: string; fetchedAt: string; priceBasis: "KRX_REGULAR_CLOSE"; stockScope?: "INDEX_CONSTITUENTS_AS_OF"; collectionError?: string | null; stale?: boolean; quoteSource?: "KRX_OPEN_API" | "KRX_WEB"; equity: EquityFlow | null; equityError: string | null };
+export type InvestorBoard = { version: 1; universe: MinerviniUniverse; view: "index" | "stocks"; asOf: string; fetchedAt: string; priceBasis: "KRX_REGULAR_CLOSE"; stockScope?: "INDEX_CONSTITUENTS_AS_OF"; collectionError?: string | null; stale?: boolean; quoteSource?: "KRX_OPEN_API" | "KRX_WEB" | "NAVER_KRX_CLOSE"; equity: EquityFlow | null; equityError: string | null };
 export const indexParams = { kospi200: { indIdx: "1", indIdx2: "028", product: "KR___FUK2I", market: "STK" }, kosdaq150: { indIdx: "2", indIdx2: "203", product: "KR___FUKQI", market: "KSQ" } };
 export function krxNumber(raw: unknown): number {
   if (typeof raw !== "string" && typeof raw !== "number") throw new Error("KRX 숫자 결측");
@@ -145,36 +145,19 @@ export async function fetchFuturesFlow(universe: MinerviniUniverse, asOf: string
 const pending = new Map<string, Promise<InvestorBoard>>();
 const failed = new Map<string, { until: number; board: InvestorBoard }>();
 export async function loadInvestorBoard(db: AppDatabase, universe: MinerviniUniverse, view: InvestorBoard["view"], now = new Date()): Promise<InvestorBoard> {
-  const asOf = minerviniSession(now), key = `${universe}:${view}:${asOf}:quotes-krx-web-v4`;
+  const asOf = minerviniSession(now), key = `${universe}:${view}:${asOf}:quotes-naver-krx-v1`;
   db.exec("CREATE TABLE IF NOT EXISTS investor_flow_cache (cache_key TEXT PRIMARY KEY, payload TEXT NOT NULL)");
-  const sourceQuery = createInvestorKrxWebQuery();
-  const query: Query = async (bld, params) => {
-    const cacheKey = JSON.stringify([3, "KRX_WEB_VERIFIED", asOf, bld, params, "KRX_REGULAR_CLOSE"]);
-    const saved = db.prepare("SELECT payload FROM investor_flow_cache WHERE cache_key = ?").get(cacheKey) as { payload: string } | undefined;
-    if (saved) return JSON.parse(saved.payload) as Row;
-    const result = await sourceQuery(bld, params);
-    // Validate before persistence so malformed, late, or incomplete responses cannot poison retries.
-    let cacheable = true;
-    if (bld === "MDCSTAT01501") parseCapitalizations(result);
-    if (bld === "MDCSTAT00301") parsePrices(result, asOf);
-    if (bld === "MDCSTAT00601") parseMemberCodes(result, universe);
-    if (bld === "MDCSTAT02303") cacheable = parseStockFlows(result, asOf).at(-1)?.date === asOf;
-    if (bld === "MDCSTAT13102") cacheable = parseFuturesFlows(result, asOf).at(-1)?.date === asOf;
-    if (bld === "MDCSTAT12501") parseNearContract(result, asOf);
-    // Cache only nonempty tables. Today's futures totals remain refreshable until final publication.
-    if (cacheable && Object.values(result).some(v => Array.isArray(v) && v.length) && !(["MDCSTAT13102", "MDCSTAT02303"].includes(bld) && now.getTime() < Date.parse(`${asOf}T18:10:00+09:00`))) {
-      db.prepare("INSERT OR REPLACE INTO investor_flow_cache(cache_key, payload) VALUES (?, ?)").run(cacheKey, JSON.stringify(result));
-    }
-    return result;
-  };
+  const saved = db.prepare("SELECT payload FROM investor_flow_cache WHERE cache_key = ?").get(key) as { payload: string } | undefined;
+  if (saved) return JSON.parse(saved.payload) as InvestorBoard;
   if (failed.get(key) && failed.get(key)!.until > Date.now()) return failed.get(key)!.board;
   const existing = pending.get(key); if (existing) return existing;
   const work = (async () => {
-    const [equity] = await Promise.allSettled([fetchEquityFlow(universe, view, asOf, query, true)]);
+    const [equity] = await Promise.allSettled([collectNaverInvestorEquity(universe, view, asOf, now)]);
     const board: InvestorBoard = { version: 1, universe, view, asOf, fetchedAt: new Date().toISOString(), priceBasis: "KRX_REGULAR_CLOSE",
       ...(view === "stocks" && equity.status === "fulfilled" ? { stockScope: "INDEX_CONSTITUENTS_AS_OF" as const } : {}),
-      quoteSource: "KRX_WEB", equity: equity.status === "fulfilled" ? equity.value : null, equityError: equity.status === "rejected" ? message(equity.reason) : null };
+      quoteSource: "NAVER_KRX_CLOSE", equity: equity.status === "fulfilled" ? equity.value : null, equityError: equity.status === "rejected" ? message(equity.reason) : null };
     if (board.equityError || board.equity?.error) failed.set(key, { until: Date.now() + 60_000, board });
+    else db.prepare("INSERT OR REPLACE INTO investor_flow_cache(cache_key, payload) VALUES (?, ?)").run(key, JSON.stringify(board));
     return board;
   })();
   pending.set(key, work);

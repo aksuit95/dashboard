@@ -1,9 +1,9 @@
-import { lendingSignals, shortSignals, type SignalScope } from "./flows";
+import { investorSignals, lendingSignals, shortSignals, type SignalScope } from "./flows";
 import { recentSessions } from "./prices";
 import { percent, type RankedStock, type Signal } from "./rank";
 import type { ScoreDay } from "./recommendations";
 
-type PositioningSource = "short" | "lending";
+type PositioningSource = "flow" | "short" | "lending";
 type PositioningUpdate = {
   source: PositioningSource;
   covered: ReadonlySet<string>;
@@ -61,11 +61,11 @@ export async function refreshPublishedPositioning(day: ScoreDay, previous: Score
         if (signal.date !== day.date) return;
         const rows = signals.get(code) ?? [];
         if (!signals.has(code)) signals.set(code, rows);
-        rows.push(signal);
+        rows.push({ ...signal, scoreSource: source });
       },
     });
     return { source, covered, signals };
   }
-  const updates = await Promise.all([read("short", shortSignals), read("lending", lendingSignals)]);
+  const updates = await Promise.all([read("flow", investorSignals), read("short", shortSignals), read("lending", lendingSignals)]);
   return applyPositioningUpdates(day, previous, updates, now);
 }

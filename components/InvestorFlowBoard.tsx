@@ -330,13 +330,16 @@ export function InvestorFlowBoard({ universe, view }: { universe: MinerviniUnive
   const indexFlow = flow && "prices" in flow ? flow : null;
   const stockFlow = flow && "rows" in flow ? flow : null;
   const flowDate = indexFlow?.points.at(-1)?.date ?? latestDataTime(stockFlow?.rows.map(row => row.points.at(-1)?.date) ?? []);
+  const quoteSource = board?.quoteSource === "NAVER_KRX_CLOSE" ? "네이버 증권 · KRX 정규장 종가"
+    : board?.quoteSource === "KRX_WEB" ? "KRX 정보데이터시스템 · 네이버 종가 대조"
+      : board?.quoteSource === "KRX_OPEN_API" ? "KRX Open API" : "확인 중";
   return <div className="space-y-5">
     <PageHeader title={view === "index" ? `${spec.market === "KOSPI" ? "코스피" : "코스닥"} 시장 수급` : `${spec.name} 종목 수급`} description={view === "index" ? `시장 전체의 투자자별 순매수 대금과 ${spec.market === "KOSPI" ? "코스피" : "코스닥"} 지수를 비교합니다.` : `${spec.name} 구성종목 전체의 투자자별 순매수 수량을 확인합니다.`} />
     <DataFreshness basis={flowDate} updatedAt={flow?.collectedAt}
       basisDetail={view === "index" ? "토스증권 시장 수급 거래일" : "토스증권 종목 수급 거래일"} />
     <div className="flex flex-wrap gap-2">{(["kospi200", "kosdaq150"] as const).flatMap(u => (["index", "stocks"] as const).map(v => <Link key={`${u}-${v}`} href={`/investor-flow/${u}${v === "stocks" ? "/stocks" : ""}`} aria-current={u === universe && v === view ? "page" : undefined} className={`rounded-lg border px-3 py-2 text-xs ${u === universe && v === view ? "border-rose-500/40 bg-rose-950 text-rose-100" : "border-white/10 text-zinc-400 hover:bg-white/5"}`}>{v === "index" ? `${u === "kospi200" ? "코스피" : "코스닥"} 시장` : `${minerviniUniverses[u].name} 종목`}</Link>))}<Link href="/investor-flow/pension" className="rounded-lg border border-white/10 px-3 py-2 text-xs text-zinc-400 hover:bg-white/5">국민연금 공시</Link></div>
     <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-white/10 px-4 py-3 text-xs text-zinc-400">
-      <div><p>현물 기준 {board?.equity ? `${board.asOf} · ${krxCloseDetail(board.asOf)}` : "미확인"}</p><p>시세 출처 {board?.quoteSource === "KRX_WEB" ? "KRX 정보데이터시스템 · 네이버 종가 대조" : board?.quoteSource === "KRX_OPEN_API" ? "KRX Open API" : "확인 중"} · 거래일 16:00 KST 수집</p></div>
+      <div><p>현물 기준 {board?.equity ? `${board.asOf} · ${krxCloseDetail(board.asOf)}` : "미확인"}</p><p>종가 출처 {quoteSource} · 거래일 16:00 KST 수집</p></div>
       <button type="button" disabled={loading} onClick={() => setRefresh(n => n + 1)} className="rounded-md bg-white/10 px-3 py-2 text-zinc-200 disabled:opacity-40">{loading ? "조회 중…" : "저장 자료 새로고침"}</button>
     </div>
     {loading && <div className={`${box} animate-pulse text-sm text-zinc-400`} role="status">{view === "index" ? "기준일 지수 종가를 불러오고 있습니다." : "저장된 구성종목 목록을 불러오고 있습니다."}</div>}
@@ -345,6 +348,6 @@ export function InvestorFlowBoard({ universe, view }: { universe: MinerviniUnive
     {board?.collectionError && <Notice>예약 수집 안내: {board.collectionError} · 다음 거래일 16:00에 다시 수집합니다.</Notice>}
     {board?.equityError && <Notice>현물 데이터 수신 불가: {board.equityError}</Notice>}
     {board && (view === "index" ? <TossMarketFlow key={refresh} board={board} universe={universe} data={indexFlow} failure={flowFailure} /> : <TossFlow key={refresh} board={board} universe={universe} data={stockFlow} failure={flowFailure} />)}
-    <p className="text-xs leading-relaxed text-zinc-500">5·20·60일은 거래일 기준입니다. 결측값은 —로 표시합니다. 수급 출처: 토스증권 · 종가·시총 출처: <a href="https://data.krx.co.kr/contents/MDC/MAIN/main/index.cmd" target="_blank" rel="noreferrer" className="underline">KRX 정보데이터시스템</a>.</p>
+    <p className="text-xs leading-relaxed text-zinc-500">5·20·60일은 거래일 기준입니다. 결측값은 —로 표시합니다. 투자자별 수급은 토스증권에서 제공합니다.</p>
   </div>;
 }

@@ -42,4 +42,15 @@ describe("게시된 공매도·대차잔고의 재계산", () => {
     expect(refreshed.coverage).toEqual(current.coverage);
     expect(refreshed.capturedAt).toBe(now.toISOString());
   });
+
+  it("회복된 투자자별 수급을 검증된 기존 종가에 결합한다", () => {
+    const current = day([price, lending], true);
+    const flow = { ...price, group: "flow", scoreSource: "flow", label: "외국인 순매수 확대" } satisfies Signal;
+    const refreshed = applyPositioningUpdates(current, previous, [
+      { source: "flow", covered: new Set([code]), signals: new Map([[code, [flow]]]) },
+    ], now);
+    expect(refreshed.prices).toBe(current.prices);
+    expect(refreshed.coverage.flow).toEqual([code]);
+    expect(refreshed.rows[0].signals).toEqual([price, lending, flow]);
+  });
 });
