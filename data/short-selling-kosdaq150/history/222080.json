@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "222080",
   "rows": [
-    {
-      "close": 7870,
-      "market_cap": 608916372930,
-      "listed_shares": 77371839,
-      "volume": 586928,
-      "trading_value": 4617964025,
-      "short_volume": 18495,
-      "short_value": 145519730,
-      "short_volume_ratio_pct": 3.151153122699888,
-      "short_value_ratio_pct": 3.1511663844111477,
-      "balance_quantity": 386206,
-      "balance_value": 3039441220,
-      "balance_ratio_pct": 0.5,
-      "lending_quantity": 4528667,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "씨아이에스",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 7770,
       "market_cap": 601179189030,
@@ -63,18 +36,18 @@
       "balance_value": 2948481900,
       "balance_ratio_pct": 0.49,
       "lending_quantity": 4339241,
-      "lending_change": -189426,
-      "return_pct": -1.2706480304955647,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.24482551073912048,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 7700,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0037468412764494327,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0037468412764494327
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012390813148437638,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012390813148437638
     },
     {
       "close": 7370,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021285522242789137,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021285522242789137
     },
     {
       "close": 7240,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15565611669124216,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15565611669124216
     },
     {
       "close": 6950,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0013376960059072655,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0013376960059072655
     },
     {
       "close": 6820,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012892287593164225,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012892287593164225
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008376432670806752,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008376432670806752
     },
     {
       "close": 6990,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01599031399525091,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01599031399525091
     },
     {
       "close": 6920,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0434253604854862,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0434253604854862
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -7.754759454534873e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -7.754759454534873e-05
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00036835107409040644,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00036835107409040644
     },
     {
       "close": 6650,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02824929623296145,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02824929623296145
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003140677579086624,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003140677579086624
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07511389253653386,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07511389253653386
     },
     {
       "close": 6990,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01318826091234564,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01318826091234564
     },
     {
       "close": 6710,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009588760065532371,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009588760065532371
     },
     {
       "close": 6600,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006844867678536115,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006844867678536115
     },
     {
       "close": 6630,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04439212049748488,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04439212049748488
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009444004555714385,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009444004555714385
     },
     {
       "close": 6830,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02587504737996469,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02587504737996469
     },
     {
       "close": 6680,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09691122890332231,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09691122890332231
     },
     {
       "close": 6690,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1634845463605951,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1634845463605951
     },
     {
       "close": 6610,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02107355881769852,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02107355881769852
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08097002838461678,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08097002838461678
     },
     {
       "close": 7310,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.032968067361045926,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.032968067361045926
     },
     {
       "close": 7110,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022435811561878474,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022435811561878474
     },
     {
       "close": 9240,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14606606416580067,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14606606416580067
     },
     {
       "close": 9120,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17318962781794547,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17318962781794547
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7815815260640244,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7815815260640244
     },
     {
       "close": 11310,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18247078242511466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18247078242511466
     },
     {
       "close": 11860,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10671195239394529,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10671195239394529
     },
     {
       "close": 12490,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09731964623459448,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09731964623459448
     },
     {
       "close": 13230,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06128844888900728,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06128844888900728
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.2961421273701403,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.2961421273701403
     },
     {
       "close": 12000,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14886682478879687,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14886682478879687
     },
     {
       "close": 13350,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.154697111438698,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.154697111438698
     },
     {
       "close": 12920,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022310442950696827,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022310442950696827
     },
     {
       "close": 12510,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07357198786499052,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07357198786499052
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21417740891488957,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21417740891488957
     },
     {
       "close": 13750,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029642568014959552,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029642568014959552
     },
     {
       "close": 13310,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2869790906740629,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2869790906740629
     },
     {
       "close": 12420,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07780608652716656,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07780608652716656
     },
     {
       "close": 12150,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03587480969658741,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03587480969658741
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1851074006396565,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1851074006396565
     },
     {
       "close": 13830,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.120473574467261,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.120473574467261
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12677542009076412,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12677542009076412
     },
     {
       "close": 15060,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.157813397716049,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.157813397716049
     },
     {
       "close": 14380,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20182173820421284,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20182173820421284
     },
     {
       "close": 13810,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14605924845229717,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14605924845229717
     },
     {
       "close": 14690,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024608313375121846,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024608313375121846
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013885750805321903,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013885750805321903
     },
     {
       "close": 11180,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14519163110769687,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14519163110769687
     },
     {
       "close": 12910,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0041689529846940425,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0041689529846940425
     },
     {
       "close": 15100,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.33684726965211387,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.33684726965211387
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19956490023046086,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19956490023046086
     },
     {
       "close": 14560,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024676546425176055,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024676546425176055
     },
     {
       "close": 14360,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08570950152537893,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08570950152537893
     },
     {
       "close": 13920,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2990423918768931,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2990423918768931
     },
     {
       "close": 13520,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02068351931325712,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02068351931325712
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.057097966173050185,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.057097966173050185
     },
     {
       "close": 12940,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1283598289039472,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1283598289039472
     },
     {
       "close": 12910,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04758744229601845,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04758744229601845
     },
     {
       "close": 12570,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0554651585749593,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0554651585749593
     },
     {
       "close": 12510,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.2393792945407762,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.2393792945407762
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011772927548192761,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011772927548192761
     },
     {
       "close": 11920,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.039408515366081094,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.039408515366081094
     },
     {
       "close": 12680,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11891852501584466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11891852501584466
     },
     {
       "close": 12000,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15610925071056694,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15610925071056694
     },
     {
       "close": 12220,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12789510906536763,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12789510906536763
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03430438493402635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03430438493402635
     },
     {
       "close": 11600,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3296985410569566,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3296985410569566
     },
     {
       "close": 12230,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20890293029028076,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20890293029028076
     },
     {
       "close": 11670,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0202030996496998,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0202030996496998
     },
     {
       "close": 11670,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02212389835637229,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02212389835637229
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12838752265616787,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12838752265616787
     },
     {
       "close": 11740,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07307263406454995,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07307263406454995
     },
     {
       "close": 12590,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012527618874040657,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012527618874040657
     },
     {
       "close": 11980,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07202995150021836,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07202995150021836
     },
     {
       "close": 11970,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03800198672812948,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03800198672812948
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09519267539540684,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09519267539540684
     },
     {
       "close": 12050,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02858698744502196,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02858698744502196
     },
     {
       "close": 12510,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007968614714830046,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007968614714830046
     },
     {
       "close": 12520,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12108360200515957,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12108360200515957
     },
     {
       "close": 12740,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003239901432941549,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003239901432941549
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06460774873340425,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06460774873340425
     },
     {
       "close": 16310,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0958766545868056,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0958766545868056
     },
     {
       "close": 16930,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3856614099351629,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3856614099351629
     },
     {
       "close": 16100,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.036310038202037785,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.036310038202037785
     },
     {
       "close": 16490,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03237715785149485,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03237715785149485
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07929401622090079,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07929401622090079
     },
     {
       "close": 18200,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4151946543066313,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4151946543066313
     },
     {
       "close": 18650,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14384776659708937,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14384776659708937
     },
     {
       "close": 17170,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.8036575504411512,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.8036575504411512
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19196544557695858,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19196544557695858
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005317552510573907,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005317552510573907
     },
     {
       "close": 16300,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5730884221556597,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5730884221556597
     },
     {
       "close": 16630,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001491383199290554,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001491383199290554
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12538418545483795,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12538418545483795
     },
     {
       "close": 15120,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015223679709309873,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015223679709309873
     },
     {
       "close": 14430,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08124695680686835,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08124695680686835
     },
     {
       "close": 14720,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11027107381030306,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11027107381030306
     },
     {
       "close": 13570,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2296048719066398,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2296048719066398
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.43775311087107266,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.43775311087107266
     },
     {
       "close": 12750,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005896106337884898,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005896106337884898
     },
     {
       "close": 12240,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04805853792196631,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04805853792196631
     },
     {
       "close": 12940,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0032476154839723623,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0032476154839723623
     },
     {
       "close": 13560,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016861629878185878,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016861629878185878
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10835927482983317,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10835927482983317
     },
     {
       "close": 12570,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.32841029453481085,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.32841029453481085
     },
     {
       "close": 12370,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06037273471748779,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06037273471748779
     },
     {
       "close": 12060,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029894519094744797,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029894519094744797
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010791957392107683,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010791957392107683
     },
     {
       "close": 11050,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06156841262726384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06156841262726384
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09851357436417192,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09851357436417192
     },
     {
       "close": 10580,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11382725133550795,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11382725133550795
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05393664480744597,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05393664480744597
     },
     {
       "close": 10280,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04878880141954996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04878880141954996
     },
     {
       "close": 10200,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.25378199351238023,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.25378199351238023
     },
     {
       "close": 10300,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03997935514236127,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03997935514236127
     },
     {
       "close": 10730,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017275617283506187,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017275617283506187
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.33962781040878504,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.33962781040878504
     },
     {
       "close": 10840,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.38750892515704266,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.38750892515704266
     },
     {
       "close": 10830,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.38406460137178455,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.38406460137178455
     },
     {
       "close": 10300,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.37150741196879244,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.37150741196879244
     },
     {
       "close": 10060,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09660306105887384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09660306105887384
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05755453474089737,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05755453474089737
     },
     {
       "close": 9120,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13066959608611678,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13066959608611678
     },
     {
       "close": 9210,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "씨아이에스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012008206104632565,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012008206104632565
     },
     {
       "close": 8920,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0318204605021045,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0318204605021045
     },
     {
       "close": 8300,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04143473943684136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04143473943684136
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3471232966603919,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3471232966603919
     },
     {
       "close": 8890,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.21794508377356564,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.21794508377356564
     },
     {
       "close": 8790,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08757247865213517,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08757247865213517
     },
     {
       "close": 8360,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006778079505741209,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006778079505741209
     },
     {
       "close": 8280,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03860882540922012,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03860882540922012
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20801067172105006,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20801067172105006
     },
     {
       "close": 7820,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00653380122309879,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00653380122309879
     },
     {
       "close": 7340,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19113489941597434,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19113489941597434
     },
     {
       "close": 7490,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009953697180092647,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009953697180092647
     },
     {
       "close": 7960,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.054259349275568323,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.054259349275568323
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03337998448550057,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03337998448550057
     },
     {
       "close": 7260,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023894273067943922,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023894273067943922
     },
     {
       "close": 7600,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004614288191598102,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004614288191598102
     },
     {
       "close": 7260,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07068127824499786,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07068127824499786
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014080714481577713,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014080714481577713
     },
     {
       "close": 6870,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009553852201662162,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009553852201662162
     },
     {
       "close": 6980,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001127537125670531,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001127537125670531
     },
     {
       "close": 7480,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09156835708609642,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09156835708609642
     },
     {
       "close": 6940,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.058431365208066466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.058431365208066466
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01811387749552122,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01811387749552122
     },
     {
       "close": 6490,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2918392642728972,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2918392642728972
     },
     {
       "close": 5950,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012847751991819402,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012847751991819402
     },
     {
       "close": 5940,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0002147077536909677,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0002147077536909677
     },
     {
       "close": 6640,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008147323563710554,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008147323563710554
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0032463298088005596,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0032463298088005596
     },
     {
       "close": 7250,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011442509029039597,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011442509029039597
     },
     {
       "close": 7480,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0066790825175124385,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0066790825175124385
     },
     {
       "close": 7550,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 7570,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02372456394526603,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02372456394526603
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0332244177897125,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0332244177897125
     },
     {
       "close": 7910,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013234740218531866,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013234740218531866
     },
     {
       "close": 8040,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13004861497813633,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13004861497813633
     },
     {
       "close": 8210,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03443423812637837,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03443423812637837
     },
     {
       "close": 8420,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0031679036233206253,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0031679036233206253
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003062478259232845,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003062478259232845
     },
     {
       "close": 7830,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13652841784401942,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13652841784401942
     },
     {
       "close": 7940,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.061052856883371164,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.061052856883371164
     },
     {
       "close": 7490,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021712482301395587,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021712482301395587
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006819221111238879,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006819221111238879
     },
     {
       "close": 7880,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010278972998558605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010278972998558605
     },
     {
       "close": 7820,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06892504596031604,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06892504596031604
     },
     {
       "close": 8150,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016198221489535942,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016198221489535942
     },
     {
       "close": 7960,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06645912098079942,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06645912098079942
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01539724585750317,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01539724585750317
     },
     {
       "close": 7950,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01776803087430643,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01776803087430643
     },
     {
       "close": 7610,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16070296809941623,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16070296809941623
     },
     {
       "close": 7540,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03079449171500634,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03079449171500634
     },
     {
       "close": 7550,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.035537347423784664,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.035537347423784664
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04089732721502804,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04089732721502804
     },
     {
       "close": 7430,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01007840767175746,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01007840767175746
     },
     {
       "close": 7780,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0940651382697363,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0940651382697363
     },
     {
       "close": 7750,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09515281946508096,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09515281946508096
     },
     {
       "close": 7500,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15196551963184846,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15196551963184846
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021036217161027628,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021036217161027628
     },
     {
       "close": 7570,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02309844013659836,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02309844013659836
     },
     {
       "close": 7530,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.8909240384023974,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.8909240384023974
     },
     {
       "close": 7640,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6037234901493626,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6037234901493626
     },
     {
       "close": 7730,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.32819944380663524,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.32819944380663524
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02587678418286292,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02587678418286292
     },
     {
       "close": 7630,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004714570854998674,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004714570854998674
     },
     {
       "close": 7460,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04460521441050559,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04460521441050559
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.144344037213405,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.144344037213405
     },
     {
       "close": 7500,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15015786034029455,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15015786034029455
     },
     {
       "close": 7870,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015236536461027893,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015236536461027893
     },
     {
       "close": 8050,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04362295857924871,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04362295857924871
     },
     {
       "close": 8350,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0011751071070272125,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0011751071070272125
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004839281346663488,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004839281346663488
     },
     {
       "close": 8460,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1679297482401164,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1679297482401164
     },
     {
       "close": 8680,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01976597009128705,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01976597009128705
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05455634024025463,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05455634024025463
     },
     {
       "close": 8380,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04469135464701634,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04469135464701634
     },
     {
       "close": 8450,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.057803955724226995,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.057803955724226995
     },
     {
       "close": 7810,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04696185700041903,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04696185700041903
     },
     {
       "close": 8000,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.27050734182235503,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.27050734182235503
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0386576810657486,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0386576810657486
     },
     {
       "close": 8150,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14429003885618932,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14429003885618932
     },
     {
       "close": 8130,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08674707519183816,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08674707519183816
     },
     {
       "close": 7700,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.47491940873753075,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.47491940873753075
     },
     {
       "close": 7340,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05316138267884925,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05316138267884925
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009520424647195304,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009520424647195304
     },
     {
       "close": 7250,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.24889514218436004,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.24889514218436004
     },
     {
       "close": 7460,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.269870932612313,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.269870932612313
     },
     {
       "close": 7170,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08152466264397762,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08152466264397762
     },
     {
       "close": 7080,
@@ -9255,15 +9228,15 @@
       "short_value": 209067800,
       "short_volume_ratio_pct": 8.212163230096309,
       "short_value_ratio_pct": 8.164906461277893,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 1022694,
+      "balance_value": 7516800900,
+      "balance_ratio_pct": 1.31,
       "lending_quantity": 6898831,
       "lending_change": -141735,
       "return_pct": -1.0767160161507405,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "SFA넥셀",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:28+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.17836557360963487
+    },
+    {
+      "close": 7030,
+      "market_cap": 546794412320,
+      "listed_shares": 77780144,
+      "volume": 534219,
+      "trading_value": 3801074030,
+      "short_volume": 14464,
+      "short_value": 102905210,
+      "short_volume_ratio_pct": 2.707503851416741,
+      "short_value_ratio_pct": 2.7072666616808827,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -5.256064690026946,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "SFA넥셀",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

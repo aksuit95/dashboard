@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "060280",
   "rows": [
-    {
-      "close": 14270,
-      "market_cap": 586354157300,
-      "listed_shares": 41089990,
-      "volume": 2904249,
-      "trading_value": 40777411085,
-      "short_volume": 119151,
-      "short_value": 1667018585,
-      "short_volume_ratio_pct": 4.102644091467364,
-      "short_value_ratio_pct": 4.088093237516038,
-      "balance_quantity": 782238,
-      "balance_value": 11162536260,
-      "balance_ratio_pct": 1.9,
-      "lending_quantity": 2540197,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "큐렉소",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 13930,
       "market_cap": 572383560700,
@@ -63,18 +36,18 @@
       "balance_value": 11761795500,
       "balance_ratio_pct": 2.05,
       "lending_quantity": 2629952,
-      "lending_change": 89755,
-      "return_pct": -2.382620882971267,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21843519553059032,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 13610,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05678511968486728,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05678511968486728
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.037376499726575745,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.037376499726575745
     },
     {
       "close": 12830,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4940375989383302,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4940375989383302
     },
     {
       "close": 12300,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020477006687030102,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020477006687030102
     },
     {
       "close": 12050,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03412023220253886,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03412023220253886
     },
     {
       "close": 12490,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020666833941794582,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020666833941794582
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005366270471226691,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005366270471226691
     },
     {
       "close": 13730,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00548795460889623,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00548795460889623
     },
     {
       "close": 13240,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03874422943398136,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03874422943398136
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11797763883612529,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11797763883612529
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0013239234178445895,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0013239234178445895
     },
     {
       "close": 12960,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04509370773757793,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04509370773757793
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01942808942031867,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01942808942031867
     },
     {
       "close": 12730,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19794115306428647,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19794115306428647
     },
     {
       "close": 12580,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.045305438137122934,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.045305438137122934
     },
     {
       "close": 12250,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011484548913251135,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011484548913251135
     },
     {
       "close": 12530,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007459237639142769,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007459237639142769
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04978341440336198,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04978341440336198
     },
     {
       "close": 13500,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05247750121136559,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05247750121136559
     },
     {
       "close": 13150,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06292773495442563,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06292773495442563
     },
     {
       "close": 14190,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05251400645266645,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05251400645266645
     },
     {
       "close": 13780,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025694822510299958,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025694822510299958
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013158922647583997,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013158922647583997
     },
     {
       "close": 14930,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009143346104489195,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009143346104489195
     },
     {
       "close": 17060,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.037376499726575745,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.037376499726575745
     },
     {
       "close": 18660,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01695060037736685,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01695060037736685
     },
     {
       "close": 18150,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09034560485412628,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09034560485412628
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03994160134864964,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03994160134864964
     },
     {
       "close": 18300,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0327646709089002,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0327646709089002
     },
     {
       "close": 18920,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06697251569056113,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06697251569056113
     },
     {
       "close": 19250,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020484307735290273,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020484307735290273
     },
     {
       "close": 19830,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012312001049404005,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012312001049404005
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0015161843553624617,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0015161843553624617
     },
     {
       "close": 19790,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028715022807257923,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028715022807257923
     },
     {
       "close": 20350,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16555613666491523,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16555613666491523
     },
     {
       "close": 19650,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0008469215981799947,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0008469215981799947
     },
     {
       "close": 18300,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07986373323527214,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07986373323527214
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12824778005543444,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12824778005543444
     },
     {
       "close": 19060,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02330007868096342,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02330007868096342
     },
     {
       "close": 18770,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02722804264493615,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02722804264493615
     },
     {
       "close": 17500,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028474088214672233,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028474088214672233
     },
     {
       "close": 17440,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018230717505650404,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018230717505650404
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003027501345218142,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003027501345218142
     },
     {
       "close": 17430,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0073253850877062765,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0073253850877062765
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.031248486553537735,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.031248486553537735
     },
     {
       "close": 17600,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13894381575658693,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13894381575658693
     },
     {
       "close": 17530,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08121686084615742,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08121686084615742
     },
     {
       "close": 17170,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007228037777570645,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007228037777570645
     },
     {
       "close": 16990,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008517889636867762,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008517889636867762
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0006570943434155131,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0006570943434155131
     },
     {
       "close": 13560,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0036724272748667013,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0036724272748667013
     },
     {
       "close": 15380,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0015770264241972314,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0015770264241972314
     },
     {
       "close": 16190,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2466002060355819,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2466002060355819
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004546119383333994,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004546119383333994
     },
     {
       "close": 15650,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.046819188809732,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.046819188809732
     },
     {
       "close": 15630,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17547582756773608,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17547582756773608
     },
     {
       "close": 15100,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0012971529075572906,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0012971529075572906
     },
     {
       "close": 15100,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00903383038058661,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00903383038058661
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018729622470095516,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018729622470095516
     },
     {
       "close": 15170,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05920906770724452,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05920906770724452
     },
     {
       "close": 16350,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.43923349701472303,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.43923349701472303
     },
     {
       "close": 15520,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006704795985591625,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006704795985591625
     },
     {
       "close": 15230,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14663912062280862,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14663912062280862
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0007568753363045355,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0007568753363045355
     },
     {
       "close": 14930,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0009321004945486722,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0009321004945486722
     },
     {
       "close": 15000,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012720859751973656,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012720859751973656
     },
     {
       "close": 17260,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.041813103386007154,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.041813103386007154
     },
     {
       "close": 17460,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030659535327217165,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030659535327217165
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13325629916191267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13325629916191267
     },
     {
       "close": 14610,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1481553049781711,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1481553049781711
     },
     {
       "close": 15920,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -2.4336827533907893e-06,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -2.4336827533907893e-06
     },
     {
       "close": 15230,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18262090039721482,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18262090039721482
     },
     {
       "close": 14950,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.046786471768276085,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.046786471768276085
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001628704363255363,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001628704363255363
     },
     {
       "close": 14470,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04562795884322242,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04562795884322242
     },
     {
       "close": 15480,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0045976966921062856,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0045976966921062856
     },
     {
       "close": 14840,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0011730549282970176,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0011730549282970176
     },
     {
       "close": 14700,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011565739912878858,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011565739912878858
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013662212047128693,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013662212047128693
     },
     {
       "close": 14890,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010715032723142798,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010715032723142798
     },
     {
       "close": 15590,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0009306882075744931,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0009306882075744931
     },
     {
       "close": 15580,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03896045035614578,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03896045035614578
     },
     {
       "close": 15990,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018667084830048822,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018667084830048822
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0018444107446984098,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0018444107446984098
     },
     {
       "close": 15810,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11126086681488198,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11126086681488198
     },
     {
       "close": 15770,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004214757273364698,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004214757273364698
     },
     {
       "close": 15570,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002266128838755602,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002266128838755602
     },
     {
       "close": 16920,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5882531152000531,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5882531152000531
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009331118747817184,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009331118747817184
     },
     {
       "close": 16780,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08479926824639679,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08479926824639679
     },
     {
       "close": 16890,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021522164800160153,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021522164800160153
     },
     {
       "close": 16480,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023575010924679937,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023575010924679937
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0152279010629962,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0152279010629962
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005259357839678777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005259357839678777
     },
     {
       "close": 15070,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003635500810837864,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003635500810837864
     },
     {
       "close": 15810,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0038972568692181905,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0038972568692181905
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02959540026742744,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02959540026742744
     },
     {
       "close": 14770,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009825546858091134,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009825546858091134
     },
     {
       "close": 14940,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009806157520433333,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009806157520433333
     },
     {
       "close": 13830,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.055106921290680344,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.055106921290680344
     },
     {
       "close": 13500,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012111065034504537,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012111065034504537
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0013136276263160816,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0013136276263160816
     },
     {
       "close": 12810,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02688089299533517,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02688089299533517
     },
     {
       "close": 12400,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0873053401386677,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0873053401386677
     },
     {
       "close": 13020,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09657344353909703,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09657344353909703
     },
     {
       "close": 13090,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14070599971546147,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14070599971546147
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00329618740182633,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00329618740182633
     },
     {
       "close": 12290,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0157271765076846,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0157271765076846
     },
     {
       "close": 12220,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01888521487869909,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01888521487869909
     },
     {
       "close": 11530,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016190096944264622,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016190096944264622
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06650542816626066,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06650542816626066
     },
     {
       "close": 11440,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004074184575345633,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004074184575345633
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009668008489621493,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009668008489621493
     },
     {
       "close": 10900,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04198276336355566,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04198276336355566
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01231465307991146,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01231465307991146
     },
     {
       "close": 10440,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001829868741455058,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001829868741455058
     },
     {
       "close": 10090,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03685670722027427,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03685670722027427
     },
     {
       "close": 10570,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03643256545900985,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03643256545900985
     },
     {
       "close": 11000,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00769756705014737,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00769756705014737
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008836690637543235,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008836690637543235
     },
     {
       "close": 10770,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0010906502432513592,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0010906502432513592
     },
     {
       "close": 10790,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02982080131769939,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02982080131769939
     },
     {
       "close": 10300,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11041743062676761,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11041743062676761
     },
     {
       "close": 9970,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009963695888902974,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009963695888902974
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.052084608283270474,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.052084608283270474
     },
     {
       "close": 9230,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02940635422526387,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02940635422526387
     },
     {
       "close": 9300,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018928840888429145,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018928840888429145
     },
     {
       "close": 8980,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09389529127511313,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09389529127511313
     },
     {
       "close": 8580,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03255227426024224,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03255227426024224
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -5.332067855895535e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -5.332067855895535e-05
     },
     {
       "close": 9100,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10159043465805327,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10159043465805327
     },
     {
       "close": 9140,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005906476984007917,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005906476984007917
     },
     {
       "close": 8680,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030147996390674794,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030147996390674794
     },
     {
       "close": 8830,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010797437408188457,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010797437408188457
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0062167063865327474,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0062167063865327474
     },
     {
       "close": 8500,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030487309799686328,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030487309799686328
     },
     {
       "close": 8140,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009333542415024411,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009333542415024411
     },
     {
       "close": 8160,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0009355355419889437,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0009355355419889437
     },
     {
       "close": 8710,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.24228431603747863,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.24228431603747863
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01579988652390136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01579988652390136
     },
     {
       "close": 8030,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.036037507704232134,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.036037507704232134
     },
     {
       "close": 8400,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 8100,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1254441673115641,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1254441673115641
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005460522217878472,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005460522217878472
     },
     {
       "close": 7810,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06502456750264604,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06502456750264604
     },
     {
       "close": 8000,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009985508893768,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009985508893768
     },
     {
       "close": 8430,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14735896619929476,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14735896619929476
     },
     {
       "close": 8100,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10861664589179926,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10861664589179926
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09654678319981755,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09654678319981755
     },
     {
       "close": 7770,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00010906502432513591,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00010906502432513591
     },
     {
       "close": 7430,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014542003243351457,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014542003243351457
     },
     {
       "close": 7260,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012094099364053961,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012094099364053961
     },
     {
       "close": 8250,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01785757998283559,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01785757998283559
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0034900807784043492,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0034900807784043492
     },
     {
       "close": 8950,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06743369270662793,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06743369270662793
     },
     {
       "close": 9060,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014539579576144232,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014539579576144232
     },
     {
       "close": 9160,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006539054125093705,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006539054125093705
     },
     {
       "close": 8780,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011638449929095615,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011638449929095615
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 9250,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014542003243351457,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014542003243351457
     },
     {
       "close": 9380,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0011245815841525128,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0011245815841525128
     },
     {
       "close": 9530,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17222579174542577,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17222579174542577
     },
     {
       "close": 9670,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6187622380046045,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6187622380046045
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02771463451462065,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02771463451462065
     },
     {
       "close": 8980,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028024863917145485,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028024863917145485
     },
     {
       "close": 9010,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0159962035676866,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0159962035676866
     },
     {
       "close": 8660,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0015414523437952544,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0015414523437952544
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002862350971733012,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002862350971733012
     },
     {
       "close": 8890,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0006665084819869418,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0006665084819869418
     },
     {
       "close": 8850,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 8860,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0031362253661494643,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0031362253661494643
     },
     {
       "close": 8900,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01187112198098924,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01187112198098924
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019459624006811477,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019459624006811477
     },
     {
       "close": 8510,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01177902262711468,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01177902262711468
     },
     {
       "close": 8330,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07593106993515963,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07593106993515963
     },
     {
       "close": 8150,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0019825597755102485,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0019825597755102485
     },
     {
       "close": 8130,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.039462149468041406,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.039462149468041406
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0038293941874158834,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0038293941874158834
     },
     {
       "close": 8090,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00423899394543695,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00423899394543695
     },
     {
       "close": 7970,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5341714051380291,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5341714051380291
     },
     {
       "close": 8170,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.25854469933075275,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.25854469933075275
     },
     {
       "close": 8020,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0028187249620029576,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0028187249620029576
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007663635709246217,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007663635709246217
     },
     {
       "close": 7970,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04430463654807744,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04430463654807744
     },
     {
       "close": 7800,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14842537977047388,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14842537977047388
     },
     {
       "close": 7820,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12426384138164544,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12426384138164544
     },
     {
       "close": 8030,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007818750410508633,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007818750410508633
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0013499826344244602,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0013499826344244602
     },
     {
       "close": 7930,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007818750410508633,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007818750410508633
     },
     {
       "close": 7750,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010981636115937575,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010981636115937575
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004512868339853402,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004512868339853402
     },
     {
       "close": 8130,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026270128859114405,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026270128859114405
     },
     {
       "close": 8150,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14156640157402645,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14156640157402645
     },
     {
       "close": 8640,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05040500690866338,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05040500690866338
     },
     {
       "close": 8780,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020596323927000115,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020596323927000115
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018497428125543055,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018497428125543055
     },
     {
       "close": 8680,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.034137352613767546,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.034137352613767546
     },
     {
       "close": 8620,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.050162640187940845,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.050162640187940845
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00677657351140178,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00677657351140178
     },
     {
       "close": 7660,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0371572419539702,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0371572419539702
     },
     {
       "close": 7750,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014401430545332394,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014401430545332394
     },
     {
       "close": 7240,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029745667634275403,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029745667634275403
     },
     {
       "close": 7620,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015271527072726254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015271527072726254
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07745070927408987,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07745070927408987
     },
     {
       "close": 7690,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.26578176961152733,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.26578176961152733
     },
     {
       "close": 7530,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.000559867124869031,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.000559867124869031
     },
     {
       "close": 7320,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20805728773704374,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20805728773704374
     },
     {
       "close": 7200,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004464394995708897,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004464394995708897
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0002447903879297495,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0002447903879297495
     },
     {
       "close": 7260,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.31764582417894033,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.31764582417894033
     },
     {
       "close": 7310,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3258232773361183,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3258232773361183
     },
     {
       "close": 7170,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1078531907215233,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1078531907215233
     },
     {
       "close": 7070,
@@ -9255,15 +9228,15 @@
       "short_value": 126829020,
       "short_volume_ratio_pct": 8.930526512419508,
       "short_value_ratio_pct": 8.924331362104313,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 363770,
+      "balance_value": 2673709500,
+      "balance_ratio_pct": 0.88,
       "lending_quantity": 3223745,
       "lending_change": -54758,
       "return_pct": 0.5471956224350123,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "큐렉소",
       "lending_published_at": null,
@@ -9298,6 +9271,28 @@
       "lending_updated_at": "2026-12-10T19:00:31+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.4621933364178538
+    },
+    {
+      "close": null,
+      "market_cap": null,
+      "listed_shares": null,
+      "volume": null,
+      "trading_value": null,
+      "short_volume": null,
+      "short_value": null,
+      "short_volume_ratio_pct": null,
+      "short_value_ratio_pct": null,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": null,
+      "date": "2026-12-11",
+      "session_status": "no_observation",
+      "balance_status": "unavailable",
+      "lending_status": "unavailable",
+      "lending_published_at": null
     }
   ]
 }

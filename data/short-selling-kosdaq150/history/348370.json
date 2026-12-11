@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "348370",
   "rows": [
-    {
-      "close": 70100,
-      "market_cap": 1525897894500,
-      "listed_shares": 21767445,
-      "volume": 295371,
-      "trading_value": 20654207900,
-      "short_volume": 8346,
-      "short_value": 583234300,
-      "short_volume_ratio_pct": 2.8255989924535587,
-      "short_value_ratio_pct": 2.8238037634936366,
-      "balance_quantity": 1388022,
-      "balance_value": 97300342200,
-      "balance_ratio_pct": 6.38,
-      "lending_quantity": 3481762,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "엔켐",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 68100,
       "market_cap": 1482363004500,
@@ -63,18 +36,18 @@
       "balance_value": 93827975700,
       "balance_ratio_pct": 6.33,
       "lending_quantity": 3520333,
-      "lending_change": 38571,
-      "return_pct": -2.853067047075612,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17719580777624566,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 68800,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.025179804060605184,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.025179804060605184
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13711760842855006,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13711760842855006
     },
     {
       "close": 66400,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12536152038054993,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12536152038054993
     },
     {
       "close": 65100,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03755608432684681,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03755608432684681
     },
     {
       "close": 61600,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18607144752174634,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18607144752174634
     },
     {
       "close": 62700,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4066347704105833,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4066347704105833
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0737982799543079,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0737982799543079
     },
     {
       "close": 64200,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03469401209007304,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03469401209007304
     },
     {
       "close": 71000,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23311417577947252,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23311417577947252
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01732862997931085,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01732862997931085
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07886088606173118,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07886088606173118
     },
     {
       "close": 62900,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.160505746080902,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.160505746080902
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13785724507400846,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13785724507400846
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2602969710041762,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2602969710041762
     },
     {
       "close": 65400,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08474122709394695,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08474122709394695
     },
     {
       "close": 63700,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01105320353399308,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01105320353399308
     },
     {
       "close": 62200,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013795831343549968,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013795831343549968
     },
     {
       "close": 62200,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03296206789542824,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03296206789542824
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20130980002476176,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20130980002476176
     },
     {
       "close": 66500,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03940747294870849,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03940747294870849
     },
     {
       "close": 64000,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.051111810013447966,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.051111810013447966
     },
     {
       "close": 64700,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04234756250487411,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04234756250487411
     },
     {
       "close": 62900,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.038832710240339005,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.038832710240339005
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05743213680683727,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05743213680683727
     },
     {
       "close": 63100,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06695610498717261,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06695610498717261
     },
     {
       "close": 60600,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4811045569693479,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4811045569693479
     },
     {
       "close": 65200,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010036550802246722,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010036550802246722
     },
     {
       "close": 64800,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0014507918852312864,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0014507918852312864
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1573125219907098,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1573125219907098
     },
     {
       "close": 76100,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05339554865928523,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05339554865928523
     },
     {
       "close": 88500,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5183308698856611,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5183308698856611
     },
     {
       "close": 89200,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.49734701880116444,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.49734701880116444
     },
     {
       "close": 96100,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009185297519429628,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009185297519429628
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4959648763742249,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4959648763742249
     },
     {
       "close": 84400,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14810434131851627,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14810434131851627
     },
     {
       "close": 84400,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.9690145635706798,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.9690145635706798
     },
     {
       "close": 78600,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19269445279425262,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19269445279425262
     },
     {
       "close": 75300,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13157355176187463,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13157355176187463
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05199509971013453,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05199509971013453
     },
     {
       "close": 79400,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029624526856535185,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029624526856535185
     },
     {
       "close": 77500,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.28891808372102734,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.28891808372102734
     },
     {
       "close": 79600,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.039821258794795714,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.039821258794795714
     },
     {
       "close": 75500,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11292377192308807,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11292377192308807
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07963794095945756,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07963794095945756
     },
     {
       "close": 80300,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06847554006295063,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06847554006295063
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.34102759442526176,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.34102759442526176
     },
     {
       "close": 76800,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1532942263339481,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1532942263339481
     },
     {
       "close": 79000,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07648216018699655,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07648216018699655
     },
     {
       "close": 77800,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18574238902556306,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18574238902556306
     },
     {
       "close": 76000,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.36201008151525044,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.36201008151525044
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23692218042889157,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23692218042889157
     },
     {
       "close": 55200,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005211995878598285,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005211995878598285
     },
     {
       "close": 59800,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7202640574192168,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7202640574192168
     },
     {
       "close": 64000,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12299306211238632,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12299306211238632
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04816760464336804,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04816760464336804
     },
     {
       "close": 60600,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.055720891139935606,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.055720891139935606
     },
     {
       "close": 58500,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5834697032430116,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5834697032430116
     },
     {
       "close": 57400,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08003745334761658,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08003745334761658
     },
     {
       "close": 57300,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12345858188438023,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12345858188438023
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19731192453541127,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19731192453541127
     },
     {
       "close": 55800,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22645711339769553,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22645711339769553
     },
     {
       "close": 56000,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10484691884329107,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10484691884329107
     },
     {
       "close": 53100,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03495962209287466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03495962209287466
     },
     {
       "close": 49050,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5003379125874355,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5003379125874355
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07789697518031133,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07789697518031133
     },
     {
       "close": 29950,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02758432845030476,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02758432845030476
     },
     {
       "close": 38900,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.37133873263246137,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.37133873263246137
     },
     {
       "close": 45000,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1792524957336482,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1792524957336482
     },
     {
       "close": 42700,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10046099236401529,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10046099236401529
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07566065470700734,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07566065470700734
     },
     {
       "close": 40950,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.162525731377201,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.162525731377201
     },
     {
       "close": 39350,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11071611910588074,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11071611910588074
     },
     {
       "close": 35600,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0480535066600362,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0480535066600362
     },
     {
       "close": 34900,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04011685093947367,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04011685093947367
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06836294769310307,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06836294769310307
     },
     {
       "close": 35250,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1755237736383638,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1755237736383638
     },
     {
       "close": 37150,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11316237986851532,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11316237986851532
     },
     {
       "close": 37050,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006015245681254414,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006015245681254414
     },
     {
       "close": 37200,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.29889564105541183,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.29889564105541183
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07799281748631007,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07799281748631007
     },
     {
       "close": 38500,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06610380762313273,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06610380762313273
     },
     {
       "close": 39150,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04877460591469341,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04877460591469341
     },
     {
       "close": 43100,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13861535799018138,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13861535799018138
     },
     {
       "close": 41800,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10853000174524274,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10853000174524274
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22718277657168603,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22718277657168603
     },
     {
       "close": 49250,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2762449094043757,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2762449094043757
     },
     {
       "close": 53300,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10858476877724205,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10858476877724205
     },
     {
       "close": 49450,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.28001925791313975,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.28001925791313975
     },
     {
       "close": 50600,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.46113382446884077,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.46113382446884077
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3113551266252515,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3113551266252515
     },
     {
       "close": 47600,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2133495273354339,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2133495273354339
     },
     {
       "close": 47100,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2270549764677484,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2270549764677484
     },
     {
       "close": 44300,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6615081297319569,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6615081297319569
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4598833106285964,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4598833106285964
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0274976127280037,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0274976127280037
     },
     {
       "close": 43150,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1429967140238692,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1429967140238692
     },
     {
       "close": 42600,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.035320170108219195,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.035320170108219195
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007137969511468513,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007137969511468513
     },
     {
       "close": 39250,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003988865315232405,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003988865315232405
     },
     {
       "close": 37950,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07090504752568721,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07090504752568721
     },
     {
       "close": 39400,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07656430724066225,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07656430724066225
     },
     {
       "close": 37050,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06102872653923079,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06102872653923079
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15898868663779867,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15898868663779867
     },
     {
       "close": 33700,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07546896665066709,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07546896665066709
     },
     {
       "close": 32650,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10395694982879142,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10395694982879142
     },
     {
       "close": 34800,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011058376039826219,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011058376039826219
     },
     {
       "close": 38650,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005061386309602673,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005061386309602673
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15668390747968383,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15668390747968383
     },
     {
       "close": 34900,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0046551975074794645,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0046551975074794645
     },
     {
       "close": 35350,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06455207210371525,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06455207210371525
     },
     {
       "close": 35100,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1920999198895276,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1920999198895276
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1490484707835925,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1490484707835925
     },
     {
       "close": 34650,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08215054424963762,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08215054424963762
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03923144879832694,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03923144879832694
     },
     {
       "close": 33050,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014225735912562246,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014225735912562246
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08053035296026975,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08053035296026975
     },
     {
       "close": 31550,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.462000969102587,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.462000969102587
     },
     {
       "close": 30650,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.055456181287630364,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.055456181287630364
     },
     {
       "close": 34900,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001442198443493638,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001442198443493638
     },
     {
       "close": 34950,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09665467922882363,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09665467922882363
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3598969704385374,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3598969704385374
     },
     {
       "close": 36700,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11840631777847768,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11840631777847768
     },
     {
       "close": 35700,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05096528486865018,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05096528486865018
     },
     {
       "close": 31400,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016927576034550328,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016927576034550328
     },
     {
       "close": 31100,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03261376606710613,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03261376606710613
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3618457639049038,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3618457639049038
     },
     {
       "close": 27800,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030852093284863904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030852093284863904
     },
     {
       "close": 28050,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.28713440782898336,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.28713440782898336
     },
     {
       "close": 26250,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10428555200578996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10428555200578996
     },
     {
       "close": 24000,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06570217972321017,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06570217972321017
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5019261336079108,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5019261336079108
     },
     {
       "close": 27450,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3567706858379262,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3567706858379262
     },
     {
       "close": 25500,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026210587534759376,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026210587534759376
     },
     {
       "close": 23950,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003495962049734579,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003495962049734579
     },
     {
       "close": 24100,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.48969939427208986,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.48969939427208986
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06083247801685665,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06083247801685665
     },
     {
       "close": 23500,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02811830572900096,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02811830572900096
     },
     {
       "close": 21900,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11102189663426025,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11102189663426025
     },
     {
       "close": 22350,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011806858776322917,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:06+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011806858776322917
     },
     {
       "close": 23100,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23875230118507182,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23875230118507182
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08428645840012819,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08428645840012819
     },
     {
       "close": 19940,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.27124284143580346,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.27124284143580346
     },
     {
       "close": 21400,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.289717586053722,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.289717586053722
     },
     {
       "close": 23450,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3529871968833179,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3529871968833179
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06905666028007038,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06905666028007038
     },
     {
       "close": 19770,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0587604587341158,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0587604587341158
     },
     {
       "close": 18650,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0008580167954962151,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0008580167954962151
     },
     {
       "close": 19970,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008593859712337091,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008593859712337091
     },
     {
       "close": 18150,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01581854368718022,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01581854368718022
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003683082733858753,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003683082733858753
     },
     {
       "close": 16470,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16331528196827957,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16331528196827957
     },
     {
       "close": 14790,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13296978370628845,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13296978370628845
     },
     {
       "close": 14910,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09955276787318584,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09955276787318584
     },
     {
       "close": 17430,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14557076441035785,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14557076441035785
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.21733839265066626,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.21733839265066626
     },
     {
       "close": 20550,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0924239261999673,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0924239261999673
     },
     {
       "close": 21150,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022153263432652278,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022153263432652278
     },
     {
       "close": 20950,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.025703992511886615,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.025703992511886615
     },
     {
       "close": 24850,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.048697017063535186,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.048697017063535186
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023102557556266046,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023102557556266046
     },
     {
       "close": 25550,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.060905497943178656,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.060905497943178656
     },
     {
       "close": 23550,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6232213837491809,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6232213837491809
     },
     {
       "close": 23950,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11113598954022806,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11113598954022806
     },
     {
       "close": 24900,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026288172960113085,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026288172960113085
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.44931781734776616,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.44931781734776616
     },
     {
       "close": 21350,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.8098811035227338,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.8098811035227338
     },
     {
       "close": 21150,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20834746246564625,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20834746246564625
     },
     {
       "close": 17770,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.354360920367191,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.354360920367191
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18170330383003164,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18170330383003164
     },
     {
       "close": 18510,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0634932399689398,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0634932399689398
     },
     {
       "close": 19070,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00467345297068677,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00467345297068677
     },
     {
       "close": 22800,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16096485627260906,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16096485627260906
     },
     {
       "close": 21250,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019182151206832514,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019182151206832514
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06007942861925844,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06007942861925844
     },
     {
       "close": 20400,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03139976214680174,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03139976214680174
     },
     {
       "close": 19410,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10800514116338127,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10800514116338127
     },
     {
       "close": 20150,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.338939438347708,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.338939438347708
     },
     {
       "close": 20700,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0315458075521357,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0315458075521357
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1226188095346108,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1226188095346108
     },
     {
       "close": 21050,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16996490437631448,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16996490437631448
     },
     {
       "close": 22650,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05170920132605577,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05170920132605577
     },
     {
       "close": 23350,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09978095927551255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09978095927551255
     },
     {
       "close": 22000,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004080143511517552,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004080143511517552
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05188263024488985,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05188263024488985
     },
     {
       "close": 20500,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1444754172266215,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1444754172266215
     },
     {
       "close": 20150,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.041171112547427106,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.041171112547427106
     },
     {
       "close": 20200,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14437501101045438,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14437501101045438
     },
     {
       "close": 20400,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19377943328358357,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19377943328358357
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09246043333314773,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09246043333314773
     },
     {
       "close": 20200,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03659806579290743,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03659806579290743
     },
     {
       "close": 20200,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2206837352974493,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2206837352974493
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002272831620509777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002272831620509777
     },
     {
       "close": 20250,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16223362573144787,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16223362573144787
     },
     {
       "close": 20550,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.34152718037346913,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.34152718037346913
     },
     {
       "close": 21550,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01769887755890947,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01769887755890947
     },
     {
       "close": 22600,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13427049452891093,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13427049452891093
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.24584918420405755,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.24584918420405755
     },
     {
       "close": 23200,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2797956131063703,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2797956131063703
     },
     {
       "close": 22000,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23281919569691817,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23281919569691817
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02386473201535266,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02386473201535266
     },
     {
       "close": 20900,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.297955446475865,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.297955446475865
     },
     {
       "close": 21950,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.74003032450285,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.74003032450285
     },
     {
       "close": 19710,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03541144687456899,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03541144687456899
     },
     {
       "close": 19690,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 4.563918916686299e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 4.563918916686299e-05
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010492449589461801,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010492449589461801
     },
     {
       "close": 20050,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012340836750719753,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012340836750719753
     },
     {
       "close": 19880,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04992927294854812,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04992927294854812
     },
     {
       "close": 18550,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.755757589089751,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.755757589089751
     },
     {
       "close": 18070,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01078910431904641,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01078910431904641
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5913332822782937,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5913332822782937
     },
     {
       "close": 17720,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17672863221084356,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17672863221084356
     },
     {
       "close": 18060,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10955230967613792,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10955230967613792
     },
     {
       "close": 16570,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13308843952948918,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13308843952948918
     },
     {
       "close": 16450,
@@ -9255,15 +9228,15 @@
       "short_value": 4730575,
       "short_volume_ratio_pct": 0.023603207334625585,
       "short_value_ratio_pct": 0.02361648217219215,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 1283072,
+      "balance_value": 8609413120,
+      "balance_ratio_pct": 5.86,
       "lending_quantity": 4052084,
       "lending_change": -550785,
       "return_pct": -15.59748427672956,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "엔켐",
       "lending_published_at": null,
@@ -9298,6 +9271,28 @@
       "lending_updated_at": "2026-12-10T19:00:28+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -1.502989777643132
+    },
+    {
+      "close": null,
+      "market_cap": null,
+      "listed_shares": null,
+      "volume": null,
+      "trading_value": null,
+      "short_volume": null,
+      "short_value": null,
+      "short_volume_ratio_pct": null,
+      "short_value_ratio_pct": null,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": null,
+      "date": "2026-12-11",
+      "session_status": "no_observation",
+      "balance_status": "unavailable",
+      "lending_status": "unavailable",
+      "lending_published_at": null
     }
   ]
 }

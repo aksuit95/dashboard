@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "014620",
   "rows": [
-    {
-      "close": 26500,
-      "market_cap": 703770146000,
-      "listed_shares": 26557364,
-      "volume": 257319,
-      "trading_value": 6842524275,
-      "short_volume": 34427,
-      "short_value": 912966900,
-      "short_volume_ratio_pct": 13.379113085314337,
-      "short_value_ratio_pct": 13.342545284576282,
-      "balance_quantity": 59032,
-      "balance_value": 1564348000,
-      "balance_ratio_pct": 0.22,
-      "lending_quantity": 1489487,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "성광벤드",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 26650,
       "market_cap": 707753750600,
@@ -63,18 +36,18 @@
       "balance_value": 1707492150,
       "balance_ratio_pct": 0.24,
       "lending_quantity": 1558037,
-      "lending_change": 68550,
-      "return_pct": 0.5660377358490649,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.258120497199948,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 27400,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05532175557785027,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05532175557785027
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.025962667077952466,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.025962667077952466
     },
     {
       "close": 26300,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020386059399569927,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020386059399569927
     },
     {
       "close": 25750,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3805309894460911,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3805309894460911
     },
     {
       "close": 25350,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017991243408043058,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017991243408043058
     },
     {
       "close": 26850,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07838880394906664,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07838880394906664
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011601301996689128,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011601301996689128
     },
     {
       "close": 27200,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13405321401627057,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13405321401627057
     },
     {
       "close": 27100,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09700887482658294,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09700887482658294
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06031472099414686,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06031472099414686
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5788375683671015,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5788375683671015
     },
     {
       "close": 25750,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06587250150278469,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06587250150278469
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003095186706030011,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003095186706030011
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2738148258991367,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2738148258991367
     },
     {
       "close": 26350,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0046766689645854915,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0046766689645854915
     },
     {
       "close": 25700,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06902416971804883,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06902416971804883
     },
     {
       "close": 26500,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05785212719153904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05785212719153904
     },
     {
       "close": 28300,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1147817230655874,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1147817230655874
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06088706695438599,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06088706695438599
     },
     {
       "close": 29550,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2067863361740269,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2067863361740269
     },
     {
       "close": 28550,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0327969296952815,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0327969296952815
     },
     {
       "close": 28900,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0037616685149926775,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0037616685149926775
     },
     {
       "close": 29800,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06659923025493042,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06659923025493042
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00713926276719331,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00713926276719331
     },
     {
       "close": 30050,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04094532876079117,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04094532876079117
     },
     {
       "close": 29050,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06060089397426642,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06060089397426642
     },
     {
       "close": 28300,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028007297712227763,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028007297712227763
     },
     {
       "close": 29200,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0016906798430747871,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0016906798430747871
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012312969013039096,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012312969013039096
     },
     {
       "close": 31750,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06405003147149695,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06405003147149695
     },
     {
       "close": 31950,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07259003566769653,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07259003566769653
     },
     {
       "close": 32750,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003641174628626546,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003641174628626546
     },
     {
       "close": 32650,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006122595600979073,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006122595600979073
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0172984035614378,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0172984035614378
     },
     {
       "close": 31750,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030029335742809415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030029335742809415
     },
     {
       "close": 32500,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.44398231691970635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.44398231691970635
     },
     {
       "close": 31700,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0031140138757747193,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0031140138757747193
     },
     {
       "close": 30600,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2673194523372124,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2673194523372124
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.36510400655727726,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.36510400655727726
     },
     {
       "close": 32400,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030492484118529235,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030492484118529235
     },
     {
       "close": 32950,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05511842214460743,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05511842214460743
     },
     {
       "close": 32950,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009500189853179705,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009500189853179705
     },
     {
       "close": 34250,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04616045478007531,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04616045478007531
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11372740155988373,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11372740155988373
     },
     {
       "close": 40100,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05737015164607451,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05737015164607451
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09613152871647955,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09613152871647955
     },
     {
       "close": 37800,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003242038630038734,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003242038630038734
     },
     {
       "close": 36500,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09785233203114586,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09785233203114586
     },
     {
       "close": 35400,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0006401237713200753,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0006401237713200753
     },
     {
       "close": 35000,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006035990620153415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006035990620153415
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1262813583456551,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1262813583456551
     },
     {
       "close": 30000,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006442657486639111,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006442657486639111
     },
     {
       "close": 32800,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00874333762944244,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00874333762944244
     },
     {
       "close": 33800,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0049063604354709295,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0049063604354709295
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03838859910945981,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03838859910945981
     },
     {
       "close": 33550,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10395233502843129,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10395233502843129
     },
     {
       "close": 32100,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026124580737756954,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026124580737756954
     },
     {
       "close": 35900,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005169940811896843,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005169940811896843
     },
     {
       "close": 35400,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10063875315336267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10063875315336267
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03640798085231652,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03640798085231652
     },
     {
       "close": 33000,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5857471396634094,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5857471396634094
     },
     {
       "close": 32500,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13481759710790572,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13481759710790572
     },
     {
       "close": 31750,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11684894630355633,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11684894630355633
     },
     {
       "close": 37200,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04099804483607635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04099804483607635
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05125885234694227,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05125885234694227
     },
     {
       "close": 34200,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23550906633655358,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23550906633655358
     },
     {
       "close": 35350,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012376981390171102,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012376981390171102
     },
     {
       "close": 34250,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.053118976717719424,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.053118976717719424
     },
     {
       "close": 33150,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00118611169391661,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00118611169391661
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030466126080886644,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030466126080886644
     },
     {
       "close": 35100,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.032288596112174384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.032288596112174384
     },
     {
       "close": 35950,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07850553240148382,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07850553240148382
     },
     {
       "close": 36200,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15307242089237472,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15307242089237472
     },
     {
       "close": 39600,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.24608993573307955,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.24608993573307955
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029750693630587736,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029750693630587736
     },
     {
       "close": 38750,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026888963829392105,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026888963829392105
     },
     {
       "close": 38650,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013755130215483736,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013755130215483736
     },
     {
       "close": 38750,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04778335681206915,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04778335681206915
     },
     {
       "close": 39800,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002052161502173182,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002052161502173182
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012151055353234606,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012151055353234606
     },
     {
       "close": 39100,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.044744651615273266,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.044744651615273266
     },
     {
       "close": 38600,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.061022622576547884,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.061022622576547884
     },
     {
       "close": 38350,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025815815153943746,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025815815153943746
     },
     {
       "close": 38600,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0032683966676813254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0032683966676813254
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016850316921513748,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016850316921513748
     },
     {
       "close": 38600,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.36974302118237334,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.36974302118237334
     },
     {
       "close": 39500,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.27049371315617016,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.27049371315617016
     },
     {
       "close": 39950,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014146735346173665,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014146735346173665
     },
     {
       "close": 47550,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11975586131213926,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11975586131213926
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0232515546347145,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0232515546347145
     },
     {
       "close": 47250,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06677620565053068,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06677620565053068
     },
     {
       "close": 47750,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3076962005717134,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3076962005717134
     },
     {
       "close": 46400,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10838048535238662,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10838048535238662
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030548965627763356,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030548965627763356
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07097842993754953,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07097842993754953
     },
     {
       "close": 46950,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008826177176319156,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008826177176319156
     },
     {
       "close": 41350,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01683902061966692,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01683902061966692
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015106921003153778,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015106921003153778
     },
     {
       "close": 36550,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03981946401005763,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03981946401005763
     },
     {
       "close": 35500,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013408710292181106,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013408710292181106
     },
     {
       "close": 34550,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030643101476486898,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030643101476486898
     },
     {
       "close": 34450,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018778219103371855,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018778219103371855
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002315741878599096,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002315741878599096
     },
     {
       "close": 34650,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0563195955743198,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0563195955743198
     },
     {
       "close": 33350,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06677244021658173,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06677244021658173
     },
     {
       "close": 34200,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03287600380820928,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03287600380820928
     },
     {
       "close": 36250,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011296301846824858,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011296301846824858
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007911176726726341,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007911176726726341
     },
     {
       "close": 33900,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 32550,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001306605580282742,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001306605580282742
     },
     {
       "close": 30800,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011917598448400225,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011917598448400225
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11824215686466473,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11824215686466473
     },
     {
       "close": 30350,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.055449780332114285,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.055449780332114285
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0018450626349813936,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0018450626349813936
     },
     {
       "close": 30450,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004782101115155857,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004782101115155857
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22677325957500902,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22677325957500902
     },
     {
       "close": 28000,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005102163000815894,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005102163000815894
     },
     {
       "close": 28900,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03456291821733513,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03456291821733513
     },
     {
       "close": 27900,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3284437416303817,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3284437416303817
     },
     {
       "close": 30050,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.33633985662131227,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.33633985662131227
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09656831905455676,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09656831905455676
     },
     {
       "close": 32750,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09685449203467633,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09685449203467633
     },
     {
       "close": 34050,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1245003080878057,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1245003080878057
     },
     {
       "close": 31250,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09129294609208956,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09129294609208956
     },
     {
       "close": 30700,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06132009185851427,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06132009185851427
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.040459587781377704,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.040459587781377704
     },
     {
       "close": 30200,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004398026852363812,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004398026852363812
     },
     {
       "close": 28300,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003524446176209356,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003524446176209356
     },
     {
       "close": 26200,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002327038180445921,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002327038180445921
     },
     {
       "close": 25100,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.35964412733131196,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.35964412733131196
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0007267287521457326,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0007267287521457326
     },
     {
       "close": 27900,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012727166747422672,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012727166747422672
     },
     {
       "close": 30400,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005715928734493378,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005715928734493378
     },
     {
       "close": 29050,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.032940016185341287,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.032940016185341287
     },
     {
       "close": 27400,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03878396967409868,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03878396967409868
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004902595001521988,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004902595001521988
     },
     {
       "close": 25850,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00021086430114073066,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00021086430114073066
     },
     {
       "close": 24800,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0017057415788705535,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0017057415788705535
     },
     {
       "close": 25150,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0012124697315592013,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0012124697315592013
     },
     {
       "close": 26500,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06453200701696148,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06453200701696148
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027269272658235207,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027269272658235207
     },
     {
       "close": 25650,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003087655838132128,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003087655838132128
     },
     {
       "close": 26700,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7251397390192792,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7251397390192792
     },
     {
       "close": 25900,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014470562665782642,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014470562665782642
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03125310177621544,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03125310177621544
     },
     {
       "close": 24050,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18656595586821043,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18656595586821043
     },
     {
       "close": 24700,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01839037940663087,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01839037940663087
     },
     {
       "close": 27500,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00013179018821295668,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00013179018821295668
     },
     {
       "close": 28200,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01982877517512657,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01982877517512657
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00653302790141371,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00653302790141371
     },
     {
       "close": 26300,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0032608657997834425,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0032608657997834425
     },
     {
       "close": 25000,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05760737398485783,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05760737398485783
     },
     {
       "close": 26150,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0009752473927758794,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0009752473927758794
     },
     {
       "close": 26750,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0009375930532864633,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0009375930532864633
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008306547291365212,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008306547291365212
     },
     {
       "close": 26600,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04834064103651251,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04834064103651251
     },
     {
       "close": 27450,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0541394093178826,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0541394093178826
     },
     {
       "close": 26900,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0985978879530363,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0985978879530363
     },
     {
       "close": 26650,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024207974857745673,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024207974857745673
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11766228003652773,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11766228003652773
     },
     {
       "close": 27350,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06934423160370885,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06934423160370885
     },
     {
       "close": 26950,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10437406363071275,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10437406363071275
     },
     {
       "close": 26750,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3401730683813348,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3401730683813348
     },
     {
       "close": 26050,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.081525410428535,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.081525410428535
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09523535543663143,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09523535543663143
     },
     {
       "close": 23900,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07923226115362957,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07923226115362957
     },
     {
       "close": 24150,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06801503341973247,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06801503341973247
     },
     {
       "close": 22950,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03914545133319707,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03914545133319707
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09187282292022657,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09187282292022657
     },
     {
       "close": 26200,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4565061502338862,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4565061502338862
     },
     {
       "close": 29750,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006009632582510824,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006009632582510824
     },
     {
       "close": 30150,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003294754705323917,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003294754705323917
     },
     {
       "close": 31850,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01239204312596687,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01239204312596687
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014847106060676804,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014847106060676804
     },
     {
       "close": 30500,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015084328399460127,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015084328399460127
     },
     {
       "close": 29750,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.061470709216471936,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.061470709216471936
     },
     {
       "close": 30400,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0173887739762124,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0173887739762124
     },
     {
       "close": 30850,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010087597549214598,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010087597549214598
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01104778320619471,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01104778320619471
     },
     {
       "close": 32500,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006838028051277981,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006838028051277981
     },
     {
       "close": 34250,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01148833897822088,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01148833897822088
     },
     {
       "close": 34600,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06190749955454916,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06190749955454916
     },
     {
       "close": 34300,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009760004795656679,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009760004795656679
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020536676757527593,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020536676757527593
     },
     {
       "close": 33600,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023771184519668444,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023771184519668444
     },
     {
       "close": 32000,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02876038450201609,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02876038450201609
     },
     {
       "close": 32200,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.032345077621408515,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.032345077621408515
     },
     {
       "close": 32100,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00423234775861038,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00423234775861038
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004657841794840783,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004657841794840783
     },
     {
       "close": 31850,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13049111350057183,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13049111350057183
     },
     {
       "close": 30700,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025164395080776843,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025164395080776843
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014014945157960708,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014014945157960708
     },
     {
       "close": 30600,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0003727779609452203,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0003727779609452203
     },
     {
       "close": 30850,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024309641574367095,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024309641574367095
     },
     {
       "close": 30900,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06259657396720547,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06259657396720547
     },
     {
       "close": 30450,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10768011463788349,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10768011463788349
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013822908026564685,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013822908026564685
     },
     {
       "close": 29400,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023492542407446762,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023492542407446762
     },
     {
       "close": 28700,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03229612698007227,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03229612698007227
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017735193899515025,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017735193899515025
     },
     {
       "close": 27400,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029106804425318718,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029106804425318718
     },
     {
       "close": 28800,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010449079208312994,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010449079208312994
     },
     {
       "close": 26700,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003524446176209356,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003524446176209356
     },
     {
       "close": 27100,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -9.790128267248211e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -9.790128267248211e-05
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0004217286022814613,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0004217286022814613
     },
     {
       "close": 26800,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0796351625861663,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0796351625861663
     },
     {
       "close": 26900,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007259756653559442,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007259756653559442
     },
     {
       "close": 27300,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05934700446926886,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05934700446926886
     },
     {
       "close": 26600,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002970927385714938,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002970927385714938
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0005911731299838342,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0005911731299838342
     },
     {
       "close": 25600,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008961732798481054,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008961732798481054
     },
     {
       "close": 26350,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008852535213961748,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008852535213961748
     },
     {
       "close": 26950,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00053469162074971,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00053469162074971
     },
     {
       "close": 26350,
@@ -9255,15 +9228,15 @@
       "short_value": 438612450,
       "short_volume_ratio_pct": 15.071495590167011,
       "short_value_ratio_pct": 15.078596889065391,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 130089,
+      "balance_value": 2829435750,
+      "balance_ratio_pct": 0.49,
       "lending_quantity": 1737483,
       "lending_change": 1322,
       "return_pct": 1.8735362997658171,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "성광벤드",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:27+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.02176420822488256
+    },
+    {
+      "close": 21150,
+      "market_cap": 561688248600,
+      "listed_shares": 26557364,
+      "volume": 191144,
+      "trading_value": 4146457100,
+      "short_volume": 9232,
+      "short_value": 199706100,
+      "short_volume_ratio_pct": 4.829866488092747,
+      "short_value_ratio_pct": 4.816306914160525,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": 0.0,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "성광벤드",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

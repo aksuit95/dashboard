@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "336570",
   "rows": [
-    {
-      "close": 7500,
-      "market_cap": 674766727500,
-      "listed_shares": 89968897,
-      "volume": 415495,
-      "trading_value": 3093672510,
-      "short_volume": 30161,
-      "short_value": 225111970,
-      "short_volume_ratio_pct": 7.2590524555048805,
-      "short_value_ratio_pct": 7.276528762250921,
-      "balance_quantity": 193353,
-      "balance_value": 1450147500,
-      "balance_ratio_pct": 0.21,
-      "lending_quantity": 2827181,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "원텍",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 7770,
       "market_cap": 699058329690,
@@ -63,18 +36,18 @@
       "balance_value": 1350394920,
       "balance_ratio_pct": 0.19,
       "lending_quantity": 2872404,
-      "lending_change": 45223,
-      "return_pct": 3.6000000000000085,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05026514885472031,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 7780,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14123881056361068,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14123881056361068
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010918217659153918,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010918217659153918
     },
     {
       "close": 7700,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04032060101837194,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04032060101837194
     },
     {
       "close": 7770,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06780454360799822,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06780454360799822
     },
     {
       "close": 7550,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019067700696608517,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019067700696608517
     },
     {
       "close": 7310,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04115866842293287,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04115866842293287
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04449426561270391,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04449426561270391
     },
     {
       "close": 7280,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5389051285134684,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5389051285134684
     },
     {
       "close": 7250,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18629660425869174,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18629660425869174
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00034122903607454474,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00034122903607454474
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012943361970970922,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012943361970970922
     },
     {
       "close": 7750,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22008605929669228,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22008605929669228
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017043667880023025,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017043667880023025
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07241947180924091,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07241947180924091
     },
     {
       "close": 8090,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026970431792667192,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026970431792667192
     },
     {
       "close": 8020,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002182976634691876,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002182976634691876
     },
     {
       "close": 8160,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013794767318310017,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013794767318310017
     },
     {
       "close": 8150,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0001067035422252648,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0001067035422252648
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.251660304338287,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.251660304338287
     },
     {
       "close": 8040,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03971150163150272,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03971150163150272
     },
     {
       "close": 8230,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11473631826341053,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11473631826341053
     },
     {
       "close": 8250,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0026609195842425414,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0026609195842425414
     },
     {
       "close": 8090,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01978572661616603,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01978572661616603
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0069679636063560944,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0069679636063560944
     },
     {
       "close": 8190,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011071604001102736,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011071604001102736
     },
     {
       "close": 8170,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05433989037344762,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05433989037344762
     },
     {
       "close": 8540,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05346847811194129,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05346847811194129
     },
     {
       "close": 8600,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023648172545674313,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023648172545674313
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005131773483896329,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005131773483896329
     },
     {
       "close": 8710,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01832966786288377,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01832966786288377
     },
     {
       "close": 8980,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07805586412824422,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07805586412824422
     },
     {
       "close": 9390,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21005148034659135,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21005148034659135
     },
     {
       "close": 10220,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020273673022800313,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020273673022800313
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04049288277925648,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04049288277925648
     },
     {
       "close": 9270,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14133773363921534,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14133773363921534
     },
     {
       "close": 9300,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.21292803000574745,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.21292803000574745
     },
     {
       "close": 8860,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.042381313177597364,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.042381313177597364
     },
     {
       "close": 8070,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0756994942374363,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0756994942374363
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06394654365941599,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06394654365941599
     },
     {
       "close": 8300,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14046965586340354,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14046965586340354
     },
     {
       "close": 8110,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0038991252721482183,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0038991252721482183
     },
     {
       "close": 8040,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02775292443565247,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02775292443565247
     },
     {
       "close": 7990,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02697710076405627,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02697710076405627
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0062310422678628595,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0062310422678628595
     },
     {
       "close": 8160,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.000330114083759413,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.000330114083759413
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015022969549132074,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015022969549132074
     },
     {
       "close": 7980,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017817268561156195,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017817268561156195
     },
     {
       "close": 7780,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00013115643731855464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00013115643731855464
     },
     {
       "close": 7640,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008607419072838027,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008607419072838027
     },
     {
       "close": 7740,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0037846412633023613,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0037846412633023613
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0518757054451829,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0518757054451829
     },
     {
       "close": 6600,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.039308028862463436,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.039308028862463436
     },
     {
       "close": 7250,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0115662193791261,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0115662193791261
     },
     {
       "close": 7290,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19222643131881456,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19222643131881456
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0643944762377158,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0643944762377158
     },
     {
       "close": 7000,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012553227144709798,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012553227144709798
     },
     {
       "close": 7020,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04290371593640856,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04290371593640856
     },
     {
       "close": 6950,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0001822852179681607,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0001822852179681607
     },
     {
       "close": 6930,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0269459788975739,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0269459788975739
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.049596028725349385,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.049596028725349385
     },
     {
       "close": 6950,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005803116603730287,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005803116603730287
     },
     {
       "close": 7050,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01522415018603596,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01522415018603596
     },
     {
       "close": 6920,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03072172819902416,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03072172819902416
     },
     {
       "close": 7080,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03240675496999813,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03240675496999813
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004110309366135721,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004110309366135721
     },
     {
       "close": 6980,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12346711330694651,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12346711330694651
     },
     {
       "close": 7370,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018817614269518054,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018817614269518054
     },
     {
       "close": 7030,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23603045839274878,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23603045839274878
     },
     {
       "close": 7180,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07385441215312444,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07385441215312444
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02540878099239118,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02540878099239118
     },
     {
       "close": 6780,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005554141671871336,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005554141671871336
     },
     {
       "close": 7410,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03151422429909305,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03151422429909305
     },
     {
       "close": 6920,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1523882192309193,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1523882192309193
     },
     {
       "close": 6900,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0339061620373094,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0339061620373094
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.055005676017124,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.055005676017124
     },
     {
       "close": 6650,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1008159519839395,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1008159519839395
     },
     {
       "close": 7120,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04788099158312455,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04788099158312455
     },
     {
       "close": 7090,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22161103075432836,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22161103075432836
     },
     {
       "close": 7160,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04392518005416916,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04392518005416916
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.036790492163086094,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.036790492163086094
     },
     {
       "close": 7460,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08235735067420022,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08235735067420022
     },
     {
       "close": 7570,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15417216907749798,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15417216907749798
     },
     {
       "close": 7580,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013036727570418028,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013036727570418028
     },
     {
       "close": 7650,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04532677554110728,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04532677554110728
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010461393119002004,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010461393119002004
     },
     {
       "close": 7470,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0369172026194786,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0369172026194786
     },
     {
       "close": 7380,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17460478591840467,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17460478591840467
     },
     {
       "close": 7400,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07925294449258391,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07925294449258391
     },
     {
       "close": 7600,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09736364779485959,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09736364779485959
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005231808054732515,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005231808054732515
     },
     {
       "close": 7680,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017760582304349026,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017760582304349026
     },
     {
       "close": 7570,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09655781375201254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09655781375201254
     },
     {
       "close": 7320,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05981872468300799,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05981872468300799
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05191969702919981,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05191969702919981
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06102880749486893,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06102880749486893
     },
     {
       "close": 7030,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05816769841110545,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05816769841110545
     },
     {
       "close": 8370,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018330968499602023,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018330968499602023
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12803881767050443,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12803881767050443
     },
     {
       "close": 8300,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1672928324272187,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1672928324272187
     },
     {
       "close": 8130,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06124760475605411,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06124760475605411
     },
     {
       "close": 7870,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03767443248846408,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03767443248846408
     },
     {
       "close": 8080,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3156585854493615,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3156585854493615
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05046960701756939,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05046960701756939
     },
     {
       "close": 7270,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21113154285580837,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21113154285580837
     },
     {
       "close": 7350,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007122074114089331,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007122074114089331
     },
     {
       "close": 8900,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10714814447754709,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10714814447754709
     },
     {
       "close": 9370,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03732502665810202,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03732502665810202
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13326539306269347,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13326539306269347
     },
     {
       "close": 8830,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06262848338914635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06262848338914635
     },
     {
       "close": 8730,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.044259560262604046,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.044259560262604046
     },
     {
       "close": 8020,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1285612519472119,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1285612519472119
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007187936554956301,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007187936554956301
     },
     {
       "close": 7840,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010623946605609431,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010623946605609431
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.031261216848112484,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.031261216848112484
     },
     {
       "close": 7720,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011649837845554272,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011649837845554272
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1332095774348401,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1332095774348401
     },
     {
       "close": 7490,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07170075554043225,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07170075554043225
     },
     {
       "close": 7220,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03389013292000596,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03389013292000596
     },
     {
       "close": 7430,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "원텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1503885113755487,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1503885113755487
     },
     {
       "close": null,
@@ -8674,6 +8647,28 @@
       "lending_change": null,
       "return_pct": null,
       "date": "2026-12-10",
+      "session_status": "no_observation",
+      "balance_status": "unavailable",
+      "lending_status": "unavailable",
+      "lending_published_at": null
+    },
+    {
+      "close": null,
+      "market_cap": null,
+      "listed_shares": null,
+      "volume": null,
+      "trading_value": null,
+      "short_volume": null,
+      "short_value": null,
+      "short_volume_ratio_pct": null,
+      "short_value_ratio_pct": null,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": null,
+      "date": "2026-12-11",
       "session_status": "no_observation",
       "balance_status": "unavailable",
       "lending_status": "unavailable",

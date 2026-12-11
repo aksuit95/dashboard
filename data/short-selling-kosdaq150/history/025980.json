@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "025980",
   "rows": [
-    {
-      "close": 7580,
-      "market_cap": 717822482880,
-      "listed_shares": 94699536,
-      "volume": 669780,
-      "trading_value": 5089403510,
-      "short_volume": 17463,
-      "short_value": 132809440,
-      "short_volume_ratio_pct": 2.6072740302785986,
-      "short_value_ratio_pct": 2.6095285968001387,
-      "balance_quantity": 2151813,
-      "balance_value": 16310742540,
-      "balance_ratio_pct": 2.27,
-      "lending_quantity": 7758182,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "아난티",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 7650,
       "market_cap": 724451450400,
@@ -63,18 +36,18 @@
       "balance_value": 15169032000,
       "balance_ratio_pct": 2.09,
       "lending_quantity": 7757247,
-      "lending_change": -935,
-      "return_pct": 0.9234828496042127,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0009873332431111384,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 7680,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01743408753343839,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01743408753343839
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0008669525054483899,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0008669525054483899
     },
     {
       "close": 7560,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0045818598308654855,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0045818598308654855
     },
     {
       "close": 7540,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.30442599000696263,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.30442599000696263
     },
     {
       "close": 7430,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3531590693327156,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3531590693327156
     },
     {
       "close": 7530,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009597723900146671,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009597723900146671
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009680089668021183,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009680089668021183
     },
     {
       "close": 7670,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6660180468043687,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6660180468043687
     },
     {
       "close": 7660,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7672867584060814,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7672867584060814
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14014007418156726,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14014007418156726
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028096230587655677,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028096230587655677
     },
     {
       "close": 7800,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01573714152094684,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01573714152094684
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013727627979085347,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013727627979085347
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01603809336510371,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01603809336510371
     },
     {
       "close": 7780,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05332655484183154,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05332655484183154
     },
     {
       "close": 7650,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01157767024328398,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01157767024328398
     },
     {
       "close": 7770,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007737102323289102,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007737102323289102
     },
     {
       "close": 7860,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016675900080439676,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016675900080439676
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12276617701696024,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12276617701696024
     },
     {
       "close": 8020,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17275797423125705,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17275797423125705
     },
     {
       "close": 8020,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2157961998884556,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2157961998884556
     },
     {
       "close": 7790,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03932859818869651,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03932859818869651
     },
     {
       "close": 7890,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010718109537516635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010718109537516635
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029576702466630883,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029576702466630883
     },
     {
       "close": 7960,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026717131961449102,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026717131961449102
     },
     {
       "close": 7770,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12046943925892097,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12046943925892097
     },
     {
       "close": 7790,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05543321775092964,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05543321775092964
     },
     {
       "close": 7900,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.056336073283400255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.056336073283400255
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15052872064758585,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15052872064758585
     },
     {
       "close": 8090,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.29134778442842635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.29134778442842635
     },
     {
       "close": 8160,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09821906624758964,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09821906624758964
     },
     {
       "close": 8280,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007596658129349228,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007596658129349228
     },
     {
       "close": 8410,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.24206454401212696,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.24206454401212696
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030350729490374692,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030350729490374692
     },
     {
       "close": 8250,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11827724266779933,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11827724266779933
     },
     {
       "close": 8240,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2703413457062767,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2703413457062767
     },
     {
       "close": 8030,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10931626951160563,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10931626951160563
     },
     {
       "close": 8900,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03748804006811607,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03748804006811607
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0756941406766766,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0756941406766766
     },
     {
       "close": 8560,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06695492151091427,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06695492151091427
     },
     {
       "close": 8550,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00561987970036094,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00561987970036094
     },
     {
       "close": 8540,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 4.191374285086255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 4.191374285086255
     },
     {
       "close": 8590,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.3816583008389818,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.3816583008389818
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0030221900981647894,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0030221900981647894
     },
     {
       "close": 8800,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028192323983509276,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028192323983509276
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2486347979571938,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2486347979571938
     },
     {
       "close": 8790,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7646415500916498,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7646415500916498
     },
     {
       "close": 8610,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10118317791968907,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10118317791968907
     },
     {
       "close": 8200,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2904364811248917,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2904364811248917
     },
     {
       "close": 8600,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017737151320361275,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017737151320361275
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0023812154686798045,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0023812154686798045
     },
     {
       "close": 7120,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03167914149019695,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03167914149019695
     },
     {
       "close": 8130,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05569615462529826,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05569615462529826
     },
     {
       "close": 8370,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.027063490575075257,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.027063490575075257
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.47693897887736214,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.47693897887736214
     },
     {
       "close": 8360,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017838524573129903,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017838524573129903
     },
     {
       "close": 8120,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7802921019591902,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7802921019591902
     },
     {
       "close": 8110,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.000932422731194797,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.000932422731194797
     },
     {
       "close": 8270,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.059645487597742824,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.059645487597742824
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12101432049255237,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12101432049255237
     },
     {
       "close": 7560,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02593782508079026,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02593782508079026
     },
     {
       "close": 7840,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1352393109930338,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1352393109930338
     },
     {
       "close": 7370,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01692933321236125,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01692933321236125
     },
     {
       "close": 7450,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.29428021695903556,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.29428021695903556
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11586857194316137,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11586857194316137
     },
     {
       "close": 6890,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09228028318956072,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09228028318956072
     },
     {
       "close": 7030,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1285465643675382,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1285465643675382
     },
     {
       "close": 6990,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07545654711550012,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07545654711550012
     },
     {
       "close": 7020,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016269351097982148,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016269351097982148
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.032184951782657095,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.032184951782657095
     },
     {
       "close": 6650,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16989312386916025,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16989312386916025
     },
     {
       "close": 7110,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.314578774704873,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.314578774704873
     },
     {
       "close": 6770,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.7028013738103216,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.7028013738103216
     },
     {
       "close": 6690,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.155215121645369,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.155215121645369
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -3.3238788217879387,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -3.3238788217879387
     },
     {
       "close": 6890,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.7033043548683318,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.7033043548683318
     },
     {
       "close": 7190,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003622779172133809,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003622779172133809
     },
     {
       "close": 7260,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0021582514216967373,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0021582514216967373
     },
     {
       "close": 7420,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0021376966462520065,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0021376966462520065
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04388444557450032,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04388444557450032
     },
     {
       "close": 7110,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07086567156202625,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07086567156202625
     },
     {
       "close": 7440,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06875983481771358,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06875983481771358
     },
     {
       "close": 7620,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03298322041738733,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03298322041738733
     },
     {
       "close": 7640,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019085109000432577,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019085109000432577
     },
     {
       "close": 7370,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003083216316709625,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003083216316709625
     },
     {
       "close": 7200,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0031304923002325054,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0031304923002325054
     },
     {
       "close": 7170,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0014542503627147062,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0014542503627147062
     },
     {
       "close": 7070,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011420233237092448,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011420233237092448
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008481928087268177,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008481928087268177
     },
     {
       "close": 7080,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09313882623393657,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09313882623393657
     },
     {
       "close": 7190,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03386399254519404,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03386399254519404
     },
     {
       "close": 7060,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.27237030167935594,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.27237030167935594
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05353182942948474,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05353182942948474
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015587713958511624,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015587713958511624
     },
     {
       "close": 7580,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008725502176288237,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008725502176288237
     },
     {
       "close": 7410,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0065929442238974135,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0065929442238974135
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0006310316061532364,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0006310316061532364
     },
     {
       "close": 6610,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017721299649674685,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017721299649674685
     },
     {
       "close": 6520,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002052394328156373,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002052394328156373
     },
     {
       "close": 6560,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04285567906349154,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04285567906349154
     },
     {
       "close": 5870,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02448382077099113,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02448382077099113
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06188015147636216,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06188015147636216
     },
     {
       "close": 5510,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02131427439741363,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02131427439741363
     },
     {
       "close": 5350,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4848522096229442,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4848522096229442
     },
     {
       "close": 5400,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.022567087960769977,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.022567087960769977
     },
     {
       "close": 5670,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04471691398001192,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04471691398001192
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06152763707748503,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06152763707748503
     },
     {
       "close": 5120,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00687043369240128,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00687043369240128
     },
     {
       "close": 5100,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0030462177209091093,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0030462177209091093
     },
     {
       "close": 5000,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004030791464711716,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004030791464711716
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12144583523764764,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12144583523764764
     },
     {
       "close": 4850,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0006957791488041386,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0006957791488041386
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023397500888737103,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023397500888737103
     },
     {
       "close": 4795,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02760403568350127,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02760403568350127
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02308917925706614,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02308917925706614
     },
     {
       "close": 4465,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00017677106882468512,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00017677106882468512
     },
     {
       "close": 4360,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013493182340693554,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013493182340693554
     },
     {
       "close": 4565,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00012743960775733114,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00012743960775733114
     },
     {
       "close": 4620,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004127398909301951,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004127398909301951
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11313451178657072,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11313451178657072
     },
     {
       "close": 5130,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00722397583005065,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00722397583005065
     },
     {
       "close": 5190,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07134870878497741,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07134870878497741
     },
     {
       "close": 5190,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008146885247519064,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008146885247519064
     },
     {
       "close": 4930,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023756181720247658,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023756181720247658
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04526983743947518,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04526983743947518
     },
     {
       "close": 4275,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0061633494171025385,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0061633494171025385
     },
     {
       "close": 4200,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.025317316915274963,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.025317316915274963
     },
     {
       "close": 4100,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11121058480494392,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11121058480494392
     },
     {
       "close": 3920,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004741986695099402,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004741986695099402
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009828265878898046,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009828265878898046
     },
     {
       "close": 4060,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006515863815979672,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006515863815979672
     },
     {
       "close": 4045,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06687701738697623,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06687701738697623
     },
     {
       "close": 3990,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0632737652515149,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0632737652515149
     },
     {
       "close": 3975,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03158549568714563,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03158549568714563
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 3995,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00801122372958384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00801122372958384
     },
     {
       "close": 3835,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0012003988859722804,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0012003988859722804
     },
     {
       "close": 3735,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0003391537948380587,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0003391537948380587
     },
     {
       "close": 3970,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002947554798774401,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002947554798774401
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027352239684303316,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027352239684303316
     },
     {
       "close": 3780,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.031383031149015035,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.031383031149015035
     },
     {
       "close": 3790,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013064615272670915,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013064615272670915
     },
     {
       "close": 3810,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.051386938611827075,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.051386938611827075
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03248373937408037,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03248373937408037
     },
     {
       "close": 3685,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02245609217336843,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02245609217336843
     },
     {
       "close": 3600,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0018499297900257746,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0018499297900257746
     },
     {
       "close": 3770,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16371878641728105,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16371878641728105
     },
     {
       "close": 3650,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.24856273302049653,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.24856273302049653
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03744566216643839,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03744566216643839
     },
     {
       "close": 3525,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18653664263847675,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18653664263847675
     },
     {
       "close": 3360,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014953599136041678,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014953599136041678
     },
     {
       "close": 3345,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03104696057049368,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03104696057049368
     },
     {
       "close": 3580,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004110955088946166,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004110955088946166
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18344314893404476,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18344314893404476
     },
     {
       "close": 3810,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0022517756499702626,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0022517756499702626
     },
     {
       "close": 3860,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014123186208074553,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014123186208074553
     },
     {
       "close": 3895,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015416081583548123,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015416081583548123
     },
     {
       "close": 3900,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03746930015819983,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03746930015819983
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0010277387722365415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0010277387722365415
     },
     {
       "close": 4015,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019455094958437728,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019455094958437728
     },
     {
       "close": 3970,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006427478281567331,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006427478281567331
     },
     {
       "close": 3910,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5780074796772365,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5780074796772365
     },
     {
       "close": 3950,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.99653662311144,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.99653662311144
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7875377218669615,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7875377218669615
     },
     {
       "close": 5350,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.45056273322604423,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.45056273322604423
     },
     {
       "close": 5220,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015390388114242209,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015390388114242209
     },
     {
       "close": 5510,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6750013540458324,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6750013540458324
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.034811567693196134,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.034811567693196134
     },
     {
       "close": 5090,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3655307104275095,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3655307104275095
     },
     {
       "close": 5240,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0036433339475785394,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0036433339475785394
     },
     {
       "close": 5180,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003235321655000633,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003235321655000633
     },
     {
       "close": 5270,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024544457358553085,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024544457358553085
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03755974117015664,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03755974117015664
     },
     {
       "close": 5340,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2097080409973218,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2097080409973218
     },
     {
       "close": 5310,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12890824646285717,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12890824646285717
     },
     {
       "close": 5400,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1858182532366834,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1858182532366834
     },
     {
       "close": 5710,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14918347696153963,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14918347696153963
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1222073896678749,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1222073896678749
     },
     {
       "close": 5130,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18383060645117794,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18383060645117794
     },
     {
       "close": 5220,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16687188897050279,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16687188897050279
     },
     {
       "close": 5240,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.33524633202601534,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.33524633202601534
     },
     {
       "close": 5370,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016363656731550213,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016363656731550213
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01433181717883857,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01433181717883857
     },
     {
       "close": 5170,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07643293249123159,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07643293249123159
     },
     {
       "close": 5090,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04428937465076152,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04428937465076152
     },
     {
       "close": 5120,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.049465067107744745,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.049465067107744745
     },
     {
       "close": 5170,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01984049699802643,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01984049699802643
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0016772696762900358,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0016772696762900358
     },
     {
       "close": 5470,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016484929906674124,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016484929906674124
     },
     {
       "close": 5220,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08662399015672914,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08662399015672914
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09433408642604767,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09433408642604767
     },
     {
       "close": 4675,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15404365361544625,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15404365361544625
     },
     {
       "close": 4830,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04181046873212698,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04181046873212698
     },
     {
       "close": 5060,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05355546742124617,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05355546742124617
     },
     {
       "close": 5090,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1144644057578448,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1144644057578448
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04122260215440768,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04122260215440768
     },
     {
       "close": 4940,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4918243894537969,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4918243894537969
     },
     {
       "close": 4900,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015139619853816493,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015139619853816493
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03483520568495757,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03483520568495757
     },
     {
       "close": 4555,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021625679245401305,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021625679245401305
     },
     {
       "close": 4530,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0006598082917758596,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0006598082917758596
     },
     {
       "close": 4325,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024270051106365927,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024270051106365927
     },
     {
       "close": 4315,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.044010857443485416,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.044010857443485416
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023597909949323228,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023597909949323228
     },
     {
       "close": 4120,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05352463525807908,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05352463525807908
     },
     {
       "close": 4160,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00992795653980499,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00992795653980499
     },
     {
       "close": 4030,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20974606733189455,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20974606733189455
     },
     {
       "close": 3945,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001436778803586685,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001436778803586685
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 4105,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0016320491703116279,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0016320491703116279
     },
     {
       "close": 4320,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15717825687076772,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15717825687076772
     },
     {
       "close": 4060,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010379133860816833,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010379133860816833
     },
     {
       "close": 4075,
@@ -9255,15 +9228,15 @@
       "short_value": 389033075,
       "short_volume_ratio_pct": 11.917735060602716,
       "short_value_ratio_pct": 11.923930185872242,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 3031998,
+      "balance_value": 10975832760,
+      "balance_ratio_pct": 3.12,
       "lending_quantity": 11762954,
       "lending_change": 13165,
       "return_pct": -0.5494505494505404,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "아난티",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:32+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.021006980504514907
+    },
+    {
+      "close": 3505,
+      "market_cap": 341039969950,
+      "listed_shares": 97300990,
+      "volume": 732679,
+      "trading_value": 2600978204,
+      "short_volume": 55627,
+      "short_value": 197898500,
+      "short_volume_ratio_pct": 7.59227437936668,
+      "short_value_ratio_pct": 7.608618161261608,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -2.503477051460351,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "아난티",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

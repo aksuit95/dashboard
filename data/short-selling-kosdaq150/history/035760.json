@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "035760",
   "rows": [
-    {
-      "close": 61700,
-      "market_cap": 1353028801800,
-      "listed_shares": 21929154,
-      "volume": 43859,
-      "trading_value": 2689343750,
-      "short_volume": 358,
-      "short_value": 21833200,
-      "short_volume_ratio_pct": 0.8162520805307919,
-      "short_value_ratio_pct": 0.8118411787262226,
-      "balance_quantity": 45264,
-      "balance_value": 2792788800,
-      "balance_ratio_pct": 0.21,
-      "lending_quantity": 404582,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "CJ ENM",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 61400,
       "market_cap": 1346450055600,
@@ -63,18 +36,18 @@
       "balance_value": 2800208400,
       "balance_ratio_pct": 0.21,
       "lending_quantity": 401992,
-      "lending_change": -2590,
-      "return_pct": -0.4862236628849388,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01181076114472998,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 61600,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003324341650389249,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003324341650389249
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007715755929298503,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007715755929298503
     },
     {
       "close": 61600,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009758698397576123,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009758698397576123
     },
     {
       "close": 62600,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014195714070866573,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014195714070866573
     },
     {
       "close": 60600,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -6.384195213367556e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -6.384195213367556e-05
     },
     {
       "close": 63700,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013840023194693237,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013840023194693237
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03011060070990427,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03011060070990427
     },
     {
       "close": 64800,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02531789416044048,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02531789416044048
     },
     {
       "close": 64300,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004674142924072675,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004674142924072675
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007733996487050983,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007733996487050983
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0007980244016709445,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0007980244016709445
     },
     {
       "close": 64600,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00807144680547184,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00807144680547184
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019763644324810706,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019763644324810706
     },
     {
       "close": 61900,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015340309069834614,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015340309069834614
     },
     {
       "close": 62000,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005659133042706527,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005659133042706527
     },
     {
       "close": 62000,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06252407183605897,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06252407183605897
     },
     {
       "close": 61600,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008755467721189791,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008755467721189791
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013005517677517337,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013005517677517337
     },
     {
       "close": 62200,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06685164416283455,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06685164416283455
     },
     {
       "close": 63100,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04400990571729306,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04400990571729306
     },
     {
       "close": 63300,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007159418917847903,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007159418917847903
     },
     {
       "close": 62500,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01092609409373476,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01092609409373476
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006539239954263625,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006539239954263625
     },
     {
       "close": 62800,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01860080876809019,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01860080876809019
     },
     {
       "close": 63400,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00023712725078222353,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00023712725078222353
     },
     {
       "close": 64300,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0007387425889753887,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0007387425889753887
     },
     {
       "close": 65100,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0072597419854865345,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0072597419854865345
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007022614734704312,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007022614734704312
     },
     {
       "close": 68700,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05642716540729296,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05642716540729296
     },
     {
       "close": 71200,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020616390399739087,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020616390399739087
     },
     {
       "close": 73900,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016307058630715986,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016307058630715986
     },
     {
       "close": 74800,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04128750247273561,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04128750247273561
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0024670354360227485,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0024670354360227485
     },
     {
       "close": 69300,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03148320268077829,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03148320268077829
     },
     {
       "close": 69000,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005358163839790628,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005358163839790628
     },
     {
       "close": 70900,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0027132829656812112,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0027132829656812112
     },
     {
       "close": 71600,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02792173377960682,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02792173377960682
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.042600822630914074,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.042600822630914074
     },
     {
       "close": 76500,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009717657142633044,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009717657142633044
     },
     {
       "close": 75600,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00860954325916996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00860954325916996
     },
     {
       "close": 80000,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -4.560139438119683e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -4.560139438119683e-05
     },
     {
       "close": 75700,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.059309173532184595,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.059309173532184595
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03476194293678635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03476194293678635
     },
     {
       "close": 75500,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09950680267920961,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09950680267920961
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028988806408126826,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028988806408126826
     },
     {
       "close": 74100,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027265073700517586,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027265073700517586
     },
     {
       "close": 73500,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00023712725078222353,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00023712725078222353
     },
     {
       "close": 72400,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03519971632284583,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03519971632284583
     },
     {
       "close": 72600,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01824055775247873,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01824055775247873
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014204834349742812,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014204834349742812
     },
     {
       "close": 60900,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0021934270697355675,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0021934270697355675
     },
     {
       "close": 64500,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005057194636874728,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005057194636874728
     },
     {
       "close": 66000,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0013315607159309474,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0013315607159309474
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04550563145299632,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04550563145299632
     },
     {
       "close": 64500,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028938644874307508,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028938644874307508
     },
     {
       "close": 62800,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07104241230646655,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07104241230646655
     },
     {
       "close": 63400,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 63500,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.045824841213664695,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.045824841213664695
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00718677975447662,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00718677975447662
     },
     {
       "close": 63500,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009754138258138003,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009754138258138003
     },
     {
       "close": 64000,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004851988362159343,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004851988362159343
     },
     {
       "close": 61600,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005522328859562936,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005522328859562936
     },
     {
       "close": 62200,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021396174243657553,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021396174243657553
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0001368041831435905,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0001368041831435905
     },
     {
       "close": 59100,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002790805336129246,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002790805336129246
     },
     {
       "close": 60100,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023516639082383203,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023516639082383203
     },
     {
       "close": 59300,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007132058081219184,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007132058081219184
     },
     {
       "close": 59300,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013384009250881271,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013384009250881271
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04293827294933494,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04293827294933494
     },
     {
       "close": 56500,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06758126647293371,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06758126647293371
     },
     {
       "close": 57100,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0043959744183473745,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0043959744183473745
     },
     {
       "close": 53800,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028988806408126826,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028988806408126826
     },
     {
       "close": 53500,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004915830314293018,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004915830314293018
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 52000,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07510093640639305,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07510093640639305
     },
     {
       "close": 54100,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02718755133006955,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02718755133006955
     },
     {
       "close": 52900,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008445378239397653,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008445378239397653
     },
     {
       "close": 53400,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0020931040020969343,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0020931040020969343
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0005016153381931652,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0005016153381931652
     },
     {
       "close": 53600,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0037621150364487385,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0037621150364487385
     },
     {
       "close": 54100,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002115904699287533,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002115904699287533
     },
     {
       "close": 55500,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011290905248784336,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011290905248784336
     },
     {
       "close": 55800,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001596048803341889,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001596048803341889
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0069040511093132,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0069040511093132
     },
     {
       "close": 54900,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00186965716962907,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00186965716962907
     },
     {
       "close": 54500,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011318266085413054,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011318266085413054
     },
     {
       "close": 54000,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0368368063811308,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0368368063811308
     },
     {
       "close": 55100,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01408171058491358,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01408171058491358
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0030096920291589908,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0030096920291589908
     },
     {
       "close": 55400,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004623981390253358,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004623981390253358
     },
     {
       "close": 55400,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0009120278876239366,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0009120278876239366
     },
     {
       "close": 54100,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01972716320930575,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01972716320930575
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003584269598362071,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003584269598362071
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06854345589437696,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06854345589437696
     },
     {
       "close": 51300,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025518540295717745,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025518540295717745
     },
     {
       "close": 50100,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16165238294190465,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16165238294190465
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.025340694857631078,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.025340694857631078
     },
     {
       "close": 45900,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009562612401736975,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009562612401736975
     },
     {
       "close": 43550,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2212032438643096,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2212032438643096
     },
     {
       "close": 44250,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09141255517654716,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09141255517654716
     },
     {
       "close": 43900,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.022253480458024052,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.022253480458024052
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004227249259136946,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004227249259136946
     },
     {
       "close": 42700,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019772764603686946,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019772764603686946
     },
     {
       "close": 41300,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.042240571615302626,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.042240571615302626
     },
     {
       "close": 40350,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03322517594614001,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03322517594614001
     },
     {
       "close": 41500,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.032094261365486335,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.032094261365486335
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026708736689066988,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026708736689066988
     },
     {
       "close": 40250,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.041953282830701086,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.041953282830701086
     },
     {
       "close": 39250,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0018970180062577882,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0018970180062577882
     },
     {
       "close": 39550,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013023758235269814,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013023758235269814
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.057562640127384754,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.057562640127384754
     },
     {
       "close": 40750,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012070689092702801,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012070689092702801
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0632719347039106,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0632719347039106
     },
     {
       "close": 38300,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013990507796151188,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013990507796151188
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07643249712232401,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07643249712232401
     },
     {
       "close": 36100,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05711118632301092,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05711118632301092
     },
     {
       "close": 36350,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0016598907554755647,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0016598907554755647
     },
     {
       "close": 38100,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0032833003954461717,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0032833003954461717
     },
     {
       "close": 38100,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13094896410504483,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13094896410504483
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07293943031272433,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07293943031272433
     },
     {
       "close": 37800,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022212439203080976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022212439203080976
     },
     {
       "close": 38300,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005818737923040716,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005818737923040716
     },
     {
       "close": 36750,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.027192111469507667,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.027192111469507667
     },
     {
       "close": 35750,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01656242643925069,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01656242643925069
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005768576389221399,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005768576389221399
     },
     {
       "close": 33050,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05237320144680457,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05237320144680457
     },
     {
       "close": 32950,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017150684426768127,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017150684426768127
     },
     {
       "close": 31200,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17250095466519136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17250095466519136
     },
     {
       "close": 30500,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005116476449570284,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005116476449570284
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07159418917847903,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07159418917847903
     },
     {
       "close": 31800,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009302684453764153,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009302684453764153
     },
     {
       "close": 31550,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0015595676878369315,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0015595676878369315
     },
     {
       "close": 31650,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019950610041773613,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019950610041773613
     },
     {
       "close": 31400,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0017693341019904372,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0017693341019904372
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011482431105185362,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011482431105185362
     },
     {
       "close": 32900,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004824627525530625,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004824627525530625
     },
     {
       "close": 32250,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0015641278272750512,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0015641278272750512
     },
     {
       "close": 34050,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017962389246753432,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017962389246753432
     },
     {
       "close": 32200,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0035614689011714724,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0035614689011714724
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03352158500961779,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03352158500961779
     },
     {
       "close": 30150,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015627597854436154,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015627597854436154
     },
     {
       "close": 29550,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00010488320707675271,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00010488320707675271
     },
     {
       "close": 29300,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009872701883529114,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009872701883529114
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010716327679581255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010716327679581255
     },
     {
       "close": 28900,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0009074677481858168,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0009074677481858168
     },
     {
       "close": 29200,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 30450,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.032463632659974026,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.032463632659974026
     },
     {
       "close": 30300,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012120850626522118,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012120850626522118
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002457915157146509,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002457915157146509
     },
     {
       "close": 30650,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1251758275763853,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1251758275763853
     },
     {
       "close": 29700,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006343153958424479,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006343153958424479
     },
     {
       "close": 30400,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10528449934730726,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10528449934730726
     },
     {
       "close": 31350,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028660476368582207,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028660476368582207
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11542168931824728,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11542168931824728
     },
     {
       "close": 33900,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.042956513507087415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.042956513507087415
     },
     {
       "close": 32150,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15856972868173574,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15856972868173574
     },
     {
       "close": 34100,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.049099021330234624,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.049099021330234624
     },
     {
       "close": 35450,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.022390284641167647,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.022390284641167647
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0001915258564010267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0001915258564010267
     },
     {
       "close": 37200,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010716327679581255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010716327679581255
     },
     {
       "close": 35650,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.049121822027425224,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.049121822027425224
     },
     {
       "close": 34600,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 34400,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05232760005242336,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05232760005242336
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00012768390426735112,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00012768390426735112
     },
     {
       "close": 32000,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02113168615624661,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02113168615624661
     },
     {
       "close": 32600,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024930282308200307,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024930282308200307
     },
     {
       "close": 31800,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0024442347388321504,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0024442347388321504
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008509220191531329,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008509220191531329
     },
     {
       "close": 32600,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006023944197756101,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006023944197756101
     },
     {
       "close": 33450,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00316929690949318,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00316929690949318
     },
     {
       "close": 32650,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002316550834564799,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002316550834564799
     },
     {
       "close": 32850,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15776714414062668,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15776714414062668
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14038845274195255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14038845274195255
     },
     {
       "close": 33950,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008390656566140216,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008390656566140216
     },
     {
       "close": 32150,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03536388134261814,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03536388134261814
     },
     {
       "close": 32200,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02042030440389994,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02042030440389994
     },
     {
       "close": 33050,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05416077610654748,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05416077610654748
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0026266403163569376,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0026266403163569376
     },
     {
       "close": 33450,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0006885810551560722,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0006885810551560722
     },
     {
       "close": 33150,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002918489240396597,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002918489240396597
     },
     {
       "close": 34150,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07009846344277577,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07009846344277577
     },
     {
       "close": 35000,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002982331192530273,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002982331192530273
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.033275337479959324,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.033275337479959324
     },
     {
       "close": 38000,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024132257906529363,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024132257906529363
     },
     {
       "close": 38800,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017925908131248475,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017925908131248475
     },
     {
       "close": 37500,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03754362799403935,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03754362799403935
     },
     {
       "close": 36700,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005221359656647037,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005221359656647037
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05398749080789893,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05398749080789893
     },
     {
       "close": 37800,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029878033598560165,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029878033598560165
     },
     {
       "close": 38750,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02575110740706185,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02575110740706185
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017939588549562832,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017939588549562832
     },
     {
       "close": 39000,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004209008701384467,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004209008701384467
     },
     {
       "close": 36800,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0012449180666066735,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0012449180666066735
     },
     {
       "close": 35750,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07015774525547132,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07015774525547132
     },
     {
       "close": 35200,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04461640426256298,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04461640426256298
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04681895161117478,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04681895161117478
     },
     {
       "close": 35250,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014797652476698371,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014797652476698371
     },
     {
       "close": 36150,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06324001372784376,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06324001372784376
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00301881230803523,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00301881230803523
     },
     {
       "close": 35500,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07726700263949991,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07726700263949991
     },
     {
       "close": 37950,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009124839015677485,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009124839015677485
     },
     {
       "close": 40550,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0007661034256041068,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0007661034256041068
     },
     {
       "close": 40150,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007127497941781065,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007127497941781065
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03331181859546428,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03331181859546428
     },
     {
       "close": 41350,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012526703036514769,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012526703036514769
     },
     {
       "close": 39600,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0172373270760924,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0172373270760924
     },
     {
       "close": 40500,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004213568840822587,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004213568840822587
     },
     {
       "close": 40550,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0004788146410025667,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0004788146410025667
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 40200,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07841159763846796,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07841159763846796
     },
     {
       "close": 40800,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03835533281402465,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03835533281402465
     },
     {
       "close": 41200,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006206349775280889,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006206349775280889
     },
     {
       "close": 42500,
@@ -9255,15 +9228,15 @@
       "short_value": 151391425,
       "short_volume_ratio_pct": 3.3101684433403564,
       "short_value_ratio_pct": 3.318789332874873,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 216587,
+      "balance_value": 10374517300,
+      "balance_ratio_pct": 0.99,
       "lending_quantity": 863548,
       "lending_change": -5277,
       "return_pct": -1.642710472279262,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "CJ ENM",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:32+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.05877107707848647
+    },
+    {
+      "close": 46200,
+      "market_cap": 1013126914800,
+      "listed_shares": 21929154,
+      "volume": 88666,
+      "trading_value": 4180807925,
+      "short_volume": 11469,
+      "short_value": 537513150,
+      "short_volume_ratio_pct": 12.935059662102722,
+      "short_value_ratio_pct": 12.856681283677961,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -4.248704663212436,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "CJ ENM",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

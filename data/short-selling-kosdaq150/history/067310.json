@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "067310",
   "rows": [
-    {
-      "close": 25250,
-      "market_cap": 1676048312750,
-      "listed_shares": 66378151,
-      "volume": 1696956,
-      "trading_value": 43419146550,
-      "short_volume": 44154,
-      "short_value": 1124635000,
-      "short_volume_ratio_pct": 2.6019531443360937,
-      "short_value_ratio_pct": 2.590182187724277,
-      "balance_quantity": 321303,
-      "balance_value": 8112900750,
-      "balance_ratio_pct": 0.48,
-      "lending_quantity": 6241938,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "하나마이크론",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 24500,
       "market_cap": 1626264699500,
@@ -63,18 +36,18 @@
       "balance_value": 8078826000,
       "balance_ratio_pct": 0.5,
       "lending_quantity": 6101256,
-      "lending_change": -140682,
-      "return_pct": -2.9702970297029765,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.21194022111281768,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 24650,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11021096384561842,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11021096384561842
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05244195488361826,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05244195488361826
     },
     {
       "close": 22900,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07165158908991001,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07165158908991001
     },
     {
       "close": 24450,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009724585428720364,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009724585428720364
     },
     {
       "close": 24350,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05031173586019291,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05031173586019291
     },
     {
       "close": 23350,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3025423230002294,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3025423230002294
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04203642249691468,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04203642249691468
     },
     {
       "close": 24500,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.8935711390936454,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.8935711390936454
     },
     {
       "close": 24050,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5911101681636176,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5911101681636176
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4561169533029023,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4561169533029023
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7507500472557604,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7507500472557604
     },
     {
       "close": 25750,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07649655682635692,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07649655682635692
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027394556380457177,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027394556380457177
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.37736664282799925,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.37736664282799925
     },
     {
       "close": 28900,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22873791708961583,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22873791708961583
     },
     {
       "close": 27450,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1471478167567518,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1471478167567518
     },
     {
       "close": 27500,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08102967496036459,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08102967496036459
     },
     {
       "close": 27000,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04246126108574491,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04246126108574491
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15355805858466892,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15355805858466892
     },
     {
       "close": 27500,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05510548192280921,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05510548192280921
     },
     {
       "close": 28850,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06174170172350839,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06174170172350839
     },
     {
       "close": 28500,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022409482300885422,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022409482300885422
     },
     {
       "close": 27950,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04405817209340465,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04405817209340465
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01851362205012309,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01851362205012309
     },
     {
       "close": 26000,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.27750396361597957,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.27750396361597957
     },
     {
       "close": 25950,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.0986762797897156,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.0986762797897156
     },
     {
       "close": 25600,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13605681785260937,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13605681785260937
     },
     {
       "close": 25850,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09022547193277498,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09022547193277498
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006529256893582348,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006529256893582348
     },
     {
       "close": 33450,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03670786189871423,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03670786189871423
     },
     {
       "close": 36250,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16820444426058206,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16820444426058206
     },
     {
       "close": 36750,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013997979850350102,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013997979850350102
     },
     {
       "close": 37750,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.032710656454342284,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.032710656454342284
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1981001097620568,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1981001097620568
     },
     {
       "close": 36950,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010904054249078273,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010904054249078273
     },
     {
       "close": 36050,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.320023975362712,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.320023975362712
     },
     {
       "close": 34150,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21036284020020382,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21036284020020382
     },
     {
       "close": 33150,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09113674517008315,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09113674517008315
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19897677222551355,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19897677222551355
     },
     {
       "close": 34050,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03069222397834216,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03069222397834216
     },
     {
       "close": 33650,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018982457465902006,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018982457465902006
     },
     {
       "close": 34800,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04781224354503469,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04781224354503469
     },
     {
       "close": 33100,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13548358235756822,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13548358235756822
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2119645012536598,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2119645012536598
     },
     {
       "close": 34850,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12999527764881808,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12999527764881808
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11368244000420936,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11368244000420936
     },
     {
       "close": 35600,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0984745573748163,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0984745573748163
     },
     {
       "close": 34650,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05315503509752752,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05315503509752752
     },
     {
       "close": 37150,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016360490553382304,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016360490553382304
     },
     {
       "close": 36200,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3238347448346056,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3238347448346056
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0032742056453447283,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0032742056453447283
     },
     {
       "close": 30200,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01374865294663605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01374865294663605
     },
     {
       "close": 35000,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10173069843729014,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10173069843729014
     },
     {
       "close": 36150,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18452218711638163,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18452218711638163
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.35330560640652003,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.35330560640652003
     },
     {
       "close": 34150,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0971182082775953,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0971182082775953
     },
     {
       "close": 32200,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.048167704843262195,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.048167704843262195
     },
     {
       "close": 31400,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16754900612729576,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16754900612729576
     },
     {
       "close": 31650,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.25786138280829174,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.25786138280829174
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.267827011025387,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.267827011025387
     },
     {
       "close": 31250,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18766391915400668,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18766391915400668
     },
     {
       "close": 34050,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0659206736596072,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0659206736596072
     },
     {
       "close": 33500,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13196478863549865,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13196478863549865
     },
     {
       "close": 34750,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.26806636674842593,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.26806636674842593
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19609556320898408,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19609556320898408
     },
     {
       "close": 32650,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09119302509595079,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09119302509595079
     },
     {
       "close": 36200,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.9952335694866072,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.9952335694866072
     },
     {
       "close": 32600,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4117836719233299,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4117836719233299
     },
     {
       "close": 31100,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0072538675728276115,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0072538675728276115
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4718581398193436,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4718581398193436
     },
     {
       "close": 27800,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010384816846843264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010384816846843264
     },
     {
       "close": 30450,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.28715922740575295,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.28715922740575295
     },
     {
       "close": 28650,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.042620046992538074,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.042620046992538074
     },
     {
       "close": 28900,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08461691465842111,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08461691465842111
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01463267206380104,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01463267206380104
     },
     {
       "close": 28850,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22999531892978253,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22999531892978253
     },
     {
       "close": 31100,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005593561299154888,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005593561299154888
     },
     {
       "close": 29800,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2282988863183327,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2282988863183327
     },
     {
       "close": 31000,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.040982319679976044,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.040982319679976044
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011777186115335802,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011777186115335802
     },
     {
       "close": 33000,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009919690247963055,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009919690247963055
     },
     {
       "close": 33350,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3017045941532593,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3017045941532593
     },
     {
       "close": 34650,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07931785739895625,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07931785739895625
     },
     {
       "close": 36050,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1598152967281978,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1598152967281978
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2602016308743293,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2602016308743293
     },
     {
       "close": 38050,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008335311089005986,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008335311089005986
     },
     {
       "close": 39900,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5074368879282518,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5074368879282518
     },
     {
       "close": 38000,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10561320611782946,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10561320611782946
     },
     {
       "close": 40300,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007241489579672529,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007241489579672529
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07333870103294365,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07333870103294365
     },
     {
       "close": 39800,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13592876263992001,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13592876263992001
     },
     {
       "close": 40150,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02303043444754777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02303043444754777
     },
     {
       "close": 39700,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07539845570457708,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07539845570457708
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07484778352793878,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07484778352793878
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10534087916708756,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10534087916708756
     },
     {
       "close": 42450,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04435619245757861,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04435619245757861
     },
     {
       "close": 42800,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.24283288877839337,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.24283288877839337
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005779048717124909,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005779048717124909
     },
     {
       "close": 41400,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016485560217010576,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016485560217010576
     },
     {
       "close": 43750,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026459346716833806,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026459346716833806
     },
     {
       "close": 44600,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.045015193586998216,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.045015193586998216
     },
     {
       "close": 52900,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09725984020335993,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09725984020335993
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.037560055239340334,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.037560055239340334
     },
     {
       "close": 47550,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.027750266737477693,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.027750266737477693
     },
     {
       "close": 47200,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5450405756624624,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5450405756624624
     },
     {
       "close": 54500,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.8435500324640808,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.8435500324640808
     },
     {
       "close": 51700,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0975261488789473,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0975261488789473
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016626989683141725,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016626989683141725
     },
     {
       "close": 47000,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04621884861790161,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04621884861790161
     },
     {
       "close": 43500,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.24742633729007846,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.24742633729007846
     },
     {
       "close": 40450,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2277330364157103,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2277330364157103
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08078481196786975,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08078481196786975
     },
     {
       "close": 41400,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09966865483395533,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09966865483395533
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01101494810155466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01101494810155466
     },
     {
       "close": 41850,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3299158256954651,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3299158256954651
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.30845164735688035,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.30845164735688035
     },
     {
       "close": 43250,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2906435711746647,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2906435711746647
     },
     {
       "close": 42350,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03980788100955242,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03980788100955242
     },
     {
       "close": 47950,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026098250207562786,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026098250207562786
     },
     {
       "close": 48950,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.057545242458702524,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.057545242458702524
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02298529738388889,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02298529738388889
     },
     {
       "close": 50100,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0041781875260233975,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0041781875260233975
     },
     {
       "close": 50700,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07379909908226419,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07379909908226419
     },
     {
       "close": 51600,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021321244303664954,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021321244303664954
     },
     {
       "close": 49000,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03658359009551996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03658359009551996
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08007861076614539,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08007861076614539
     },
     {
       "close": 49650,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.039868573302262,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.039868573302262
     },
     {
       "close": 48250,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06952029820922655,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06952029820922655
     },
     {
       "close": 48600,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08925602420249842,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08925602420249842
     },
     {
       "close": 48600,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12284135608144513,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12284135608144513
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024312419418010347,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024312419418010347
     },
     {
       "close": 49850,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0524786047550297,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0524786047550297
     },
     {
       "close": 51300,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11012865651613003,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11012865651613003
     },
     {
       "close": 42500,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14071961572568742,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14071961572568742
     },
     {
       "close": 41050,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06114431336526032,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06114431336526032
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.27971541578268466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.27971541578268466
     },
     {
       "close": 37250,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05217475591988535,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05217475591988535
     },
     {
       "close": 34150,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05802760650179949,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05802760650179949
     },
     {
       "close": 35200,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022510385237302782,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022510385237302782
     },
     {
       "close": 39750,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06250712051694735,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06250712051694735
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1115395981367508,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1115395981367508
     },
     {
       "close": 38250,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00590549765731044,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00590549765731044
     },
     {
       "close": 39200,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03629188537389938,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03629188537389938
     },
     {
       "close": 35750,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0250961087403381,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0250961087403381
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009960826664979553,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009960826664979553
     },
     {
       "close": 37000,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03810595317184039,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03810595317184039
     },
     {
       "close": 35500,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018570971000544452,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018570971000544452
     },
     {
       "close": 36150,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13264528096331543,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13264528096331543
     },
     {
       "close": 33200,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012636321537623459,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012636321537623459
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07292429882364751,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07292429882364751
     },
     {
       "close": 30050,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2578414187969178,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2578414187969178
     },
     {
       "close": 26650,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03548005967556237,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03548005967556237
     },
     {
       "close": 24750,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02498989748502159,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02498989748502159
     },
     {
       "close": 29700,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06590980184061063,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06590980184061063
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005333063100739441,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005333063100739441
     },
     {
       "close": 31000,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3159456375882228,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3159456375882228
     },
     {
       "close": 31900,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07506444230710836,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07506444230710836
     },
     {
       "close": 30900,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028973903168568908,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028973903168568908
     },
     {
       "close": 30000,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10270131978572876,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10270131978572876
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012009167755049193,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012009167755049193
     },
     {
       "close": 35000,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.051841704760995075,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.051841704760995075
     },
     {
       "close": 35450,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01688953711824702,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01688953711824702
     },
     {
       "close": 36650,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18680910908233128,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18680910908233128
     },
     {
       "close": 36600,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.26254131225146116,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.26254131225146116
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.167450059947329,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.167450059947329
     },
     {
       "close": 36600,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.41455316217930616,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.41455316217930616
     },
     {
       "close": 36900,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1395454765375378,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1395454765375378
     },
     {
       "close": 35000,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10043183523439887,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10043183523439887
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10036265280274799,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10036265280274799
     },
     {
       "close": 37600,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1088465244754133,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1088465244754133
     },
     {
       "close": 36850,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04887889192725094,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04887889192725094
     },
     {
       "close": 38750,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.044858791061972735,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.044858791061972735
     },
     {
       "close": 35350,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011009030427922367,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011009030427922367
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012685952412503436,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012685952412503436
     },
     {
       "close": 34950,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010950375757609664,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010950375757609664
     },
     {
       "close": 35350,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12153247688791674,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12153247688791674
     },
     {
       "close": 34700,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011935473425681953,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011935473425681953
     },
     {
       "close": 34850,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030747078971099025,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030747078971099025
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0038967756610309907,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0038967756610309907
     },
     {
       "close": 35650,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008486879604476217,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008486879604476217
     },
     {
       "close": 35450,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.038940685224011735,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.038940685224011735
     },
     {
       "close": 36000,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18566910292599725,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18566910292599725
     },
     {
       "close": 34400,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7039041706613881,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7039041706613881
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20217212080654262,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20217212080654262
     },
     {
       "close": 33550,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019174061328631455,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019174061328631455
     },
     {
       "close": 34950,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6321980842211582,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6321980842211582
     },
     {
       "close": 37600,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03854063029316101,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03854063029316101
     },
     {
       "close": 38650,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06731901789402091,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06731901789402091
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06109560697725277,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06109560697725277
     },
     {
       "close": 45650,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006402382859517146,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006402382859517146
     },
     {
       "close": 46200,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01867925654573713,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01867925654573713
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.045666420753201466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.045666420753201466
     },
     {
       "close": 46500,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.47397034320607234,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.47397034320607234
     },
     {
       "close": 47350,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015948054461432895,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015948054461432895
     },
     {
       "close": 51200,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17994651265574527,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17994651265574527
     },
     {
       "close": 51500,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006057974667168209,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006057974667168209
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.034529553223315516,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.034529553223315516
     },
     {
       "close": 50700,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05306593300803453,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05306593300803453
     },
     {
       "close": 51200,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.027142072695726084,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.027142072695726084
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007416055879793058,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007416055879793058
     },
     {
       "close": 49350,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17320573746750098,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17320573746750098
     },
     {
       "close": 44700,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5735840209879044,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5735840209879044
     },
     {
       "close": 38800,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10615592947055633,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10615592947055633
     },
     {
       "close": 40850,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0016904576777301559,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0016904576777301559
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.063419234301179,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.063419234301179
     },
     {
       "close": 37750,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2741910321551069,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2741910321551069
     },
     {
       "close": 38800,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11942993255209224,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11942993255209224
     },
     {
       "close": 36900,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.192524179523056,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.192524179523056
     },
     {
       "close": 35850,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028056483966242038,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028056483966242038
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012497956674321702,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012497956674321702
     },
     {
       "close": 35500,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03441525181450102,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03441525181450102
     },
     {
       "close": 37100,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06781983854053705,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06781983854053705
     },
     {
       "close": 37100,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12152194912657857,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12152194912657857
     },
     {
       "close": 33400,
@@ -9255,15 +9228,15 @@
       "short_value": 696384350,
       "short_volume_ratio_pct": 6.537959640718302,
       "short_value_ratio_pct": 6.551307256239619,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 567044,
+      "balance_value": 13155420800,
+      "balance_ratio_pct": 0.85,
       "lending_quantity": 5989455,
       "lending_change": 166955,
       "return_pct": -2.52100840336135,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "하나마이크론",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:27+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.018110757433475566
+    },
+    {
+      "close": 21400,
+      "market_cap": 1422904596600,
+      "listed_shares": 66490869,
+      "volume": 2476258,
+      "trading_value": 53259565000,
+      "short_volume": 33758,
+      "short_value": 733738625,
+      "short_volume_ratio_pct": 1.3632666709203969,
+      "short_value_ratio_pct": 1.3776654484504334,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -8.742004264392321,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "하나마이크론",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

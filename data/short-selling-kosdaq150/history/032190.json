@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "032190",
   "rows": [
-    {
-      "close": 19950,
-      "market_cap": 764085000000,
-      "listed_shares": 38300000,
-      "volume": 193583,
-      "trading_value": 3840367600,
-      "short_volume": 3497,
-      "short_value": 69127190,
-      "short_volume_ratio_pct": 1.8064602780202808,
-      "short_value_ratio_pct": 1.8000149256545128,
-      "balance_quantity": 48635,
-      "balance_value": 970268250,
-      "balance_ratio_pct": 0.13,
-      "lending_quantity": 720772,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "다우데이타",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 20400,
       "market_cap": 781320000000,
@@ -63,18 +36,18 @@
       "balance_value": 1006638000,
       "balance_ratio_pct": 0.13,
       "lending_quantity": 701837,
-      "lending_change": -18935,
-      "return_pct": 2.25563909774435,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04943864229765013,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 21000,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018819843342036555,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018819843342036555
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006532637075718016,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006532637075718016
     },
     {
       "close": 20200,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.000597911227154047,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.000597911227154047
     },
     {
       "close": 19990,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01345691906005222,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01345691906005222
     },
     {
       "close": 20200,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00010966057441253265,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00010966057441253265
     },
     {
       "close": 19650,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05340731070496084,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05340731070496084
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01929242819843342,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01929242819843342
     },
     {
       "close": 19660,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.298088772845953,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.298088772845953
     },
     {
       "close": 19670,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23601044386422979,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23601044386422979
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1730261096605744,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1730261096605744
     },
     {
       "close": 18400,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008825065274151436,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008825065274151436
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00019843342036553527,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00019843342036553527
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0025039164490861616,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0025039164490861616
     },
     {
       "close": 18700,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07049608355091383,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07049608355091383
     },
     {
       "close": 17870,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0005117493472584857,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0005117493472584857
     },
     {
       "close": 17500,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0034334203655352483,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0034334203655352483
     },
     {
       "close": 17330,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011545691906005223,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011545691906005223
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00037597911227154045,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00037597911227154045
     },
     {
       "close": 17290,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05744386422976501,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05744386422976501
     },
     {
       "close": 17540,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008772845953002612,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008772845953002612
     },
     {
       "close": 17970,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002318537859007833,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002318537859007833
     },
     {
       "close": 17680,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0052062663185378595,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0052062663185378595
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0010365535248041775,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0010365535248041775
     },
     {
       "close": 18170,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07868146214099217,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07868146214099217
     },
     {
       "close": 17860,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04782767624020887,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04782767624020887
     },
     {
       "close": 17810,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0003133159268929504,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0003133159268929504
     },
     {
       "close": 19800,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004968668407310705,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004968668407310705
     },
     {
       "close": 24200,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021336814621409923,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021336814621409923
     },
     {
       "close": 25800,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01354569190600522,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01354569190600522
     },
     {
       "close": 28300,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002161879895561358,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002161879895561358
     },
     {
       "close": 28000,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09279373368146214,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09279373368146214
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06200783289817232,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06200783289817232
     },
     {
       "close": 26800,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014347258485639686,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014347258485639686
     },
     {
       "close": 24750,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15090600522193212,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15090600522193212
     },
     {
       "close": 23700,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0022010443864229766,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0022010443864229766
     },
     {
       "close": 23400,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019838120104438643,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019838120104438643
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03721148825065274,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03721148825065274
     },
     {
       "close": 27950,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014590078328981723,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014590078328981723
     },
     {
       "close": 27000,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0008302872062663186,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0008302872062663186
     },
     {
       "close": 26900,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0013577023498694517,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0013577023498694517
     },
     {
       "close": 26850,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003305483028720627,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003305483028720627
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06255352480417754,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06255352480417754
     },
     {
       "close": 29900,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020156657963446473,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020156657963446473
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010966057441253264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010966057441253264
     },
     {
       "close": 29850,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025788511749347258,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025788511749347258
     },
     {
       "close": 28600,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006587467362924281,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006587467362924281
     },
     {
       "close": 27550,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026762402088772844,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026762402088772844
     },
     {
       "close": 26500,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18359007832898172,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18359007832898172
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008563968668407312,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008563968668407312
     },
     {
       "close": 21200,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004174934725848564,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004174934725848564
     },
     {
       "close": 23750,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0011383812010443864,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0011383812010443864
     },
     {
       "close": 24400,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003018276762402089,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003018276762402089
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003459530026109661,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003459530026109661
     },
     {
       "close": 24300,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008642297650130549,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008642297650130549
     },
     {
       "close": 24900,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02814621409921671,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02814621409921671
     },
     {
       "close": 24200,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022971279373368146,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022971279373368146
     },
     {
       "close": 24050,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09276501305483029,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09276501305483029
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06308355091383812,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06308355091383812
     },
     {
       "close": 23650,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011198433420365535,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011198433420365535
     },
     {
       "close": 24850,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026738903394255876,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026738903394255876
     },
     {
       "close": 23800,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004704960835509139,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004704960835509139
     },
     {
       "close": 25900,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0123289817232376,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0123289817232376
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012219321148825065,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012219321148825065
     },
     {
       "close": 23600,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009347258485639685,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009347258485639685
     },
     {
       "close": 24950,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0018407310704960835,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0018407310704960835
     },
     {
       "close": 23650,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0023289817232375978,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0023289817232375978
     },
     {
       "close": 24150,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0030809399477806786,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0030809399477806786
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02127154046997389,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02127154046997389
     },
     {
       "close": 21950,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0014699738903394255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0014699738903394255
     },
     {
       "close": 23750,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01925065274151436,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01925065274151436
     },
     {
       "close": 22450,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002441253263707572,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002441253263707572
     },
     {
       "close": 22550,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0006788511749347258,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0006788511749347258
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 22100,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00028720626631853783,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00028720626631853783
     },
     {
       "close": 23850,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001073107049608355,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001073107049608355
     },
     {
       "close": 23050,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 23550,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00046736292428198437,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00046736292428198437
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01693472584856397,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01693472584856397
     },
     {
       "close": 24700,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04721409921671018,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04721409921671018
     },
     {
       "close": 24950,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014840731070496084,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014840731070496084
     },
     {
       "close": 25200,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023436031331592687,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023436031331592687
     },
     {
       "close": 25100,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0264177545691906,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0264177545691906
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06527415143603134,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06527415143603134
     },
     {
       "close": 24600,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19011749347258486,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19011749347258486
     },
     {
       "close": 24100,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023033942558746738,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023033942558746738
     },
     {
       "close": 23550,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0007702349869451696,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0007702349869451696
     },
     {
       "close": 23950,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0007702349869451696,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0007702349869451696
     },
     {
       "close": 24100,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00302088772845953,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00302088772845953
     },
     {
       "close": 23950,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002310704960835509,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002310704960835509
     },
     {
       "close": 23050,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002660574412532637,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002660574412532637
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019618798955613578,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019618798955613578
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007545691906005222,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007545691906005222
     },
     {
       "close": 23700,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.031240208877284594,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.031240208877284594
     },
     {
       "close": 23850,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004613577023498695,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004613577023498695
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0009451697127937337,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0009451697127937337
     },
     {
       "close": 21950,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.3054830287206266e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.3054830287206266e-05
     },
     {
       "close": 21450,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007135770234986945,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007135770234986945
     },
     {
       "close": 22150,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0256266318537859,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0256266318537859
     },
     {
       "close": 21900,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08273107049608355,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08273107049608355
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04468407310704961,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04468407310704961
     },
     {
       "close": 21000,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01393994778067885,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01393994778067885
     },
     {
       "close": 20400,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025336814621409923,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025336814621409923
     },
     {
       "close": 21200,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02562924281984334,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02562924281984334
     },
     {
       "close": 21800,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03743080939947781,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03743080939947781
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07402610966057441,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07402610966057441
     },
     {
       "close": 20450,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0025065274151436032,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0025065274151436032
     },
     {
       "close": 20650,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006060052219321149,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006060052219321149
     },
     {
       "close": 20100,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008851174934725849,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008851174934725849
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006201044386422976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006201044386422976
     },
     {
       "close": 20050,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1364125326370757,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1364125326370757
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.28024281984334204,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.28024281984334204
     },
     {
       "close": 19330,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.107911227154047,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.107911227154047
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -9.660574412532637e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -9.660574412532637e-05
     },
     {
       "close": 18430,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02814621409921671,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02814621409921671
     },
     {
       "close": 18340,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007511749347258487,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007511749347258487
     },
     {
       "close": 18640,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06271801566579635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06271801566579635
     },
     {
       "close": 19600,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.3054830287206266e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.3054830287206266e-05
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0010443864229765013,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0010443864229765013
     },
     {
       "close": 20150,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0005326370757180156,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0005326370757180156
     },
     {
       "close": 19810,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0009007832898172323,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0009007832898172323
     },
     {
       "close": 19360,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06522715404699739,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06522715404699739
     },
     {
       "close": 18730,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0487154046997389,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0487154046997389
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00018276762402088774,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00018276762402088774
     },
     {
       "close": 18070,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0029112271540469976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0029112271540469976
     },
     {
       "close": 17610,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006334203655352481,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006334203655352481
     },
     {
       "close": 18100,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011859007832898174,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011859007832898174
     },
     {
       "close": 16780,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0016684073107049607,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0016684073107049607
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 18050,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0007389033942558746,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0007389033942558746
     },
     {
       "close": 18320,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02661879895561358,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02661879895561358
     },
     {
       "close": 17660,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02262402088772846,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02262402088772846
     },
     {
       "close": 18680,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0009765013054830287,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0009765013054830287
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02610966057441253,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02610966057441253
     },
     {
       "close": 18440,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00011488250652741515,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00011488250652741515
     },
     {
       "close": 17790,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0012114882506527415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0012114882506527415
     },
     {
       "close": 17520,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 18970,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03475718015665796,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03475718015665796
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07219321148825066,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07219321148825066
     },
     {
       "close": 17800,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08225848563968668,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08225848563968668
     },
     {
       "close": 18470,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05133420365535248,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05133420365535248
     },
     {
       "close": 18290,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.000535248041775457,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.000535248041775457
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06318537859007833,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06318537859007833
     },
     {
       "close": 17600,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02864751958224543,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02864751958224543
     },
     {
       "close": 18050,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 18680,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029503916449086162,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029503916449086162
     },
     {
       "close": 18440,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09095300261096605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09095300261096605
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018830287206266318,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018830287206266318
     },
     {
       "close": 17460,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.051464751958224544,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.051464751958224544
     },
     {
       "close": 16820,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05352480417754569,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05352480417754569
     },
     {
       "close": 16740,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03151436031331593,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03151436031331593
     },
     {
       "close": 18770,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014182767624020888,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014182767624020888
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002702349869451697,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002702349869451697
     },
     {
       "close": 19240,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030093994778067887,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030093994778067887
     },
     {
       "close": 19250,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027582245430809397,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027582245430809397
     },
     {
       "close": 19240,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 18990,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0005483028720626632,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0005483028720626632
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 20100,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007049608355091384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007049608355091384
     },
     {
       "close": 20500,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002545691906005222,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002545691906005222
     },
     {
       "close": 19930,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 20500,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00013054830287206266,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00013054830287206266
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0015979112271540471,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0015979112271540471
     },
     {
       "close": 19170,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0031018276762402085,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0031018276762402085
     },
     {
       "close": 19990,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0331331592689295,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0331331592689295
     },
     {
       "close": 19580,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021234986945169714,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021234986945169714
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09934725848563969,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09934725848563969
     },
     {
       "close": 20050,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00032637075718015666,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00032637075718015666
     },
     {
       "close": 20000,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0005221932114882506,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0005221932114882506
     },
     {
       "close": 20000,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06201827676240209,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06201827676240209
     },
     {
       "close": 20350,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016198433420365536,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016198433420365536
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0071984334203655355,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0071984334203655355
     },
     {
       "close": 20200,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008433420365535248,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008433420365535248
     },
     {
       "close": 20200,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010234986945169713,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010234986945169713
     },
     {
       "close": 20350,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0024334203655352483,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0024334203655352483
     },
     {
       "close": 20000,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013924281984334205,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013924281984334205
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0019112271540469973,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0019112271540469973
     },
     {
       "close": 19840,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006663185378590078,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006663185378590078
     },
     {
       "close": 19430,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03485378590078329,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03485378590078329
     },
     {
       "close": 19980,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0011697127937336815,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0011697127937336815
     },
     {
       "close": 20450,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001859007832898172,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001859007832898172
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010365535248041777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010365535248041777
     },
     {
       "close": 20200,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015078328981723238,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015078328981723238
     },
     {
       "close": 19770,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005986945169712794,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005986945169712794
     },
     {
       "close": 20150,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026099216710182768,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026099216710182768
     },
     {
       "close": 20250,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010138381201044386,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010138381201044386
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0039033942558746736,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0039033942558746736
     },
     {
       "close": 19820,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0016396866840731072,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0016396866840731072
     },
     {
       "close": 19810,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007005221932114882,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007005221932114882
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0031592689295039163,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0031592689295039163
     },
     {
       "close": 19210,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00013577023498694517,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00013577023498694517
     },
     {
       "close": 18980,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002289817232375979,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002289817232375979
     },
     {
       "close": 19470,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01943603133159269,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01943603133159269
     },
     {
       "close": 18920,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009274151436031332,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009274151436031332
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007041775456919061,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007041775456919061
     },
     {
       "close": 18930,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013885117493472586,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013885117493472586
     },
     {
       "close": 18450,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020801566579634466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020801566579634466
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0011749347258485639,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0011749347258485639
     },
     {
       "close": 17950,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003751958224543081,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003751958224543081
     },
     {
       "close": 17950,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004456919060052219,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004456919060052219
     },
     {
       "close": 17380,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0001566579634464752,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0001566579634464752
     },
     {
       "close": 17560,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013054830287206266,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013054830287206266
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13762402088772846,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13762402088772846
     },
     {
       "close": 17130,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09900522193211489,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09900522193211489
     },
     {
       "close": 17130,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0028198433420365534,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0028198433420365534
     },
     {
       "close": 16940,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.27720104438642296,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.27720104438642296
     },
     {
       "close": 16700,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.043783289817232375,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.043783289817232375
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0032271540469973894,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0032271540469973894
     },
     {
       "close": 16530,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0745691906005222,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0745691906005222
     },
     {
       "close": 17000,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0028198433420365534,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0028198433420365534
     },
     {
       "close": 17040,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0010078328981723238,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0010078328981723238
     },
     {
       "close": 16550,
@@ -9255,15 +9228,15 @@
       "short_value": 236048790,
       "short_volume_ratio_pct": 4.781439589296189,
       "short_value_ratio_pct": 4.771875453307118,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 0,
+      "balance_value": 0,
+      "balance_ratio_pct": 0,
       "lending_quantity": 1061947,
       "lending_change": -2012,
       "return_pct": 1.5183246073298307,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "다우데이타",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:32+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.005049608355091384
+    },
+    {
+      "close": 19060,
+      "market_cap": 729998000000,
+      "listed_shares": 38300000,
+      "volume": 91040,
+      "trading_value": 1733821980,
+      "short_volume": 5840,
+      "short_value": 111411440,
+      "short_volume_ratio_pct": 6.41476274165202,
+      "short_value_ratio_pct": 6.425771577771785,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -2.356557377049185,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "다우데이타",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

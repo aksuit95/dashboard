@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "194480",
   "rows": [
-    {
-      "close": 29800,
-      "market_cap": 363653870000,
-      "listed_shares": 12203150,
-      "volume": 111547,
-      "trading_value": 3335561475,
-      "short_volume": 6274,
-      "short_value": 187467400,
-      "short_volume_ratio_pct": 5.624534949393529,
-      "short_value_ratio_pct": 5.620265175895161,
-      "balance_quantity": 14749,
-      "balance_value": 439520200,
-      "balance_ratio_pct": 0.12,
-      "lending_quantity": 505464,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "데브시스터즈",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 29300,
       "market_cap": 357552295000,
@@ -63,18 +36,18 @@
       "balance_value": 557520400,
       "balance_ratio_pct": 0.16,
       "lending_quantity": 505448,
-      "lending_change": -16,
-      "return_pct": -1.677852348993298,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00013111368785928223,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 28950,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009176240709365454,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009176240709365454
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01247408103618143,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01247408103618143
     },
     {
       "close": 29000,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016093460794861965,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016093460794861965
     },
     {
       "close": 29400,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -9.069060898743935e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -9.069060898743935e-05
     },
     {
       "close": 28750,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.000568877456375756,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.000568877456375756
     },
     {
       "close": 29950,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009745118165741211,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009745118165741211
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 4.12230040851997e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 4.12230040851997e-05
     },
     {
       "close": 29900,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5895878936281603,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5895878936281603
     },
     {
       "close": 30350,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19971721019197552,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19971721019197552
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0003462732343156775,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0003462732343156775
     },
     {
       "close": 30300,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2777770907277097,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2777770907277097
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006348342629120755,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006348342629120755
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.042352514397134174,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.042352514397134174
     },
     {
       "close": 32100,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.040134716777350435,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.040134716777350435
     },
     {
       "close": 31400,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012061850995329432,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012061850995329432
     },
     {
       "close": 31100,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006455522439742275,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006455522439742275
     },
     {
       "close": 31500,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018748222257948824,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018748222257948824
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07924710305338792,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07924710305338792
     },
     {
       "close": 31900,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017725891756635873,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017725891756635873
     },
     {
       "close": 33100,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08435875555995268,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08435875555995268
     },
     {
       "close": 32200,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07857104578639064,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07857104578639064
     },
     {
       "close": 32500,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013199605908080945,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013199605908080945
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022169731597020403,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022169731597020403
     },
     {
       "close": 33550,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002357955833673423,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002357955833673423
     },
     {
       "close": 33000,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08170399409686581,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08170399409686581
     },
     {
       "close": 33800,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0006265896620950356,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0006265896620950356
     },
     {
       "close": 34800,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0014510497437990296,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0014510497437990296
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0007337694727165548,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0007337694727165548
     },
     {
       "close": 39850,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02671250664720941,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02671250664720941
     },
     {
       "close": 41850,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026102406186748455,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026102406186748455
     },
     {
       "close": 41500,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05950952869739429,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05950952869739429
     },
     {
       "close": 38450,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19994805901485266,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19994805901485266
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06669882060985312,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06669882060985312
     },
     {
       "close": 37600,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.110642542964676,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.110642542964676
     },
     {
       "close": 36000,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0067111050650705125,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0067111050650705125
     },
     {
       "close": 35900,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15005997947094396,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15005997947094396
     },
     {
       "close": 37200,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04389425474992065,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04389425474992065
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23085706747793538,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23085706747793538
     },
     {
       "close": 37750,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1872019061517089,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1872019061517089
     },
     {
       "close": 39000,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03758713512488509,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03758713512488509
     },
     {
       "close": 39150,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0028856102859639793,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0028856102859639793
     },
     {
       "close": 36850,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00958847075021745,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00958847075021745
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004633465659176447,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004633465659176447
     },
     {
       "close": 35650,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1509751301616354,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1509751301616354
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03561667552961254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03561667552961254
     },
     {
       "close": 39850,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.037265595693020535,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.037265595693020535
     },
     {
       "close": 39600,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07570192470206073,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07570192470206073
     },
     {
       "close": 38000,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06610520935102625,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06610520935102625
     },
     {
       "close": 38800,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08236356216222901,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08236356216222901
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11043642794425,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11043642794425
     },
     {
       "close": 34500,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024478219825791587,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024478219825791587
     },
     {
       "close": 39450,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0014922727478842294,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0014922727478842294
     },
     {
       "close": 39850,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.26165065152957956,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.26165065152957956
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.28372969251761254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.28372969251761254
     },
     {
       "close": 40000,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029993857772391306,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029993857772391306
     },
     {
       "close": 38550,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015780165963814447,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015780165963814447
     },
     {
       "close": 38800,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001937481192004386,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001937481192004386
     },
     {
       "close": 39400,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03315978448613464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03315978448613464
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.033242230494305046,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.033242230494305046
     },
     {
       "close": 41150,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005845421979281318,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005845421979281318
     },
     {
       "close": 42250,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010470643037640726,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010470643037640726
     },
     {
       "close": 40500,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1609428525494367,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1609428525494367
     },
     {
       "close": 40000,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016052237790776764,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016052237790776764
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05149577670323147,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05149577670323147
     },
     {
       "close": 34900,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16229496708343125,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16229496708343125
     },
     {
       "close": 40000,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1792376217624483,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1792376217624483
     },
     {
       "close": 35000,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1666398717140113,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1666398717140113
     },
     {
       "close": 32600,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10154874826348095,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10154874826348095
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09161400427894782,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09161400427894782
     },
     {
       "close": 27650,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.36606027627657334,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.36606027627657334
     },
     {
       "close": 27100,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07461363739421147,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07461363739421147
     },
     {
       "close": 23400,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11898607899152043,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11898607899152043
     },
     {
       "close": 24200,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07974177910241032,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07974177910241032
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10032854734255904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10032854734255904
     },
     {
       "close": 22150,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08069815279718695,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08069815279718695
     },
     {
       "close": 24150,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014881504474757095,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014881504474757095
     },
     {
       "close": 22650,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028476851222055954,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028476851222055954
     },
     {
       "close": 23000,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.038436329009040204,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.038436329009040204
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0004452084441201568,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0004452084441201568
     },
     {
       "close": 22900,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12462538595037576,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12462538595037576
     },
     {
       "close": 22800,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011715577761013757,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011715577761013757
     },
     {
       "close": 23450,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011979404987159034,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011979404987159034
     },
     {
       "close": 23300,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01242461343127919,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01242461343127919
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 23950,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008244600817039941,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008244600817039941
     },
     {
       "close": 24150,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013504656138311422,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013504656138311422
     },
     {
       "close": 23850,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.034783970847091505,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.034783970847091505
     },
     {
       "close": 23750,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16619466326989113,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16619466326989113
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.034058445975191996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.034058445975191996
     },
     {
       "close": 23350,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005795954374379078,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005795954374379078
     },
     {
       "close": 23350,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00427894782404373,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00427894782404373
     },
     {
       "close": 22650,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009242197515901773,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009242197515901773
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020034379985407056,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020034379985407056
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02367849354653871,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02367849354653871
     },
     {
       "close": 20850,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009926499383716089,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009926499383716089
     },
     {
       "close": 20700,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00033802863349863754,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00033802863349863754
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12455942914383943,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12455942914383943
     },
     {
       "close": 18600,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.060515369997073166,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.060515369997073166
     },
     {
       "close": 18600,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06441506618353306,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06441506618353306
     },
     {
       "close": 19070,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020158048997662655,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020158048997662655
     },
     {
       "close": 18300,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01690143167493188,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01690143167493188
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0393020120948294,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0393020120948294
     },
     {
       "close": 17440,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021914148971692162,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021914148971692162
     },
     {
       "close": 16750,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1113186002316733,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1113186002316733
     },
     {
       "close": 16740,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004946760490223964,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004946760490223964
     },
     {
       "close": 17530,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.033044360074696084,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.033044360074696084
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0030505023023047785,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0030505023023047785
     },
     {
       "close": 16910,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015945057980155244,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015945057980155244
     },
     {
       "close": 16330,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.051281417081988426,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.051281417081988426
     },
     {
       "close": 16190,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010388197029470326,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010388197029470326
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00408107740443477,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00408107740443477
     },
     {
       "close": 15890,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00972862896410713,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00972862896410713
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02250776023051904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02250776023051904
     },
     {
       "close": 14850,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010256283416397687,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010256283416397687
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07376444351005636,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07376444351005636
     },
     {
       "close": 14230,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13310908019110987,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13310908019110987
     },
     {
       "close": 14060,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06529723847095632,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06529723847095632
     },
     {
       "close": 13930,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013174872105629825,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013174872105629825
     },
     {
       "close": 14500,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11632307292761652,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11632307292761652
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0071892919124588285,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0071892919124588285
     },
     {
       "close": 15260,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09974318068454921,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09974318068454921
     },
     {
       "close": 16380,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09295787421212534,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09295787421212534
     },
     {
       "close": 16690,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08961056628040712,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08961056628040712
     },
     {
       "close": 16100,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.032813511251818965,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.032813511251818965
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025723154549164618,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025723154549164618
     },
     {
       "close": 14520,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001533495751969429,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001533495751969429
     },
     {
       "close": 14030,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13525267640354025,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13525267640354025
     },
     {
       "close": 13620,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11201114670030463,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11201114670030463
     },
     {
       "close": 13150,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008928902684854256,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008928902684854256
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0223758466174464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0223758466174464
     },
     {
       "close": 16350,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.045411261300255995,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.045411261300255995
     },
     {
       "close": 16310,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13866594114179476,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13866594114179476
     },
     {
       "close": 17160,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010421175432738485,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010421175432738485
     },
     {
       "close": 17240,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011740311563464877,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011740311563464877
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012704929859058548,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012704929859058548
     },
     {
       "close": 16890,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0036935811660338933,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0036935811660338933
     },
     {
       "close": 16930,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005952601789902838,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005952601789902838
     },
     {
       "close": 17370,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0017478553732124674,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0017478553732124674
     },
     {
       "close": 17900,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002638272261452781,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002638272261452781
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0012861577274582308,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0012861577274582308
     },
     {
       "close": 16700,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.049871590342274605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.049871590342274605
     },
     {
       "close": 16430,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14922727478842293,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14922727478842293
     },
     {
       "close": 15730,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1304130957239378,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1304130957239378
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07878540540763368,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07878540540763368
     },
     {
       "close": 15620,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007494342142689306,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007494342142689306
     },
     {
       "close": 15980,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 17140,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023068393086077756,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023068393086077756
     },
     {
       "close": 17140,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04969845372511676,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04969845372511676
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005408458135978201,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005408458135978201
     },
     {
       "close": 16810,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06595680653631952,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06595680653631952
     },
     {
       "close": 15930,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013191361307263906,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013191361307263906
     },
     {
       "close": 14250,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09834159854565241,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09834159854565241
     },
     {
       "close": 18460,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0560632855558716,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0560632855558716
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010462398436823686,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010462398436823686
     },
     {
       "close": 21050,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03347307931718216,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03347307931718216
     },
     {
       "close": 20150,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013273807315434304,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013273807315434304
     },
     {
       "close": 20000,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0470436922620299,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0470436922620299
     },
     {
       "close": 21350,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008920658084037216,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008920658084037216
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01648920163407988,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01648920163407988
     },
     {
       "close": 22000,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005771220571927959,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005771220571927959
     },
     {
       "close": 22000,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14488237015784286,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14488237015784286
     },
     {
       "close": 21350,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.483653017730014,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.483653017730014
     },
     {
       "close": 19650,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6091605759678131,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6091605759678131
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021650321745546885,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021650321745546885
     },
     {
       "close": 17280,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015994525585057484,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015994525585057484
     },
     {
       "close": 16620,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03297840326815976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03297840326815976
     },
     {
       "close": 15430,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03883206984825812,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03883206984825812
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01787429457134259,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01787429457134259
     },
     {
       "close": 15580,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03355552532535256,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03355552532535256
     },
     {
       "close": 15420,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014840281470671892,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014840281470671892
     },
     {
       "close": 16220,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04410861437116369,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04410861437116369
     },
     {
       "close": 16950,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010981808288297201,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010981808288297201
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026209585997369972,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026209585997369972
     },
     {
       "close": 17480,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07699798260355079,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07699798260355079
     },
     {
       "close": 16330,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07686650259056714,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07686650259056714
     },
     {
       "close": 15400,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016361044115653107,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016361044115653107
     },
     {
       "close": 15860,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021792812152040198,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021792812152040198
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0529371402275426,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0529371402275426
     },
     {
       "close": 15420,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010584141045183928,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010584141045183928
     },
     {
       "close": 15160,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00915429590398672,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00915429590398672
     },
     {
       "close": 15400,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0010682751054921667,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0010682751054921667
     },
     {
       "close": 15120,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0036650053619192795,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0036650053619192795
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015309204011783897,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015309204011783897
     },
     {
       "close": 14920,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013756096358414516,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013756096358414516
     },
     {
       "close": 14410,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003451350340820846,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003451350340820846
     },
     {
       "close": 14570,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009655563453486891,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009655563453486891
     },
     {
       "close": 14420,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008817378370716113,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008817378370716113
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0014709326452545988,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0014709326452545988
     },
     {
       "close": 14130,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013287698812160258,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013287698812160258
     },
     {
       "close": 14290,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007855930775773165,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007855930775773165
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019417954417523,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019417954417523
     },
     {
       "close": 14290,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00846402583582255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00846402583582255
     },
     {
       "close": 13940,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0027117752677878076,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0027117752677878076
     },
     {
       "close": 14270,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0026296002596730254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0026296002596730254
     },
     {
       "close": 14010,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026550745121886078,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026550745121886078
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08001380540136328,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08001380540136328
     },
     {
       "close": 13920,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008086020798494555,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008086020798494555
     },
     {
       "close": 13540,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0018818076858285089,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0018818076858285089
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003673222862730758,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003673222862730758
     },
     {
       "close": 13150,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0209628445700809,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0209628445700809
     },
     {
       "close": 13260,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011175801103610359,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011175801103610359
     },
     {
       "close": 12630,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004453885439821188,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004453885439821188
     },
     {
       "close": 13050,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013558876338939038,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013558876338939038
     },
     {
       "close": 12850,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00906390339506046,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00906390339506046
     },
     {
       "close": 12730,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024208757390614795,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024208757390614795
     },
     {
       "close": 12660,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.596097508864629,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.596097508864629
     },
     {
       "close": 12280,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03104571806576466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03104571806576466
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0018900251866399874,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0018900251866399874
     },
     {
       "close": 11630,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0026296002596730254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0026296002596730254
     },
     {
       "close": 11790,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07662819506703426,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07662819506703426
     },
     {
       "close": 11570,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03656787861107801,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03656787861107801
     },
     {
       "close": 11490,
@@ -9255,15 +9228,15 @@
       "short_value": 4255060,
       "short_volume_ratio_pct": 1.0491822991822992,
       "short_value_ratio_pct": 1.0848398308204028,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 167438,
+      "balance_value": 1967396500,
+      "balance_ratio_pct": 1.38,
       "lending_quantity": 783638,
       "lending_change": -25059,
       "return_pct": -0.592216582064296,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "데브시스터즈",
       "lending_published_at": null,
@@ -9298,6 +9271,28 @@
       "lending_updated_at": "2026-12-10T19:00:28+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.4158055410607972
+    },
+    {
+      "close": null,
+      "market_cap": null,
+      "listed_shares": null,
+      "volume": null,
+      "trading_value": null,
+      "short_volume": null,
+      "short_value": null,
+      "short_volume_ratio_pct": null,
+      "short_value_ratio_pct": null,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": null,
+      "date": "2026-12-11",
+      "session_status": "no_observation",
+      "balance_status": "unavailable",
+      "lending_status": "unavailable",
+      "lending_published_at": null
     }
   ]
 }

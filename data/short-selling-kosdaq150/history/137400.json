@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "137400",
   "rows": [
-    {
-      "close": 42600,
-      "market_cap": 1011455463600,
-      "listed_shares": 23743086,
-      "volume": 236298,
-      "trading_value": 10133431825,
-      "short_volume": 10465,
-      "short_value": 448140625,
-      "short_volume_ratio_pct": 4.428729824205029,
-      "short_value_ratio_pct": 4.422397394477956,
-      "balance_quantity": 1305365,
-      "balance_value": 55608549000,
-      "balance_ratio_pct": 5.5,
-      "lending_quantity": 2636724,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "피엔티",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 42450,
       "market_cap": 1007894000700,
@@ -63,18 +36,18 @@
       "balance_value": 54674071800,
       "balance_ratio_pct": 5.42,
       "lending_quantity": 2641794,
-      "lending_change": 5070,
-      "return_pct": -0.3521126760563362,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021353584786745917,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 42100,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020919774287133527,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020919774287133527
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06380804921483248,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06380804921483248
     },
     {
       "close": 40250,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08026757768556286,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08026757768556286
     },
     {
       "close": 40200,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03777520748566551,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03777520748566551
     },
     {
       "close": 38450,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.059874272451357,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.059874272451357
     },
     {
       "close": 37950,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0879329670961896,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0879329670961896
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22374513574183238,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22374513574183238
     },
     {
       "close": 39550,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13155408694556386,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13155408694556386
     },
     {
       "close": 39350,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17435391507237097,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17435391507237097
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22372407697971528,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22372407697971528
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1924644504930825,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1924644504930825
     },
     {
       "close": 37600,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.110731182964169,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.110731182964169
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.40768921108233364,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.40768921108233364
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14564661055433148,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14564661055433148
     },
     {
       "close": 37800,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18378824050083464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18378824050083464
     },
     {
       "close": 36750,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13125084077107751,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13125084077107751
     },
     {
       "close": 36550,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0025818042355572482,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0025818042355572482
     },
     {
       "close": 35700,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.041346773540726765,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.041346773540726765
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012437304906363057,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012437304906363057
     },
     {
       "close": 37750,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16229987963653925,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16229987963653925
     },
     {
       "close": 36950,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.051648719968415226,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.051648719968415226
     },
     {
       "close": 37550,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15286976596049898,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15286976596049898
     },
     {
       "close": 37150,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026563522534518047,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026563522534518047
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0035168132735567733,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0035168132735567733
     },
     {
       "close": 39950,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013334330629265595,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013334330629265595
     },
     {
       "close": 39100,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.057921394395309425,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.057921394395309425
     },
     {
       "close": 43950,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005689989771525805,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005689989771525805
     },
     {
       "close": 43950,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.054054902829495155,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.054054902829495155
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005538031587716511,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005538031587716511
     },
     {
       "close": 48000,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4268420961989855,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4268420961989855
     },
     {
       "close": 51200,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5135257979408653,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5135257979408653
     },
     {
       "close": 53900,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5059489940537074,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5059489940537074
     },
     {
       "close": 52900,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10901311264052334,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10901311264052334
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04992670550267598,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04992670550267598
     },
     {
       "close": 53600,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.29209739776675503,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.29209739776675503
     },
     {
       "close": 54100,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5801467983592569,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5801467983592569
     },
     {
       "close": 51100,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18328267497731604,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18328267497731604
     },
     {
       "close": 48100,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2926756830773626,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2926756830773626
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16684164370128263,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16684164370128263
     },
     {
       "close": 51900,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20781547954119434,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20781547954119434
     },
     {
       "close": 50300,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024634110019751188,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024634110019751188
     },
     {
       "close": 53400,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008066446923876718,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008066446923876718
     },
     {
       "close": 51200,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.8102959098597561,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.8102959098597561
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02123193512668754,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02123193512668754
     },
     {
       "close": 53300,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6505583112515579,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6505583112515579
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4697196303971748,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4697196303971748
     },
     {
       "close": 53100,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08193922955850069,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08193922955850069
     },
     {
       "close": 54500,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0036765438360526533,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0036765438360526533
     },
     {
       "close": 54300,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0695546375780432,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0695546375780432
     },
     {
       "close": 54700,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1220350847808476,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1220350847808476
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04881656654873586,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04881656654873586
     },
     {
       "close": 41550,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12622237695692592,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12622237695692592
     },
     {
       "close": 47600,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014018142456407418,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014018142456407418
     },
     {
       "close": 50800,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18797649443275868,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18797649443275868
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08096416454572439,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08096416454572439
     },
     {
       "close": 49550,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4027356187619055,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4027356187619055
     },
     {
       "close": 48800,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.25444553666734093,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.25444553666734093
     },
     {
       "close": 49000,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.28227498960774866,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.28227498960774866
     },
     {
       "close": 47900,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09634570959575409,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09634570959575409
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.056220306948777596,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.056220306948777596
     },
     {
       "close": 46750,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2966603643416952,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2966603643416952
     },
     {
       "close": 47950,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4024317023942869,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4024317023942869
     },
     {
       "close": 46750,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0025832891247580068,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0025832891247580068
     },
     {
       "close": 47900,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4096623793072125,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4096623793072125
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -6.331590992053937e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -6.331590992053937e-05
     },
     {
       "close": 48450,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10170645663569308,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10170645663569308
     },
     {
       "close": 49700,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1186118045844771,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1186118045844771
     },
     {
       "close": 48450,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.30486188520673574,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.30486188520673574
     },
     {
       "close": 50700,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028525927949533677,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028525927949533677
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1171555386563047,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1171555386563047
     },
     {
       "close": 47300,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09420141077977848,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09420141077977848
     },
     {
       "close": 49950,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.038521399595656154,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.038521399595656154
     },
     {
       "close": 47650,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17852131855129147,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17852131855129147
     },
     {
       "close": 47150,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23903444419268163,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23903444419268163
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20670111952659284,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20670111952659284
     },
     {
       "close": 47300,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16793911947323864,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16793911947323864
     },
     {
       "close": 49450,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12660649347711056,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12660649347711056
     },
     {
       "close": 49750,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14628929934107554,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14628929934107554
     },
     {
       "close": 49550,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05970690305506863,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05970690305506863
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.39650111216506306,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.39650111216506306
     },
     {
       "close": 50000,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0030982585254450603,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0030982585254450603
     },
     {
       "close": 51900,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03236709315137973,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03236709315137973
     },
     {
       "close": 53000,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018800604185738826,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018800604185738826
     },
     {
       "close": 54000,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03473088712174653,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03473088712174653
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0411131308417369,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0411131308417369
     },
     {
       "close": 60900,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.359478189104193,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.359478189104193
     },
     {
       "close": 59200,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13083177519914121,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13083177519914121
     },
     {
       "close": 56300,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.31237959424463446,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.31237959424463446
     },
     {
       "close": 58300,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1521523525997175,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1521523525997175
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025030889721919903,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025030889721919903
     },
     {
       "close": 58000,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03164529177828558,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03164529177828558
     },
     {
       "close": 57600,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10325980695907698,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10325980695907698
     },
     {
       "close": 56000,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17009186041053698,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17009186041053698
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14634417312967335,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14634417312967335
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14539865554152662,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14539865554152662
     },
     {
       "close": 56700,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.34660817514767805,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.34660817514767805
     },
     {
       "close": 56600,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22512182825280844,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22512182825280844
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2080814063628606,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2080814063628606
     },
     {
       "close": 51300,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08074889045199456,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08074889045199456
     },
     {
       "close": 49350,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01919316282724617,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01919316282724617
     },
     {
       "close": 49950,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04760512213892287,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04760512213892287
     },
     {
       "close": 47300,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22866329814769729,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22866329814769729
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.035486456980131635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.035486456980131635
     },
     {
       "close": 45050,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03426657044899591,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03426657044899591
     },
     {
       "close": 42400,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03413149650783209,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03413149650783209
     },
     {
       "close": 45000,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0652913663100602,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0652913663100602
     },
     {
       "close": 47700,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.044312694823054825,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.044312694823054825
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1011830451136833,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1011830451136833
     },
     {
       "close": 45900,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01525913429084999,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01525913429084999
     },
     {
       "close": 47200,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12864948683721328,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12864948683721328
     },
     {
       "close": 46450,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013135940778181235,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013135940778181235
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07555698583851032,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07555698583851032
     },
     {
       "close": 42950,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19132379553722453,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19132379553722453
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17690465231798702,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17690465231798702
     },
     {
       "close": 40750,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03629690062711454,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03629690062711454
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007732983131628543,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007732983131628543
     },
     {
       "close": 39300,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05868962743567864,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05868962743567864
     },
     {
       "close": 39200,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.025761133216336787,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.025761133216336787
     },
     {
       "close": 39850,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04273401813570271,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04273401813570271
     },
     {
       "close": 41650,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12310723418883539,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12310723418883539
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08805132539616342,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08805132539616342
     },
     {
       "close": 42950,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5071393331602136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5071393331602136
     },
     {
       "close": 42800,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2505241713129288,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2505241713129288
     },
     {
       "close": 41100,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0567563816527715,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0567563816527715
     },
     {
       "close": 40100,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10730358307266877,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10730358307266877
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1007145073802713,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1007145073802713
     },
     {
       "close": 36600,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.365307473877544,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.365307473877544
     },
     {
       "close": 37350,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027048556718054423,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027048556718054423
     },
     {
       "close": 35500,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009349649364932981,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009349649364932981
     },
     {
       "close": 33550,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13159156611818768,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13159156611818768
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3095768099654852,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3095768099654852
     },
     {
       "close": 36850,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0624337082423132,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0624337082423132
     },
     {
       "close": 36250,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0862278271904519,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0862278271904519
     },
     {
       "close": 34800,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1623926457641994,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1623926457641994
     },
     {
       "close": 35200,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014512006553787626,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014512006553787626
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07855393890808252,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07855393890808252
     },
     {
       "close": 33400,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029593856296860104,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029593856296860104
     },
     {
       "close": 30900,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015774103691537044,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015774103691537044
     },
     {
       "close": 30550,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18136631343705437,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18136631343705437
     },
     {
       "close": 31850,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15342711291945102,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15342711291945102
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3558860664813677,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3558860664813677
     },
     {
       "close": 29100,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15679551932722371,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15679551932722371
     },
     {
       "close": 30950,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04741517440916126,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04741517440916126
     },
     {
       "close": 29900,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.049838063228787234,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.049838063228787234
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017116400981852478,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017116400981852478
     },
     {
       "close": 27950,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001502697595447468,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001502697595447468
     },
     {
       "close": 28350,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09254253393986035,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09254253393986035
     },
     {
       "close": 30450,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14781732330049124,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14781732330049124
     },
     {
       "close": 29350,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.035216309097804,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.035216309097804
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03151021783712176,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03151021783712176
     },
     {
       "close": 27650,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0823233460786853,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0823233460786853
     },
     {
       "close": 25200,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.24932961114576135,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.24932961114576135
     },
     {
       "close": 25650,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19898924169827115,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19898924169827115
     },
     {
       "close": 28300,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11345366845628382,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11345366845628382
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004001565506978088,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004001565506978088
     },
     {
       "close": 31250,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.049905600199369134,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.049905600199369134
     },
     {
       "close": 31050,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21391069113621158,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21391069113621158
     },
     {
       "close": 31750,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03781226140454612,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03781226140454612
     },
     {
       "close": 32250,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2951745509888932,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2951745509888932
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.034967266518783215,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.034967266518783215
     },
     {
       "close": 32950,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0339795383240228,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0339795383240228
     },
     {
       "close": 33150,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.27028717732945984,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.27028717732945984
     },
     {
       "close": 32650,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.29118142760323784,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.29118142760323784
     },
     {
       "close": 33100,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6902025129831384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6902025129831384
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07420624642687215,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07420624642687215
     },
     {
       "close": 29850,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.25529819092093753,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.25529819092093753
     },
     {
       "close": 29850,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02956852993289189,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02956852993289189
     },
     {
       "close": 27900,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03894350566179309,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03894350566179309
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0027859000365037323,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0027859000365037323
     },
     {
       "close": 29500,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08493196156741152,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08493196156741152
     },
     {
       "close": 29500,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0022624885144939405,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0022624885144939405
     },
     {
       "close": 30350,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0036047858048093755,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0036047858048093755
     },
     {
       "close": 29950,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017825539172962517,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017825539172962517
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008691163901759372,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008691163901759372
     },
     {
       "close": 30000,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011692338031992938,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011692338031992938
     },
     {
       "close": 28350,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11076485281499159,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11076485281499159
     },
     {
       "close": 29200,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19440939088068546,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19440939088068546
     },
     {
       "close": 29450,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0012620971377494182,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0012620971377494182
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10836306929867245,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10836306929867245
     },
     {
       "close": 29200,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5300090398235124,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5300090398235124
     },
     {
       "close": 30250,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16630556899728874,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16630556899728874
     },
     {
       "close": 30350,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14687602677300587,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14687602677300587
     },
     {
       "close": 29600,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10030084343545712,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10030084343545712
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.027284936115091103,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.027284936115091103
     },
     {
       "close": 29550,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02332136015406534,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02332136015406534
     },
     {
       "close": 28900,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08405820201050808,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08405820201050808
     },
     {
       "close": 28550,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0987474931120732,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0987474931120732
     },
     {
       "close": 29000,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.044397116036282214,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.044397116036282214
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04632191969786661,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04632191969786661
     },
     {
       "close": 28650,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026069270644616744,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026069270644616744
     },
     {
       "close": 28750,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023258044244144797,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023258044244144797
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09951572615244243,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09951572615244243
     },
     {
       "close": 28500,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06397017432305162,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06397017432305162
     },
     {
       "close": 29550,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12409918344425717,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12409918344425717
     },
     {
       "close": 31100,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.050095547929130756,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.050095547929130756
     },
     {
       "close": 32400,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10142786663204272,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10142786663204272
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.049458167769264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.049458167769264
     },
     {
       "close": 32300,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012680066226753352,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012680066226753352
     },
     {
       "close": 33000,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08689475477494824,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08689475477494824
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04280577616694599,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04280577616694599
     },
     {
       "close": 31750,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06845294074542581,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06845294074542581
     },
     {
       "close": 32000,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013731110331434307,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013731110331434307
     },
     {
       "close": 29350,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017399212046164222,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017399212046164222
     },
     {
       "close": 29750,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.058187321216975695,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.058187321216975695
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11874687852564093,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11874687852564093
     },
     {
       "close": 30400,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01907075206806646,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01907075206806646
     },
     {
       "close": 30500,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15898202874981301,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15898202874981301
     },
     {
       "close": 28650,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.37289271988602457,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.37289271988602457
     },
     {
       "close": 27400,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.040572835077081634,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.040572835077081634
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012844687592546755,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012844687592546755
     },
     {
       "close": 27050,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1058853066904487,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1058853066904487
     },
     {
       "close": 27850,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11490571332379487,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11490571332379487
     },
     {
       "close": 26600,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.552945101560408,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.552945101560408
     },
     {
       "close": 25900,
@@ -9255,15 +9228,15 @@
       "short_value": 314645250,
       "short_volume_ratio_pct": 8.96966087978868,
       "short_value_ratio_pct": 8.970832919984051,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 706600,
+      "balance_value": 18901550000,
+      "balance_ratio_pct": 2.98,
       "lending_quantity": 2591118,
       "lending_change": -8027,
       "return_pct": -1.2915129151291609,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "피엔티",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:28+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.028475275221597245
+    },
+    {
+      "close": 26100,
+      "market_cap": 618328000800,
+      "listed_shares": 23690728,
+      "volume": 133399,
+      "trading_value": 3501011925,
+      "short_volume": 10108,
+      "short_value": 265354850,
+      "short_volume_ratio_pct": 7.577268195413758,
+      "short_value_ratio_pct": 7.57937578290311,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -2.7932960893854784,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "피엔티",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

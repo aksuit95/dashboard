@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "257720",
   "rows": [
-    {
-      "close": 41900,
-      "market_cap": 2563102945200,
-      "listed_shares": 61171908,
-      "volume": 592061,
-      "trading_value": 24691322950,
-      "short_volume": 38872,
-      "short_value": 1618560875,
-      "short_volume_ratio_pct": 6.565539699456643,
-      "short_value_ratio_pct": 6.555180855548285,
-      "balance_quantity": 2145783,
-      "balance_value": 89908307700,
-      "balance_ratio_pct": 3.51,
-      "lending_quantity": 6274327,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "실리콘투",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 41200,
       "market_cap": 2520282609600,
@@ -63,18 +36,18 @@
       "balance_value": 85676924400,
       "balance_ratio_pct": 3.4,
       "lending_quantity": 6265635,
-      "lending_change": -8692,
-      "return_pct": -1.6706443914081177,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014209136651418493,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 40750,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04473458633986045,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04473458633986045
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20623028465942242,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20623028465942242
     },
     {
       "close": 42600,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016373528842683803,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016373528842683803
     },
     {
       "close": 41300,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.9741677503340259,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.9741677503340259
     },
     {
       "close": 40200,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04276636262514486,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04276636262514486
     },
     {
       "close": 40550,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1580169773354135,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1580169773354135
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07241559311833137,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07241559311833137
     },
     {
       "close": 39650,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07373319138582371,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07373319138582371
     },
     {
       "close": 39000,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13342071985068701,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13342071985068701
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07545783924215671,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07545783924215671
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16098566028053268,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16098566028053268
     },
     {
       "close": 38650,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12080381733393047,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12080381733393047
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06895321950722871,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06895321950722871
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011969546544142453,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011969546544142453
     },
     {
       "close": 40550,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2260122407821577,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2260122407821577
     },
     {
       "close": 41950,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12907885756971976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12907885756971976
     },
     {
       "close": 42450,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08781481852748486,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08781481852748486
     },
     {
       "close": 43650,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1494247980625355,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1494247980625355
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16887490251244083,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16887490251244083
     },
     {
       "close": 41750,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09317675688651071,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09317675688651071
     },
     {
       "close": 43450,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1825772705994392,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1825772705994392
     },
     {
       "close": 43000,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03181362268445182,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03181362268445182
     },
     {
       "close": 42050,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20075881890098965,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20075881890098965
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12137270591592467,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12137270591592467
     },
     {
       "close": 43700,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18729512246046012,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18729512246046012
     },
     {
       "close": 47650,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2433028572527115,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2433028572527115
     },
     {
       "close": 48600,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4526456817400562,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4526456817400562
     },
     {
       "close": 49300,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4747440606233829,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4747440606233829
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23800794312317347,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23800794312317347
     },
     {
       "close": 51100,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08660184344748573,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08660184344748573
     },
     {
       "close": 51300,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3622790382801203,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3622790382801203
     },
     {
       "close": 54200,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2517658922785276,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2517658922785276
     },
     {
       "close": 53000,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04717197966099079,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04717197966099079
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5023825642319347,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5023825642319347
     },
     {
       "close": 45850,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01812760197049927,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01812760197049927
     },
     {
       "close": 44900,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3013638220995167,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3013638220995167
     },
     {
       "close": 43300,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15548640398792204,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15548640398792204
     },
     {
       "close": 41300,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11116704092342516,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11116704092342516
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.37030559844561334,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.37030559844561334
     },
     {
       "close": 43500,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13806010432108803,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13806010432108803
     },
     {
       "close": 43050,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05399210369570294,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05399210369570294
     },
     {
       "close": 43100,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.9313033034706061,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.9313033034706061
     },
     {
       "close": 43000,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3335992070085504,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3335992070085504
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02364974458537406,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02364974458537406
     },
     {
       "close": 43500,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07151485286350723,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07151485286350723
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20954553191311281,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20954553191311281
     },
     {
       "close": 45050,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00021578532420469867,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00021578532420469867
     },
     {
       "close": 43850,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015427015943331374,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015427015943331374
     },
     {
       "close": 42200,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08899836833600155,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08899836833600155
     },
     {
       "close": 43850,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08884306829206635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08884306829206635
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.038372188750431,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.038372188750431
     },
     {
       "close": 35950,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04124115271997074,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04124115271997074
     },
     {
       "close": 38750,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07526167076560698,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07526167076560698
     },
     {
       "close": 40050,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04796319251640802,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04796319251640802
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.022809489610819397,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.022809489610819397
     },
     {
       "close": 38450,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04622873623624753,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04622873623624753
     },
     {
       "close": 37650,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02299748440084622,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02299748440084622
     },
     {
       "close": 36650,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07487750749903044,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07487750749903044
     },
     {
       "close": 36500,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.44743740868766096,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.44743740868766096
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4133515011498415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4133515011498415
     },
     {
       "close": 38000,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.9403989818332952,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.9403989818332952
     },
     {
       "close": 38050,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0869336951203157,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0869336951203157
     },
     {
       "close": 36500,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.9270399085802588,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.9270399085802588
     },
     {
       "close": 38500,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01162461697287585,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01162461697287585
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0013862572342847308,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0013862572342847308
     },
     {
       "close": 39000,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00804454227584335,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00804454227584335
     },
     {
       "close": 38350,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01570001707319641,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01570001707319641
     },
     {
       "close": 36600,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007233712572771148,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007233712572771148
     },
     {
       "close": 38800,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06683459996049167,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06683459996049167
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03663119352105218,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03663119352105218
     },
     {
       "close": 38150,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01034788713799805,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01034788713799805
     },
     {
       "close": 40000,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05547317569365337,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05547317569365337
     },
     {
       "close": 39150,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1940678391133394,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1940678391133394
     },
     {
       "close": 39300,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07112905485962609,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07112905485962609
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.42062935162983633,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.42062935162983633
     },
     {
       "close": 38900,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1597138346575686,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1597138346575686
     },
     {
       "close": 41250,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012360248759937324,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012360248759937324
     },
     {
       "close": 43050,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.033889739061269755,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.033889739061269755
     },
     {
       "close": 42650,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.046308838364171996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.046308838364171996
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08414646801600499,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08414646801600499
     },
     {
       "close": 46350,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19919110582589644,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19919110582589644
     },
     {
       "close": 46800,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11892713890827142,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11892713890827142
     },
     {
       "close": 46900,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08903433255670233,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08903433255670233
     },
     {
       "close": 47100,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029093419809628956,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029093419809628956
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2469940940864555,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2469940940864555
     },
     {
       "close": 48700,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08143443882770503,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08143443882770503
     },
     {
       "close": 48600,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.32155609728570184,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.32155609728570184
     },
     {
       "close": 47850,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021451022910712544,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021451022910712544
     },
     {
       "close": 48800,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07306131435364088,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07306131435364088
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05031557949770016,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05031557949770016
     },
     {
       "close": 44650,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015881472914004904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015881472914004904
     },
     {
       "close": 45000,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006169498587488885,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006169498587488885
     },
     {
       "close": 44000,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10453164220413069,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10453164220413069
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030048106395504287,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030048106395504287
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003658542087652391,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003658542087652391
     },
     {
       "close": 44800,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1060306963124315,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1060306963124315
     },
     {
       "close": 45050,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03486731196940923,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03486731196940923
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02072846902208772,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02072846902208772
     },
     {
       "close": 41700,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06240119239046786,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06240119239046786
     },
     {
       "close": 40650,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13980927323698977,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13980927323698977
     },
     {
       "close": 41150,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10939326023085309,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10939326023085309
     },
     {
       "close": 38600,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04180324303987364,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04180324303987364
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013482014800113918,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013482014800113918
     },
     {
       "close": 40050,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20465335530307527,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20465335530307527
     },
     {
       "close": 37900,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015156401436300447,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015156401436300447
     },
     {
       "close": 37550,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3116677055590185,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3116677055590185
     },
     {
       "close": 38800,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03609690898467329,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03609690898467329
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15347019222751554,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15347019222751554
     },
     {
       "close": 37250,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12051161447897327,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12051161447897327
     },
     {
       "close": 37050,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.0446342679053997,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.0446342679053997
     },
     {
       "close": 36150,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.9058645193689935,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.9058645193689935
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0678080839386795,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0678080839386795
     },
     {
       "close": 35500,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07658870165376332,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07658870165376332
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029120298000562764,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029120298000562764
     },
     {
       "close": 34100,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13622004502483612,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13622004502483612
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2776675922253074,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2776675922253074
     },
     {
       "close": 33300,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.36919157868308794,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.36919157868308794
     },
     {
       "close": 34500,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0288168344845326,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0288168344845326
     },
     {
       "close": 35400,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00458245158628462,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00458245158628462
     },
     {
       "close": 34650,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06154514594704192,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06154514594704192
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3062145119242252,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3062145119242252
     },
     {
       "close": 35050,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.24069231648066744,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.24069231648066744
     },
     {
       "close": 35050,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002372810205743384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002372810205743384
     },
     {
       "close": 33800,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09587464681574055,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09587464681574055
     },
     {
       "close": 33200,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1022839792673726,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1022839792673726
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2949695874659015,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2949695874659015
     },
     {
       "close": 34000,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03126589180485643,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03126589180485643
     },
     {
       "close": 33600,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06366939055925307,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06366939055925307
     },
     {
       "close": 32150,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10262251645610976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10262251645610976
     },
     {
       "close": 30400,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015372943241708905,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015372943241708905
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03357617937664385,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03357617937664385
     },
     {
       "close": 31650,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09606373965990005,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09606373965990005
     },
     {
       "close": 35550,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0024460074357406094,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0024460074357406094
     },
     {
       "close": 34950,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011527038782271362,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011527038782271362
     },
     {
       "close": 36100,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004971311870644879,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004971311870644879
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.33528448682916495,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.33528448682916495
     },
     {
       "close": 38500,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10159775523614858,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10159775523614858
     },
     {
       "close": 36000,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03689292886089312,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03689292886089312
     },
     {
       "close": 35550,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0026396751067749346,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0026396751067749346
     },
     {
       "close": 37600,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10111282358741698,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10111282358741698
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05546062620352258,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05546062620352258
     },
     {
       "close": 36500,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15154114022863033,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15154114022863033
     },
     {
       "close": 36500,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021059453047118336,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021059453047118336
     },
     {
       "close": 36050,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.040263051325348694,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.040263051325348694
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022039990940622832,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022039990940622832
     },
     {
       "close": 35650,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06086197180040116,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06086197180040116
     },
     {
       "close": 35000,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23395817132092273,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23395817132092273
     },
     {
       "close": 36400,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06225424411264005,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06225424411264005
     },
     {
       "close": 35250,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04304759594982647,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04304759594982647
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1888702025849236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1888702025849236
     },
     {
       "close": 36500,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.733427094918447,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.733427094918447
     },
     {
       "close": 34600,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20067478086426777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20067478086426777
     },
     {
       "close": 33050,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08290196274102399,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08290196274102399
     },
     {
       "close": 33950,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.044572538241435325,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.044572538241435325
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0043872589729586865,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0043872589729586865
     },
     {
       "close": 37350,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2943123373382181,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2943123373382181
     },
     {
       "close": 37100,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014541849692782077,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014541849692782077
     },
     {
       "close": 39350,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01002192074045342,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01002192074045342
     },
     {
       "close": 39300,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13269132856205323,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13269132856205323
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12436514364986886,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12436514364986886
     },
     {
       "close": 40050,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14453403039868762,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14453403039868762
     },
     {
       "close": 45250,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001692685943685833,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001692685943685833
     },
     {
       "close": 40800,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013726005566771336,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013726005566771336
     },
     {
       "close": 42850,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.057568096450526025,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.057568096450526025
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12696822014164516,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12696822014164516
     },
     {
       "close": 45300,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.265824890388673,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.265824890388673
     },
     {
       "close": 45950,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15746249114694755,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15746249114694755
     },
     {
       "close": 47650,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16099273255202204,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16099273255202204
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18612835634461086,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18612835634461086
     },
     {
       "close": 51900,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6391505876243125,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6391505876243125
     },
     {
       "close": 51800,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011780179202678433,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011780179202678433
     },
     {
       "close": 49150,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3101595376326174,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3101595376326174
     },
     {
       "close": 53300,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08866776954559709,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08866776954559709
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6789531063775954,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6789531063775954
     },
     {
       "close": 51900,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18520119143131267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18520119143131267
     },
     {
       "close": 50900,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06326528085197672,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06326528085197672
     },
     {
       "close": 48500,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3671649303775397,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3671649303775397
     },
     {
       "close": 48000,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17350640899696432,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17350640899696432
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4520142444249482,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4520142444249482
     },
     {
       "close": 46250,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3979138667455408,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3979138667455408
     },
     {
       "close": 44600,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20038961665573687,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20038961665573687
     },
     {
       "close": 43550,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06714015921495484,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06714015921495484
     },
     {
       "close": 43500,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020473875207140536,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020473875207140536
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1050410749306014,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1050410749306014
     },
     {
       "close": 43650,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1811982179158394,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1811982179158394
     },
     {
       "close": 42750,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06608794903374471,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06608794903374471
     },
     {
       "close": 41950,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004867615794815476,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004867615794815476
     },
     {
       "close": 41550,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014383255694454755,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014383255694454755
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04758582420965443,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04758582420965443
     },
     {
       "close": 39800,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010224738065237398,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010224738065237398
     },
     {
       "close": 38750,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017323344432676635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017323344432676635
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021413239658771593,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021413239658771593
     },
     {
       "close": 38150,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3406278846189624,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3406278846189624
     },
     {
       "close": 38150,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008166065971565438,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008166065971565438
     },
     {
       "close": 38300,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07161891472541006,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07161891472541006
     },
     {
       "close": 37100,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010186614507947176,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010186614507947176
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010444329755229072,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010444329755229072
     },
     {
       "close": 37550,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14385238119433846,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14385238119433846
     },
     {
       "close": 35450,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05610262690828991,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05610262690828991
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006127218127684394,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006127218127684394
     },
     {
       "close": 32550,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04770324476610832,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04770324476610832
     },
     {
       "close": 31950,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10043727415223426,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10043727415223426
     },
     {
       "close": 31800,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17471568823421013,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17471568823421013
     },
     {
       "close": 34200,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020353404766103436,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020353404766103436
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07275194684807543,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07275194684807543
     },
     {
       "close": 32800,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03903547278060356,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03903547278060356
     },
     {
       "close": 32300,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5367918861846511,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5367918861846511
     },
     {
       "close": 31200,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10911724567607187,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10911724567607187
     },
     {
       "close": 30250,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3765738243167664,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3765738243167664
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026117686628384925,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026117686628384925
     },
     {
       "close": 29100,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11550522893562139,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11550522893562139
     },
     {
       "close": 29700,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14081927097632843,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14081927097632843
     },
     {
       "close": 28650,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3960381877268619,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3960381877268619
     },
     {
       "close": 27850,
@@ -9255,15 +9228,15 @@
       "short_value": 1381294100,
       "short_volume_ratio_pct": 7.164213134314747,
       "short_value_ratio_pct": 7.1675599076794825,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 1507101,
+      "balance_value": 44007349200,
+      "balance_ratio_pct": 2.3,
       "lending_quantity": 7455541,
       "lending_change": -56783,
       "return_pct": -0.5110732538330467,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "실리콘투",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:31+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.016237585521051128
+    },
+    {
+      "close": 28550,
+      "market_cap": 1872201994600,
+      "listed_shares": 65576252,
+      "volume": 755749,
+      "trading_value": 21485252750,
+      "short_volume": 23857,
+      "short_value": 679350450,
+      "short_volume_ratio_pct": 3.1567359004113804,
+      "short_value_ratio_pct": 3.1619383672365684,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -1.0398613518197664,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "실리콘투",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

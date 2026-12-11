@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "078600",
   "rows": [
-    {
-      "close": 76200,
-      "market_cap": 1179621186600,
-      "listed_shares": 15480593,
-      "volume": 207789,
-      "trading_value": 16111064300,
-      "short_volume": 7552,
-      "short_value": 585078500,
-      "short_volume_ratio_pct": 3.6344561069161507,
-      "short_value_ratio_pct": 3.63153227561757,
-      "balance_quantity": 483848,
-      "balance_value": 36869217600,
-      "balance_ratio_pct": 3.13,
-      "lending_quantity": 1746536,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "대주전자재료",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 74600,
       "market_cap": 1154852237800,
@@ -63,18 +36,18 @@
       "balance_value": 33865341400,
       "balance_ratio_pct": 2.93,
       "lending_quantity": 1763171,
-      "lending_change": 16635,
-      "return_pct": -2.0997375328084047,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10745712389699799,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 75600,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0004973969666407482,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0004973969666407482
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0008914387194340681,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0008914387194340681
     },
     {
       "close": 71200,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2292483240144612,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2292483240144612
     },
     {
       "close": 70300,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04624499849585865,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04624499849585865
     },
     {
       "close": 67100,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07524259568092773,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07524259568092773
     },
     {
       "close": 66500,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029281824023149498,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029281824023149498
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027673358507648897,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027673358507648897
     },
     {
       "close": 67500,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005090244281985838,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005090244281985838
     },
     {
       "close": 67400,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04578635973441069,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04578635973441069
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4159078402229165,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4159078402229165
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2857707065872735,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2857707065872735
     },
     {
       "close": 63500,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12794083534138517,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12794083534138517
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004592847315345091,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004592847315345091
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.26904654104658654,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.26904654104658654
     },
     {
       "close": 62000,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3017132483232393,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3017132483232393
     },
     {
       "close": 60400,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.254512214099292,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.254512214099292
     },
     {
       "close": 59100,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008468667834623647,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008468667834623647
     },
     {
       "close": 59900,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06395749826896166,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06395749826896166
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06794959340381858,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06794959340381858
     },
     {
       "close": 61800,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05340234705479306,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05340234705479306
     },
     {
       "close": 60500,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07597900157959066,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07597900157959066
     },
     {
       "close": 61100,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0063498859507513696,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0063498859507513696
     },
     {
       "close": 59400,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01629136558270087,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01629136558270087
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0070539933450869735,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0070539933450869735
     },
     {
       "close": 63200,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02753770478947415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02753770478947415
     },
     {
       "close": 61800,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13539533014013092,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13539533014013092
     },
     {
       "close": 67900,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06919631567085317,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06919631567085317
     },
     {
       "close": 70500,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08544246334749579,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08544246334749579
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.031613776035582096,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.031613776035582096
     },
     {
       "close": 75700,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09822621136024957,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09822621136024957
     },
     {
       "close": 78700,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.8767622790677334,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.8767622790677334
     },
     {
       "close": 79500,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2595701598769505,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2595701598769505
     },
     {
       "close": 75800,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.33127283948360375,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.33127283948360375
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4291243881936564,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4291243881936564
     },
     {
       "close": 76600,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17647902764448364,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17647902764448364
     },
     {
       "close": 77300,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.30177784533189395,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.30177784533189395
     },
     {
       "close": 74700,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2930443297617863,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2930443297617863
     },
     {
       "close": 71500,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0919667612216147,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0919667612216147
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19711777190964197,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19711777190964197
     },
     {
       "close": 95500,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4879270451719776,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4879270451719776
     },
     {
       "close": 92400,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19750535396156982,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19750535396156982
     },
     {
       "close": 89700,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04787284311395565,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04787284311395565
     },
     {
       "close": 86500,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12168784490361577,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12168784490361577
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029333501630073214,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029333501630073214
     },
     {
       "close": 92400,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030657740307493388,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030657740307493388
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03780862916556233,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03780862916556233
     },
     {
       "close": 99700,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08619178864788965,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08619178864788965
     },
     {
       "close": 96800,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6383476395251785,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6383476395251785
     },
     {
       "close": 96800,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.25066223238347524,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.25066223238347524
     },
     {
       "close": 100700,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11153319514310596,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11153319514310596
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013797921048631666,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013797921048631666
     },
     {
       "close": 77700,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23697412624955647,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23697412624955647
     },
     {
       "close": 96400,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019359723493796395,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019359723493796395
     },
     {
       "close": 118800,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6909942015787122,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6909942015787122
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7757390172327377,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7757390172327377
     },
     {
       "close": 114000,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5531118866053775,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5531118866053775
     },
     {
       "close": 106000,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12004062118292239,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12004062118292239
     },
     {
       "close": 111400,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12281183285420656,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12281183285420656
     },
     {
       "close": 109700,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.5054397463973117,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.5054397463973117
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003992095134856914,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003992095134856914
     },
     {
       "close": 113300,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.32556246391853333,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.32556246391853333
     },
     {
       "close": 118500,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09025494049226666,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09025494049226666
     },
     {
       "close": 119700,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.036103268137079765,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.036103268137079765
     },
     {
       "close": 126200,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02485692893030648,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02485692893030648
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004140668254762592,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004140668254762592
     },
     {
       "close": 118100,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.497797468094407,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.497797468094407
     },
     {
       "close": 126200,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06314357595991316,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06314357595991316
     },
     {
       "close": 132500,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.059862047920257316,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.059862047920257316
     },
     {
       "close": 130200,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.237956000781107,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.237956000781107
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.24930569520172774,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.24930569520172774
     },
     {
       "close": 126100,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024378911066262124,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024378911066262124
     },
     {
       "close": 127700,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10574530316764999,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10574530316764999
     },
     {
       "close": 118000,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021769191916614566,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021769191916614566
     },
     {
       "close": 121100,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3587168444355001,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3587168444355001
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12329241296035419,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12329241296035419
     },
     {
       "close": 113400,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.052478969611591875,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.052478969611591875
     },
     {
       "close": 117000,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13237271080700344,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13237271080700344
     },
     {
       "close": 116600,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1893596297041658,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1893596297041658
     },
     {
       "close": 123800,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10585308915274703,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10585308915274703
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.36359830951901795,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.36359830951901795
     },
     {
       "close": 116300,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14736486214530087,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14736486214530087
     },
     {
       "close": 136000,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02244314751459046,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02244314751459046
     },
     {
       "close": 132500,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0053000603743207884,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0053000603743207884
     },
     {
       "close": 132800,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.21801086737774203,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.21801086737774203
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0609217146307104,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0609217146307104
     },
     {
       "close": 149400,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.21389575367277117,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.21389575367277117
     },
     {
       "close": 145300,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12257758100221372,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12257758100221372
     },
     {
       "close": 141000,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06685932783256188,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06685932783256188
     },
     {
       "close": 182800,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23805192191587846,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23805192191587846
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2503521835379352,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2503521835379352
     },
     {
       "close": 165800,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.29726705574562284,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.29726705574562284
     },
     {
       "close": 166600,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.319233648621453,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.319233648621453
     },
     {
       "close": 158500,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 3.9490215335077483,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 3.9490215335077483
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06232561883678808,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06232561883678808
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.26155121754880256,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.26155121754880256
     },
     {
       "close": 150700,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 2.368978868987724,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 2.368978868987724
     },
     {
       "close": 149900,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008867780237472329,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008867780237472329
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.059936626834883225,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.059936626834883225
     },
     {
       "close": 147400,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04029466674108851,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04029466674108851
     },
     {
       "close": 142500,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4031526794472671,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4031526794472671
     },
     {
       "close": 155500,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.32295605640944325,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.32295605640944325
     },
     {
       "close": 149500,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.052224051222832725,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.052224051222832725
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04162086922529753,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04162086922529753
     },
     {
       "close": 146700,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19482627086764037,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19482627086764037
     },
     {
       "close": 135800,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -2.1161141207287346,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -2.1161141207287346
     },
     {
       "close": 132500,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.8837893295624167,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.8837893295624167
     },
     {
       "close": 156800,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.33761584360179714,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.33761584360179714
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5562521457274058,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5562521457274058
     },
     {
       "close": 150100,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2251649626242211,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2251649626242211
     },
     {
       "close": 153500,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07849799466768284,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07849799466768284
     },
     {
       "close": 153100,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3287440551956197,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3287440551956197
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05581780042815687,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05581780042815687
     },
     {
       "close": 126000,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.049969609952015305,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.049969609952015305
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024846084489356657,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024846084489356657
     },
     {
       "close": 122100,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.31667080128206565,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.31667080128206565
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.8492011596716375,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.8492011596716375
     },
     {
       "close": 113300,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.9094831483335558,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.9094831483335558
     },
     {
       "close": 115000,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11323748576053173,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11323748576053173
     },
     {
       "close": 117100,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2609638706705954,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2609638706705954
     },
     {
       "close": 120800,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0465824092409262,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0465824092409262
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03606297506618957,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03606297506618957
     },
     {
       "close": 130300,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01099293668625154,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01099293668625154
     },
     {
       "close": 119200,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0251788159839347,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0251788159839347
     },
     {
       "close": 116800,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.3884849621392132,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.3884849621392132
     },
     {
       "close": 111600,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3383708619079562,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3383708619079562
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06210188992396995,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06210188992396995
     },
     {
       "close": 98900,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13882273679874413,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13882273679874413
     },
     {
       "close": 100700,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11010738369485405,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11010738369485405
     },
     {
       "close": 94900,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5869632296908339,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5869632296908339
     },
     {
       "close": 87900,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11417953430146431,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11417953430146431
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08550879004615997,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08550879004615997
     },
     {
       "close": 97300,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.980935835014556,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.980935835014556
     },
     {
       "close": 95700,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1303343101821481,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1303343101821481
     },
     {
       "close": 87600,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03919843252153301,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03919843252153301
     },
     {
       "close": 89000,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5351201065604492,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5351201065604492
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.69131218790869,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.69131218790869
     },
     {
       "close": 81500,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.027973518826693956,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.027973518826693956
     },
     {
       "close": 74200,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0006113038487053539,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0006113038487053539
     },
     {
       "close": 74600,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.027209389015812265,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.027209389015812265
     },
     {
       "close": 81600,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0496174957199179,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0496174957199179
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04250472073029414,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04250472073029414
     },
     {
       "close": 76300,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2350845363177527,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2350845363177527
     },
     {
       "close": 82200,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00820802771855418,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00820802771855418
     },
     {
       "close": 76300,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.32695841057942815,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.32695841057942815
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21994839831387114,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21994839831387114
     },
     {
       "close": 72300,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18725637790498276,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18725637790498276
     },
     {
       "close": 73000,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2853006003895279,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2853006003895279
     },
     {
       "close": 81200,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1254701149467739,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1254701149467739
     },
     {
       "close": 75300,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06134688831695188,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06134688831695188
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.526447233206942,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.526447233206942
     },
     {
       "close": 67600,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00245158314324543,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00245158314324543
     },
     {
       "close": 63600,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4653996290659188,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4653996290659188
     },
     {
       "close": 62400,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012060515515082712,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012060515515082712
     },
     {
       "close": 70900,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004107197733489097,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004107197733489097
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022535461672585914,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022535461672585914
     },
     {
       "close": 85200,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.402282506687091,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.402282506687091
     },
     {
       "close": 85400,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.2205254436760553,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.2205254436760553
     },
     {
       "close": 87500,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09275899129261345,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09275899129261345
     },
     {
       "close": 88200,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2662419293564537,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2662419293564537
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4296510894135036,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4296510894135036
     },
     {
       "close": 94400,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026470730198626627,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026470730198626627
     },
     {
       "close": 95200,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008367221429154532,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008367221429154532
     },
     {
       "close": 94800,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008405427919698618,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008405427919698618
     },
     {
       "close": 95600,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3085110433950593,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3085110433950593
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00022287119484049365,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00022287119484049365
     },
     {
       "close": 87200,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04189341688158879,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04189341688158879
     },
     {
       "close": 87300,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.055641385729035236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.055641385729035236
     },
     {
       "close": 82900,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1293098672464544,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1293098672464544
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016734442858309065,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016734442858309065
     },
     {
       "close": 87700,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18244236009642809,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18244236009642809
     },
     {
       "close": 86100,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16124412559288512,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16124412559288512
     },
     {
       "close": 92500,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01176123133915405,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01176123133915405
     },
     {
       "close": 91800,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.160715602473692,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.160715602473692
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010888849805064119,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010888849805064119
     },
     {
       "close": 91300,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002648983344389867,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002648983344389867
     },
     {
       "close": 84000,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17382679647873703,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17382679647873703
     },
     {
       "close": 82600,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.040842738391626464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.040842738391626464
     },
     {
       "close": 84600,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0984708616289541,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0984708616289541
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0342266477790758,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0342266477790758
     },
     {
       "close": 83100,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10564731410281801,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10564731410281801
     },
     {
       "close": 87400,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3889675447324775,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3889675447324775
     },
     {
       "close": 87000,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010360326685870946,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010360326685870946
     },
     {
       "close": 85000,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011092617754632569,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011092617754632569
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0721020154051117,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0721020154051117
     },
     {
       "close": 86600,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.047325106287272815,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.047325106287272815
     },
     {
       "close": 87100,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05867243397886595,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05867243397886595
     },
     {
       "close": 86300,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0274513634559248,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0274513634559248
     },
     {
       "close": 88000,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016753546103581107,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016753546103581107
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06812854038852689,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06812854038852689
     },
     {
       "close": 86900,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07674410400621798,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07674410400621798
     },
     {
       "close": 86200,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07186004096499915,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07186004096499915
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010264810459510736,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010264810459510736
     },
     {
       "close": 89800,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06663211950888358,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06663211950888358
     },
     {
       "close": 94400,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1722921691085496,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1722921691085496
     },
     {
       "close": 96800,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13318782603667897,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13318782603667897
     },
     {
       "close": 108300,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006832594058967133,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006832594058967133
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06356286476850878,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06356286476850878
     },
     {
       "close": 112000,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003954371771312758,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003954371771312758
     },
     {
       "close": 114600,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00319660970885508,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00319660970885508
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.354865832177481,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.354865832177481
     },
     {
       "close": 108800,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17927758912969308,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17927758912969308
     },
     {
       "close": 115300,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.32418844001498204,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.32418844001498204
     },
     {
       "close": 112200,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1479610023803917,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1479610023803917
     },
     {
       "close": 103200,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23321241828109254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23321241828109254
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.171566245788212,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.171566245788212
     },
     {
       "close": 103800,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.26337007481722335,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.26337007481722335
     },
     {
       "close": 110500,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09379056653730374,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09379056653730374
     },
     {
       "close": 102000,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.38843902161328436,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.38843902161328436
     },
     {
       "close": 96000,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12286570584135213,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12286570584135213
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0230703525402031,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0230703525402031
     },
     {
       "close": 93200,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11827455922763797,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11827455922763797
     },
     {
       "close": 97700,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3199729905582847,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3199729905582847
     },
     {
       "close": 92600,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15411224735798934,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15411224735798934
     },
     {
       "close": 89400,
@@ -9255,15 +9228,15 @@
       "short_value": 2142335250,
       "short_volume_ratio_pct": 8.931832936593812,
       "short_value_ratio_pct": 8.929338366483014,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 523610,
+      "balance_value": 54088913000,
+      "balance_ratio_pct": 3.33,
       "lending_quantity": 2268055,
       "lending_change": -95462,
       "return_pct": -1.2428298279158696,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "대주전자재료",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:32+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.2911334579459248
+    },
+    {
+      "close": 101900,
+      "market_cap": 1600251662200,
+      "listed_shares": 15704138,
+      "volume": 379764,
+      "trading_value": 39348427600,
+      "short_volume": 10516,
+      "short_value": 1086362800,
+      "short_volume_ratio_pct": 2.7690881705480246,
+      "short_value_ratio_pct": 2.760879827380955,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -0.48828125,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "대주전자재료",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

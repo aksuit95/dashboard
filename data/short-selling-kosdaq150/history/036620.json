@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "036620",
   "rows": [
-    {
-      "close": 6700,
-      "market_cap": 606375265700,
-      "listed_shares": 90503771,
-      "volume": 379437,
-      "trading_value": 2541734155,
-      "short_volume": 23028,
-      "short_value": 154227570,
-      "short_volume_ratio_pct": 6.068991690320132,
-      "short_value_ratio_pct": 6.067808849977861,
-      "balance_quantity": 124379,
-      "balance_value": 833339300,
-      "balance_ratio_pct": 0.14,
-      "lending_quantity": 3060150,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "감성코퍼레이션",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 6430,
       "market_cap": 581939247530,
@@ -63,18 +36,18 @@
       "balance_value": 834241060,
       "balance_ratio_pct": 0.14,
       "lending_quantity": 3090791,
-      "lending_change": 30641,
-      "return_pct": -4.029850746268664,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03385604783252623,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 6290,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17126689671306625,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17126689671306625
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.33516724955029775,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.33516724955029775
     },
     {
       "close": 6460,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04125794935108284,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04125794935108284
     },
     {
       "close": 6310,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6004666921558439,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6004666921558439
     },
     {
       "close": 6280,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08172366651992877,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08172366651992877
     },
     {
       "close": 6120,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08844714326875949,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08844714326875949
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0005347843461682939,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0005347843461682939
     },
     {
       "close": 6100,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5795968435392598,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5795968435392598
     },
     {
       "close": 6050,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.26833909495329206,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.26833909495329206
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0011656972834866736,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0011656972834866736
     },
     {
       "close": 5770,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011510017632303962,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011510017632303962
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007387537476200854,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007387537476200854
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00901730382041208,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00901730382041208
     },
     {
       "close": 5600,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029159005982192718,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029159005982192718
     },
     {
       "close": 5520,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0007524548341748102,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0007524548341748102
     },
     {
       "close": 5360,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009042717126118425,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009042717126118425
     },
     {
       "close": 5340,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012469093691134704,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012469093691134704
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10543428074394823,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10543428074394823
     },
     {
       "close": 5330,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.032366607132867424,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.032366607132867424
     },
     {
       "close": 5220,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03040536288813866,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03040536288813866
     },
     {
       "close": 5160,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003851773204013786,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003851773204013786
     },
     {
       "close": 5270,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10294709156373164,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10294709156373164
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0016839077346290907,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0016839077346290907
     },
     {
       "close": 5260,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0071389290508127,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0071389290508127
     },
     {
       "close": 5290,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022855401240684213,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022855401240684213
     },
     {
       "close": 5570,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2451069138323529,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2451069138323529
     },
     {
       "close": 5680,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04419705340233834,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04419705340233834
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0040992767030668805,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0040992767030668805
     },
     {
       "close": 6090,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06798280261714178,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06798280261714178
     },
     {
       "close": 6500,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021473138395526083,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021473138395526083
     },
     {
       "close": 6590,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10635136960204675,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10635136960204675
     },
     {
       "close": 6930,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06085050312433942,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06085050312433942
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017824671637163052,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017824671637163052
     },
     {
       "close": 6710,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06455200634678526,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06455200634678526
     },
     {
       "close": 6620,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16637980753310266,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16637980753310266
     },
     {
       "close": 6510,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3451977708199584,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3451977708199584
     },
     {
       "close": 6510,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01468778577193209,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01468778577193209
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06701267729496045,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06701267729496045
     },
     {
       "close": 7370,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017463360725598936,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017463360725598936
     },
     {
       "close": 6880,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002173390101059988,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002173390101059988
     },
     {
       "close": 7120,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011001751518177071,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011001751518177071
     },
     {
       "close": 6760,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009387454142656662,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009387454142656662
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004173306767515798,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004173306767515798
     },
     {
       "close": 6710,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0001436404235575996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0001436404235575996
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014943023755330593,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014943023755330593
     },
     {
       "close": 6580,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03570569451741409,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03570569451741409
     },
     {
       "close": 6430,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002563429097335624,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002563429097335624
     },
     {
       "close": 6280,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006209686003028537,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006209686003028537
     },
     {
       "close": 6020,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.052635375823179786,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.052635375823179786
     },
     {
       "close": 5160,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013259116020701501,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013259116020701501
     },
     {
       "close": 5530,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04561025418487811,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04561025418487811
     },
     {
       "close": 5830,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008853774722823428,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008853774722823428
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002115933931636948,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002115933931636948
     },
     {
       "close": 5660,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 5890,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10907943272330609,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10907943272330609
     },
     {
       "close": 5930,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03351241574232305,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03351241574232305
     },
     {
       "close": 5750,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15226547852906594,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15226547852906594
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0013480101287713193,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0013480101287713193
     },
     {
       "close": 5640,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006450559944071281,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006450559944071281
     },
     {
       "close": 5600,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14163608718580356,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14163608718580356
     },
     {
       "close": 5480,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017622470117847355,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017622470117847355
     },
     {
       "close": 5390,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026208852667586633,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026208852667586633
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04486221905604353,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04486221905604353
     },
     {
       "close": 5320,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0011049263350584586,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0011049263350584586
     },
     {
       "close": 5950,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02464427697714386,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02464427697714386
     },
     {
       "close": 5830,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007960994244096194,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007960994244096194
     },
     {
       "close": 5780,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22447572930414136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22447572930414136
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.043992642030352525,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.043992642030352525
     },
     {
       "close": 5270,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00012375174952654734,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00012375174952654734
     },
     {
       "close": 5540,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0226509898686984,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0226509898686984
     },
     {
       "close": 5460,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12150874906637868,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12150874906637868
     },
     {
       "close": 5320,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0042263432315986045,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0042263432315986045
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.039970710170739734,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.039970710170739734
     },
     {
       "close": 5170,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.29929802593529503,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.29929802593529503
     },
     {
       "close": 5540,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3489688844015129,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3489688844015129
     },
     {
       "close": 5370,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010296808516409775,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010296808516409775
     },
     {
       "close": 5360,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3734639963234239,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3734639963234239
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17180941554357995,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17180941554357995
     },
     {
       "close": 5390,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13306738345742522,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13306738345742522
     },
     {
       "close": 5360,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022416745485666006,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022416745485666006
     },
     {
       "close": 5550,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10955123626837605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10955123626837605
     },
     {
       "close": 5760,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.33277287418222606,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.33277287418222606
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5186789399084818,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5186789399084818
     },
     {
       "close": 5800,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5279492718596223,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5279492718596223
     },
     {
       "close": 6190,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011808347742769745,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011808347742769745
     },
     {
       "close": 6380,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06444372356594953,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06444372356594953
     },
     {
       "close": 6800,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07897350487196826,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07897350487196826
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03778185110098893,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03778185110098893
     },
     {
       "close": 6550,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.055928056301654,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.055928056301654
     },
     {
       "close": 6760,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008878083102194715,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008878083102194715
     },
     {
       "close": 6530,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011037109160898942,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011037109160898942
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006373215100617189,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006373215100617189
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013259116020701501,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013259116020701501
     },
     {
       "close": 6180,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12275842075132978,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12275842075132978
     },
     {
       "close": 6060,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024943712013944703,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024943712013944703
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.053603291292690994,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.053603291292690994
     },
     {
       "close": 5710,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004506994520703452,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004506994520703452
     },
     {
       "close": 5630,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009696833516473031,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009696833516473031
     },
     {
       "close": 5560,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.139924556292798,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.139924556292798
     },
     {
       "close": 5400,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018246753497155384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018246753497155384
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05362317996672206,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05362317996672206
     },
     {
       "close": 5240,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030206476147828135,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030206476147828135
     },
     {
       "close": 5150,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028503784665503056,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028503784665503056
     },
     {
       "close": 5000,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0007005232964270627,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0007005232964270627
     },
     {
       "close": 5230,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07993368585713406,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07993368585713406
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0007170971914529395,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0007170971914529395
     },
     {
       "close": 4950,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005524631675292293,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005524631675292293
     },
     {
       "close": 4920,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0024573561691700117,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0024573561691700117
     },
     {
       "close": 4775,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01161056592879428,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01161056592879428
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015468968690818418,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015468968690818418
     },
     {
       "close": 4640,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013150833239865774,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013150833239865774
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16074910292964478,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16074910292964478
     },
     {
       "close": 5070,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1832343538480844,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1832343538480844
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05271382559296894,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05271382559296894
     },
     {
       "close": 5080,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08112479644632709,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08112479644632709
     },
     {
       "close": 5050,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08680632766119768,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08680632766119768
     },
     {
       "close": 5030,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012218275413076435,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012218275413076435
     },
     {
       "close": 4875,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00024308379371286087,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00024308379371286087
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002151291574358819,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002151291574358819
     },
     {
       "close": 4870,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06245485616284431,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06245485616284431
     },
     {
       "close": 5230,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0016209269335307587,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0016209269335307587
     },
     {
       "close": 4995,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09650647595667589,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09650647595667589
     },
     {
       "close": 4645,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0006353326426586137,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0006353326426586137
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 4220,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007092522144740245,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007092522144740245
     },
     {
       "close": 4155,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008839410680467669,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008839410680467669
     },
     {
       "close": 3760,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08746707360956263,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08746707360956263
     },
     {
       "close": 3590,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.27864032317504206,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.27864032317504206
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 4075,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09169673162016641,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09169673162016641
     },
     {
       "close": 4150,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011358642724400953,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011358642724400953
     },
     {
       "close": 4200,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030635187565830817,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030635187565830817
     },
     {
       "close": 4250,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00939319326106209,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00939319326106209
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12908546597360532,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12908546597360532
     },
     {
       "close": 4275,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6486166311221676,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6486166311221676
     },
     {
       "close": 4135,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0010738575402114581,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0010738575402114581
     },
     {
       "close": 4050,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0010749703459526098,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0010749703459526098
     },
     {
       "close": 4150,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0026863130591403724,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0026863130591403724
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.142830842488312,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.142830842488312
     },
     {
       "close": 3925,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12200802145988007,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12200802145988007
     },
     {
       "close": 3920,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 3890,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04783395478340883,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04783395478340883
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013700864285060593,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013700864285060593
     },
     {
       "close": 3835,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008691012838395323,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008691012838395323
     },
     {
       "close": 3745,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007173145807464309,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007173145807464309
     },
     {
       "close": 4295,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04788514384750182,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04788514384750182
     },
     {
       "close": 4210,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11646068484023848,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11646068484023848
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0785540700736446,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0785540700736446
     },
     {
       "close": 4150,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0003883692036619678,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0003883692036619678
     },
     {
       "close": 3965,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18375983764787407,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18375983764787407
     },
     {
       "close": 3965,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.0988222242084569,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.0988222242084569
     },
     {
       "close": 4105,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17118958399582368,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17118958399582368
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003391831899030595,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003391831899030595
     },
     {
       "close": 4335,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05864374975295712,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05864374975295712
     },
     {
       "close": 4185,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15995469723315542,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15995469723315542
     },
     {
       "close": 4400,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 4485,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002718584425633774,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002718584425633774
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 4685,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03974608265671777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03974608265671777
     },
     {
       "close": 4565,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10676035719461852,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10676035719461852
     },
     {
       "close": 4445,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00034719539123935223,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00034719539123935223
     },
     {
       "close": 4340,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.41647645107197917,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.41647645107197917
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003195978088587883,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003195978088587883
     },
     {
       "close": 3875,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012003835529804142,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012003835529804142
     },
     {
       "close": 3930,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05521742087595083,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05521742087595083
     },
     {
       "close": 3815,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12472771869125499,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12472771869125499
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12044341658782066,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12044341658782066
     },
     {
       "close": 3955,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0006509913585737854,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0006509913585737854
     },
     {
       "close": 3895,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 3810,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0030579901766850637,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0030579901766850637
     },
     {
       "close": 3790,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09722361199294784,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09722361199294784
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008742201902488304,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008742201902488304
     },
     {
       "close": 3775,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010516014253884227,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010516014253884227
     },
     {
       "close": 3755,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07543264996971387,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07543264996971387
     },
     {
       "close": 3765,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004148539803013798,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004148539803013798
     },
     {
       "close": 3740,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003568768011873726,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003568768011873726
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008446195575341934,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008446195575341934
     },
     {
       "close": 3815,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013245726736929518,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013245726736929518
     },
     {
       "close": 3780,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13657353580581558,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13657353580581558
     },
     {
       "close": 3850,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01896777385793192,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01896777385793192
     },
     {
       "close": 3825,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00011128057411517701,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00011128057411517701
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04347064347235274,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04347064347235274
     },
     {
       "close": 3750,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04310341757777266,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04310341757777266
     },
     {
       "close": 3735,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07252822698530775,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07252822698530775
     },
     {
       "close": 3735,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.050255420076155084,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.050255420076155084
     },
     {
       "close": 3730,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009629108078186266,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009629108078186266
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0015701689007651474,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0015701689007651474
     },
     {
       "close": 3655,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.42706368489329705,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.42706368489329705
     },
     {
       "close": 3715,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01576066771193252,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01576066771193252
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 3695,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003943783546641873,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003943783546641873
     },
     {
       "close": 3715,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008864610534014999,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008864610534014999
     },
     {
       "close": 3760,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.049189352176131684,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.049189352176131684
     },
     {
       "close": 3725,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09352687132084166,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09352687132084166
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11391235969300093,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11391235969300093
     },
     {
       "close": 3835,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06779657697393043,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06779657697393043
     },
     {
       "close": 3750,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02441829637809329,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02441829637809329
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007624944938371928,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007624944938371928
     },
     {
       "close": 3630,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009200677867842833,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009200677867842833
     },
     {
       "close": 3560,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06266431689573847,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06266431689573847
     },
     {
       "close": 3545,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03845967921994632,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03845967921994632
     },
     {
       "close": 3540,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0035709936233560297,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0035709936233560297
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03868335317391783,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03868335317391783
     },
     {
       "close": 3665,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.000280427046770246,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.000280427046770246
     },
     {
       "close": 3505,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005608540935404921,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005608540935404921
     },
     {
       "close": 3490,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.29745742583283274,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.29745742583283274
     },
     {
       "close": 3455,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.21031472104897875,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.21031472104897875
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015456871744598085,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015456871744598085
     },
     {
       "close": 3525,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0034029599564421122,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0034029599564421122
     },
     {
       "close": 3455,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06918202012166438,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06918202012166438
     },
     {
       "close": 3445,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21914483460501807,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21914483460501807
     },
     {
       "close": 3455,
@@ -9255,15 +9228,15 @@
       "short_value": 102368570,
       "short_volume_ratio_pct": 10.909748479368732,
       "short_value_ratio_pct": 10.923043021370288,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 353255,
+      "balance_value": 1080960300,
+      "balance_ratio_pct": 0.4,
       "lending_quantity": 6545600,
       "lending_change": 20992,
       "return_pct": -3.773584905660371,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "감성코퍼레이션",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:27+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.109171548694841
+    },
+    {
+      "close": 2935,
+      "market_cap": 261896037400,
+      "listed_shares": 89232040,
+      "volume": 420291,
+      "trading_value": 1224436460,
+      "short_volume": 33151,
+      "short_value": 97113180,
+      "short_volume_ratio_pct": 7.887630237145215,
+      "short_value_ratio_pct": 7.9312551669688105,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -2.3294509151414218,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "감성코퍼레이션",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

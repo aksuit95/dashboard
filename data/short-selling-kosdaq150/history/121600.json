@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "121600",
   "rows": [
-    {
-      "close": 60300,
-      "market_cap": 736334817300,
-      "listed_shares": 12211191,
-      "volume": 107568,
-      "trading_value": 6510940000,
-      "short_volume": 4062,
-      "short_value": 246410800,
-      "short_volume_ratio_pct": 3.776215975011156,
-      "short_value_ratio_pct": 3.784565669473225,
-      "balance_quantity": 4624,
-      "balance_value": 278827200,
-      "balance_ratio_pct": 0.04,
-      "lending_quantity": 925327,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "나노신소재",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 59500,
       "market_cap": 726565864500,
@@ -63,18 +36,18 @@
       "balance_value": 357059500,
       "balance_ratio_pct": 0.05,
       "lending_quantity": 924465,
-      "lending_change": -862,
-      "return_pct": -1.3266998341625253,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007059098494159988,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 59700,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019547642813874586,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019547642813874586
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021963459583917735,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021963459583917735
     },
     {
       "close": 56900,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011047243467078683,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011047243467078683
     },
     {
       "close": 56100,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.30882327530541454,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.30882327530541454
     },
     {
       "close": 53000,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0019490318348144747,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0019490318348144747
     },
     {
       "close": 52600,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009393023170303372,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009393023170303372
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008009046783397296,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008009046783397296
     },
     {
       "close": 52900,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7815617657606043,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7815617657606043
     },
     {
       "close": 53000,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3969801143885146,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3969801143885146
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22513774454924174,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22513774454924174
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02426462742250121,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02426462742250121
     },
     {
       "close": 49950,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0025304657015028263,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0025304657015028263
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0002211086535293732,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0002211086535293732
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6093345030800026,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6093345030800026
     },
     {
       "close": 50400,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.049675744159599175,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.049675744159599175
     },
     {
       "close": 48600,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00420106441705809,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00420106441705809
     },
     {
       "close": 47650,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0004667849352286767,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0004667849352286767
     },
     {
       "close": 47450,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02416635690982149,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02416635690982149
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21211690161917868,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21211690161917868
     },
     {
       "close": 50400,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07523426666571673,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07523426666571673
     },
     {
       "close": 49000,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08256360906974594,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08256360906974594
     },
     {
       "close": 49900,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06333534542208046,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06333534542208046
     },
     {
       "close": 48600,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015846120169605078,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015846120169605078
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015256497093526748,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015256497093526748
     },
     {
       "close": 51500,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.050560178773716664,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.050560178773716664
     },
     {
       "close": 50500,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04246105068702963,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04246105068702963
     },
     {
       "close": 55600,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002858034077101898,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002858034077101898
     },
     {
       "close": 57300,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012906193998603413,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012906193998603413
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.060010526409749874,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.060010526409749874
     },
     {
       "close": 67300,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06674205652831079,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06674205652831079
     },
     {
       "close": 71800,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0149207395085377,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0149207395085377
     },
     {
       "close": 72500,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024674087892000054,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024674087892000054
     },
     {
       "close": 69100,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12362430495108953,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12362430495108953
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6797289469962431,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6797289469962431
     },
     {
       "close": 70900,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.27326572813413536,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.27326572813413536
     },
     {
       "close": 70700,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5304969842826961,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5304969842826961
     },
     {
       "close": 68300,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5681182122202495,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5681182122202495
     },
     {
       "close": 64100,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16625732903530868,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16625732903530868
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022782380522915414,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022782380522915414
     },
     {
       "close": 72800,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0510433421277253,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0510433421277253
     },
     {
       "close": 70100,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002841655658321944,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002841655658321944
     },
     {
       "close": 71800,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024002572722021956,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024002572722021956
     },
     {
       "close": 70000,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1250819842225054,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1250819842225054
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08695302530277349,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08695302530277349
     },
     {
       "close": 71200,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5701982714053035,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5701982714053035
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01397898042869037,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01397898042869037
     },
     {
       "close": 71000,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.1723754054784663,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.1723754054784663
     },
     {
       "close": 71600,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.47730806929479686,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.47730806929479686
     },
     {
       "close": 71400,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6435981551676654,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6435981551676654
     },
     {
       "close": 71400,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.040561154108555014,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.040561154108555014
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03628638680698713,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03628638680698713
     },
     {
       "close": 53400,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07208142105057566,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07208142105057566
     },
     {
       "close": 62000,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0011219216864268196,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0011219216864268196
     },
     {
       "close": 68700,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03321543328574584,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03321543328574584
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05161658678502367,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05161658678502367
     },
     {
       "close": 64700,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08187571548098789,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08187571548098789
     },
     {
       "close": 62300,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06719246304475951,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06719246304475951
     },
     {
       "close": 61500,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0013512195493461693,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0013512195493461693
     },
     {
       "close": 59900,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013004464511283134,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013004464511283134
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0240926540253117,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0240926540253117
     },
     {
       "close": 61500,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20277301370521514,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20277301370521514
     },
     {
       "close": 63300,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10202117058033078,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10202117058033078
     },
     {
       "close": 60600,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.21872559359688995,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.21872559359688995
     },
     {
       "close": 60900,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5814666235259116,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5814666235259116
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.2418362795242495,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.2418362795242495
     },
     {
       "close": 61900,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.058167954297005095,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.058167954297005095
     },
     {
       "close": 62700,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07373564134735097,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07373564134735097
     },
     {
       "close": 62200,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09283287764477682,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09283287764477682
     },
     {
       "close": 67900,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03409167869047335,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03409167869047335
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02228283875012683,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02228283875012683
     },
     {
       "close": 61200,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0036360089691496924,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0036360089691496924
     },
     {
       "close": 66100,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.061222529399466444,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.061222529399466444
     },
     {
       "close": 63500,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09179284805224978,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09179284805224978
     },
     {
       "close": 62800,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009327509495183557,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009327509495183557
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029341937244286815,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029341937244286815
     },
     {
       "close": 64800,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008860724559954881,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008860724559954881
     },
     {
       "close": 67400,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00491352563398607,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00491352563398607
     },
     {
       "close": 68500,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08167917445562844,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08167917445562844
     },
     {
       "close": 68800,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09876186524312003,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09876186524312003
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05567843464245216,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05567843464245216
     },
     {
       "close": 68400,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06142725963421586,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06142725963421586
     },
     {
       "close": 75800,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01956402123265454,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01956402123265454
     },
     {
       "close": 76500,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003554116875249924,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003554116875249924
     },
     {
       "close": 77000,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01912999313498577,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01912999313498577
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009081833213484254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009081833213484254
     },
     {
       "close": 86400,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015362956815596449,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015362956815596449
     },
     {
       "close": 85100,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19863746296327686,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19863746296327686
     },
     {
       "close": 81000,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021652269627098618,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021652269627098618
     },
     {
       "close": 88800,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.0961921595705326,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.0961921595705326
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04361951023573224,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04361951023573224
     },
     {
       "close": 86100,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09786439041101984,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09786439041101984
     },
     {
       "close": 88400,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03952278542032764,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03952278542032764
     },
     {
       "close": 82800,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1346859489112301,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1346859489112301
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01038870655380489,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01038870655380489
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03443860302989524,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03443860302989524
     },
     {
       "close": 81800,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03998795138542338,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03998795138542338
     },
     {
       "close": 80900,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001632161281037689,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001632161281037689
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014452788143588736,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014452788143588736
     },
     {
       "close": 73300,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15349660767518947,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15349660767518947
     },
     {
       "close": 73500,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.045088455388666154,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.045088455388666154
     },
     {
       "close": 75800,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04913621536563963,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04913621536563963
     },
     {
       "close": 70800,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1433608861199454,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1433608861199454
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17937452478604202,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17937452478604202
     },
     {
       "close": 67900,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1250072325146766,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1250072325146766
     },
     {
       "close": 64500,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006993811089246497,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006993811089246497
     },
     {
       "close": 69500,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029509475961161415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029509475961161415
     },
     {
       "close": 72600,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012763501217714728,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012763501217714728
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21550241474181125,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21550241474181125
     },
     {
       "close": 68200,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 70500,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0020483624077022996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0020483624077022996
     },
     {
       "close": 66800,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03278195932964198,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03278195932964198
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03777637284961731,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03777637284961731
     },
     {
       "close": 62500,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06311567673772743,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06311567673772743
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012241209607782667,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012241209607782667
     },
     {
       "close": 57900,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.031925074657097194,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.031925074657097194
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001542392410580616,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001542392410580616
     },
     {
       "close": 56000,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001191477735157513,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001191477735157513
     },
     {
       "close": 54500,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014885310883063725,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014885310883063725
     },
     {
       "close": 55500,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017235623127757997,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017235623127757997
     },
     {
       "close": 57700,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01054376187550347,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01054376187550347
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005190272873699851,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005190272873699851
     },
     {
       "close": 60800,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.000881367091760352,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.000881367091760352
     },
     {
       "close": 60500,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.046451310058332626,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.046451310058332626
     },
     {
       "close": 57600,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08463572322820936,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08463572322820936
     },
     {
       "close": 55900,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10187950716237254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10187950716237254
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08488054742036502,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08488054742036502
     },
     {
       "close": 51300,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005027056745596082,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005027056745596082
     },
     {
       "close": 51200,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04873633585178539,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04873633585178539
     },
     {
       "close": 48850,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0893445085240031,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0893445085240031
     },
     {
       "close": 46100,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006051120880436457,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006051120880436457
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -8.15514943455048e-06,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -8.15514943455048e-06
     },
     {
       "close": 51200,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029611347596852796,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029611347596852796
     },
     {
       "close": 49300,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024465448303651445,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024465448303651445
     },
     {
       "close": 46850,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0027156647617053104,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0027156647617053104
     },
     {
       "close": 48100,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.000220189034732863,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.000220189034732863
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0015984092891718942,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0015984092891718942
     },
     {
       "close": 47150,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002136649151852226,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002136649151852226
     },
     {
       "close": 43400,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0035474900040294594,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0035474900040294594
     },
     {
       "close": 43600,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 9.786179321460578e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 9.786179321460578e-05
     },
     {
       "close": 46450,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09652434870733949,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09652434870733949
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 42800,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008717854745534465,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008717854745534465
     },
     {
       "close": 46150,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07265422631241024,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07265422631241024
     },
     {
       "close": 43850,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028045558905419106,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028045558905419106
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10887124495124892,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10887124495124892
     },
     {
       "close": 40300,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08207342390931605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08207342390931605
     },
     {
       "close": 40600,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 44650,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17536833344057356,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17536833344057356
     },
     {
       "close": 41050,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11038810274607531,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11038810274607531
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014238890912725139,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014238890912725139
     },
     {
       "close": 38450,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02524834264936829,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02524834264936829
     },
     {
       "close": 35350,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07496213360238803,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07496213360238803
     },
     {
       "close": 35600,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00024465448303651445,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00024465448303651445
     },
     {
       "close": 39950,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22677839547597978,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22677839547597978
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0036208863489404133,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0036208863489404133
     },
     {
       "close": 44000,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.045236613913451525,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.045236613913451525
     },
     {
       "close": 44100,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04077574717275241,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04077574717275241
     },
     {
       "close": 46150,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0006524119547640384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0006524119547640384
     },
     {
       "close": 47650,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006532274697074935,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006532274697074935
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0003914471728584231,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0003914471728584231
     },
     {
       "close": 49950,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01508702645391839,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01508702645391839
     },
     {
       "close": 50900,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005382398626803318,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005382398626803318
     },
     {
       "close": 50800,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -6.524119547640384e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -6.524119547640384e-05
     },
     {
       "close": 50900,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0012232724151825722,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0012232724151825722
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03784804852574878,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03784804852574878
     },
     {
       "close": 48550,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012917756704327961,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012917756704327961
     },
     {
       "close": 49150,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023649933360196395,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023649933360196395
     },
     {
       "close": 46500,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0007747391962822957,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0007747391962822957
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011930983622747355,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011930983622747355
     },
     {
       "close": 48200,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007478272031482791,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007478272031482791
     },
     {
       "close": 48200,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021937351978940794,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021937351978940794
     },
     {
       "close": 50900,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08272583586408008,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08272583586408008
     },
     {
       "close": 50200,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07673180102968548,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07673180102968548
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009305025504822099,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009305025504822099
     },
     {
       "close": 49650,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15519249373949567,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15519249373949567
     },
     {
       "close": 46650,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0872356335013865,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0872356335013865
     },
     {
       "close": 46950,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04091438471313976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04091438471313976
     },
     {
       "close": 47000,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01509518160335294,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01509518160335294
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004338539499180856,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004338539499180856
     },
     {
       "close": 46250,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016196126777017258,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016196126777017258
     },
     {
       "close": 49800,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07815895218073181,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07815895218073181
     },
     {
       "close": 49300,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028004783158246355,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028004783158246355
     },
     {
       "close": 47250,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07864826114680484,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07864826114680484
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.034488126958713984,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.034488126958713984
     },
     {
       "close": 50800,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22401379981766717,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22401379981766717
     },
     {
       "close": 50800,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.037905134571790636,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.037905134571790636
     },
     {
       "close": 51600,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.42562540413862415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.42562540413862415
     },
     {
       "close": 53400,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010830038449083038,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010830038449083038
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013464151716442845,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013464151716442845
     },
     {
       "close": 51200,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10545423733817227,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10545423733817227
     },
     {
       "close": 51900,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09620629787939203,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09620629787939203
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16232009434529276,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16232009434529276
     },
     {
       "close": 54100,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005537346466059777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005537346466059777
     },
     {
       "close": 55700,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002356838186585089,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002356838186585089
     },
     {
       "close": 57000,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06922906354989904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06922906354989904
     },
     {
       "close": 59500,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019564203493486605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019564203493486605
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0389489936994131,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0389489936994131
     },
     {
       "close": 62600,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03403959373981371,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03403959373981371
     },
     {
       "close": 63500,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21863140119086386,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21863140119086386
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.053073712520054536,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.053073712520054536
     },
     {
       "close": 62600,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0211789230815276,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0211789230815276
     },
     {
       "close": 62600,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13253748861031442,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13253748861031442
     },
     {
       "close": 58400,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0535059354400857,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0535059354400857
     },
     {
       "close": 57000,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03069598247164801,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03069598247164801
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018658981906251502,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018658981906251502
     },
     {
       "close": 58700,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.032294391760819906,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.032294391760819906
     },
     {
       "close": 59800,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010096074999973496,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010096074999973496
     },
     {
       "close": 58200,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18495063402617037,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18495063402617037
     },
     {
       "close": 55800,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06551847055717856,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06551847055717856
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025541928029012107,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025541928029012107
     },
     {
       "close": 57700,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08176352823080313,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08176352823080313
     },
     {
       "close": 61300,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06074770813796653,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06074770813796653
     },
     {
       "close": 59300,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06303114997964067,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06303114997964067
     },
     {
       "close": 61500,
@@ -9255,15 +9228,15 @@
       "short_value": 1249318200,
       "short_volume_ratio_pct": 11.662526137771456,
       "short_value_ratio_pct": 11.664325634918985,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 253318,
+      "balance_value": 17782923600,
+      "balance_ratio_pct": 2.07,
       "lending_quantity": 1211617,
       "lending_change": -2910,
       "return_pct": -4.489795918367349,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "나노신소재",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:28+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.19601717180885536
+    },
+    {
+      "close": 71300,
+      "market_cap": 874294218300,
+      "listed_shares": 12262191,
+      "volume": 189099,
+      "trading_value": 13610271650,
+      "short_volume": 25057,
+      "short_value": 1809479400,
+      "short_volume_ratio_pct": 13.250731098525112,
+      "short_value_ratio_pct": 13.294954329585332,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": 0.1404494382022392,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "나노신소재",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

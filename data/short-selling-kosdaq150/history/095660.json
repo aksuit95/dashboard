@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "095660",
   "rows": [
-    {
-      "close": 24600,
-      "market_cap": 537677673600,
-      "listed_shares": 21856816,
-      "volume": 69279,
-      "trading_value": 1705400925,
-      "short_volume": 7737,
-      "short_value": 190638600,
-      "short_volume_ratio_pct": 11.167886372493829,
-      "short_value_ratio_pct": 11.178520968610357,
-      "balance_quantity": 25026,
-      "balance_value": 615639600,
-      "balance_ratio_pct": 0.11,
-      "lending_quantity": 668298,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "네오위즈",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 24100,
       "market_cap": 526749265600,
@@ -63,18 +36,18 @@
       "balance_value": 603126600,
       "balance_ratio_pct": 0.11,
       "lending_quantity": 659563,
-      "lending_change": -8735,
-      "return_pct": -2.032520325203251,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.039964649928882594,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 24050,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011392327226435909,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011392327226435909
     },
     {
       "close": 25450,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014105439694418435,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014105439694418435
     },
     {
       "close": 26000,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0011483831862792824,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0011483831862792824
     },
     {
       "close": 24900,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 6.405324544984044e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 6.405324544984044e-05
     },
     {
       "close": 24900,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06774088229502413,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06774088229502413
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05074389609172718,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05074389609172718
     },
     {
       "close": 25450,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.39758306973897756,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.39758306973897756
     },
     {
       "close": 25250,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11481544246883901,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11481544246883901
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001299365836268192,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001299365836268192
     },
     {
       "close": 24300,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15916316447921783,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15916316447921783
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0585080644866114,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0585080644866114
     },
     {
       "close": 26300,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06817095408590162,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06817095408590162
     },
     {
       "close": 25400,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012188417562741069,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012188417562741069
     },
     {
       "close": 24800,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005664136990493034,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005664136990493034
     },
     {
       "close": 25000,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013410004458105883,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013410004458105883
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06691734056781189,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06691734056781189
     },
     {
       "close": 24950,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011703442990049419,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011703442990049419
     },
     {
       "close": 26250,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0005261516590522609,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0005261516590522609
     },
     {
       "close": 25600,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001981075377127208,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001981075377127208
     },
     {
       "close": 25200,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010834148944658728,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010834148944658728
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016772799844222506,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016772799844222506
     },
     {
       "close": 25750,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002063429549848432,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002063429549848432
     },
     {
       "close": 25300,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0706781811220811,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0706781811220811
     },
     {
       "close": 25800,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0005124259635987235,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0005124259635987235
     },
     {
       "close": 26600,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012371426835454898,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012371426835454898
     },
     {
       "close": 29950,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0515262607325788,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0515262607325788
     },
     {
       "close": 29700,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020734950598476923,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020734950598476923
     },
     {
       "close": 30950,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -4.575231817845747e-06,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -4.575231817845747e-06
     },
     {
       "close": 30500,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06586961248152522,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06586961248152522
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02078070291665538,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02078070291665538
     },
     {
       "close": 28750,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15722326618845123,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15722326618845123
     },
     {
       "close": 28300,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005856296726842556,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005856296726842556
     },
     {
       "close": 28200,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0006771343090411705,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0006771343090411705
     },
     {
       "close": 27600,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08206593311669916,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08206593311669916
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05649038725494143,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05649038725494143
     },
     {
       "close": 26700,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010010607217446494,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010010607217446494
     },
     {
       "close": 26350,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015770824076114288,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015770824076114288
     },
     {
       "close": 25850,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01238057729909059,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01238057729909059
     },
     {
       "close": 26150,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016063638912456418,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016063638912456418
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01281064908996809,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01281064908996809
     },
     {
       "close": 27200,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010980556362829791,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010980556362829791
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10513882717409526,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10513882717409526
     },
     {
       "close": 26150,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029464492906926605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029464492906926605
     },
     {
       "close": 26350,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014645317048924236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014645317048924236
     },
     {
       "close": 25900,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005810544408664098,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005810544408664098
     },
     {
       "close": 26200,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0005261516590522609,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0005261516590522609
     },
     {
       "close": 23000,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 24000,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0023699700816440968,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0023699700816440968
     },
     {
       "close": 27800,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009008631449338276,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009008631449338276
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00010523033181045218,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00010523033181045218
     },
     {
       "close": 26100,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 26200,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05124259635987236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05124259635987236
     },
     {
       "close": 26750,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0026765106134397617,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0026765106134397617
     },
     {
       "close": 27500,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03585609175645711,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03585609175645711
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022523866239254613,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022523866239254613
     },
     {
       "close": 26950,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19698203068553077,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19698203068553077
     },
     {
       "close": 27500,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15535199637495234,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15535199637495234
     },
     {
       "close": 25250,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010555059803770138,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010555059803770138
     },
     {
       "close": 25400,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.022647397498336445,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.022647397498336445
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03881169151078547,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03881169151078547
     },
     {
       "close": 24450,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00032026622724920224,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00032026622724920224
     },
     {
       "close": 25300,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 24600,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004273266517867927,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004273266517867927
     },
     {
       "close": 25100,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002333368227101331,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002333368227101331
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014453157312574712,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014453157312574712
     },
     {
       "close": 24200,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00010065509999260643,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00010065509999260643
     },
     {
       "close": 24950,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0018300927271382988,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0018300927271382988
     },
     {
       "close": 23650,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05700281321854016,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05700281321854016
     },
     {
       "close": 23500,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0004849745726916492,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0004849745726916492
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013268172271752664,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013268172271752664
     },
     {
       "close": 22900,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04226141630144116,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04226141630144116
     },
     {
       "close": 23300,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003774566249722741,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003774566249722741
     },
     {
       "close": 23100,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 23500,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.046722267323840765,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.046722267323840765
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11688802248232313,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11688802248232313
     },
     {
       "close": 23600,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0061491115631846826,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0061491115631846826
     },
     {
       "close": 23750,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0011987107362755856,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0011987107362755856
     },
     {
       "close": 24150,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003019652999778193,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003019652999778193
     },
     {
       "close": 24000,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 23650,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 23600,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002516377499815161,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002516377499815161
     },
     {
       "close": 23400,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028833110916063893,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028833110916063893
     },
     {
       "close": 23700,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021962928407092863,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021962928407092863
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0012710028013363925,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0012710028013363925
     },
     {
       "close": 22900,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0415409933760418,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0415409933760418
     },
     {
       "close": 22700,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0025882238863577448,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0025882238863577448
     },
     {
       "close": 22000,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019462519259736542,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019462519259736542
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005356699079086832,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005356699079086832
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0006886524269059,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0006886524269059
     },
     {
       "close": 21000,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020091087917851993,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020091087917851993
     },
     {
       "close": 20950,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004219729300436823,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004219729300436823
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0027823406778345753,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0027823406778345753
     },
     {
       "close": 20250,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.000836550934697771,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.000836550934697771
     },
     {
       "close": 20250,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03553261649699704,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03553261649699704
     },
     {
       "close": 20850,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06869423504095563,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06869423504095563
     },
     {
       "close": 20700,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20699782713982912,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20699782713982912
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07506311453274309,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07506311453274309
     },
     {
       "close": 20800,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05001280477549491,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05001280477549491
     },
     {
       "close": 19980,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18752144239498708,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18752144239498708
     },
     {
       "close": 19950,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006872658783953511,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006872658783953511
     },
     {
       "close": 20750,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07579798524333395,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07579798524333395
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004876028928763251,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004876028928763251
     },
     {
       "close": 19500,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 19810,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04998507380528395,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04998507380528395
     },
     {
       "close": 19330,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009151220169622026,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009151220169622026
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04698088536576156,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04698088536576156
     },
     {
       "close": 19760,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012710028013363925,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012710028013363925
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015520099661409475,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015520099661409475
     },
     {
       "close": 19070,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15233084119725876,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15233084119725876
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006549130798158794,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006549130798158794
     },
     {
       "close": 19070,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -6.0083768790447644e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -6.0083768790447644e-05
     },
     {
       "close": 19350,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016204130259946877,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016204130259946877
     },
     {
       "close": 19730,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015321361041564148,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015321361041564148
     },
     {
       "close": 19780,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010999951517020415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010999951517020415
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1184158646292353,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1184158646292353
     },
     {
       "close": 19390,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.41479060875903956,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.41479060875903956
     },
     {
       "close": 19480,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0013033555999158641,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0013033555999158641
     },
     {
       "close": 18790,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.44173124631900257,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.44173124631900257
     },
     {
       "close": 18030,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.051916998063315255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.051916998063315255
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006031486020887244,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006031486020887244
     },
     {
       "close": 17270,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.054588414860305925,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.054588414860305925
     },
     {
       "close": 17160,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03391959839639194,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03391959839639194
     },
     {
       "close": 16600,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011046169800705373,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011046169800705373
     },
     {
       "close": 16350,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002713013252307136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002713013252307136
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 17460,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2266082449073575,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2266082449073575
     },
     {
       "close": 18280,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017183957874068026,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017183957874068026
     },
     {
       "close": 17990,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014558759360762313,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014558759360762313
     },
     {
       "close": 18230,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0055739250124061425,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0055739250124061425
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0010815078382280575,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0010815078382280575
     },
     {
       "close": 18490,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0001848731347398389,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0001848731347398389
     },
     {
       "close": 18120,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012455827453096646,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012455827453096646
     },
     {
       "close": 18160,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012414230997780183,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012414230997780183
     },
     {
       "close": 18510,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0021167973927711556,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0021167973927711556
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.039068315198896454,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.039068315198896454
     },
     {
       "close": 18050,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12010745381210483,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12010745381210483
     },
     {
       "close": 17650,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 17730,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030966250068923014,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030966250068923014
     },
     {
       "close": 17150,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0009705839573841542,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0009705839573841542
     },
     {
       "close": 17010,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0055600595273006545,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0055600595273006545
     },
     {
       "close": 17930,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09659621290156584,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09659621290156584
     },
     {
       "close": 17830,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00021260410495081472,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00021260410495081472
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006114678931520171,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006114678931520171
     },
     {
       "close": 17950,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0490098680195313,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0490098680195313
     },
     {
       "close": 17650,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011554570921239932,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011554570921239932
     },
     {
       "close": 18400,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3002062398472874,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3002062398472874
     },
     {
       "close": 18270,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06225602812364075,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06225602812364075
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0027730970210975837,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0027730970210975837
     },
     {
       "close": 19260,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19457897431368043,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19457897431368043
     },
     {
       "close": 18780,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09755755320221299,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09755755320221299
     },
     {
       "close": 19240,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17171478937473086,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17171478937473086
     },
     {
       "close": 19280,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0009243656736991945,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0009243656736991945
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 19640,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011554570921239932,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011554570921239932
     },
     {
       "close": 19260,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004228972957173815,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004228972957173815
     },
     {
       "close": 19000,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 19100,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0009705839573841542,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0009705839573841542
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002634442170042704,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002634442170042704
     },
     {
       "close": 18130,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00508401120534557,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00508401120534557
     },
     {
       "close": 18210,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 17790,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02010495340295748,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02010495340295748
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.069424483923178,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.069424483923178
     },
     {
       "close": 18190,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16075181248465842,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16075181248465842
     },
     {
       "close": 18080,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 6.932742552743959e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 6.932742552743959e-05
     },
     {
       "close": 17970,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0030688940366813255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0030688940366813255
     },
     {
       "close": 18470,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05808713893525738,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05808713893525738
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01387472876222491,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01387472876222491
     },
     {
       "close": 18060,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008670550019298446,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008670550019298446
     },
     {
       "close": 17770,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0330506946631147,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0330506946631147
     },
     {
       "close": 17550,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003988637882012024,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003988637882012024
     },
     {
       "close": 17910,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012247845176514328,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012247845176514328
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09542689032433635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09542689032433635
     },
     {
       "close": 17620,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010828943867386063,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010828943867386063
     },
     {
       "close": 17430,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01776630824849852,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01776630824849852
     },
     {
       "close": 17910,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01519194984724626,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01519194984724626
     },
     {
       "close": 17890,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006664676507371193,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006664676507371193
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08885465038433507,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08885465038433507
     },
     {
       "close": 18260,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03703933254512672,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03703933254512672
     },
     {
       "close": 17960,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2776378519239216,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2776378519239216
     },
     {
       "close": 18140,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029593567043479714,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029593567043479714
     },
     {
       "close": 17320,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19985710231050285,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19985710231050285
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0031058686636292934,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0031058686636292934
     },
     {
       "close": 17720,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002574358401252257,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002574358401252257
     },
     {
       "close": 17930,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0110184388304944,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0110184388304944
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002190746646667091,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002190746646667091
     },
     {
       "close": 18060,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001682345526132534,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001682345526132534
     },
     {
       "close": 17730,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00603610784925574,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00603610784925574
     },
     {
       "close": 18100,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07497992162211016,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07497992162211016
     },
     {
       "close": 18040,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10665793325978157,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10665793325978157
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05328505926039007,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05328505926039007
     },
     {
       "close": 18100,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03046709260512545,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03046709260512545
     },
     {
       "close": 17580,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009955418305740324,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009955418305740324
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14016618893137736,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14016618893137736
     },
     {
       "close": 17760,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016610851156374524,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016610851156374524
     },
     {
       "close": 17900,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009862981738370405,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009862981738370405
     },
     {
       "close": 17840,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008504164198032589,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008504164198032589
     },
     {
       "close": 18150,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00027730970210975835,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00027730970210975835
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 18450,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0035310768735309227,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0035310768735309227
     },
     {
       "close": 18450,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029293148199527472,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029293148199527472
     },
     {
       "close": 18440,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09333320207340767,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09333320207340767
     },
     {
       "close": 18290,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001192431719071961,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001192431719071961
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16773077332108732,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16773077332108732
     },
     {
       "close": 17530,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002310914184247986,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002310914184247986
     },
     {
       "close": 17190,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004621828368495972,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004621828368495972
     },
     {
       "close": 17020,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 17080,
@@ -9255,15 +9228,15 @@
       "short_value": 93768760,
       "short_volume_ratio_pct": 12.918532972637367,
       "short_value_ratio_pct": 12.897988041314823,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 0,
+      "balance_value": 0,
+      "balance_ratio_pct": 0,
       "lending_quantity": 882471,
       "lending_change": -2788,
       "return_pct": 1.5673981191222595,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "네오위즈",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:31+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.019273024296628204
+    },
+    {
+      "close": 15930,
+      "market_cap": 344668791870,
+      "listed_shares": 21636459,
+      "volume": 54648,
+      "trading_value": 875588340,
+      "short_volume": 2062,
+      "short_value": 33053400,
+      "short_volume_ratio_pct": 3.7732396428048607,
+      "short_value_ratio_pct": 3.774993166309181,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -1.605929586164308,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "네오위즈",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

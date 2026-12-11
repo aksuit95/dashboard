@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "089030",
   "rows": [
-    {
-      "close": 44400,
-      "market_cap": 1645181838000,
-      "listed_shares": 37053645,
-      "volume": 662242,
-      "trading_value": 29658633425,
-      "short_volume": 56931,
-      "short_value": 2548326050,
-      "short_volume_ratio_pct": 8.596706339978438,
-      "short_value_ratio_pct": 8.592189712463126,
-      "balance_quantity": 95702,
-      "balance_value": 4249168800,
-      "balance_ratio_pct": 0.26,
-      "lending_quantity": 3274658,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "테크윙",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 43250,
       "market_cap": 1602570146250,
@@ -63,18 +36,18 @@
       "balance_value": 3480803250,
       "balance_ratio_pct": 0.22,
       "lending_quantity": 3251130,
-      "lending_change": -23528,
-      "return_pct": -2.5900900900900865,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06349712693582507,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 43450,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0689486823765921,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0689486823765921
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05685540518348465,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05685540518348465
     },
     {
       "close": 41750,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16342251889119142,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16342251889119142
     },
     {
       "close": 42600,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5690533279519464,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5690533279519464
     },
     {
       "close": 41600,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025096046556283464,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025096046556283464
     },
     {
       "close": 41050,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.1212797013627134,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.1212797013627134
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0006423119776745311,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0006423119776745311
     },
     {
       "close": 44000,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.1733717425100825,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.1733717425100825
     },
     {
       "close": 44550,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7320251489428369,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7320251489428369
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2438032749544613,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2438032749544613
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029017388167884697,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029017388167884697
     },
     {
       "close": 45800,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.49642889383756983,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.49642889383756983
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08120388695902926,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08120388695902926
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7494566324041805,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7494566324041805
     },
     {
       "close": 53400,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16667456062689648,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16667456062689648
     },
     {
       "close": 50900,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.27706585951260665,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.27706585951260665
     },
     {
       "close": 49800,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05332808688591906,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05332808688591906
     },
     {
       "close": 48000,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07792485732510256,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07792485732510256
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02362250731338307,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02362250731338307
     },
     {
       "close": 47550,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6011581316763843,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6011581316763843
     },
     {
       "close": 48700,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1687283396815617,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1687283396815617
     },
     {
       "close": 48600,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014721898479893138,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014721898479893138
     },
     {
       "close": 49450,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008323067811547284,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008323067811547284
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06422849897763094,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06422849897763094
     },
     {
       "close": 46750,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05918446080001036,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05918446080001036
     },
     {
       "close": 39150,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.45307553413436114,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.45307553413436114
     },
     {
       "close": 37200,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.9731620195530021,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.9731620195530021
     },
     {
       "close": 37200,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.8066871693729456,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.8066871693729456
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.046586509910158634,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.046586509910158634
     },
     {
       "close": 41550,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3940530007236805,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3940530007236805
     },
     {
       "close": 44150,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11229934328997862,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11229934328997862
     },
     {
       "close": 47600,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.051492909806848966,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.051492909806848966
     },
     {
       "close": 50000,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05006524999092532,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05006524999092532
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10810272511651688,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10810272511651688
     },
     {
       "close": 47000,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.46802413095931594,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.46802413095931594
     },
     {
       "close": 48250,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.46984851287909735,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.46984851287909735
     },
     {
       "close": 44900,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18662941257196153,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18662941257196153
     },
     {
       "close": 43950,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.600251338296138,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.600251338296138
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3538653214818677,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3538653214818677
     },
     {
       "close": 45000,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1246166200383255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1246166200383255
     },
     {
       "close": 43350,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13933851851821866,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13933851851821866
     },
     {
       "close": 43900,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017364013715789633,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017364013715789633
     },
     {
       "close": 42100,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02968668804378085,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02968668804378085
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.0804793968312698,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.0804793968312698
     },
     {
       "close": 46050,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2967562300550999,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2967562300550999
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19274756909880256,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19274756909880256
     },
     {
       "close": 45750,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5007550539224953,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5007550539224953
     },
     {
       "close": 44500,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17380206454722605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17380206454722605
     },
     {
       "close": 46800,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008109863415596495,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008109863415596495
     },
     {
       "close": 46600,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01778502492804689,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01778502492804689
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5515678686941595,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5515678686941595
     },
     {
       "close": 51000,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14740790008648272,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14740790008648272
     },
     {
       "close": 66300,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.26398212645476576,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.26398212645476576
     },
     {
       "close": 71100,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10526899580324688,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10526899580324688
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0553359865136075,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0553359865136075
     },
     {
       "close": 66800,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1282222032407338,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1282222032407338
     },
     {
       "close": 65000,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21864785502209028,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21864785502209028
     },
     {
       "close": 62600,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.33325196482019515,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.33325196482019515
     },
     {
       "close": 63300,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7262956181503871,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7262956181503871
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3173318036592621,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3173318036592621
     },
     {
       "close": 60900,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03603694049532779,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03603694049532779
     },
     {
       "close": 62000,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.053473821536315795,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.053473821536315795
     },
     {
       "close": 58500,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19679305504222322,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19679305504222322
     },
     {
       "close": 58000,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03479819596695548,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03479819596695548
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3091517717082894,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3091517717082894
     },
     {
       "close": 53300,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023671085530181983,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023671085530181983
     },
     {
       "close": 54500,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004474593525144422,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004474593525144422
     },
     {
       "close": 51800,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08178682556061623,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08178682556061623
     },
     {
       "close": 52000,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04827595233883198,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04827595233883198
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021387909340633022,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021387909340633022
     },
     {
       "close": 45300,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10648884880286406,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10648884880286406
     },
     {
       "close": 49550,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2104732206507619,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2104732206507619
     },
     {
       "close": 46250,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14528665128626347,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14528665128626347
     },
     {
       "close": 46700,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.048947951004550294,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.048947951004550294
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.154526093181926,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.154526093181926
     },
     {
       "close": 47100,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.39797434233528173,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.39797434233528173
     },
     {
       "close": 50800,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13473708187143263,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13473708187143263
     },
     {
       "close": 52400,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3138503647886733,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3138503647886733
     },
     {
       "close": 53000,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5573783631812741,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5573783631812741
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3272633502048179,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3272633502048179
     },
     {
       "close": 54200,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.49053473686596827,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.49053473686596827
     },
     {
       "close": 57600,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03611520540017048,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03611520540017048
     },
     {
       "close": 57400,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10247304954748716,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10247304954748716
     },
     {
       "close": 56300,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.43281032135974745,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.43281032135974745
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2037505352037566,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2037505352037566
     },
     {
       "close": 57100,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12233074505895439,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12233074505895439
     },
     {
       "close": 57200,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08882796820663662,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08882796820663662
     },
     {
       "close": 55000,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08803992157856534,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08803992157856534
     },
     {
       "close": 61800,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2724671216556428,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2724671216556428
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.5826783033086218,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.5826783033086218
     },
     {
       "close": 60300,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03276870602068973,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03276870602068973
     },
     {
       "close": 59400,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.25989615866401267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.25989615866401267
     },
     {
       "close": 57300,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1594768881711907,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1594768881711907
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5508337978625315,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5508337978625315
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1210056392562729,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1210056392562729
     },
     {
       "close": 59500,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04311586619885844,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04311586619885844
     },
     {
       "close": 59300,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2813704292789549,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2813704292789549
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05258591968482453,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05258591968482453
     },
     {
       "close": 53500,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7814993639627087,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7814993639627087
     },
     {
       "close": 57300,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.24591912617503622,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.24591912617503622
     },
     {
       "close": 54900,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2900659300859605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2900659300859605
     },
     {
       "close": 50400,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19216732928703775,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19216732928703775
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.363872434142444,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.363872434142444
     },
     {
       "close": 48150,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2159544627795727,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2159544627795727
     },
     {
       "close": 48000,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08839886062491288,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08839886062491288
     },
     {
       "close": 52700,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23357486152846774,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23357486152846774
     },
     {
       "close": 53700,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16757055884785424,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16757055884785424
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18914468468621642,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18914468468621642
     },
     {
       "close": 54300,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03656590330047152,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03656590330047152
     },
     {
       "close": 51300,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.37712888974890324,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.37712888974890324
     },
     {
       "close": 49850,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2686564304267502,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2686564304267502
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21797315756654978,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21797315756654978
     },
     {
       "close": 48900,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21066483472813538,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21066483472813538
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08211607791891999,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08211607791891999
     },
     {
       "close": 54700,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010646725848428677,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010646725848428677
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12046858008166268,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12046858008166268
     },
     {
       "close": 59700,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07204149551278963,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07204149551278963
     },
     {
       "close": 57600,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15411979037419934,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15411979037419934
     },
     {
       "close": 61100,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11841480102699749,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11841480102699749
     },
     {
       "close": 65300,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08546257729840073,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08546257729840073
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.33526256323770576,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.33526256323770576
     },
     {
       "close": 59900,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15538822159061544,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15538822159061544
     },
     {
       "close": 62100,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18359057523220726,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18359057523220726
     },
     {
       "close": 60500,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04577687296351007,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04577687296351007
     },
     {
       "close": 60200,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0266235615956271,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0266235615956271
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13324195230995495,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13324195230995495
     },
     {
       "close": 52500,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.42329168965698244,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.42329168965698244
     },
     {
       "close": 49900,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1471326235246222,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1471326235246222
     },
     {
       "close": 52300,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2906056880503929,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2906056880503929
     },
     {
       "close": 51800,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.24868268695292997,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.24868268695292997
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10526359822360257,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10526359822360257
     },
     {
       "close": 53600,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6931490815545946,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6931490815545946
     },
     {
       "close": 58400,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11453394126272867,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11453394126272867
     },
     {
       "close": 47450,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03853062229100538,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03853062229100538
     },
     {
       "close": 46600,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12622779756215616,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12622779756215616
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08324956964422799,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08324956964422799
     },
     {
       "close": 41100,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.049892527442306954,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.049892527442306954
     },
     {
       "close": 37950,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1546541507589874,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1546541507589874
     },
     {
       "close": 39450,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08871461903410582,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08871461903410582
     },
     {
       "close": 43900,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16381924099504921,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16381924099504921
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08100957409183361,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08100957409183361
     },
     {
       "close": 48450,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13041631936615142,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13041631936615142
     },
     {
       "close": 51900,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.24414062368223155,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.24414062368223155
     },
     {
       "close": 49200,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.9515204239690859,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.9515204239690859
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2814405978143311,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2814405978143311
     },
     {
       "close": 46800,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.6666754377335886,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.6666754377335886
     },
     {
       "close": 46200,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2457437048365957,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2457437048365957
     },
     {
       "close": 50800,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15186899966251635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15186899966251635
     },
     {
       "close": 45050,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1478828870951832,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1478828870951832
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.44049107719362024,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.44049107719362024
     },
     {
       "close": 38950,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.125538391702085,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.125538391702085
     },
     {
       "close": 34400,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23125929986105281,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23125929986105281
     },
     {
       "close": 31900,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3012254260006,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3012254260006
     },
     {
       "close": 41450,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.032120996463370875,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.032120996463370875
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0747132974367299,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0747132974367299
     },
     {
       "close": 48100,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.045865933027641415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.045865933027641415
     },
     {
       "close": 47900,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04545841576449496,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04545841576449496
     },
     {
       "close": 47300,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10449714191410858,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10449714191410858
     },
     {
       "close": 43600,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011124411646951332,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011124411646951332
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0052653389430378575,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0052653389430378575
     },
     {
       "close": 47800,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14394265395482683,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14394265395482683
     },
     {
       "close": 48350,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01287052866189008,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01287052866189008
     },
     {
       "close": 49350,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006655215701451234,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006655215701451234
     },
     {
       "close": 49250,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3177878991392075,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3177878991392075
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4093119583781838,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4093119583781838
     },
     {
       "close": 48850,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02259426839113939,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02259426839113939
     },
     {
       "close": 51100,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.025727563374669346,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.025727563374669346
     },
     {
       "close": 48400,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018985986398908933,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018985986398908933
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5058125860492267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5058125860492267
     },
     {
       "close": 50600,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.2022326008682815,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.2022326008682815
     },
     {
       "close": 49200,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19138198144878865,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19138198144878865
     },
     {
       "close": 49700,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1490865473558674,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1490865473558674
     },
     {
       "close": 49900,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005805096907470237,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005805096907470237
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07993545574261318,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07993545574261318
     },
     {
       "close": 48050,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1235478992687494,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1235478992687494
     },
     {
       "close": 47350,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01017983520919467,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01017983520919467
     },
     {
       "close": 46150,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13576262200385414,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13576262200385414
     },
     {
       "close": 47100,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13954362654470295,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13954362654470295
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18899895003581968,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18899895003581968
     },
     {
       "close": 46200,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0976611072945725,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0976611072945725
     },
     {
       "close": 48200,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.025214793308458588,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.025214793308458588
     },
     {
       "close": 49300,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2731256263722503,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2731256263722503
     },
     {
       "close": 46350,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3310335595863781,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3310335595863781
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.131440645043153,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.131440645043153
     },
     {
       "close": 44100,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6257279142173462,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6257279142173462
     },
     {
       "close": 45600,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014446621918032625,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014446621918032625
     },
     {
       "close": 45900,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23188002152015005,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23188002152015005
     },
     {
       "close": 45350,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.050626598273934995,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.050626598273934995
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10907428945249516,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10907428945249516
     },
     {
       "close": 47600,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06204517801150197,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06204517801150197
     },
     {
       "close": 49150,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4370555177500081,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4370555177500081
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12338057429977538,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12338057429977538
     },
     {
       "close": 51100,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7017663174567577,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7017663174567577
     },
     {
       "close": 51900,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3737338121526236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3737338121526236
     },
     {
       "close": 57300,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1447387969523646,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1447387969523646
     },
     {
       "close": 54900,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11195929577238622,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11195929577238622
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22068004375817818,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22068004375817818
     },
     {
       "close": 53700,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.39549145569889277,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.39549145569889277
     },
     {
       "close": 55100,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1481095854402448,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1481095854402448
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003791799700137463,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003791799700137463
     },
     {
       "close": 54100,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1356168873534574,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1356168873534574
     },
     {
       "close": 49800,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01826810830621387,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01826810830621387
     },
     {
       "close": 41100,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07862654267886467,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07862654267886467
     },
     {
       "close": 42850,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5044308056602799,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5044308056602799
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.1668406711404506,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.1668406711404506
     },
     {
       "close": 40000,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030042928300306217,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030042928300306217
     },
     {
       "close": 40900,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03735125113872063,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03735125113872063
     },
     {
       "close": 39300,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.41146559265626903,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.41146559265626903
     },
     {
       "close": 38550,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.031567744549827685,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.031567744549827685
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007103214811930108,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007103214811930108
     },
     {
       "close": 38250,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17224486281983864,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17224486281983864
     },
     {
       "close": 41000,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01735861613614531,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01735861613614531
     },
     {
       "close": 39700,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08350595467733336,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08350595467733336
     },
     {
       "close": 37100,
@@ -9255,15 +9228,15 @@
       "short_value": 1182677950,
       "short_volume_ratio_pct": 21.690002913156935,
       "short_value_ratio_pct": 21.700910926343095,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 1643943,
+      "balance_value": 55647470550,
+      "balance_ratio_pct": 4.44,
       "lending_quantity": 5699048,
       "lending_change": 54613,
       "return_pct": -2.1676300578034784,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "테크윙",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:31+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.2632912362602923
+    },
+    {
+      "close": 31100,
+      "market_cap": 1152368359500,
+      "listed_shares": 37053645,
+      "volume": 1781632,
+      "trading_value": 55072328675,
+      "short_volume": 155450,
+      "short_value": 4827982200,
+      "short_volume_ratio_pct": 8.72514638264243,
+      "short_value_ratio_pct": 8.766620762473142,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -7.715133531157264,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "테크윙",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

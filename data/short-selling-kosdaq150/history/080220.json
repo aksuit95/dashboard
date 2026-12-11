@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -26,33 +26,6 @@
       "close": 19000,
       "market_cap": 654413827000,
       "listed_shares": 34442833,
-      "volume": 424276,
-      "trading_value": 8069878740,
-      "short_volume": 17416,
-      "short_value": 330917320,
-      "short_volume_ratio_pct": 4.10487512845412,
-      "short_value_ratio_pct": 4.100647985696995,
-      "balance_quantity": 153423,
-      "balance_value": 2915037000,
-      "balance_ratio_pct": 0.45,
-      "lending_quantity": 4562314,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "제주반도체",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
-    {
-      "close": 19000,
-      "market_cap": 654413827000,
-      "listed_shares": 34442833,
       "volume": 618275,
       "trading_value": 11813399705,
       "short_volume": 7658,
@@ -63,18 +36,18 @@
       "balance_value": 3187535000,
       "balance_ratio_pct": 0.49,
       "lending_quantity": 4560877,
-      "lending_change": -1437,
-      "return_pct": 0.0,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004172130672294001,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 19070,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04417174394452396,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04417174394452396
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020834523106737474,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020834523106737474
     },
     {
       "close": 18340,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.9583000039514753,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.9583000039514753
     },
     {
       "close": 18470,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.9751607830865714,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.9751607830865714
     },
     {
       "close": 18370,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006541273768043413,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006541273768043413
     },
     {
       "close": 18330,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0038179205525863684,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0038179205525863684
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05461803911426217,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05461803911426217
     },
     {
       "close": 19600,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6974339189810548,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6974339189810548
     },
     {
       "close": 19200,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006320618283635379,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006320618283635379
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10885283449244723,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10885283449244723
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006747412444266706,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006747412444266706
     },
     {
       "close": 26350,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017013699192514158,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017013699192514158
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017399846290228217,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017399846290228217
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07831818015666712,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07831818015666712
     },
     {
       "close": 31800,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2683199724018056,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2683199724018056
     },
     {
       "close": 31200,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5393110375096032,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5393110375096032
     },
     {
       "close": 33000,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.9189575085185355,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.9189575085185355
     },
     {
       "close": 30700,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006616761170604057,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006616761170604057
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03018334757770942,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03018334757770942
     },
     {
       "close": 29050,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1619146717693054,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1619146717693054
     },
     {
       "close": 29050,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08897932408753949,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08897932408753949
     },
     {
       "close": 30850,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024794708379534285,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024794708379534285
     },
     {
       "close": 30850,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04184324791169182,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04184324791169182
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029219431514242746,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029219431514242746
     },
     {
       "close": 29800,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021110342462247515,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021110342462247515
     },
     {
       "close": 29050,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23746594828596124,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23746594828596124
     },
     {
       "close": 29250,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03350769665201466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03350769665201466
     },
     {
       "close": 29950,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02744257419243069,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02744257419243069
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021107439100610567,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021107439100610567
     },
     {
       "close": 31750,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013056417281354295,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013056417281354295
     },
     {
       "close": 36500,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16462641153821464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16462641153821464
     },
     {
       "close": 36850,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08621242044752822,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08621242044752822
     },
     {
       "close": 43300,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.058859850465842925,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.058859850465842925
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0752551336296872,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0752551336296872
     },
     {
       "close": 41200,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5525155262344418,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5525155262344418
     },
     {
       "close": 43850,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09856332085110421,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09856332085110421
     },
     {
       "close": 41900,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13485534131295182,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13485534131295182
     },
     {
       "close": 42200,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.038968919891113486,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.038968919891113486
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6434371992570994,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6434371992570994
     },
     {
       "close": 46650,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.8173572713951841,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.8173572713951841
     },
     {
       "close": 45550,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04348074387493038,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04348074387493038
     },
     {
       "close": 44600,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.050576559715630826,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.050576559715630826
     },
     {
       "close": 45750,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.37271324341990103,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.37271324341990103
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.126223647166306,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.126223647166306
     },
     {
       "close": 45700,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03430321774053836,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03430321774053836
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.25122788244509386,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.25122788244509386
     },
     {
       "close": 44800,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04573084914356493,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04573084914356493
     },
     {
       "close": 43500,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.42736612287380654,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.42736612287380654
     },
     {
       "close": 50700,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12738208845944815,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12738208845944815
     },
     {
       "close": 50900,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015152644383230614,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015152644383230614
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013137711407188835,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013137711407188835
     },
     {
       "close": 36850,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04386398761100749,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04386398761100749
     },
     {
       "close": 44750,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17261936612473194,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17261936612473194
     },
     {
       "close": 45900,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0325321671420002,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0325321671420002
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0014400673719261131,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0014400673719261131
     },
     {
       "close": 43500,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0031036935898972077,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0031036935898972077
     },
     {
       "close": 43450,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09466991289595719,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09466991289595719
     },
     {
       "close": 42100,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016566581500424195,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016566581500424195
     },
     {
       "close": 43750,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.034137726127232336,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.034137726127232336
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010794698566171951,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010794698566171951
     },
     {
       "close": 42800,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06038992204851442,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06038992204851442
     },
     {
       "close": 44300,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.044206584284167336,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.044206584284167336
     },
     {
       "close": 42900,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1486201788337214,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1486201788337214
     },
     {
       "close": 44300,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03898924342257212,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03898924342257212
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029776876948536726,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029776876948536726
     },
     {
       "close": 42350,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08554755063266717,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08554755063266717
     },
     {
       "close": 43950,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07998180637463823,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07998180637463823
     },
     {
       "close": 40900,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03102532245242428,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03102532245242428
     },
     {
       "close": 40150,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.188082670203116,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.188082670203116
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.8873457070154479,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.8873457070154479
     },
     {
       "close": 35100,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.047400282084809925,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.047400282084809925
     },
     {
       "close": 39100,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18696487597289108,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18696487597289108
     },
     {
       "close": 38700,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2768210152747888,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2768210152747888
     },
     {
       "close": 38500,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006930324227394419,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006930324227394419
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09498057259111062,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09498057259111062
     },
     {
       "close": 37900,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1457545608980539,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1457545608980539
     },
     {
       "close": 43000,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5228838173677525,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5228838173677525
     },
     {
       "close": 41200,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08248450410568724,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08248450410568724
     },
     {
       "close": 41100,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23490227996053634,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23490227996053634
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00989755982035508,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00989755982035508
     },
     {
       "close": 41700,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16847917243044438,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16847917243044438
     },
     {
       "close": 42350,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01825343461149087,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01825343461149087
     },
     {
       "close": 43450,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021365838286298924,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021365838286298924
     },
     {
       "close": 43300,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029245561768975276,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029245561768975276
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00593447118592132,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00593447118592132
     },
     {
       "close": 46850,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7967579205810393,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7967579205810393
     },
     {
       "close": 46950,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16708846220634638,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16708846220634638
     },
     {
       "close": 45700,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18300759406173123,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18300759406173123
     },
     {
       "close": 54000,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06684699832908635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06684699832908635
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07082460377170484,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07082460377170484
     },
     {
       "close": 54900,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22150616936765918,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22150616936765918
     },
     {
       "close": 53600,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6168453100242945,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6168453100242945
     },
     {
       "close": 52400,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 4.6453786191164935e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 4.6453786191164935e-05
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2939914959956982,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2939914959956982
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15191259093002019,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15191259093002019
     },
     {
       "close": 55100,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1410801486625679,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1410801486625679
     },
     {
       "close": 54700,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.8831416393651474,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.8831416393651474
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23256507384279337,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23256507384279337
     },
     {
       "close": 55200,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03830114671461549,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03830114671461549
     },
     {
       "close": 58900,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0036930760021976127,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0036930760021976127
     },
     {
       "close": 75600,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10402454409020304,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10402454409020304
     },
     {
       "close": 82300,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14045011918735023,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14045011918735023
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11392791063383201,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11392791063383201
     },
     {
       "close": 95900,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.28461654126999364,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.28461654126999364
     },
     {
       "close": 94800,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03010495681351183,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03010495681351183
     },
     {
       "close": 117800,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16913242879875764,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16913242879875764
     },
     {
       "close": 118700,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023398191432162388,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023398191432162388
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04672089546176413,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04672089546176413
     },
     {
       "close": 105100,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.27892304909993904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.27892304909993904
     },
     {
       "close": 109700,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.4060080365630783,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.4060080365630783
     },
     {
       "close": 97800,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0855127102930238,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0855127102930238
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.8353842437989929,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.8353842437989929
     },
     {
       "close": 101000,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13846131646604098,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13846131646604098
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.27122623740039037,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.27122623740039037
     },
     {
       "close": 93500,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.3195836707160529,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.3195836707160529
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5104835598163484,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5104835598163484
     },
     {
       "close": 100400,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.32366965864857866,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.32366965864857866
     },
     {
       "close": 93500,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.5942649084644112,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.5942649084644112
     },
     {
       "close": 97000,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6393144257326335,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6393144257326335
     },
     {
       "close": 102500,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14288603960074944,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14288603960074944
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20219881448195623,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20219881448195623
     },
     {
       "close": 101200,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.776300834487105,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.776300834487105
     },
     {
       "close": 111500,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1948968599650325,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1948968599650325
     },
     {
       "close": 117700,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12397063853603447,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12397063853603447
     },
     {
       "close": 114300,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.045957311351246866,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.045957311351246866
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04903197132477459,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04903197132477459
     },
     {
       "close": 110800,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05676072000232966,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05676072000232966
     },
     {
       "close": 112900,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17852770705592075,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17852770705592075
     },
     {
       "close": 108100,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0473567316602557,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0473567316602557
     },
     {
       "close": 99200,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07334472167257554,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07334472167257554
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10539783414447935,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10539783414447935
     },
     {
       "close": 103900,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.6352981184793947,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.6352981184793947
     },
     {
       "close": 103300,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024501468854202558,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024501468854202558
     },
     {
       "close": 89700,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06964874230874098,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06964874230874098
     },
     {
       "close": 91500,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09098554697867042,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09098554697867042
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05713525365349593,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05713525365349593
     },
     {
       "close": 82300,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02163585091853507,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02163585091853507
     },
     {
       "close": 75400,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0020788069320546313,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0020788069320546313
     },
     {
       "close": 77700,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08413071015383665,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08413071015383665
     },
     {
       "close": 89100,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02799711626508772,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02799711626508772
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09834266536669617,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09834266536669617
     },
     {
       "close": 73700,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15650280567803468,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15650280567803468
     },
     {
       "close": 89100,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05469642987845977,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05469642987845977
     },
     {
       "close": 81900,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09221657231273629,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09221657231273629
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028717149951050774,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028717149951050774
     },
     {
       "close": 78300,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02938782648918572,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02938782648918572
     },
     {
       "close": 75000,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03961636953615285,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03961636953615285
     },
     {
       "close": 80900,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5947362111589369,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5947362111589369
     },
     {
       "close": 70300,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6543364188422015,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6543364188422015
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18636678347567984,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18636678347567984
     },
     {
       "close": 62400,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12910958863343208,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12910958863343208
     },
     {
       "close": 55100,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5017676681822311,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5017676681822311
     },
     {
       "close": 50100,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22168908115078687,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22168908115078687
     },
     {
       "close": 65100,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10371388439504962,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10371388439504962
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01600332934285632,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01600332934285632
     },
     {
       "close": 70000,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004494403813995207,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004494403813995207
     },
     {
       "close": 75500,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3591719647451765,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3591719647451765
     },
     {
       "close": 74300,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05569228291993286,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05569228291993286
     },
     {
       "close": 75400,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4498642721985151,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4498642721985151
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.29160493273012705,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.29160493273012705
     },
     {
       "close": 90400,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20950947908379083,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20950947908379083
     },
     {
       "close": 87000,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15085286393253422,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15085286393253422
     },
     {
       "close": 88300,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7548014415655065,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7548014415655065
     },
     {
       "close": 81500,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6601286253079124,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6601286253079124
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16462641153821464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16462641153821464
     },
     {
       "close": 73600,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04169517646820748,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04169517646820748
     },
     {
       "close": 76500,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08594821453856598,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08594821453856598
     },
     {
       "close": 73500,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7672713797961974,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7672713797961974
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007783912548657074,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007783912548657074
     },
     {
       "close": 76900,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023406901517073232,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023406901517073232
     },
     {
       "close": 76100,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030131087068244355,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030131087068244355
     },
     {
       "close": 77700,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14571101047349966,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14571101047349966
     },
     {
       "close": 76700,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020991304635132654,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020991304635132654
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10433520378535645,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10433520378535645
     },
     {
       "close": 77400,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1928993471588124,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1928993471588124
     },
     {
       "close": 72600,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026705120336645946,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026705120336645946
     },
     {
       "close": 68800,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21920380358955954,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21920380358955954
     },
     {
       "close": 71800,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6592285832004585,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6592285832004585
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.031100809854984927,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.031100809854984927
     },
     {
       "close": 73000,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11446503253666736,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11446503253666736
     },
     {
       "close": 75000,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.42988043405140336,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.42988043405140336
     },
     {
       "close": 78800,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6905616619863993,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6905616619863993
     },
     {
       "close": 75200,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22109098865357563,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22109098865357563
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2436588186575709,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2436588186575709
     },
     {
       "close": 68800,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.025970569842498147,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.025970569842498147
     },
     {
       "close": 71500,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17793251792034645,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17793251792034645
     },
     {
       "close": 72500,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06701539330402932,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06701539330402932
     },
     {
       "close": 73400,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0938076144897837,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0938076144897837
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06495981326507026,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06495981326507026
     },
     {
       "close": 75600,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030392389615569657,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030392389615569657
     },
     {
       "close": 77600,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09383955146779012,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09383955146779012
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.28495623458151653,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.28495623458151653
     },
     {
       "close": 77000,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07642518836937717,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07642518836937717
     },
     {
       "close": 78300,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007601000765529363,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007601000765529363
     },
     {
       "close": 88200,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3689272598453211,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3689272598453211
     },
     {
       "close": 92400,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 8.129412583453864e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 8.129412583453864e-05
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08152058804222057,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08152058804222057
     },
     {
       "close": 84700,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7948533153472015,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7948533153472015
     },
     {
       "close": 86400,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.33867132822668794,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.33867132822668794
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10686112840950104,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10686112840950104
     },
     {
       "close": 74900,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028255515450776075,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028255515450776075
     },
     {
       "close": 72200,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7259478336175192,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7259478336175192
     },
     {
       "close": 63500,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7024770581444332,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7024770581444332
     },
     {
       "close": 68700,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07573999502305749,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07573999502305749
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3227986501574943,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3227986501574943
     },
     {
       "close": 66000,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.43001689204834,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.43001689204834
     },
     {
       "close": 68400,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05214147163794569,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05214147163794569
     },
     {
       "close": 64800,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4239633830353038,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4239633830353038
     },
     {
       "close": 65600,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.059356325305761,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.059356325305761
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010681467462330988,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010681467462330988
     },
     {
       "close": 63900,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013120291237367148,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013120291237367148
     },
     {
       "close": 69500,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00817586636964503,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00817586636964503
     },
     {
       "close": 70300,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06043637583470558,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06043637583470558
     },
     {
       "close": 64100,
@@ -9255,15 +9228,15 @@
       "short_value": 712534950,
       "short_volume_ratio_pct": 4.154111865607197,
       "short_value_ratio_pct": 4.148589939283109,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 2132651,
+      "balance_value": 113457033200,
+      "balance_ratio_pct": 6.19,
       "lending_quantity": 8611681,
       "lending_change": -21763,
       "return_pct": -2.385321100917423,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "제주반도체",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:27+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.0021165506333349522
+    },
+    {
+      "close": 50600,
+      "market_cap": 1742807349800,
+      "listed_shares": 34442833,
+      "volume": 530261,
+      "trading_value": 27237568550,
+      "short_volume": 38072,
+      "short_value": 1962090300,
+      "short_volume_ratio_pct": 7.179860483799487,
+      "short_value_ratio_pct": 7.203617666526259,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -5.94795539033457,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "제주반도체",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

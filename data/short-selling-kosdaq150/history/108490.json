@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "108490",
   "rows": [
-    {
-      "close": 284000,
-      "market_cap": 4137904992000,
-      "listed_shares": 14570088,
-      "volume": 462831,
-      "trading_value": 130854592500,
-      "short_volume": 642,
-      "short_value": 180644250,
-      "short_volume_ratio_pct": 0.13871153833688754,
-      "short_value_ratio_pct": 0.1380496064744537,
-      "balance_quantity": 55154,
-      "balance_value": 15663736000,
-      "balance_ratio_pct": 0.38,
-      "lending_quantity": 737112,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "로보티즈",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 301500,
       "market_cap": 4392881532000,
@@ -63,18 +36,18 @@
       "balance_value": 3768750000,
       "balance_ratio_pct": 0.09,
       "lending_quantity": 786147,
-      "lending_change": 49035,
-      "return_pct": 6.1619718309859195,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.33654566808381664,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 302500,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.034509057186202306,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.034509057186202306
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.32264046723671125,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.32264046723671125
     },
     {
       "close": 291500,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.40401265936073966,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.40401265936073966
     },
     {
       "close": 276500,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.9680586692407074,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.9680586692407074
     },
     {
       "close": 267000,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.515590571587488,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.515590571587488
     },
     {
       "close": 280500,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20579834521246543,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20579834521246543
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3621460625357925,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3621460625357925
     },
     {
       "close": 279000,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.0295545229376788,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.0295545229376788
     },
     {
       "close": 268000,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.37102040838737554,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.37102040838737554
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03953304880519596,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03953304880519596
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.037707390648567124,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.037707390648567124
     },
     {
       "close": 261000,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4734494397013937,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4734494397013937
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.2749476873440984,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.2749476873440984
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.265695855783438,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.265695855783438
     },
     {
       "close": 249000,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08052113343447205,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08052113343447205
     },
     {
       "close": 254500,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.2605551867634568,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.2605551867634568
     },
     {
       "close": 242000,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03441296991480079,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03441296991480079
     },
     {
       "close": 242000,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.48936560987140226,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.48936560987140226
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.31375239463207083,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.31375239463207083
     },
     {
       "close": 248000,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.29692339538374785,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.29692339538374785
     },
     {
       "close": 250000,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005236756291382729,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005236756291382729
     },
     {
       "close": 271000,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08116629082816795,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08116629082816795
     },
     {
       "close": 257500,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12885989432596426,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12885989432596426
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12920992652892693,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12920992652892693
     },
     {
       "close": 261500,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20499533015860988,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20499533015860988
     },
     {
       "close": 256000,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6261870209706353,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6261870209706353
     },
     {
       "close": 245500,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3211305244004017,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3211305244004017
     },
     {
       "close": 248500,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029086989728545225,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029086989728545225
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.9806666919238923,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.9806666919238923
     },
     {
       "close": 290000,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1635268091723262,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1635268091723262
     },
     {
       "close": 307000,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.0816200972842442,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.0816200972842442
     },
     {
       "close": 328500,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.43003171978096494,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.43003171978096494
     },
     {
       "close": 338500,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.137741103554076,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.137741103554076
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.798018515742664,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.798018515742664
     },
     {
       "close": 322000,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.40969553512648654,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.40969553512648654
     },
     {
       "close": 314500,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13495457268343197,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13495457268343197
     },
     {
       "close": 289000,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01094233206694441,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01094233206694441
     },
     {
       "close": 273000,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22557723361462567,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22557723361462567
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03650629562945645,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03650629562945645
     },
     {
       "close": 276000,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.000634832740003637,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.000634832740003637
     },
     {
       "close": 281500,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007529252819613028,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007529252819613028
     },
     {
       "close": 284500,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003959171926904402,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003959171926904402
     },
     {
       "close": 271500,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1044333988098456,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1044333988098456
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03378265839008602,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03378265839008602
     },
     {
       "close": 279500,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5598132581472932,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5598132581472932
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.41527420695996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.41527420695996
     },
     {
       "close": 277000,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09251519580517703,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09251519580517703
     },
     {
       "close": 288000,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004879637429972084,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004879637429972084
     },
     {
       "close": 296500,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014529717606168627,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014529717606168627
     },
     {
       "close": 288500,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1283856494162725,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1283856494162725
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5774624356638572,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5774624356638572
     },
     {
       "close": 207500,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1929674801852597,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1929674801852597
     },
     {
       "close": 235000,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13632956265891238,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13632956265891238
     },
     {
       "close": 250500,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07168630988031717,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07168630988031717
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0174370260609492,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0174370260609492
     },
     {
       "close": 258500,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09770194328318932,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09770194328318932
     },
     {
       "close": 249000,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21276584128225134,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21276584128225134
     },
     {
       "close": 256500,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11281858231450143,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11281858231450143
     },
     {
       "close": 258500,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2883080884324066,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2883080884324066
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06307357919972308,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06307357919972308
     },
     {
       "close": 252000,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18326962733492358,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18326962733492358
     },
     {
       "close": 263000,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013130660720652153,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013130660720652153
     },
     {
       "close": 267000,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02632274345091235,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02632274345091235
     },
     {
       "close": 261000,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.37945835069073824,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.37945835069073824
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.278084736166535,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.278084736166535
     },
     {
       "close": 259000,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.330648327055549,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.330648327055549
     },
     {
       "close": 257500,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1188447639238236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1188447639238236
     },
     {
       "close": 245500,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026936963546992754,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026936963546992754
     },
     {
       "close": 255000,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4826132034935747,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4826132034935747
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.0909436113193394,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.0909436113193394
     },
     {
       "close": 241000,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10445153967233953,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10445153967233953
     },
     {
       "close": 267000,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19425051771929433,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19425051771929433
     },
     {
       "close": 254000,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0755558964856237,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0755558964856237
     },
     {
       "close": 246000,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011629233819122281,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011629233819122281
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05044111922366947,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05044111922366947
     },
     {
       "close": 233000,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11599205281091685,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11599205281091685
     },
     {
       "close": 256000,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.38919032687974553,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.38919032687974553
     },
     {
       "close": 249000,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5657513058319243,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5657513058319243
     },
     {
       "close": 245500,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4949453780893224,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4949453780893224
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021941306765538814,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021941306765538814
     },
     {
       "close": 247500,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14334532108969741,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14334532108969741
     },
     {
       "close": 262500,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02683459353097935,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02683459353097935
     },
     {
       "close": 271500,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10140091319514018,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10140091319514018
     },
     {
       "close": 273000,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17222049027321057,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17222049027321057
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23590146490127983,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23590146490127983
     },
     {
       "close": 287000,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3213940776079376,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3213940776079376
     },
     {
       "close": 276000,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02510795259422,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02510795259422
     },
     {
       "close": 267000,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06798051530063208,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06798051530063208
     },
     {
       "close": 292500,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1677898138694966,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1677898138694966
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05540686693100402,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05540686693100402
     },
     {
       "close": 326500,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03238719336553086,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03238719336553086
     },
     {
       "close": 328500,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7635245016929761,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7635245016929761
     },
     {
       "close": 316500,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13148641047830434,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13148641047830434
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14841344370768753,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14841344370768753
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2204812599116274,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2204812599116274
     },
     {
       "close": 302000,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.49041319972916747,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.49041319972916747
     },
     {
       "close": 334500,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2840889708336506,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2840889708336506
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02389297475586456,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02389297475586456
     },
     {
       "close": 345000,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.41951205933426616,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.41951205933426616
     },
     {
       "close": 355500,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.036064610096944616,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.036064610096944616
     },
     {
       "close": 341000,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16407146114478324,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16407146114478324
     },
     {
       "close": 328500,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08733011903913945,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08733011903913945
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.30124797469173153,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.30124797469173153
     },
     {
       "close": 274000,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.2562642303746707,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.2562642303746707
     },
     {
       "close": 258500,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23681472123816644,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23681472123816644
     },
     {
       "close": 303500,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14920487291147974,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14920487291147974
     },
     {
       "close": 304500,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.9172528018640614,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.9172528018640614
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4849687126203211,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4849687126203211
     },
     {
       "close": 302500,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18709795737580634,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18709795737580634
     },
     {
       "close": 292500,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7806084562300079,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7806084562300079
     },
     {
       "close": 325500,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.4726246002941388,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.4726246002941388
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03081798028904632,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03081798028904632
     },
     {
       "close": 405000,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.736854702058289,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.736854702058289
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.2383274426438975,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.2383274426438975
     },
     {
       "close": 320500,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6888640725800619,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6888640725800619
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.170389249444021,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.170389249444021
     },
     {
       "close": 290000,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07408732520671994,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07408732520671994
     },
     {
       "close": 274500,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05743319859933405,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05743319859933405
     },
     {
       "close": 286500,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17306373433959463,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17306373433959463
     },
     {
       "close": 330000,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10650863190000046,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10650863190000046
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018550827630267202,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018550827630267202
     },
     {
       "close": 314000,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3098922919434963,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3098922919434963
     },
     {
       "close": 308500,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010206707662699424,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010206707662699424
     },
     {
       "close": 300500,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05522265496115584,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05522265496115584
     },
     {
       "close": 287000,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0003411332774966385,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0003411332774966385
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.347880893725522,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.347880893725522
     },
     {
       "close": 254500,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3893354096069135,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3893354096069135
     },
     {
       "close": 255500,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.202665369814399,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.202665369814399
     },
     {
       "close": 256000,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03894679145282309,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03894679145282309
     },
     {
       "close": 232000,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2760447630275312,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2760447630275312
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.054532328838059654,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.054532328838059654
     },
     {
       "close": 260000,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030188878979018386,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030188878979018386
     },
     {
       "close": 251500,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1251071889365466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1251071889365466
     },
     {
       "close": 227000,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08193831974128962,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08193831974128962
     },
     {
       "close": 227500,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07585416247755614,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07585416247755614
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04625187265176767,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04625187265176767
     },
     {
       "close": 212000,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07813231104940253,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07813231104940253
     },
     {
       "close": 194400,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07171393438441015,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07171393438441015
     },
     {
       "close": 204000,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03092552582260944,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03092552582260944
     },
     {
       "close": 218000,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6961312671935419,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6961312671935419
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3873125404303163,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3873125404303163
     },
     {
       "close": 195500,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.035918354429171,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.035918354429171
     },
     {
       "close": 222500,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004849591720307744,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004849591720307744
     },
     {
       "close": 199900,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19673245286756152,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19673245286756152
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09985657213123118,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09985657213123118
     },
     {
       "close": 197000,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3030346848802144,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3030346848802144
     },
     {
       "close": 219500,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22383832839006926,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22383832839006926
     },
     {
       "close": 216500,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3055652032040318,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3055652032040318
     },
     {
       "close": 191400,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1894410132768316,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1894410132768316
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21285001297316944,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21285001297316944
     },
     {
       "close": 180600,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2887109962548329,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2887109962548329
     },
     {
       "close": 173400,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06163960671789182,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06163960671789182
     },
     {
       "close": 158400,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.25285402906262777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.25285402906262777
     },
     {
       "close": 183800,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2016707150412645,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2016707150412645
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.1567128853447386,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.1567128853447386
     },
     {
       "close": 232500,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19220343894029807,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19220343894029807
     },
     {
       "close": 242000,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08214294386450936,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08214294386450936
     },
     {
       "close": 233500,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.43911654762544616,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.43911654762544616
     },
     {
       "close": 229500,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03860575124745686,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03860575124745686
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08062872535268331,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08062872535268331
     },
     {
       "close": 243500,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.046081352549084555,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.046081352549084555
     },
     {
       "close": 247500,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.046695224918743755,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.046695224918743755
     },
     {
       "close": 261000,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5622593449790834,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5622593449790834
     },
     {
       "close": 280000,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12067366626678565,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12067366626678565
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22209220253859413,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22209220253859413
     },
     {
       "close": 267000,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12475250712296573,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12475250712296573
     },
     {
       "close": 262500,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17312564985211132,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17312564985211132
     },
     {
       "close": 254000,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3305634502573762,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3305634502573762
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14917780663129487,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14917780663129487
     },
     {
       "close": 255000,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07073855939706274,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07073855939706274
     },
     {
       "close": 250500,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14531041070244188,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14531041070244188
     },
     {
       "close": 255000,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01567420783863178,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01567420783863178
     },
     {
       "close": 242000,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1613529419628692,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1613529419628692
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006995282207138351,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006995282207138351
     },
     {
       "close": 254000,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05546454264626754,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05546454264626754
     },
     {
       "close": 247000,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21439244542248095,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21439244542248095
     },
     {
       "close": 248500,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02318124708018557,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02318124708018557
     },
     {
       "close": 304500,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.35890706692589663,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.35890706692589663
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11285176519742104,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11285176519742104
     },
     {
       "close": 284000,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0009272498832074228,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0009272498832074228
     },
     {
       "close": 310000,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7176027754225328,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7176027754225328
     },
     {
       "close": 323500,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0757958599383597,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0757958599383597
     },
     {
       "close": 323500,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.042148961602855056,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.042148961602855056
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02173582814459753,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02173582814459753
     },
     {
       "close": 324500,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10632010793188641,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10632010793188641
     },
     {
       "close": 309000,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3047924910213576,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3047924910213576
     },
     {
       "close": 310000,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3244897330256682,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3244897330256682
     },
     {
       "close": 306500,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11602214163632878,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11602214163632878
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018640449858008043,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018640449858008043
     },
     {
       "close": 300000,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.039742202714824024,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.039742202714824024
     },
     {
       "close": 301000,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14607594667440466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14607594667440466
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.033074185172347115,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.033074185172347115
     },
     {
       "close": 285000,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02659025400374227,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02659025400374227
     },
     {
       "close": 286000,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10780643495055713,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10780643495055713
     },
     {
       "close": 296500,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08941143359104517,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08941143359104517
     },
     {
       "close": 311000,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10246793010826732,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10246793010826732
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08666377401065846,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08666377401065846
     },
     {
       "close": 305500,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0417603348135696,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0417603348135696
     },
     {
       "close": 297500,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04495798330786578,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04495798330786578
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20274727777161128,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20274727777161128
     },
     {
       "close": 250500,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14871451803323754,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14871451803323754
     },
     {
       "close": 249500,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01936997733964918,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01936997733964918
     },
     {
       "close": 217500,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.39740839112054605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.39740839112054605
     },
     {
       "close": 230000,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09736123773677939,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09736123773677939
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03978992881175382,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03978992881175382
     },
     {
       "close": 239000,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07222322068247228,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07222322068247228
     },
     {
       "close": 241500,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04769200686055825,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04769200686055825
     },
     {
       "close": 232000,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22200816688970662,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22200816688970662
     },
     {
       "close": 225000,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.059334628766300496,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.059334628766300496
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5121522499991139,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5121522499991139
     },
     {
       "close": 251000,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15565371424551847,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15565371424551847
     },
     {
       "close": 275500,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11297776815639642,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11297776815639642
     },
     {
       "close": 265500,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20126742311445386,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20126742311445386
     },
     {
       "close": 256000,
@@ -9255,15 +9228,15 @@
       "short_value": 2998887750,
       "short_volume_ratio_pct": 2.633782216169869,
       "short_value_ratio_pct": 2.633688933289447,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 673815,
+      "balance_value": 191363460000,
+      "balance_ratio_pct": 4.59,
       "lending_quantity": 2337821,
       "lending_change": -40893,
       "return_pct": 0.5309734513274407,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "로보티즈",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:31+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.0758569883446477
+    },
+    {
+      "close": 289500,
+      "market_cap": 4247262606000,
+      "listed_shares": 14671028,
+      "volume": 842787,
+      "trading_value": 245852375000,
+      "short_volume": 21760,
+      "short_value": 6341909250,
+      "short_volume_ratio_pct": 2.5819097826615742,
+      "short_value_ratio_pct": 2.579559888327294,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": 2.659574468085111,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "로보티즈",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "348210",
   "rows": [
-    {
-      "close": 69500,
-      "market_cap": 728151847500,
-      "listed_shares": 10477005,
-      "volume": 197452,
-      "trading_value": 13577933950,
-      "short_volume": 8029,
-      "short_value": 557860000,
-      "short_volume_ratio_pct": 4.066304722160322,
-      "short_value_ratio_pct": 4.108577947530817,
-      "balance_quantity": 235851,
-      "balance_value": 16391644500,
-      "balance_ratio_pct": 2.25,
-      "lending_quantity": 965462,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "넥스틴",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 71100,
       "market_cap": 744915055500,
@@ -63,18 +36,18 @@
       "balance_value": 17301829500,
       "balance_ratio_pct": 2.32,
       "lending_quantity": 970927,
-      "lending_change": 5465,
-      "return_pct": 2.302158273381295,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05216185350679893,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 69200,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0477235622203101,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0477235622203101
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.032041599674716204,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.032041599674716204
     },
     {
       "close": 65700,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018469018579260008,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018469018579260008
     },
     {
       "close": 66900,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01910851431301216,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01910851431301216
     },
     {
       "close": 65900,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1922305086234091,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1922305086234091
     },
     {
       "close": 66400,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7015936329132227,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7015936329132227
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1548534146924622,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1548534146924622
     },
     {
       "close": 69900,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7366609064327067,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7366609064327067
     },
     {
       "close": 72300,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01913714845034435,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01913714845034435
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08469977822860637,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08469977822860637
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08816450884580088,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08816450884580088
     },
     {
       "close": 71900,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06087617596822756,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06087617596822756
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.039333759981979584,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.039333759981979584
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.116502760092221,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.116502760092221
     },
     {
       "close": 73100,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08574969659745318,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08574969659745318
     },
     {
       "close": 70900,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008972029697418299,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008972029697418299
     },
     {
       "close": 69500,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008943395560086113,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008943395560086113
     },
     {
       "close": 69900,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.033387404129328946,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.033387404129328946
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08553971292368381,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08553971292368381
     },
     {
       "close": 72100,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6863125482902795,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6863125482902795
     },
     {
       "close": 72100,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10658580386284057,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10658580386284057
     },
     {
       "close": 72800,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05186596742103301,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05186596742103301
     },
     {
       "close": 71200,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015080645661617991,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015080645661617991
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02329864307595539,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02329864307595539
     },
     {
       "close": 74000,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002529348797676435,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002529348797676435
     },
     {
       "close": 74400,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015930125069139513,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015930125069139513
     },
     {
       "close": 72600,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05470074701691943,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05470074701691943
     },
     {
       "close": 73000,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.044029758504458096,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.044029758504458096
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10296835784654107,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10296835784654107
     },
     {
       "close": 86300,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029579063864148197,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029579063864148197
     },
     {
       "close": 93400,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04041231248815859,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04041231248815859
     },
     {
       "close": 93400,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.048363057954062254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.048363057954062254
     },
     {
       "close": 98500,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06656482458488852,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06656482458488852
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07735989435912266,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07735989435912266
     },
     {
       "close": 87600,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0201297985445268,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0201297985445268
     },
     {
       "close": 86800,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4915240567318618,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4915240567318618
     },
     {
       "close": 80500,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.24465006936619768,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.24465006936619768
     },
     {
       "close": 79300,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04973749654600719,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04973749654600719
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06145840342731535,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06145840342731535
     },
     {
       "close": 78500,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5923639437033771,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5923639437033771
     },
     {
       "close": 77000,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004524193698485397,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004524193698485397
     },
     {
       "close": 81200,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004800990359363196,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004800990359363196
     },
     {
       "close": 75100,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13980140316817638,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13980140316817638
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006547672736626545,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006547672736626545
     },
     {
       "close": 80900,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04914572437447534,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04914572437447534
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010594630812908842,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010594630812908842
     },
     {
       "close": 78400,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018182677205938146,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018182677205938146
     },
     {
       "close": 76800,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05899586761674735,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05899586761674735
     },
     {
       "close": 82300,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007253981457487135,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007253981457487135
     },
     {
       "close": 82300,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017123214124647262,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017123214124647262
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11096682687466504,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11096682687466504
     },
     {
       "close": 71100,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02301230170263353,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02301230170263353
     },
     {
       "close": 79900,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05303996705165264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05303996705165264
     },
     {
       "close": 84700,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03808340265180746,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03808340265180746
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12222004284621416,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12222004284621416
     },
     {
       "close": 82100,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17830477316752258,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17830477316752258
     },
     {
       "close": 81000,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06766246651595566,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06766246651595566
     },
     {
       "close": 81500,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07432467580191095,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07432467580191095
     },
     {
       "close": 79500,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023327277213287576,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023327277213287576
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0675002064044066,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0675002064044066
     },
     {
       "close": 79500,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22428165301056932,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22428165301056932
     },
     {
       "close": 80800,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23030436656277248,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23030436656277248
     },
     {
       "close": 80000,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08804042758402808,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08804042758402808
     },
     {
       "close": 79400,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07389516374192816,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07389516374192816
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18743906297648993,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18743906297648993
     },
     {
       "close": 75900,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0169132304508779,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0169132304508779
     },
     {
       "close": 78200,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00382742969006887,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00382742969006887
     },
     {
       "close": 74800,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.031688445314285905,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.031688445314285905
     },
     {
       "close": 73000,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2521522133472304,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2521522133472304
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11299985062525025,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11299985062525025
     },
     {
       "close": 62500,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04633003420347705,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04633003420347705
     },
     {
       "close": 68600,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20882876356363295,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20882876356363295
     },
     {
       "close": 64700,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04487923791197961,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04487923791197961
     },
     {
       "close": 66000,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09756605060320196,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09756605060320196
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.127116480330018,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.127116480330018
     },
     {
       "close": 65700,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05975944461227231,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05975944461227231
     },
     {
       "close": 74000,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1814640729865071,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1814640729865071
     },
     {
       "close": 72800,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004085136926058545,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004085136926058545
     },
     {
       "close": 72600,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019165782587676535,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019165782587676535
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06211698858595563,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06211698858595563
     },
     {
       "close": 74000,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.000954471244406202,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.000954471244406202
     },
     {
       "close": 75600,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04688362752523264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04688362752523264
     },
     {
       "close": 76600,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11321937901146367,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11321937901146367
     },
     {
       "close": 76700,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18134953643717835,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18134953643717835
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12335586362705753,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12335586362705753
     },
     {
       "close": 76400,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03212750208671276,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03212750208671276
     },
     {
       "close": 76400,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0258852601482962,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0258852601482962
     },
     {
       "close": 77100,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00278705603366611,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00278705603366611
     },
     {
       "close": 76200,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12138965286358075,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12138965286358075
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.048888017138485666,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.048888017138485666
     },
     {
       "close": 75900,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04605323754259925,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04605323754259925
     },
     {
       "close": 73200,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04532783939685053,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04532783939685053
     },
     {
       "close": 69700,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016617344365111975,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016617344365111975
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04325663679648907,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04325663679648907
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02860550319485387,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02860550319485387
     },
     {
       "close": 71600,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13159295046628305,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13159295046628305
     },
     {
       "close": 71200,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008494794075215198,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008494794075215198
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06289965500636871,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06289965500636871
     },
     {
       "close": 69300,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006671753998399352,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006671753998399352
     },
     {
       "close": 69300,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06050393218290914,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06050393218290914
     },
     {
       "close": 74000,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04471697780043056,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04471697780043056
     },
     {
       "close": 64100,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029913128799690367,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029913128799690367
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.046549562589690466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.046549562589690466
     },
     {
       "close": 61100,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0586808921060933,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0586808921060933
     },
     {
       "close": 59200,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 2.0894043669922846,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 2.0894043669922846
     },
     {
       "close": 64900,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.976939497499524,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.976939497499524
     },
     {
       "close": 66500,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14576684844571516,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14576684844571516
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0790111296119454,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0790111296119454
     },
     {
       "close": 69100,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0345804931848367,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0345804931848367
     },
     {
       "close": 71300,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.27682529501513076,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.27682529501513076
     },
     {
       "close": 67400,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2629377384090205,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2629377384090205
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1621455749997256,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1621455749997256
     },
     {
       "close": 62400,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06640256447333946,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06640256447333946
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3134388119505527,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3134388119505527
     },
     {
       "close": 64600,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.8434948728190929,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.8434948728190929
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.46499930084981345,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.46499930084981345
     },
     {
       "close": 57800,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.8882404847568556,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.8882404847568556
     },
     {
       "close": 54200,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07883932478795229,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07883932478795229
     },
     {
       "close": 58500,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016101929893132628,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016101929893132628
     },
     {
       "close": 61400,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018087230081497527,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018087230081497527
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.627450306647749,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.627450306647749
     },
     {
       "close": 59700,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2092582756236157,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2092582756236157
     },
     {
       "close": 60000,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3564759203608283,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3564759203608283
     },
     {
       "close": 56500,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0405363937499314,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0405363937499314
     },
     {
       "close": 52700,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1157010042469198,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1157010042469198
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05124556111216898,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05124556111216898
     },
     {
       "close": 46550,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16817783326437277,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16817783326437277
     },
     {
       "close": 45250,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17077399504915766,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17077399504915766
     },
     {
       "close": 45050,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.9347518684967698,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.9347518684967698
     },
     {
       "close": 43800,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0033692834927538926,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0033692834927538926
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03784478484070591,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03784478484070591
     },
     {
       "close": 49350,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.051369642373941794,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.051369642373941794
     },
     {
       "close": 48800,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019843457171204937,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019843457171204937
     },
     {
       "close": 42750,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028090088722874523,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028090088722874523
     },
     {
       "close": 45950,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12116057976492328,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12116057976492328
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13589761577855503,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13589761577855503
     },
     {
       "close": 40850,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10271065061055139,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10271065061055139
     },
     {
       "close": 38900,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1399254844299492,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1399254844299492
     },
     {
       "close": 38650,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.238388738002893,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:06+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.238388738002893
     },
     {
       "close": 40600,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07582319565562869,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07582319565562869
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0827526568900177,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0827526568900177
     },
     {
       "close": 36550,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18235173124380488,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18235173124380488
     },
     {
       "close": 40500,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0530781459014289,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0530781459014289
     },
     {
       "close": 39500,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023976317659483794,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023976317659483794
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.35170356413879733,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.35170356413879733
     },
     {
       "close": 35150,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017390466073081,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017390466073081
     },
     {
       "close": 34200,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08586423314678193,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08586423314678193
     },
     {
       "close": 35700,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17275929523752256,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17275929523752256
     },
     {
       "close": 33050,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19060790750791853,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19060790750791853
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03786387426559403,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03786387426559403
     },
     {
       "close": 29100,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0011071866435111942,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0011071866435111942
     },
     {
       "close": 26400,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.154051658847161,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.154051658847161
     },
     {
       "close": 25300,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00902929797208267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00902929797208267
     },
     {
       "close": 28850,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06909417338256496,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06909417338256496
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015538791858932968,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015538791858932968
     },
     {
       "close": 32300,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.32699230362112075,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.32699230362112075
     },
     {
       "close": 32400,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0026629747718933034,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0026629747718933034
     },
     {
       "close": 31850,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3670323723239609,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3670323723239609
     },
     {
       "close": 31050,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0011167313559552563,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0011167313559552563
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001011739519070574,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001011739519070574
     },
     {
       "close": 35650,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012885361799483727,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012885361799483727
     },
     {
       "close": 36900,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10029583836220371,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10029583836220371
     },
     {
       "close": 35300,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12026337679518144,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12026337679518144
     },
     {
       "close": 35800,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03804522380203121,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03804522380203121
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03770161415404497,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03770161415404497
     },
     {
       "close": 34900,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.184833356479261,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.184833356479261
     },
     {
       "close": 35300,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01890807535168686,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01890807535168686
     },
     {
       "close": 33050,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0233463666381757,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0233463666381757
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2384841851273336,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2384841851273336
     },
     {
       "close": 34400,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04285575887383847,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04285575887383847
     },
     {
       "close": 33000,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0288250315810673,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0288250315810673
     },
     {
       "close": 33050,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.35086362944371985,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.35086362944371985
     },
     {
       "close": 32300,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11516650035005233,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11516650035005233
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06501858116895047,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06501858116895047
     },
     {
       "close": 31400,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20557401662020777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20557401662020777
     },
     {
       "close": 30800,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1245489526825653,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1245489526825653
     },
     {
       "close": 29850,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030008575924130993,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030008575924130993
     },
     {
       "close": 31250,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2503005391330824,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2503005391330824
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011262760683993183,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011262760683993183
     },
     {
       "close": 30250,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2231076533799497,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2231076533799497
     },
     {
       "close": 31650,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.35238123872232574,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.35238123872232574
     },
     {
       "close": 34450,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18891849340531955,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18891849340531955
     },
     {
       "close": 31550,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06386367096321897,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06386367096321897
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.130828896235136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.130828896235136
     },
     {
       "close": 30600,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15039603398108523,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15039603398108523
     },
     {
       "close": 30750,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22669646525891704,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22669646525891704
     },
     {
       "close": 31450,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0146511336016352,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0146511336016352
     },
     {
       "close": 32650,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07212939193977669,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07212939193977669
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021427879436919234,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021427879436919234
     },
     {
       "close": 33000,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1627946154459218,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1627946154459218
     },
     {
       "close": 33350,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005535933217555971,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005535933217555971
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07320794444595569,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07320794444595569
     },
     {
       "close": 34400,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09950362722934655,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09950362722934655
     },
     {
       "close": 35750,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006175428951308126,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006175428951308126
     },
     {
       "close": 38550,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05450030805559413,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05450030805559413
     },
     {
       "close": 38100,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06021759080958729,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06021759080958729
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008198907989449274,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008198907989449274
     },
     {
       "close": 38000,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13775883470514713,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13775883470514713
     },
     {
       "close": 40000,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07609044760406242,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07609044760406242
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10327378864475106,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10327378864475106
     },
     {
       "close": 36600,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02551301636297778,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02551301636297778
     },
     {
       "close": 34150,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03588811878967319,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03588811878967319
     },
     {
       "close": 30100,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03146891692807248,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03146891692807248
     },
     {
       "close": 31100,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2416816637960944,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2416816637960944
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0017371376648192877,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0017371376648192877
     },
     {
       "close": 30450,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0016226011154905433,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0016226011154905433
     },
     {
       "close": 29550,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09560938455216925,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09560938455216925
     },
     {
       "close": 28300,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19867318952315094,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19867318952315094
     },
     {
       "close": 27850,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017753165145955357,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017753165145955357
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.000973560669294326,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.000973560669294326
     },
     {
       "close": 26600,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11511877678783201,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11511877678783201
     },
     {
       "close": 27500,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00041996734753872885,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00041996734753872885
     },
     {
       "close": 27100,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0256084634874184,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0256084634874184
     },
     {
       "close": 26250,
@@ -9255,15 +9228,15 @@
       "short_value": 41399050,
       "short_volume_ratio_pct": 3.5052149739773846,
       "short_value_ratio_pct": 3.5087963899589507,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 37591,
+      "balance_value": 932256800,
+      "balance_ratio_pct": 0.36,
       "lending_quantity": 1089161,
       "lending_change": -5068,
       "return_pct": -3.125,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "넥스틴",
       "lending_published_at": null,
@@ -9298,6 +9271,28 @@
       "lending_updated_at": "2026-12-10T19:00:32+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.567099089863945
+    },
+    {
+      "close": null,
+      "market_cap": null,
+      "listed_shares": null,
+      "volume": null,
+      "trading_value": null,
+      "short_volume": null,
+      "short_value": null,
+      "short_volume_ratio_pct": null,
+      "short_value_ratio_pct": null,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": null,
+      "date": "2026-12-11",
+      "session_status": "no_observation",
+      "balance_status": "unavailable",
+      "lending_status": "unavailable",
+      "lending_published_at": null
     }
   ]
 }

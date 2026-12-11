@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "064760",
   "rows": [
-    {
-      "close": 147100,
-      "market_cap": 1717392500000,
-      "listed_shares": 11675000,
-      "volume": 35648,
-      "trading_value": 5277984700,
-      "short_volume": 5865,
-      "short_value": 867429900,
-      "short_volume_ratio_pct": 16.45253590664273,
-      "short_value_ratio_pct": 16.43486954405154,
-      "balance_quantity": 39395,
-      "balance_value": 5795004500,
-      "balance_ratio_pct": 0.34,
-      "lending_quantity": 584272,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "티씨케이",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 146400,
       "market_cap": 1709220000000,
@@ -63,18 +36,18 @@
       "balance_value": 5539190400,
       "balance_ratio_pct": 0.32,
       "lending_quantity": 589613,
-      "lending_change": 5341,
-      "return_pct": -0.4758667573079549,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.045747323340471095,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 145500,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00967880085653105,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00967880085653105
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006920770877944325,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006920770877944325
     },
     {
       "close": 138500,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01804710920770878,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01804710920770878
     },
     {
       "close": 146000,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20002569593147754,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20002569593147754
     },
     {
       "close": 139400,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1915460385438972,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1915460385438972
     },
     {
       "close": 140800,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09382441113490364,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09382441113490364
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027323340471092077,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027323340471092077
     },
     {
       "close": 145800,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12867665952890792,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12867665952890792
     },
     {
       "close": 143100,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11350749464668095,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11350749464668095
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03358458244111349,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03358458244111349
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.045653104925053534,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.045653104925053534
     },
     {
       "close": 142200,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007665952890792291,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007665952890792291
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012231263383297645,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012231263383297645
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0032034261241970026,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0032034261241970026
     },
     {
       "close": 161800,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03782441113490364,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03782441113490364
     },
     {
       "close": 167400,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019751605995717347,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019751605995717347
     },
     {
       "close": 159500,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026038927257023083,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026038927257023083
     },
     {
       "close": 150800,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.38376781041156355,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.38376781041156355
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14049928905051925,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14049928905051925
     },
     {
       "close": 157000,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07076398266242172,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07076398266242172
     },
     {
       "close": 165900,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024205199985401743,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024205199985401743
     },
     {
       "close": 165200,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1295505954872777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1295505954872777
     },
     {
       "close": 168900,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019848979588915915,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019848979588915915
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02902656095810371,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02902656095810371
     },
     {
       "close": 167400,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06400155428512545,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06400155428512545
     },
     {
       "close": 170300,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007871609751350159,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007871609751350159
     },
     {
       "close": 173500,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2262551102848306,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2262551102848306
     },
     {
       "close": 181300,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08385053387404137,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08385053387404137
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05092394808458688,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05092394808458688
     },
     {
       "close": 200000,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.044886065604858076,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.044886065604858076
     },
     {
       "close": 228000,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3153026955969793,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3153026955969793
     },
     {
       "close": 221500,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09996049883106595,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09996049883106595
     },
     {
       "close": 238000,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1379767959256548,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1379767959256548
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11570371833376626,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11570371833376626
     },
     {
       "close": 221500,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23259712314131617,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23259712314131617
     },
     {
       "close": 209000,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12399574360592719,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12399574360592719
     },
     {
       "close": 204500,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2222477453205069,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2222477453205069
     },
     {
       "close": 209500,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16634142606375862,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16634142606375862
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013864767175673578,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013864767175673578
     },
     {
       "close": 208500,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007952114851079878,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007952114851079878
     },
     {
       "close": 207000,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12345904294106239,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12345904294106239
     },
     {
       "close": 221000,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02692448335404998,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02692448335404998
     },
     {
       "close": 205500,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02200472725945613,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02200472725945613
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03143276893891416,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03143276893891416
     },
     {
       "close": 213500,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016548270499997495,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016548270499997495
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05257877513458664,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05257877513458664
     },
     {
       "close": 219500,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10698233252971352,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10698233252971352
     },
     {
       "close": 215000,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1900009803732145,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1900009803732145
     },
     {
       "close": 236500,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23797307480104504,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23797307480104504
     },
     {
       "close": 224500,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.034509852750805585,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.034509852750805585
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0004919756094593849,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0004919756094593849
     },
     {
       "close": 199500,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22922485396374906,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22922485396374906
     },
     {
       "close": 245000,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08970057112106751,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08970057112106751
     },
     {
       "close": 260000,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04589685185702008,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04589685185702008
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029017615947022637,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029017615947022637
     },
     {
       "close": 218500,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019330168946213293,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019330168946213293
     },
     {
       "close": 220000,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11226883407863167,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11226883407863167
     },
     {
       "close": 223500,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019026038569456578,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019026038569456578
     },
     {
       "close": 232500,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07599681414485336,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07599681414485336
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018954478480807942,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018954478480807942
     },
     {
       "close": 230500,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07758008110620447,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07758008110620447
     },
     {
       "close": 236000,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05508337823728896,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05508337823728896
     },
     {
       "close": 242500,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021414356528104868,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021414356528104868
     },
     {
       "close": 253000,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007701654540809645,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007701654540809645
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004794525939458734,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004794525939458734
     },
     {
       "close": 230000,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017299651430808194,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017299651430808194
     },
     {
       "close": 240000,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02950959155648202,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02950959155648202
     },
     {
       "close": 244500,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00654774811135036,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00654774811135036
     },
     {
       "close": 239000,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0030413037675671075,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0030413037675671075
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.032166259847562696,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.032166259847562696
     },
     {
       "close": 228500,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02473295563918545,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02473295563918545
     },
     {
       "close": 232500,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06235567224620678,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06235567224620678
     },
     {
       "close": 215500,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08236566203458212,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08236566203458212
     },
     {
       "close": 212500,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007683764518647485,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007683764518647485
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04780213921729006,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04780213921729006
     },
     {
       "close": 222500,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1321893737561962,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1321893737561962
     },
     {
       "close": 242500,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.022237297547564202,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.022237297547564202
     },
     {
       "close": 248000,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003560114410269731,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003560114410269731
     },
     {
       "close": 241000,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003372269177567057,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003372269177567057
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.061836861603504156,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.061836861603504156
     },
     {
       "close": 262000,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3060893341834672,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3060893341834672
     },
     {
       "close": 271500,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006681923277566556,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006681923277566556
     },
     {
       "close": 304000,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.041397511283236973,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.041397511283236973
     },
     {
       "close": 305500,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0031307538783779043,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0031307538783779043
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09511230282512073,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09511230282512073
     },
     {
       "close": 280000,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0004383055429729066,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0004383055429729066
     },
     {
       "close": 285000,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10463873962647066,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10463873962647066
     },
     {
       "close": 297500,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04854457513701968,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04854457513701968
     },
     {
       "close": 308000,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1202835640072791,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1202835640072791
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02128912637296975,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02128912637296975
     },
     {
       "close": 316000,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08637302699890585,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08637302699890585
     },
     {
       "close": 316000,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0832601631426901,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0832601631426901
     },
     {
       "close": 294000,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005796367180539663,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005796367180539663
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0035780044324318907,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0035780044324318907
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07583580394539392,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07583580394539392
     },
     {
       "close": 296000,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1995631972188887,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1995631972188887
     },
     {
       "close": 299000,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15754848017105724,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15754848017105724
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005286501548918119,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005286501548918119
     },
     {
       "close": 308000,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18804202294645803,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18804202294645803
     },
     {
       "close": 335000,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09897654761214718,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09897654761214718
     },
     {
       "close": 348500,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10520227532457868,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10520227532457868
     },
     {
       "close": 305000,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23855450052131527,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23855450052131527
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18381103270510732,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18381103270510732
     },
     {
       "close": 277000,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.034742423038913665,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.034742423038913665
     },
     {
       "close": 277500,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1713327422470011,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1713327422470011
     },
     {
       "close": 302000,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0027550634129725558,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0027550634129725558
     },
     {
       "close": 304500,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03768533168458889,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03768533168458889
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04252458267945302,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04252458267945302
     },
     {
       "close": 287000,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04830305983783052,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04830305983783052
     },
     {
       "close": 274500,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1816642300456482,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1816642300456482
     },
     {
       "close": 265000,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14244930146619467,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14244930146619467
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19648611340699731,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19648611340699731
     },
     {
       "close": 251000,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0640194443072876,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0640194443072876
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.24147057413374723,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.24147057413374723
     },
     {
       "close": 264000,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.265568433986176,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.265568433986176
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.037846341884048326,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.037846341884048326
     },
     {
       "close": 253500,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03143276893891416,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03143276893891416
     },
     {
       "close": 253500,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.032246764947292415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.032246764947292415
     },
     {
       "close": 277500,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08784000881620292,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08784000881620292
     },
     {
       "close": 290000,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010581948108917317,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010581948108917317
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05578108910161318,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05578108910161318
     },
     {
       "close": 274500,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05010995207620863,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05010995207620863
     },
     {
       "close": 282000,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0016906070943240685,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0016906070943240685
     },
     {
       "close": 275000,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07736540084025856,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07736540084025856
     },
     {
       "close": 258500,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19552005221024066,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19552005221024066
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0030055237232427885,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0030055237232427885
     },
     {
       "close": 254500,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0478289742505333,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0478289742505333
     },
     {
       "close": 258000,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1273322327391699,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1273322327391699
     },
     {
       "close": 254500,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05289185052242443,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05289185052242443
     },
     {
       "close": 251500,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021611146771888624,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021611146771888624
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05588842923458613,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05588842923458613
     },
     {
       "close": 272500,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007191788909188101,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007191788909188101
     },
     {
       "close": 287500,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06178319153701768,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06178319153701768
     },
     {
       "close": 251000,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03937593877891296,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03937593877891296
     },
     {
       "close": 245000,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09483500748160727,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09483500748160727
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.037211246097291664,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.037211246097291664
     },
     {
       "close": 230500,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07177476891458373,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07177476891458373
     },
     {
       "close": 215000,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021772156971348055,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021772156971348055
     },
     {
       "close": 226000,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.054430392428370146,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.054430392428370146
     },
     {
       "close": 232000,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0021289126372969753,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0021289126372969753
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01824782260540264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01824782260540264
     },
     {
       "close": 236500,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0035958944545940504,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0035958944545940504
     },
     {
       "close": 227000,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010760848330538912,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010760848330538912
     },
     {
       "close": 215000,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16720909213862334,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16720909213862334
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0018784523270267426,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0018784523270267426
     },
     {
       "close": 209500,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10156165581457921,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10156165581457921
     },
     {
       "close": 199400,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02989422703296845,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02989422703296845
     },
     {
       "close": 199600,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06488711038215234,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06488711038215234
     },
     {
       "close": 184200,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17670869390673,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17670869390673
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03958167403377779,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03958167403377779
     },
     {
       "close": 166400,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026450397766752752,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026450397766752752
     },
     {
       "close": 149800,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19331957948429507,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19331957948429507
     },
     {
       "close": 138200,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20240771074267208,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20240771074267208
     },
     {
       "close": 165500,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.033007090889184194,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.033007090889184194
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009589051878917468,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009589051878917468
     },
     {
       "close": 177000,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06957429618863811,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06957429618863811
     },
     {
       "close": 183500,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01838199777161884,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01838199777161884
     },
     {
       "close": 177800,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13989997330808693,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13989997330808693
     },
     {
       "close": 167300,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02390106960864503,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02390106960864503
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013882657197835739,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013882657197835739
     },
     {
       "close": 200500,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13266345934349344,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13266345934349344
     },
     {
       "close": 229000,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2777694291007688,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2777694291007688
     },
     {
       "close": 227000,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06767795383944922,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06767795383944922
     },
     {
       "close": 244000,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19474183624618674,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19474183624618674
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22796360740131688,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22796360740131688
     },
     {
       "close": 231500,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3512526951318387,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3512526951318387
     },
     {
       "close": 229500,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4348348786734477,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4348348786734477
     },
     {
       "close": 225500,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04434041992891221,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04434041992891221
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04553905141377689,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04553905141377689
     },
     {
       "close": 241500,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.31820087918724915,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.31820087918724915
     },
     {
       "close": 238500,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.035305958737021685,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.035305958737021685
     },
     {
       "close": 242500,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0026745583132428384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0026745583132428384
     },
     {
       "close": 238500,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005018151216485727,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005018151216485727
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07689131525296133,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07689131525296133
     },
     {
       "close": 241000,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003372269177567057,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003372269177567057
     },
     {
       "close": 247000,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026065762290266324,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026065762290266324
     },
     {
       "close": 240500,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04993105185458704,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04993105185458704
     },
     {
       "close": 252000,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006494078044863882,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006494078044863882
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006440407978377403,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006440407978377403
     },
     {
       "close": 264500,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.047113373364046925,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.047113373364046925
     },
     {
       "close": 257500,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021512751649996744,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021512751649996744
     },
     {
       "close": 271500,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7419528891312391,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7419528891312391
     },
     {
       "close": 258000,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.377425797555078,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.377425797555078
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.25049609031455666,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.25049609031455666
     },
     {
       "close": 259500,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.47461334295100926,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.47461334295100926
     },
     {
       "close": 270000,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006127332590539613,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006127332590539613
     },
     {
       "close": 272000,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06979792146566512,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06979792146566512
     },
     {
       "close": 268500,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05054825761918154,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05054825761918154
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.022425142780266877,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.022425142780266877
     },
     {
       "close": 272500,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04445670507296624,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04445670507296624
     },
     {
       "close": 286000,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1751701520007843,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1751701520007843
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008247300216755508,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008247300216755508
     },
     {
       "close": 300000,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022782943223510065,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022782943223510065
     },
     {
       "close": 304500,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05872399774728841,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05872399774728841
     },
     {
       "close": 314000,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10206257643511969,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10206257643511969
     },
     {
       "close": 296000,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016297810189727265,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016297810189727265
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002316757869999649,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002316757869999649
     },
     {
       "close": 285000,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1343898464821418,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1343898464821418
     },
     {
       "close": 298000,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22213146017645286,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22213146017645286
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020394625264861778,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020394625264861778
     },
     {
       "close": 274500,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024410935240266576,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024410935240266576
     },
     {
       "close": 259000,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06000313433188281,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06000313433188281
     },
     {
       "close": 224500,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0061183875794585335,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0061183875794585335
     },
     {
       "close": 241500,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18442823846970183,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18442823846970183
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013954217286484374,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013954217286484374
     },
     {
       "close": 223000,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13803046599214125,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13803046599214125
     },
     {
       "close": 231000,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15122435733673387,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15122435733673387
     },
     {
       "close": 217000,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16959741009727164,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16959741009727164
     },
     {
       "close": 213500,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1632106721853807,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1632106721853807
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16056294890538111,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16056294890538111
     },
     {
       "close": 213000,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02446460530675305,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02446460530675305
     },
     {
       "close": 220000,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2319262473102352,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2319262473102352
     },
     {
       "close": 213000,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.296196151927793,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.296196151927793
     },
     {
       "close": 193600,
@@ -9255,15 +9228,15 @@
       "short_value": 440954900,
       "short_volume_ratio_pct": 8.983915260886622,
       "short_value_ratio_pct": 8.984521641377558,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 144898,
+      "balance_value": 25371639800,
+      "balance_ratio_pct": 1.3,
       "lending_quantity": 1102223,
       "lending_change": -25649,
       "return_pct": -2.8840820854131977,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "티씨케이",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:31+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.061139150739179936
+    },
+    {
+      "close": 166600,
+      "market_cap": 1862490705600,
+      "listed_shares": 11179416,
+      "volume": 115423,
+      "trading_value": 19248273600,
+      "short_volume": 2390,
+      "short_value": 399450300,
+      "short_volume_ratio_pct": 2.070644498930023,
+      "short_value_ratio_pct": 2.075252608628755,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -6.61434977578476,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "티씨케이",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

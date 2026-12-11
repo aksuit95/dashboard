@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "090710",
   "rows": [
-    {
-      "close": 5690,
-      "market_cap": 679711450930,
-      "listed_shares": 119457197,
-      "volume": 9921393,
-      "trading_value": 56838266200,
-      "short_volume": 116349,
-      "short_value": 665065305,
-      "short_volume_ratio_pct": 1.172708308198254,
-      "short_value_ratio_pct": 1.1701013233932882,
-      "balance_quantity": 1952748,
-      "balance_value": 11111136120,
-      "balance_ratio_pct": 1.63,
-      "lending_quantity": 4512155,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "휴림로봇",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 5580,
       "market_cap": 666571159260,
@@ -63,18 +36,18 @@
       "balance_value": 12503697480,
       "balance_ratio_pct": 1.88,
       "lending_quantity": 4528755,
-      "lending_change": 16600,
-      "return_pct": -1.9332161687170384,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013896190783716447,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 5850,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017077246505290092,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017077246505290092
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005943551479782335,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005943551479782335
     },
     {
       "close": 5770,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006362111443147289,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006362111443147289
     },
     {
       "close": 5600,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.041353724380457375,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.041353724380457375
     },
     {
       "close": 5480,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.062449146534051016,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.062449146534051016
     },
     {
       "close": 5520,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03700070076146186,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03700070076146186
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01565414262984925,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01565414262984925
     },
     {
       "close": 6230,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0757024292140389,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0757024292140389
     },
     {
       "close": 6540,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07521020269712173,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07521020269712173
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07669776480692077,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07669776480692077
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003243002596151657,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003243002596151657
     },
     {
       "close": 7450,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15620657832780055,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15620657832780055
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09796228518571386,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09796228518571386
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07779690327071713,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07779690327071713
     },
     {
       "close": 8500,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05255104052039661,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05255104052039661
     },
     {
       "close": 8370,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2482320089931459,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2482320089931459
     },
     {
       "close": 7850,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010368567412476621,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010368567412476621
     },
     {
       "close": 8130,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003348479706919626,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003348479706919626
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004060031644640046,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004060031644640046
     },
     {
       "close": 9380,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00018081790417365977,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00018081790417365977
     },
     {
       "close": 9520,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0014071985968329727,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0014071985968329727
     },
     {
       "close": 11170,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007483852144965364,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007483852144965364
     },
     {
       "close": 12810,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021266194618646546,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021266194618646546
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0039738082921868655,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0039738082921868655
     },
     {
       "close": 16650,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01674323565452486,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01674323565452486
     },
     {
       "close": 21500,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17991800025242516,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17991800025242516
     },
     {
       "close": 21500,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02606456603866237,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02606456603866237
     },
     {
       "close": 15280,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1534114348924494,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1534114348924494
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05230660150179147,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05230660150179147
     },
     {
       "close": 15020,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01789594979363194,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01789594979363194
     },
     {
       "close": 15770,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06639784122843599,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06639784122843599
     },
     {
       "close": 15180,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00047548411838258686,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00047548411838258686
     },
     {
       "close": 14740,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004159648915920905,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004159648915920905
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009439364293806426,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009439364293806426
     },
     {
       "close": 14650,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3471812585724743,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3471812585724743
     },
     {
       "close": 14340,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03226343909609733,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03226343909609733
     },
     {
       "close": 13360,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0006362111443147288,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0006362111443147288
     },
     {
       "close": 13770,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024327542190697812,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024327542190697812
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07828075858836701,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07828075858836701
     },
     {
       "close": 14670,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09453176772597469,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09453176772597469
     },
     {
       "close": 14310,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14649598717773363,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14649598717773363
     },
     {
       "close": 14100,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00044785916080049997,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00044785916080049997
     },
     {
       "close": 14000,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0005876581885643944,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0005876581885643944
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005427885604916713,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005427885604916713
     },
     {
       "close": 14290,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001503467388406912,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001503467388406912
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08314944808222816,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08314944808222816
     },
     {
       "close": 15190,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.037631052066289486,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.037631052066289486
     },
     {
       "close": 15240,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02791711243651565,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02791711243651565
     },
     {
       "close": 15040,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012321568201537493,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012321568201537493
     },
     {
       "close": 14430,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00043111676226590176,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00043111676226590176
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1447740314884502,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1447740314884502
     },
     {
       "close": 10410,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12903031702644085,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12903031702644085
     },
     {
       "close": 12990,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.035451191777084806,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.035451191777084806
     },
     {
       "close": 12860,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03751469239647402,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03751469239647402
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04046805149797714,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04046805149797714
     },
     {
       "close": 12710,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007892366669209557,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007892366669209557
     },
     {
       "close": 12730,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0059912673156059405,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0059912673156059405
     },
     {
       "close": 12370,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01906289497149343,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01906289497149343
     },
     {
       "close": 12120,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003348479706919626,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003348479706919626
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025113597801897196,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025113597801897196
     },
     {
       "close": 13440,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015729483423254944,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015729483423254944
     },
     {
       "close": 14890,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07432452981464147,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07432452981464147
     },
     {
       "close": 14330,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0018391524790256045,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0018391524790256045
     },
     {
       "close": 14020,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08137559095748748,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08137559095748748
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03321859293249615,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03321859293249615
     },
     {
       "close": 13820,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.031416273730246656,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.031416273730246656
     },
     {
       "close": 13720,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01074694561935854,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01074694561935854
     },
     {
       "close": 13110,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.211773761944205,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.211773761944205
     },
     {
       "close": 12920,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5369437891632431,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5369437891632431
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6948296300640638,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6948296300640638
     },
     {
       "close": 10300,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.256912942633335,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.256912942633335
     },
     {
       "close": 11120,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6726342323267471,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6726342323267471
     },
     {
       "close": 10800,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22174302315163147,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22174302315163147
     },
     {
       "close": 10880,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14487197451987763,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14487197451987763
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009910662812555362,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009910662812555362
     },
     {
       "close": 10400,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3483348098315081,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3483348098315081
     },
     {
       "close": 11580,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2662828259732229,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2662828259732229
     },
     {
       "close": 11000,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03973306020230828,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03973306020230828
     },
     {
       "close": 10890,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1746458189538802,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1746458189538802
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15799299225144217,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15799299225144217
     },
     {
       "close": 11170,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.30986831207834215,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.30986831207834215
     },
     {
       "close": 11540,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0001582156661519523,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0001582156661519523
     },
     {
       "close": 11540,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14491550475606757,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14491550475606757
     },
     {
       "close": 11600,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03957233317637614,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03957233317637614
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030633566598754193,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030633566598754193
     },
     {
       "close": 11240,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.0250131685242874,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.0250131685242874
     },
     {
       "close": 11120,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.25195049570768013,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.25195049570768013
     },
     {
       "close": 11320,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07631185252069828,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07631185252069828
     },
     {
       "close": 13250,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04989820747258953,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04989820747258953
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004559792240897801,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004559792240897801
     },
     {
       "close": 12800,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14321531418487912,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14321531418487912
     },
     {
       "close": 12910,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.304271328248226,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.304271328248226
     },
     {
       "close": 12620,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03174861034115843,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03174861034115843
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07225014663620477,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07225014663620477
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01932072790892624,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01932072790892624
     },
     {
       "close": 12000,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.48512860217204,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.48512860217204
     },
     {
       "close": 12790,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0057007867010306626,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0057007867010306626
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20994046930466653,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20994046930466653
     },
     {
       "close": 12970,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2583686941859183,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2583686941859183
     },
     {
       "close": 12760,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02829465352347084,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02829465352347084
     },
     {
       "close": 12630,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.032823472327079634,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.032823472327079634
     },
     {
       "close": 13120,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012334125000438442,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012334125000438442
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16274281071570765,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16274281071570765
     },
     {
       "close": 11500,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08644602635369052,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08644602635369052
     },
     {
       "close": 10840,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08371199267299065,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08371199267299065
     },
     {
       "close": 11620,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10715135062142803,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10715135062142803
     },
     {
       "close": 11640,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021440315563406365,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021440315563406365
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0872320819648899,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0872320819648899
     },
     {
       "close": 10990,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1787217558771281,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1787217558771281
     },
     {
       "close": 10690,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17466674695204845,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17466674695204845
     },
     {
       "close": 10440,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.045042074777629344,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.045042074777629344
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006707841972886741,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006707841972886741
     },
     {
       "close": 10940,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2938090034039556,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2938090034039556
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2938835070774346,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2938835070774346
     },
     {
       "close": 10180,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11627595782278402,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11627595782278402
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08644770059354398,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08644770059354398
     },
     {
       "close": 10680,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05170471227447267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05170471227447267
     },
     {
       "close": 10460,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18547815080576519,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18547815080576519
     },
     {
       "close": 11540,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4907808108037225,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4907808108037225
     },
     {
       "close": 11730,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.3665354963920675,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.3665354963920675
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.0214922421124615,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.0214922421124615
     },
     {
       "close": 11000,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08521127446176391,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08521127446176391
     },
     {
       "close": 10970,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06856430759881299,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06856430759881299
     },
     {
       "close": 10470,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11334233903823358,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11334233903823358
     },
     {
       "close": 10120,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03835176680800913,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03835176680800913
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07175785945869467,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07175785945869467
     },
     {
       "close": 8600,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12844450250595463,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12844450250595463
     },
     {
       "close": 8670,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08876368509148733,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08876368509148733
     },
     {
       "close": 7970,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04103077819409189,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04103077819409189
     },
     {
       "close": 7420,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04144563602971383,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04144563602971383
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.168905687582993,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.168905687582993
     },
     {
       "close": 8240,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11276940029347346,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11276940029347346
     },
     {
       "close": 8080,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03696082208897832,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03696082208897832
     },
     {
       "close": 7330,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005040188140035831,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005040188140035831
     },
     {
       "close": 7390,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2590184970471783,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2590184970471783
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.29880051969977106,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.29880051969977106
     },
     {
       "close": 7080,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7918080365139132,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7918080365139132
     },
     {
       "close": 6520,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.045511410100194105,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.045511410100194105
     },
     {
       "close": 6710,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07684823201432993,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07684823201432993
     },
     {
       "close": 7320,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020978758534413992,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020978758534413992
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10148543444594219,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10148543444594219
     },
     {
       "close": 6580,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17017117126302522,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17017117126302522
     },
     {
       "close": 6920,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006850172729321849,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006850172729321849
     },
     {
       "close": 6390,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11917544094474036,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11917544094474036
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021286556283423814,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021286556283423814
     },
     {
       "close": 6290,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0186727846376203,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0186727846376203
     },
     {
       "close": 6900,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08493712340203098,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08493712340203098
     },
     {
       "close": 7270,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1223429139759909,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1223429139759909
     },
     {
       "close": 6560,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.34474602499490026,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.34474602499490026
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0051539394820612,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0051539394820612
     },
     {
       "close": 6200,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.036586111785835936,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.036586111785835936
     },
     {
       "close": 5960,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07657305413545973,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07657305413545973
     },
     {
       "close": 5550,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07164076248896267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07164076248896267
     },
     {
       "close": 6190,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1905920463773589,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1905920463773589
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10015471102563069,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10015471102563069
     },
     {
       "close": 7070,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1483986625552136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1483986625552136
     },
     {
       "close": 7640,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09363073699770512,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09363073699770512
     },
     {
       "close": 7160,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04010069369164917,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04010069369164917
     },
     {
       "close": 6980,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07227559534629542,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07227559534629542
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2587274274367016,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2587274274367016
     },
     {
       "close": 7440,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1049866338409289,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1049866338409289
     },
     {
       "close": 7540,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1305923954936101,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1305923954936101
     },
     {
       "close": 7720,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6776970395100816,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6776970395100816
     },
     {
       "close": 7470,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7992913692867145,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7992913692867145
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19327440339114832,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19327440339114832
     },
     {
       "close": 6820,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10692542509692012,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10692542509692012
     },
     {
       "close": 6890,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.42574952662086274,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.42574952662086274
     },
     {
       "close": 6630,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.057124083869901615,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.057124083869901615
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01070935428891782,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01070935428891782
     },
     {
       "close": 6570,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03448254836529326,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03448254836529326
     },
     {
       "close": 6500,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.058373675818327364,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.058373675818327364
     },
     {
       "close": 6600,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013814096800669065,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013814096800669065
     },
     {
       "close": 6650,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.033341689317332945,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.033341689317332945
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1099281259636192,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1099281259636192
     },
     {
       "close": 6290,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014238155112484229,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014238155112484229
     },
     {
       "close": 6140,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09019226812221769,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09019226812221769
     },
     {
       "close": 6060,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006478808053886085,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006478808053886085
     },
     {
       "close": 6270,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16251972069796586,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16251972069796586
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1357756092181043,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1357756092181043
     },
     {
       "close": 6270,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021932262430803116,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021932262430803116
     },
     {
       "close": 6400,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.040788220185361324,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.040788220185361324
     },
     {
       "close": 6440,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02729279442374862,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02729279442374862
     },
     {
       "close": 6200,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010911764765168844,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010911764765168844
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03860017966522629,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03860017966522629
     },
     {
       "close": 6140,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11456265674422632,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11456265674422632
     },
     {
       "close": 6090,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12576130908523855,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12576130908523855
     },
     {
       "close": 6130,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1942304165083174,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1942304165083174
     },
     {
       "close": 6450,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012011639873722963,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012011639873722963
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09433582803687708,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09433582803687708
     },
     {
       "close": 6400,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.045998198931508555,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.045998198931508555
     },
     {
       "close": 6330,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0009836145457487783,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0009836145457487783
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014268265761843884,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014268265761843884
     },
     {
       "close": 6050,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09478414214956529,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09478414214956529
     },
     {
       "close": 6060,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007849679006677112,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007849679006677112
     },
     {
       "close": 6360,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011936363250323821,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011936363250323821
     },
     {
       "close": 6450,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005725205412968016,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005725205412968016
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05069295101083499,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05069295101083499
     },
     {
       "close": 6280,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.27574078073183417,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.27574078073183417
     },
     {
       "close": 6090,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1709088821723368,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1709088821723368
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18263614369099637,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18263614369099637
     },
     {
       "close": 5440,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03784908624508819,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03784908624508819
     },
     {
       "close": 5420,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3054850838576148,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3054850838576148
     },
     {
       "close": 5050,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.048431306681154127,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.048431306681154127
     },
     {
       "close": 5240,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009172874764648682,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009172874764648682
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1099210938374814,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1099210938374814
     },
     {
       "close": 5240,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00286881174026147,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00286881174026147
     },
     {
       "close": 5220,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11560202472912384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11560202472912384
     },
     {
       "close": 5120,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.0088754665664585,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.0088754665664585
     },
     {
       "close": 5020,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08484212668874404,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08484212668874404
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.040177537510880705,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.040177537510880705
     },
     {
       "close": 5010,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05317431351173396,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05317431351173396
     },
     {
       "close": 5340,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03823581634172378,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03823581634172378
     },
     {
       "close": 5030,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13673585466341273,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13673585466341273
     },
     {
       "close": 4900,
@@ -9255,15 +9228,15 @@
       "short_value": 792313205,
       "short_volume_ratio_pct": 2.3013530915373193,
       "short_value_ratio_pct": 2.3034104516491696,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 4344835,
+      "balance_value": 34020058050,
+      "balance_ratio_pct": 3.62,
       "lending_quantity": 15338657,
       "lending_change": -1006023,
       "return_pct": 1.6883116883116998,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "휴림로봇",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:28+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.07605144055409803
+    },
+    {
+      "close": 7660,
+      "market_cap": 918779703460,
+      "listed_shares": 119945131,
+      "volume": 2818414,
+      "trading_value": 21438535705,
+      "short_volume": 153032,
+      "short_value": 1165655850,
+      "short_volume_ratio_pct": 5.429720403035182,
+      "short_value_ratio_pct": 5.437199004818879,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -2.2959183673469425,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "휴림로봇",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

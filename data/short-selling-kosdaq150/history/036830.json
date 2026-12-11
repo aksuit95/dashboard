@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "036830",
   "rows": [
-    {
-      "close": 42750,
-      "market_cap": 896213394000,
-      "listed_shares": 20964056,
-      "volume": 55450,
-      "trading_value": 2403731625,
-      "short_volume": 5603,
-      "short_value": 239860600,
-      "short_volume_ratio_pct": 10.104598737601442,
-      "short_value_ratio_pct": 9.978676384057641,
-      "balance_quantity": 45975,
-      "balance_value": 1965431250,
-      "balance_ratio_pct": 0.22,
-      "lending_quantity": 594113,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "솔브레인홀딩스",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 41450,
       "market_cap": 868960121200,
@@ -63,18 +36,18 @@
       "balance_value": 1515412000,
       "balance_ratio_pct": 0.17,
       "lending_quantity": 593751,
-      "lending_change": -362,
-      "return_pct": -3.040935672514621,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0017267650878246082,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 40900,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02488545155574856,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02488545155574856
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007565329915165271,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007565329915165271
     },
     {
       "close": 39050,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0293645466316251,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0293645466316251
     },
     {
       "close": 39150,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0003625252670571,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0003625252670571
     },
     {
       "close": 37750,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11254978521331942,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11254978521331942
     },
     {
       "close": 37700,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03454007182579554,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03454007182579554
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01730104136336976,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01730104136336976
     },
     {
       "close": 38800,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19243413583707275,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19243413583707275
     },
     {
       "close": 38800,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12136487328597098,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12136487328597098
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008710146547977166,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008710146547977166
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.000815681850878475,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.000815681850878475
     },
     {
       "close": 37300,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08757370234080657,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08757370234080657
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011381385357871587,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011381385357871587
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06035091682640039,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06035091682640039
     },
     {
       "close": 39500,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09111309376391667,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09111309376391667
     },
     {
       "close": 38450,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00863382543912304,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00863382543912304
     },
     {
       "close": 38100,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002532906800096317,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002532906800096317
     },
     {
       "close": 37200,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025081024397187263,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025081024397187263
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04599777829252125,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04599777829252125
     },
     {
       "close": 38050,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03543207478552814,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03543207478552814
     },
     {
       "close": 38050,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03157308871909138,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03157308871909138
     },
     {
       "close": 38150,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0014214806524081027,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0014214806524081027
     },
     {
       "close": 37150,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.056439459997626416,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.056439459997626416
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0019175678599599238,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0019175678599599238
     },
     {
       "close": 38300,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0011114261476882145,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0011114261476882145
     },
     {
       "close": 38500,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04741448887562597,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04741448887562597
     },
     {
       "close": 39800,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009497207983035345,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009497207983035345
     },
     {
       "close": 40750,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023125295982800272,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023125295982800272
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007670271439839695,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007670271439839695
     },
     {
       "close": 44000,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04279706178995134,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04279706178995134
     },
     {
       "close": 56100,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004579266531247579,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004579266531247579
     },
     {
       "close": 55900,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00754624963795174,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00754624963795174
     },
     {
       "close": 58900,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07137931705582164,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07137931705582164
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00036729533636048294,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00036729533636048294
     },
     {
       "close": 51800,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09950841573787059,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09950841573787059
     },
     {
       "close": 53200,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2170190730267082,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2170190730267082
     },
     {
       "close": 51100,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019714696430881504,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019714696430881504
     },
     {
       "close": 48600,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07027266097743681,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07027266097743681
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03254141278767811,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03254141278767811
     },
     {
       "close": 52900,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0018698671669260948,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0018698671669260948
     },
     {
       "close": 51000,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0010589553853510025,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0010589553853510025
     },
     {
       "close": 51400,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -5.724083164059474e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -5.724083164059474e-05
     },
     {
       "close": 49500,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01892763499582333,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01892763499582333
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024060229566263323,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024060229566263323
     },
     {
       "close": 53900,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023850346516914474,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023850346516914474
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01954297393595972,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01954297393595972
     },
     {
       "close": 52900,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0005533280391924159,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0005533280391924159
     },
     {
       "close": 53700,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08479275193693434,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08479275193693434
     },
     {
       "close": 54500,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0025662972852199973,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0025662972852199973
     },
     {
       "close": 55700,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0031196253244124136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0031196253244124136
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09091752092247798,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09091752092247798
     },
     {
       "close": 43900,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.054211837632946604,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.054211837632946604
     },
     {
       "close": 51400,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11632768010159866,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11632768010159866
     },
     {
       "close": 54800,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005728853233362857,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005728853233362857
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001502571830565612,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001502571830565612
     },
     {
       "close": 57400,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018908554718609798,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018908554718609798
     },
     {
       "close": 62400,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0346927140435038,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0346927140435038
     },
     {
       "close": 62100,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06440070566497247,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06440070566497247
     },
     {
       "close": 57000,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011028400229421252,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011028400229421252
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03490259709285264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03490259709285264
     },
     {
       "close": 53800,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07827683726851331,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07827683726851331
     },
     {
       "close": 55000,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19026375430403353,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19026375430403353
     },
     {
       "close": 51700,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08882346049829289,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08882346049829289
     },
     {
       "close": 52300,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0051307109580329795,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0051307109580329795
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004301603673940197,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004301603673940197
     },
     {
       "close": 50000,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014465483556583475,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014465483556583475
     },
     {
       "close": 51300,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020742313407332947,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020742313407332947
     },
     {
       "close": 48550,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0030433114427876225,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0030433114427876225
     },
     {
       "close": 48850,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0283066980992618,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0283066980992618
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024678134455938094,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024678134455938094
     },
     {
       "close": 45400,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02818964765915458,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02818964765915458
     },
     {
       "close": 49000,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0009900516392402042,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0009900516392402042
     },
     {
       "close": 47100,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007042534813117511,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007042534813117511
     },
     {
       "close": 47800,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.040323876616936,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.040323876616936
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 51500,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.000468201760428865,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.000468201760428865
     },
     {
       "close": 51900,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05694991621383184,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05694991621383184
     },
     {
       "close": 50200,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0007218110473278335,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0007218110473278335
     },
     {
       "close": 54000,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0020239971935206145,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0020239971935206145
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01725518571247213,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01725518571247213
     },
     {
       "close": 53500,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02079596152571542,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02079596152571542
     },
     {
       "close": 53500,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007813116877156684,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007813116877156684
     },
     {
       "close": 54000,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007291266998345345,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007291266998345345
     },
     {
       "close": 54500,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00662798117107112,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00662798117107112
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005262392703153597,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005262392703153597
     },
     {
       "close": 67500,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.043425713279777234,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.043425713279777234
     },
     {
       "close": 64600,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01047113728792472,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01047113728792472
     },
     {
       "close": 60800,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01167578140069482,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01167578140069482
     },
     {
       "close": 63100,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10394079081520802,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10394079081520802
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023463736139825723,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023463736139825723
     },
     {
       "close": 76900,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13352528955230694,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13352528955230694
     },
     {
       "close": 79600,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1340764020411451,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1340764020411451
     },
     {
       "close": 73000,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16517767939796668,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16517767939796668
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010607696134716474,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010607696134716474
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008052094859042251,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008052094859042251
     },
     {
       "close": 69100,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006813311034574212,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006813311034574212
     },
     {
       "close": 66400,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020327759765286557,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020327759765286557
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009207967955101011,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009207967955101011
     },
     {
       "close": 61000,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011573362265601007,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011573362265601007
     },
     {
       "close": 61000,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00645728261258143,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00645728261258143
     },
     {
       "close": 62200,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007622909911982459,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007622909911982459
     },
     {
       "close": 56800,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04934163760686278,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04934163760686278
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06258784574566276,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06258784574566276
     },
     {
       "close": 52900,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006759662916191738,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006759662916191738
     },
     {
       "close": 51000,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04523024089809682,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04523024089809682
     },
     {
       "close": 54700,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14769814700862235,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14769814700862235
     },
     {
       "close": 55500,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003828524811840198,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003828524811840198
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003960206556960817,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003960206556960817
     },
     {
       "close": 50400,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01785019211635048,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01785019211635048
     },
     {
       "close": 50500,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06779659033043388,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06779659033043388
     },
     {
       "close": 49700,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19582538629937277,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19582538629937277
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0017460023982659757,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0017460023982659757
     },
     {
       "close": 46050,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004418654114047413,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004418654114047413
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02594618089043294,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02594618089043294
     },
     {
       "close": 44600,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03961669687462157,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03961669687462157
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010110231764260805,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010110231764260805
     },
     {
       "close": 43050,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021166621252721604,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021166621252721604
     },
     {
       "close": 42900,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016713827426976254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016713827426976254
     },
     {
       "close": 43750,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01039798076285771,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01039798076285771
     },
     {
       "close": 48400,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005462353871670092,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005462353871670092
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00453570455415463,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00453570455415463
     },
     {
       "close": 44750,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005711086056897926,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005711086056897926
     },
     {
       "close": 45400,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00290675259599587,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00290675259599587
     },
     {
       "close": 43100,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014109455134590693,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014109455134590693
     },
     {
       "close": 41000,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009134811430034001,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009134811430034001
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01835253358847728,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01835253358847728
     },
     {
       "close": 37750,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05410168883788958,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05410168883788958
     },
     {
       "close": 38600,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002438550835567005,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002438550835567005
     },
     {
       "close": 38100,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005589158515119576,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005589158515119576
     },
     {
       "close": 35600,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0007169339456566995,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0007169339456566995
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019996116851649443,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019996116851649443
     },
     {
       "close": 38400,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0020386284985340164,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0020386284985340164
     },
     {
       "close": 38900,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0037895079984711258,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0037895079984711258
     },
     {
       "close": 35850,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0813646871795287,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0813646871795287
     },
     {
       "close": 36600,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.000926649317515462,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.000926649317515462
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005159973568059783,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005159973568059783
     },
     {
       "close": 34850,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0065792101543597796,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0065792101543597796
     },
     {
       "close": 32800,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013046246970283478,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013046246970283478
     },
     {
       "close": 33750,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.000941280622528864,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.000941280622528864
     },
     {
       "close": 35650,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0010436997576226783,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0010436997576226783
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01310964929200822,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01310964929200822
     },
     {
       "close": 31750,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0030189259344319524,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0030189259344319524
     },
     {
       "close": 33200,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.047249360989946296,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.047249360989946296
     },
     {
       "close": 32100,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08193530807505138,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08193530807505138
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007993569638988642,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007993569638988642
     },
     {
       "close": 30150,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0011119791810185544,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0011119791810185544
     },
     {
       "close": 30650,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03199866406431025,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03199866406431025
     },
     {
       "close": 32750,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3102616999108612,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3102616999108612
     },
     {
       "close": 30950,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1625733071055811,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1625733071055811
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0026872830207948398,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0026872830207948398
     },
     {
       "close": 29250,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0019215780584268,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0019215780584268
     },
     {
       "close": 27300,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014767863860193783,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014767863860193783
     },
     {
       "close": 27000,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02107395632097006,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02107395632097006
     },
     {
       "close": 31000,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00027311769358350456,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00027311769358350456
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0031164679678546327,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0031164679678546327
     },
     {
       "close": 33550,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00013168174512061828,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00013168174512061828
     },
     {
       "close": 34400,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -3.901681336907209e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -3.901681336907209e-05
     },
     {
       "close": 34750,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02101055399924532,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02101055399924532
     },
     {
       "close": 35350,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019571809006260783,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019571809006260783
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00039992233703298885,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00039992233703298885
     },
     {
       "close": 40750,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011900128077566985,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011900128077566985
     },
     {
       "close": 41150,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030286801377742204,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030286801377742204
     },
     {
       "close": 40250,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024829324607743248,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024829324607743248
     },
     {
       "close": 39950,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00034139711697938073,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00034139711697938073
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03530046189566797,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03530046189566797
     },
     {
       "close": 38600,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002370271412171129,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002370271412171129
     },
     {
       "close": 39000,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09363547498410188,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09363547498410188
     },
     {
       "close": 37950,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0010632081643072143,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0010632081643072143
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024853710116098916,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024853710116098916
     },
     {
       "close": 43350,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00021946957520103046,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00021946957520103046
     },
     {
       "close": 42350,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0004877101671134011,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0004877101671134011
     },
     {
       "close": 44000,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019371847837744288,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019371847837744288
     },
     {
       "close": 43750,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019576686107931916,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019576686107931916
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003906558438578342,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003906558438578342
     },
     {
       "close": 44000,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17326391396870686,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17326391396870686
     },
     {
       "close": 42800,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.24299183656090984,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.24299183656090984
     },
     {
       "close": 41500,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06272928169412564,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06272928169412564
     },
     {
       "close": 43100,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010597941931374205,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010597941931374205
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0013168174512061827,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0013168174512061827
     },
     {
       "close": 41500,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03500783579539993,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03500783579539993
     },
     {
       "close": 43600,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007647295420338129,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007647295420338129
     },
     {
       "close": 44100,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00197034907513814,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00197034907513814
     },
     {
       "close": 42150,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12516106018631212,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12516106018631212
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017308833830854603,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017308833830854603
     },
     {
       "close": 41650,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15633061696652956,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15633061696652956
     },
     {
       "close": 41100,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015001964740408215,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015001964740408215
     },
     {
       "close": 40800,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006501176527621636,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006501176527621636
     },
     {
       "close": 40700,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002877489985969066,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002877489985969066
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09871253782375237,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09871253782375237
     },
     {
       "close": 39200,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0199180832249113,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0199180832249113
     },
     {
       "close": 41500,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2622222484501912,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2622222484501912
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008705626482974209,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008705626482974209
     },
     {
       "close": 41550,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0189719255007113,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0189719255007113
     },
     {
       "close": 42100,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 7.803362673814417e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 7.803362673814417e-05
     },
     {
       "close": 44450,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017869700523035017,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017869700523035017
     },
     {
       "close": 48800,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003691965965048446,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003691965965048446
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0016191977548164914,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0016191977548164914
     },
     {
       "close": 47150,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0032481497129752505,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0032481497129752505
     },
     {
       "close": 49600,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001414359484628863,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001414359484628863
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0017850192116350477,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0017850192116350477
     },
     {
       "close": 48800,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009920024799086578,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009920024799086578
     },
     {
       "close": 47600,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13056488883792858,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13056488883792858
     },
     {
       "close": 41050,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016811369460398934,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016811369460398934
     },
     {
       "close": 40600,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030598935884694783,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030598935884694783
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 40500,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024483050389092733,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024483050389092733
     },
     {
       "close": 40750,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03209132899606179,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03209132899606179
     },
     {
       "close": 38200,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004282095267255661,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004282095267255661
     },
     {
       "close": 37200,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008827554024752559,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008827554024752559
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0009559119275422661,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0009559119275422661
     },
     {
       "close": 37650,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0007705820640391736,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0007705820640391736
     },
     {
       "close": 38600,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001770387906621646,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001770387906621646
     },
     {
       "close": 38400,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0008730011991329879,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0008730011991329879
     },
     {
       "close": 37100,
@@ -9255,15 +9228,15 @@
       "short_value": 156053350,
       "short_volume_ratio_pct": 10.895728771893886,
       "short_value_ratio_pct": 10.865824328632847,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 41611,
+      "balance_value": 1520882050,
+      "balance_ratio_pct": 0.2,
       "lending_quantity": 754259,
       "lending_change": 54,
       "return_pct": -3.0503978779840963,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "솔브레인홀딩스",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:31+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.018893891873973157
+    },
+    {
+      "close": 35550,
+      "market_cap": 728916524550,
+      "listed_shares": 20503981,
+      "volume": 48308,
+      "trading_value": 1729475325,
+      "short_volume": 3328,
+      "short_value": 118948400,
+      "short_volume_ratio_pct": 6.8891280947255105,
+      "short_value_ratio_pct": 6.877715933877229,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -4.177897574123989,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "솔브레인홀딩스",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

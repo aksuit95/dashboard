@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "036930",
   "rows": [
-    {
-      "close": 28750,
-      "market_cap": 1358964228750,
-      "listed_shares": 47268321,
-      "volume": 236480,
-      "trading_value": 6812780925,
-      "short_volume": 38414,
-      "short_value": 1105667200,
-      "short_volume_ratio_pct": 16.244079837618404,
-      "short_value_ratio_pct": 16.229308004645695,
-      "balance_quantity": 872364,
-      "balance_value": 25080465000,
-      "balance_ratio_pct": 1.85,
-      "lending_quantity": 4546514,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "주성엔지니어링",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 28700,
       "market_cap": 1356600812700,
@@ -63,18 +36,18 @@
       "balance_value": 23686655300,
       "balance_ratio_pct": 1.75,
       "lending_quantity": 4661527,
-      "lending_change": 115013,
-      "return_pct": -0.17391304347825098,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.24331941047789704,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 28150,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05209831760260746,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05209831760260746
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14264310340111297,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14264310340111297
     },
     {
       "close": 26850,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.040418190440908615,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.040418190440908615
     },
     {
       "close": 27350,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02490886020681801,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02490886020681801
     },
     {
       "close": 27050,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07912064403556877,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07912064403556877
     },
     {
       "close": 26900,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020885023608094733,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020885023608094733
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10248089835896647,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10248089835896647
     },
     {
       "close": 27900,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1987800666750994,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1987800666750994
     },
     {
       "close": 27300,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05868623935256765,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05868623935256765
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4953275154410498,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4953275154410498
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.065441292065356,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.065441292065356
     },
     {
       "close": 27700,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1985304280217611,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1985304280217611
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005788231826554618,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005788231826554618
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.34200495507339895,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.34200495507339895
     },
     {
       "close": 32450,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11739575010502278,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11739575010502278
     },
     {
       "close": 31000,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4720963116079372,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4720963116079372
     },
     {
       "close": 34950,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01961144335970808,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01961144335970808
     },
     {
       "close": 33400,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11867779268064121,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11867779268064121
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.047480002515849884,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.047480002515849884
     },
     {
       "close": 33100,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.24375733591214294,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.24375733591214294
     },
     {
       "close": 33100,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.132803088140152,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.132803088140152
     },
     {
       "close": 32450,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0038059316725042973,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0038059316725042973
     },
     {
       "close": 31950,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013247773281390722,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013247773281390722
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18096686785214985,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18096686785214985
     },
     {
       "close": 31200,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18813657459929664,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18813657459929664
     },
     {
       "close": 30900,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1584951578880917,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1584951578880917
     },
     {
       "close": 31350,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11896974297013849,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11896974297013849
     },
     {
       "close": 31650,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13956704745235188,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13956704745235188
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014180744858697223,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014180744858697223
     },
     {
       "close": 36550,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1574352514023081,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1574352514023081
     },
     {
       "close": 38350,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5622412524447399,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5622412524447399
     },
     {
       "close": 38800,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03775678852650594,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03775678852650594
     },
     {
       "close": 41350,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15777586007338826,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15777586007338826
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09253131711617174,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09253131711617174
     },
     {
       "close": 44900,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.33036502396605116,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.33036502396605116
     },
     {
       "close": 48000,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14565780747744353,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14565780747744353
     },
     {
       "close": 44150,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05198196060317014,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05198196060317014
     },
     {
       "close": 47050,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06041678527147177,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06041678527147177
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16205145090725775,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16205145090725775
     },
     {
       "close": 49150,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04298439117395348,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04298439117395348
     },
     {
       "close": 48900,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00982264633431765,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00982264633431765
     },
     {
       "close": 49500,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.48106637847365047,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.48106637847365047
     },
     {
       "close": 51000,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11371675334099554,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11371675334099554
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004751596740658506,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004751596740658506
     },
     {
       "close": 55800,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.048381240366037116,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.048381240366037116
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.027900292883261076,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.027900292883261076
     },
     {
       "close": 52900,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.1670797445925782,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.1670797445925782
     },
     {
       "close": 52500,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15302426333272975,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15302426333272975
     },
     {
       "close": 56100,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016156698267323688,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016156698267323688
     },
     {
       "close": 56100,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09160892344790499,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09160892344790499
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019010618126249927,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019010618126249927
     },
     {
       "close": 53800,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021191782970247663,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021191782970247663
     },
     {
       "close": 66800,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014404996530340056,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014404996530340056
     },
     {
       "close": 67100,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.30323480286088433,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.30323480286088433
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6199712488201137,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6199712488201137
     },
     {
       "close": 70000,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.043938518569339495,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.043938518569339495
     },
     {
       "close": 67000,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008075175760949918,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008075175760949918
     },
     {
       "close": 66100,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4194775608805737,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4194775608805737
     },
     {
       "close": 66100,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5113297762363931,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5113297762363931
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12016276457704193,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12016276457704193
     },
     {
       "close": 61100,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13841748782263663,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13841748782263663
     },
     {
       "close": 62900,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20454971385048998,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20454971385048998
     },
     {
       "close": 61000,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0028742852393770797,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0028742852393770797
     },
     {
       "close": 72800,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0038316631821336666,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0038316631821336666
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027411128918340844,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027411128918340844
     },
     {
       "close": 77400,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005406496112690569,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005406496112690569
     },
     {
       "close": 73600,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05824085008621027,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05824085008621027
     },
     {
       "close": 71300,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06460687555276474,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06460687555276474
     },
     {
       "close": 70000,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.41875711216173117,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.41875711216173117
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15001789651329622,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15001789651329622
     },
     {
       "close": 60700,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010290199326302823,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010290199326302823
     },
     {
       "close": 65100,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04387587812264682,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04387587812264682
     },
     {
       "close": 60800,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08972244881959711,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08972244881959711
     },
     {
       "close": 62200,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.38300281096921046,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.38300281096921046
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2364465349275892,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2364465349275892
     },
     {
       "close": 60500,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07792411030706424,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07792411030706424
     },
     {
       "close": 68000,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14656057886383592,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14656057886383592
     },
     {
       "close": 63800,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4786416403339325,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4786416403339325
     },
     {
       "close": 63400,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18715125222560788,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18715125222560788
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06760594263636628,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06760594263636628
     },
     {
       "close": 63600,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12063607502065193,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12063607502065193
     },
     {
       "close": 70600,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.38000159247450166,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.38000159247450166
     },
     {
       "close": 72300,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1786768438738816,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1786768438738816
     },
     {
       "close": 70400,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0637140399432277,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0637140399432277
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028544922571897526,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028544922571897526
     },
     {
       "close": 118900,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09195346213788605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09195346213788605
     },
     {
       "close": 120400,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17504526192472855,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17504526192472855
     },
     {
       "close": 116200,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11333203431130674,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11333203431130674
     },
     {
       "close": 123900,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008958475850872874,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008958475850872874
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.21680200010666695,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.21680200010666695
     },
     {
       "close": 130500,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7111080647129832,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7111080647129832
     },
     {
       "close": 125900,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3294498856858465,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3294498856858465
     },
     {
       "close": 126000,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12482917526881507,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12482917526881507
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3734978766970788,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3734978766970788
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13883271016634904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13883271016634904
     },
     {
       "close": 135100,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05963711589485976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05963711589485976
     },
     {
       "close": 138900,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7183303518002502,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7183303518002502
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14864744763793455,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14864744763793455
     },
     {
       "close": 156000,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03502712423824718,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03502712423824718
     },
     {
       "close": 168000,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.45431778635459336,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.45431778635459336
     },
     {
       "close": 168000,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02464871705654431,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02464871705654431
     },
     {
       "close": 140200,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11429371507627796,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11429371507627796
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4494685057186982,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4494685057186982
     },
     {
       "close": 176900,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14954888889190085,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14954888889190085
     },
     {
       "close": 178500,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.34015745876696907,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.34015745876696907
     },
     {
       "close": 185200,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.8810394224356163,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.8810394224356163
     },
     {
       "close": 224000,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026939969885838168,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026939969885838168
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09013767116330951,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09013767116330951
     },
     {
       "close": 229000,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010823749280917729,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010823749280917729
     },
     {
       "close": 208000,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3222405070652233,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3222405070652233
     },
     {
       "close": 200000,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2334302565551291,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2334302565551291
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030666213923713243,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030666213923713243
     },
     {
       "close": 196900,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18774934451344236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18774934451344236
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3215391470442376,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3215391470442376
     },
     {
       "close": 210000,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02196590740571855,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02196590740571855
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4221176163113622,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4221176163113622
     },
     {
       "close": 191700,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.781693711732985,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.781693711732985
     },
     {
       "close": 199000,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08579612354874144,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08579612354874144
     },
     {
       "close": 245500,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1839176813313087,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1839176813313087
     },
     {
       "close": 231000,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06699063905967328,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06699063905967328
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05536011061351123,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05536011061351123
     },
     {
       "close": 226500,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1535160909737956,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1535160909737956
     },
     {
       "close": 220000,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17631029165583162,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17631029165583162
     },
     {
       "close": 212500,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01822030066787761,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01822030066787761
     },
     {
       "close": 193100,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15855684719824203,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15855684719824203
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15937653483013028,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15937653483013028
     },
     {
       "close": 184200,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.27390690512821325,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.27390690512821325
     },
     {
       "close": 182400,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08583484894867316,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08583484894867316
     },
     {
       "close": 166900,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023375081681011954,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023375081681011954
     },
     {
       "close": 165600,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07418710921365257,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07418710921365257
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1287060180842024,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1287060180842024
     },
     {
       "close": 201000,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01654865423749139,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01654865423749139
     },
     {
       "close": 242000,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03281977644213873,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03281977644213873
     },
     {
       "close": 227500,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6244148027324901,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6244148027324901
     },
     {
       "close": 192600,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2626786905591197,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2626786905591197
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4797689797541673,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4797689797541673
     },
     {
       "close": 175600,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22682112163344767,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22682112163344767
     },
     {
       "close": 160000,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.47939248281038666,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.47939248281038666
     },
     {
       "close": 178400,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01848277282297043,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01848277282297043
     },
     {
       "close": 191900,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.033049977430621776,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.033049977430621776
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4696465904942353,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4696465904942353
     },
     {
       "close": 192600,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1552931565484404,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1552931565484404
     },
     {
       "close": 209500,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14030212395264735,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14030212395264735
     },
     {
       "close": 187900,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02911504651533684,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02911504651533684
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09531611769862434,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09531611769862434
     },
     {
       "close": 169200,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07530369157835069,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07530369157835069
     },
     {
       "close": 162000,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14013216247516924,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14013216247516924
     },
     {
       "close": 163900,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5424030113215214,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5424030113215214
     },
     {
       "close": 141000,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2982651816852696,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2982651816852696
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004715893147241437,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004715893147241437
     },
     {
       "close": 128800,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0716570497514464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0716570497514464
     },
     {
       "close": 116100,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.041264065038362566,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.041264065038362566
     },
     {
       "close": 98300,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4786760629116497,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4786760629116497
     },
     {
       "close": 124500,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17896728437336956,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17896728437336956
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012080173367591544,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012080173367591544
     },
     {
       "close": 136000,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2241705831492317,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2241705831492317
     },
     {
       "close": 142900,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2740037186280425,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2740037186280425
     },
     {
       "close": 133400,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0648263194857112,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0648263194857112
     },
     {
       "close": 127800,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10037408521192936,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10037408521192936
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06758873134750773,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06758873134750773
     },
     {
       "close": 162400,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1589311927309154,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1589311927309154
     },
     {
       "close": 174000,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1776097439646518,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1776097439646518
     },
     {
       "close": 179300,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4730501228660126,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4730501228660126
     },
     {
       "close": 177800,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.37887855587648156,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.37887855587648156
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15881071370890562,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15881071370890562
     },
     {
       "close": 171600,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16032100430624296,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16032100430624296
     },
     {
       "close": 177300,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10872801454164585,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10872801454164585
     },
     {
       "close": 168600,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16144188949315574,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16144188949315574
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.033658826773992824,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.033658826773992824
     },
     {
       "close": 178800,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4472504008670531,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4472504008670531
     },
     {
       "close": 173400,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04278080986902188,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04278080986902188
     },
     {
       "close": 179100,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008788514373394738,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008788514373394738
     },
     {
       "close": 176800,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09487507842162413,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09487507842162413
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0440974734667006,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0440974734667006
     },
     {
       "close": 173000,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03650299225786745,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03650299225786745
     },
     {
       "close": 173700,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4205901144251663,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4205901144251663
     },
     {
       "close": 168000,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04620155352965777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04620155352965777
     },
     {
       "close": 178300,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3395206410792029,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3395206410792029
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008110819874589514,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008110819874589514
     },
     {
       "close": 194600,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5607351853669794,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5607351853669794
     },
     {
       "close": 206500,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22551091226909095,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22551091226909095
     },
     {
       "close": 221000,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.492408068213329,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.492408068213329
     },
     {
       "close": 209000,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08350917354166222,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08350917354166222
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.27218362483125136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.27218362483125136
     },
     {
       "close": 192800,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22666191721150614,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22666191721150614
     },
     {
       "close": 202000,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.022585513804626183,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.022585513804626183
     },
     {
       "close": 204000,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.24222092233963116,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.24222092233963116
     },
     {
       "close": 205500,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20499290453859753,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20499290453859753
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019876887220512604,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019876887220512604
     },
     {
       "close": 203500,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.41696283529822786,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.41696283529822786
     },
     {
       "close": 209500,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00039155682153190754,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00039155682153190754
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11735087025977707,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11735087025977707
     },
     {
       "close": 222000,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15928187274140826,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15928187274140826
     },
     {
       "close": 232500,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20568996173736862,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20568996173736862
     },
     {
       "close": 241000,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12902227551697817,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12902227551697817
     },
     {
       "close": 237000,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.1843518145786542,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.1843518145786542
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11821358611381168,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11821358611381168
     },
     {
       "close": 247500,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.44375650922876836,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.44375650922876836
     },
     {
       "close": 267500,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10328924726234551,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10328924726234551
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04564433805286237,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04564433805286237
     },
     {
       "close": 262000,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2961524959778832,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2961524959778832
     },
     {
       "close": 240500,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.0028802876763665,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.0028802876763665
     },
     {
       "close": 204500,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.44855845882030254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.44855845882030254
     },
     {
       "close": 210500,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.2692013172401757,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.2692013172401757
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17628662613365112,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17628662613365112
     },
     {
       "close": 198100,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.044312614577432415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.044312614577432415
     },
     {
       "close": 205000,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09369825654592108,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09369825654592108
     },
     {
       "close": 186700,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05323451643948088,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05323451643948088
     },
     {
       "close": 179900,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.37578912952637267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.37578912952637267
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.0031363055981375,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.0031363055981375
     },
     {
       "close": 174800,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.252889770020822,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.252889770020822
     },
     {
       "close": 185500,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2119914448707035,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2119914448707035
     },
     {
       "close": 177000,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2888592123240745,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2888592123240745
     },
     {
       "close": 165000,
@@ -9255,15 +9228,15 @@
       "short_value": 7853912300,
       "short_volume_ratio_pct": 7.4255685261196165,
       "short_value_ratio_pct": 7.419130329608705,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 2696194,
+      "balance_value": 406316435800,
+      "balance_ratio_pct": 5.8,
       "lending_quantity": 9523276,
       "lending_change": -29494,
       "return_pct": -2.7114267269205925,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "주성엔지니어링",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:28+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.40067235039361465
+    },
+    {
+      "close": 137100,
+      "market_cap": 6372561689100,
+      "listed_shares": 46481121,
+      "volume": 1273861,
+      "trading_value": 178948774200,
+      "short_volume": 200305,
+      "short_value": 28177664550,
+      "short_volume_ratio_pct": 15.724243068906263,
+      "short_value_ratio_pct": 15.7462182548999,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -9.325396825396822,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "주성엔지니어링",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "232140",
   "rows": [
-    {
-      "close": 14510,
-      "market_cap": 1190478028500,
-      "listed_shares": 82045350,
-      "volume": 921661,
-      "trading_value": 13417240020,
-      "short_volume": 29117,
-      "short_value": 424086530,
-      "short_volume_ratio_pct": 3.1591875971751007,
-      "short_value_ratio_pct": 3.1607583181626646,
-      "balance_quantity": 1081111,
-      "balance_value": 15686920610,
-      "balance_ratio_pct": 1.32,
-      "lending_quantity": 4839677,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "와이씨",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 14280,
       "market_cap": 1171607598000,
@@ -63,18 +36,18 @@
       "balance_value": 14156992080,
       "balance_ratio_pct": 1.21,
       "lending_quantity": 4938987,
-      "lending_change": 99310,
-      "return_pct": -1.5851137146795367,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1210428135171585,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 14350,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008189373316098963,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008189373316098963
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017808443744831363,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017808443744831363
     },
     {
       "close": 13280,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001172522269695967,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001172522269695967
     },
     {
       "close": 13810,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22799463954995622,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22799463954995622
     },
     {
       "close": 13390,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02244124743206044,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02244124743206044
     },
     {
       "close": 13790,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028933998087642993,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028933998087642993
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07959744214632518,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07959744214632518
     },
     {
       "close": 13940,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.26333972613926326,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.26333972613926326
     },
     {
       "close": 13560,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017158803027837653,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017158803027837653
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009102283066621083,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009102283066621083
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006877903500929669,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006877903500929669
     },
     {
       "close": 14480,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0011603338885140962,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0011603338885140962
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06312850149338141,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06312850149338141
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01660179400782616,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01660179400782616
     },
     {
       "close": 16790,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02966042560608249,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02966042560608249
     },
     {
       "close": 15980,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022366898306851027,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022366898306851027
     },
     {
       "close": 15750,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007748153917315241,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007748153917315241
     },
     {
       "close": 15750,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024075709348549308,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024075709348549308
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08311500895541307,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08311500895541307
     },
     {
       "close": 14970,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19553088627204343,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19553088627204343
     },
     {
       "close": 15280,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009057186056248159,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009057186056248159
     },
     {
       "close": 15250,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08488476190302072,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08488476190302072
     },
     {
       "close": 15040,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02313232864507251,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02313232864507251
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011092645713620576,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011092645713620576
     },
     {
       "close": 14450,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013956915291360205,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013956915291360205
     },
     {
       "close": 14340,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.041296673120414504,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.041296673120414504
     },
     {
       "close": 14420,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00016941849842800355,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00016941849842800355
     },
     {
       "close": 14580,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10576589654380168,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10576589654380168
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008704941840092096,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008704941840092096
     },
     {
       "close": 17300,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05461857375219924,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05461857375219924
     },
     {
       "close": 19210,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01242483577679905,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01242483577679905
     },
     {
       "close": 18640,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06055309654965211,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06055309654965211
     },
     {
       "close": 19730,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11351161278488056,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11351161278488056
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23839742288868288,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23839742288868288
     },
     {
       "close": 20000,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1427052233916974,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1427052233916974
     },
     {
       "close": 19290,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.286897429287583,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.286897429287583
     },
     {
       "close": 18830,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2043540554095997,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2043540554095997
     },
     {
       "close": 18790,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0006630479362937692,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0006630479362937692
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08434359777854565,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08434359777854565
     },
     {
       "close": 21950,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11192590439311917,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11192590439311917
     },
     {
       "close": 21450,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0018672599970626,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0018672599970626
     },
     {
       "close": 20550,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025077594281699082,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025077594281699082
     },
     {
       "close": 20300,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05569846432491299,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05569846432491299
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0734094010202894,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0734094010202894
     },
     {
       "close": 21300,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006580507000092022,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006580507000092022
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17707767716269113,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17707767716269113
     },
     {
       "close": 21300,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.044254793233254534,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.044254793233254534
     },
     {
       "close": 21200,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02811372003410309,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02811372003410309
     },
     {
       "close": 22200,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1040107696536123,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1040107696536123
     },
     {
       "close": 21600,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0036114173441883055,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0036114173441883055
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.040761603186530375,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.040761603186530375
     },
     {
       "close": 17700,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023243242913827535,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023243242913827535
     },
     {
       "close": 20600,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024547399700287707,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024547399700287707
     },
     {
       "close": 22100,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004485324274928439,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004485324274928439
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06071276434313462,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06071276434313462
     },
     {
       "close": 20950,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0642035167136224,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0642035167136224
     },
     {
       "close": 20600,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03621899352004714,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03621899352004714
     },
     {
       "close": 20500,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001806318091153246,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001806318091153246
     },
     {
       "close": 20200,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01046250640651786,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01046250640651786
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09272067216484542,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09272067216484542
     },
     {
       "close": 20150,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11035238438253966,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11035238438253966
     },
     {
       "close": 21150,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23280905011679515,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23280905011679515
     },
     {
       "close": 20700,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.052896355491200905,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.052896355491200905
     },
     {
       "close": 21150,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06359409765452886,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06359409765452886
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0033505859868962714,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0033505859868962714
     },
     {
       "close": 20200,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0018258195010442395,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0018258195010442395
     },
     {
       "close": 21300,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022097535082731684,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022097535082731684
     },
     {
       "close": 19400,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016407998747034417,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016407998747034417
     },
     {
       "close": 18740,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14204705080787638,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14204705080787638
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028357487657740505,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028357487657740505
     },
     {
       "close": 16810,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08152198753494257,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08152198753494257
     },
     {
       "close": 18560,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15162102422623586,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15162102422623586
     },
     {
       "close": 16970,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22276094867046092,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22276094867046092
     },
     {
       "close": 17110,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14059663344723378,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14059663344723378
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12198131886816253,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12198131886816253
     },
     {
       "close": 17250,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1186380459099754,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1186380459099754
     },
     {
       "close": 18900,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.39893181027322083,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.39893181027322083
     },
     {
       "close": 18010,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.32479476289637377,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.32479476289637377
     },
     {
       "close": 19500,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03087682604803319,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03087682604803319
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08528210312954969,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08528210312954969
     },
     {
       "close": 19580,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00487657131086649,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00487657131086649
     },
     {
       "close": 19990,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07412120248131064,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07412120248131064
     },
     {
       "close": 19990,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.034343201656157236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.034343201656157236
     },
     {
       "close": 20100,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04926421789900342,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04926421789900342
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1862153065347396,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1862153065347396
     },
     {
       "close": 20600,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.042871411969112205,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.042871411969112205
     },
     {
       "close": 20950,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001656401002616236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001656401002616236
     },
     {
       "close": 21000,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06271044001884324,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06271044001884324
     },
     {
       "close": 23300,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.24025249450456365,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.24025249450456365
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.042469195390110466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.042469195390110466
     },
     {
       "close": 22850,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.027089896014825945,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.027089896014825945
     },
     {
       "close": 22750,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.35706715858973115,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.35706715858973115
     },
     {
       "close": 21850,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03246619095414914,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03246619095414914
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029403250763145018,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029403250763145018
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016404342232679853,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016404342232679853
     },
     {
       "close": 22050,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07728774391236067,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07728774391236067
     },
     {
       "close": 21550,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005355574691314011,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005355574691314011
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0023231054532645663,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0023231054532645663
     },
     {
       "close": 20150,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014795475916672914,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014795475916672914
     },
     {
       "close": 19790,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011711815477659612,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011711815477659612
     },
     {
       "close": 19720,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018891990831899675,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018891990831899675
     },
     {
       "close": 18400,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15229869821994788,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15229869821994788
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09775569243107624,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09775569243107624
     },
     {
       "close": 17270,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027950395726266022,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027950395726266022
     },
     {
       "close": 16950,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.043510083143042236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.043510083143042236
     },
     {
       "close": 18450,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12476270745386546,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12476270745386546
     },
     {
       "close": 19090,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017357473641102145,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017357473641102145
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05799597417769563,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05799597417769563
     },
     {
       "close": 18070,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0028959593688124923,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0028959593688124923
     },
     {
       "close": 17140,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11000379668073815,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11000379668073815
     },
     {
       "close": 16170,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17328952829136568,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17328952829136568
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016457971109880083,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016457971109880083
     },
     {
       "close": 15290,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0550378540648556,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0550378540648556
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014912484376018872,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014912484376018872
     },
     {
       "close": 14920,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0818669187223895,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0818669187223895
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1906055614364495,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1906055614364495
     },
     {
       "close": 14550,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03354973804121745,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03354973804121745
     },
     {
       "close": 14260,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0009628821133677898,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0009628821133677898
     },
     {
       "close": 14950,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023622301568583717,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023622301568583717
     },
     {
       "close": 15980,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020829943439817124,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020829943439817124
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03246375327791276,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03246375327791276
     },
     {
       "close": 15350,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015230601124865698,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015230601124865698
     },
     {
       "close": 15600,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1472978054210263,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1472978054210263
     },
     {
       "close": 15110,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0740297896224466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0740297896224466
     },
     {
       "close": 14400,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10055780126478832,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10055780126478832
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20499638309788426,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20499638309788426
     },
     {
       "close": 13170,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00947402869266814,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00947402869266814
     },
     {
       "close": 12970,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0146175255514176,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0146175255514176
     },
     {
       "close": 12750,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026231833979622244,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026231833979622244
     },
     {
       "close": 12540,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020743405933425843,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020743405933425843
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009909153900860926,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009909153900860926
     },
     {
       "close": 13150,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07465749125331295,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07465749125331295
     },
     {
       "close": 13430,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016628608446426277,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016628608446426277
     },
     {
       "close": 11550,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05392749253918717,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05392749253918717
     },
     {
       "close": 12050,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1981270114637819,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1981270114637819
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08972111155598703,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08972111155598703
     },
     {
       "close": 11000,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1729957883048826,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1729957883048826
     },
     {
       "close": 10160,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.032839155418314385,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.032839155418314385
     },
     {
       "close": 9990,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00035590073051062614,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00035590073051062614
     },
     {
       "close": 10780,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03973412265289867,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03973412265289867
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016871157231945502,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016871157231945502
     },
     {
       "close": 9950,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02711061626283513,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02711061626283513
     },
     {
       "close": 10850,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011137742723993498,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011137742723993498
     },
     {
       "close": 9980,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.040745758290993944,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.040745758290993944
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.32025337206800875,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.32025337206800875
     },
     {
       "close": 9630,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04112603578386831,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04112603578386831
     },
     {
       "close": 9350,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.42189837693421994,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.42189837693421994
     },
     {
       "close": 9710,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0004704715136202113,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0004704715136202113
     },
     {
       "close": 9080,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0007690868525760449,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0007690868525760449
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04826355180397183,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04826355180397183
     },
     {
       "close": 8180,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023001912966426497,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023001912966426497
     },
     {
       "close": 7350,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029254552512726194,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029254552512726194
     },
     {
       "close": 7140,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0006252639546299699,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0006252639546299699
     },
     {
       "close": 8640,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22849314434029472,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22849314434029472
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0626653430084703,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0626653430084703
     },
     {
       "close": 9150,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17913263822995454,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17913263822995454
     },
     {
       "close": 9590,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007066823409248665,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007066823409248665
     },
     {
       "close": 9360,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0325734487085496,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0325734487085496
     },
     {
       "close": 9200,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019207669904510127,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019207669904510127
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.027095990205416882,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.027095990205416882
     },
     {
       "close": 10530,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02156977817755668,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02156977817755668
     },
     {
       "close": 10750,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006752363174756399,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006752363174756399
     },
     {
       "close": 10830,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00901940207458436,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00901940207458436
     },
     {
       "close": 11100,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09547037095947546,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09547037095947546
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.41728385581876365,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.41728385581876365
     },
     {
       "close": 10230,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23089547427124144,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23089547427124144
     },
     {
       "close": 10640,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008197905182926271,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008197905182926271
     },
     {
       "close": 9970,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008601340600046194,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008601340600046194
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0853857043695956,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0853857043695956
     },
     {
       "close": 11700,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01250406025448121,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01250406025448121
     },
     {
       "close": 12220,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00023767343304647976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00023767343304647976
     },
     {
       "close": 12490,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02732513177163605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02732513177163605
     },
     {
       "close": 11350,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019917033689295007,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019917033689295007
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.28673532381786415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.28673532381786415
     },
     {
       "close": 11170,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06144284837592867,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06144284837592867
     },
     {
       "close": 12050,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06210223979786788,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06210223979786788
     },
     {
       "close": 11750,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03226873917900283,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03226873917900283
     },
     {
       "close": 11730,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02830507761865846,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02830507761865846
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02210241043520443,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02210241043520443
     },
     {
       "close": 11490,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1554079542594431,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1554079542594431
     },
     {
       "close": 11760,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10354273581622846,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10354273581622846
     },
     {
       "close": 12200,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11011958630196593,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11011958630196593
     },
     {
       "close": 11550,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14779996672571938,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14779996672571938
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.8511560984260533,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.8511560984260533
     },
     {
       "close": 11680,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.21450210158162528,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.21450210158162528
     },
     {
       "close": 11890,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02738485483942722,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02738485483942722
     },
     {
       "close": 11930,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006953471464257267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006953471464257267
     },
     {
       "close": 11910,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.025051998681217158,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.025051998681217158
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011773976221687152,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011773976221687152
     },
     {
       "close": 14310,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03535483729425251,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03535483729425251
     },
     {
       "close": 14250,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009199790116076047,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009199790116076047
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003156790726104526,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003156790726104526
     },
     {
       "close": 14230,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004852194548502749,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004852194548502749
     },
     {
       "close": 14610,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012474808139644722,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012474808139644722
     },
     {
       "close": 16000,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.032580761737258726,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.032580761737258726
     },
     {
       "close": 16890,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027698096235801297,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027698096235801297
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02139060897418318,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02139060897418318
     },
     {
       "close": 17190,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13064603905035446,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13064603905035446
     },
     {
       "close": 17130,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04880715360468327,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04880715360468327
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01482960338398215,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01482960338398215
     },
     {
       "close": 17200,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01568522774294948,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01568522774294948
     },
     {
       "close": 16100,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015584064179139951,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015584064179139951
     },
     {
       "close": 14190,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05050255742708149,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05050255742708149
     },
     {
       "close": 14820,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0023730778161102366,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0023730778161102366
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01907359771150955,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01907359771150955
     },
     {
       "close": 13330,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05335341978552105,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05335341978552105
     },
     {
       "close": 13810,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030412448725003916,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030412448725003916
     },
     {
       "close": 12900,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16099510819321267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16099510819321267
     },
     {
       "close": 12750,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03596059983899148,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03596059983899148
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03785589311277239,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03785589311277239
     },
     {
       "close": 12780,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02801499414652994,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02801499414652994
     },
     {
       "close": 14040,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003969755750935305,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003969755750935305
     },
     {
       "close": 13280,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00791513473950687,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00791513473950687
     },
     {
       "close": 12100,
@@ -9255,15 +9228,15 @@
       "short_value": 497809280,
       "short_volume_ratio_pct": 7.241808572191127,
       "short_value_ratio_pct": 7.2368479723436145,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 249663,
+      "balance_value": 3370450500,
+      "balance_ratio_pct": 0.3,
       "lending_quantity": 3333753,
       "lending_change": -417811,
       "return_pct": -2.597402597402592,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "와이씨",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:28+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.012422398100562677
+    },
+    {
+      "close": 13390,
+      "market_cap": 1098587236500,
+      "listed_shares": 82045350,
+      "volume": 1744184,
+      "trading_value": 23479287285,
+      "short_volume": 79245,
+      "short_value": 1074159130,
+      "short_volume_ratio_pct": 4.543385330905455,
+      "short_value_ratio_pct": 4.574922215318853,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -1.9047619047619122,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "와이씨",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

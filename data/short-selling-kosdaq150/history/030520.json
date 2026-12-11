@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "030520",
   "rows": [
-    {
-      "close": 24350,
-      "market_cap": 588776766400,
-      "listed_shares": 24179744,
-      "volume": 264925,
-      "trading_value": 6523001600,
-      "short_volume": 15673,
-      "short_value": 384154750,
-      "short_volume_ratio_pct": 5.916013966216854,
-      "short_value_ratio_pct": 5.889232803499542,
-      "balance_quantity": 160905,
-      "balance_value": 3918036750,
-      "balance_ratio_pct": 0.67,
-      "lending_quantity": 1421118,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "한글과컴퓨터",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 24550,
       "market_cap": 593612715200,
@@ -63,18 +36,18 @@
       "balance_value": 4054064250,
       "balance_ratio_pct": 0.68,
       "lending_quantity": 1441520,
-      "lending_change": 20402,
-      "return_pct": 0.8213552361396239,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08437641027134117,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 24150,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029706683412363672,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029706683412363672
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00838304987844371,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00838304987844371
     },
     {
       "close": 23100,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001935504362659919,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001935504362659919
     },
     {
       "close": 22850,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01990095511350327,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01990095511350327
     },
     {
       "close": 23050,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22226868903161257,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22226868903161257
     },
     {
       "close": 23300,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004110878924111025,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004110878924111025
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02747754484083868,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02747754484083868
     },
     {
       "close": 23500,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.395930577263349,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.395930577263349
     },
     {
       "close": 23350,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2304904468798346,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2304904468798346
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5398320180726479,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5398320180726479
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.32782398357898246,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.32782398357898246
     },
     {
       "close": 22950,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13482359449297726,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13482359449297726
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0752696141034413,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0752696141034413
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01721275460980894,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01721275460980894
     },
     {
       "close": 22900,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.24882397431502998,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.24882397431502998
     },
     {
       "close": 22450,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03675804011820803,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03675804011820803
     },
     {
       "close": 22350,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01861061887172999,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01861061887172999
     },
     {
       "close": 22150,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007634489430491903,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007634489430491903
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030682706979858844,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030682706979858844
     },
     {
       "close": 22450,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07896692371929166,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07896692371929166
     },
     {
       "close": 22650,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0027047432760247585,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0027047432760247585
     },
     {
       "close": 23050,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01599686084352258,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01599686084352258
     },
     {
       "close": 22650,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03319307268100109,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03319307268100109
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03762653566555543,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03762653566555543
     },
     {
       "close": 23000,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04990954412089723,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04990954412089723
     },
     {
       "close": 22300,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011418648601077,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011418648601077
     },
     {
       "close": 22750,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01412339187710176,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01412339187710176
     },
     {
       "close": 23850,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06481044629752904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06481044629752904
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015922418368035658,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015922418368035658
     },
     {
       "close": 25000,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12861178348290206,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12861178348290206
     },
     {
       "close": 26550,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007485604479518063,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007485604479518063
     },
     {
       "close": 26450,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5135786383842608,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5135786383842608
     },
     {
       "close": 25900,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05382190977704313,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05382190977704313
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003192755059772345,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003192755059772345
     },
     {
       "close": 25450,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04247770365145305,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04247770365145305
     },
     {
       "close": 24850,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008345828640700248,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008345828640700248
     },
     {
       "close": 23700,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002059575155138119,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002059575155138119
     },
     {
       "close": 23000,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21872853575290127,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21872853575290127
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07024474700807419,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07024474700807419
     },
     {
       "close": 23600,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04495498380793444,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04495498380793444
     },
     {
       "close": 23500,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008151451065817735,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008151451065817735
     },
     {
       "close": 23200,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12407079247819994,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12407079247819994
     },
     {
       "close": 22800,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006658465862996729,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006658465862996729
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005558371503023357,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005558371503023357
     },
     {
       "close": 23550,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1116967987750408,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1116967987750408
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020430323828076923,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020430323828076923
     },
     {
       "close": 23150,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03055450049429804,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03055450049429804
     },
     {
       "close": 22800,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.035447025411021724,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.035447025411021724
     },
     {
       "close": 23000,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09051377880592945,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09051377880592945
     },
     {
       "close": 22750,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0062035396239099976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0062035396239099976
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14330176531232094,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14330176531232094
     },
     {
       "close": 18550,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1434754644217904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1434754644217904
     },
     {
       "close": 20200,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03769684244795975,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03769684244795975
     },
     {
       "close": 20300,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13166392497786578,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13166392497786578
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.132429028198148,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.132429028198148
     },
     {
       "close": 20300,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 20150,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05426029324379944,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05426029324379944
     },
     {
       "close": 20600,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09831783165280823,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09831783165280823
     },
     {
       "close": 20600,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21355478370656034,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21355478370656034
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10436421493957918,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10436421493957918
     },
     {
       "close": 20850,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07971961986032607,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07971961986032607
     },
     {
       "close": 21050,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11020381357221978,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11020381357221978
     },
     {
       "close": 20500,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.29567724124788086,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.29567724124788086
     },
     {
       "close": 20700,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.050182499864349264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.050182499864349264
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0013027433210210993,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0013027433210210993
     },
     {
       "close": 20350,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005587321354601604,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005587321354601604
     },
     {
       "close": 20550,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01306879014103706,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01306879014103706
     },
     {
       "close": 19770,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0053433154627278105,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0053433154627278105
     },
     {
       "close": 20450,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.025558583250509186,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.025558583250509186
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016811592380796093,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016811592380796093
     },
     {
       "close": 19060,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0001157994063129866,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0001157994063129866
     },
     {
       "close": 20150,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004983510164541031,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004983510164541031
     },
     {
       "close": 19160,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.044322222766295626,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.044322222766295626
     },
     {
       "close": 19120,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05608826958631158,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05608826958631158
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005037274174614918,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005037274174614918
     },
     {
       "close": 18870,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030116117027541727,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030116117027541727
     },
     {
       "close": 20000,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.022866247053732247,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.022866247053732247
     },
     {
       "close": 20150,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017068005351917704,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017068005351917704
     },
     {
       "close": 20200,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001480578123573186,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001480578123573186
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0035318818925460915,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0035318818925460915
     },
     {
       "close": 20400,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1050631470705397,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1050631470705397
     },
     {
       "close": 20600,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04123286003358845,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04123286003358845
     },
     {
       "close": 21050,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0005707256453997198,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0005707256453997198
     },
     {
       "close": 20750,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00578997031564933,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00578997031564933
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008188672303561196,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008188672303561196
     },
     {
       "close": 21100,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12213528811554002,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12213528811554002
     },
     {
       "close": 20900,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003407811100067891,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003407811100067891
     },
     {
       "close": 21050,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020881114374081047,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020881114374081047
     },
     {
       "close": 21000,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08269318318672025,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08269318318672025
     },
     {
       "close": 20900,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023304630520488555,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023304630520488555
     },
     {
       "close": 20800,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2548993074533792,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2548993074533792
     },
     {
       "close": 20350,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017477438967095763,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017477438967095763
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023263273589662486,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023263273589662486
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002282902581598879,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002282902581598879
     },
     {
       "close": 20050,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006207675316992603,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006207675316992603
     },
     {
       "close": 20050,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005686577988584163,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005686577988584163
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0162574095077268,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0162574095077268
     },
     {
       "close": 19720,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 2.0678465413033322e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 2.0678465413033322e-05
     },
     {
       "close": 19780,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004900796302888898,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004900796302888898
     },
     {
       "close": 20150,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026340229243121845,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026340229243121845
     },
     {
       "close": 19340,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20224779881871371,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20224779881871371
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02907805806380746,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02907805806380746
     },
     {
       "close": 19040,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07672951376160145,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07672951376160145
     },
     {
       "close": 18520,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2523806703660717,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2523806703660717
     },
     {
       "close": 19340,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004003350903963251,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004003350903963251
     },
     {
       "close": 20700,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03871835863936359,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03871835863936359
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00570312076091459,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00570312076091459
     },
     {
       "close": 19530,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09385955450975825,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09385955450975825
     },
     {
       "close": 19300,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015351692722635939,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015351692722635939
     },
     {
       "close": 20400,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03508722011283494,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03508722011283494
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001600513222968779,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001600513222968779
     },
     {
       "close": 19800,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007981887649430863,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007981887649430863
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03122448277368032,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03122448277368032
     },
     {
       "close": 19230,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005186159125588757,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005186159125588757
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05930997449766218,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05930997449766218
     },
     {
       "close": 18910,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008887604434521721,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008887604434521721
     },
     {
       "close": 19250,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06486007461452031,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06486007461452031
     },
     {
       "close": 19890,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.034375880902626596,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.034375880902626596
     },
     {
       "close": 19900,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007791645767630956,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007791645767630956
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004942153233714964,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004942153233714964
     },
     {
       "close": 19900,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2522648709597587,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2522648709597587
     },
     {
       "close": 19580,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019152394665551464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019152394665551464
     },
     {
       "close": 19130,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029127686380798736,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029127686380798736
     },
     {
       "close": 18920,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03071165683143709,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03071165683143709
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016654436043657038,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016654436043657038
     },
     {
       "close": 18560,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10578275766691327,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10578275766691327
     },
     {
       "close": 17990,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1062459552921652,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1062459552921652
     },
     {
       "close": 16870,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12358278069445235,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12358278069445235
     },
     {
       "close": 16550,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019884412341172844,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019884412341172844
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17762801789795624,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17762801789795624
     },
     {
       "close": 18500,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17874465503026005,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17874465503026005
     },
     {
       "close": 19360,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1735047318945974,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1735047318945974
     },
     {
       "close": 19300,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03169181609201487,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03169181609201487
     },
     {
       "close": 19390,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002663386345198692,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002663386345198692
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010963722361990268,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010963722361990268
     },
     {
       "close": 18080,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008833840424447835,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008833840424447835
     },
     {
       "close": 17110,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0037014453089329645,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0037014453089329645
     },
     {
       "close": 17130,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21104855369850067,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21104855369850067
     },
     {
       "close": 17680,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11409550076295268,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11409550076295268
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12004676310882366,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12004676310882366
     },
     {
       "close": 16430,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03827997517260728,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03827997517260728
     },
     {
       "close": 16940,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.33085544660853317,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.33085544660853317
     },
     {
       "close": 16560,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12655220832776393,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12655220832776393
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008478170819343663,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008478170819343663
     },
     {
       "close": 15810,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05557544364406836,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05557544364406836
     },
     {
       "close": 15890,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0011952153008733262,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0011952153008733262
     },
     {
       "close": 16870,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "한글과컴퓨터",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07040603903829586,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07040603903829586
     },
     {
       "close": 16440,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03380929095030948,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03380929095030948
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.043300706574891774,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.043300706574891774
     },
     {
       "close": 16290,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.022961367994632203,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.022961367994632203
     },
     {
       "close": 15170,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.033705898623244315,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.033705898623244315
     },
     {
       "close": 15840,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0003556696051041732,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0003556696051041732
     },
     {
       "close": 17050,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001654277233042666,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001654277233042666
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6193448532788437,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6193448532788437
     },
     {
       "close": 18570,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00021505604029554653,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00021505604029554653
     },
     {
       "close": 18610,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01277102023908938,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01277102023908938
     },
     {
       "close": 18650,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012407079247819995,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012407079247819995
     },
     {
       "close": 18480,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0022746311954336654,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0022746311954336654
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0012407079247819992,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0012407079247819992
     },
     {
       "close": 19100,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01838729144526923,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01838729144526923
     },
     {
       "close": 18680,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0014061356480862658,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0014061356480862658
     },
     {
       "close": 18310,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 18590,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005210973284084397,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005210973284084397
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005082766798523591,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005082766798523591
     },
     {
       "close": 17110,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01784137995836515,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01784137995836515
     },
     {
       "close": 17520,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01517799361316646,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01517799361316646
     },
     {
       "close": 17110,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0007444247548691996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0007444247548691996
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0002481415849563999,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0002481415849563999
     },
     {
       "close": 17670,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03660088378106898,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03660088378106898
     },
     {
       "close": 17680,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 17670,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006141504227670897,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006141504227670897
     },
     {
       "close": 18180,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01187771053324634,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01187771053324634
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008064601511082996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008064601511082996
     },
     {
       "close": 17990,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011704011423776861,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011704011423776861
     },
     {
       "close": 17450,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08969904726865595,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08969904726865595
     },
     {
       "close": 17240,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0024028376809944723,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0024028376809944723
     },
     {
       "close": 17410,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002220867185359779,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002220867185359779
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003478117882472205,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003478117882472205
     },
     {
       "close": 16860,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07380971444528114,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07380971444528114
     },
     {
       "close": 16700,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19443133889258712,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19443133889258712
     },
     {
       "close": 17500,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09615486417060495,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09615486417060495
     },
     {
       "close": 17080,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003722123774345998,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003722123774345998
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0057444776917406565,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0057444776917406565
     },
     {
       "close": 17600,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03846194566824198,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03846194566824198
     },
     {
       "close": 16860,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.027518901771664744,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.027518901771664744
     },
     {
       "close": 16960,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0023738878294162252,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0023738878294162252
     },
     {
       "close": 16980,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013726365341171519,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013726365341171519
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03583991625386935,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03583991625386935
     },
     {
       "close": 16500,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.222032954525904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.222032954525904
     },
     {
       "close": 17230,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014400483313636405,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014400483313636405
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002315988126259732,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002315988126259732
     },
     {
       "close": 17480,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00041770500134327313,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00041770500134327313
     },
     {
       "close": 17010,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08961633340700381,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08961633340700381
     },
     {
       "close": 17420,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.041815992758235984,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.041815992758235984
     },
     {
       "close": 17180,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08051367293218654,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08051367293218654
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06730013353325826,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06730013353325826
     },
     {
       "close": 17530,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04787064743117214,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04787064743117214
     },
     {
       "close": 17520,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05973595088517066,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05973595088517066
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14566738175557195,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14566738175557195
     },
     {
       "close": 17000,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03181175119141046,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03181175119141046
     },
     {
       "close": 16920,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05249021660444379,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05249021660444379
     },
     {
       "close": 16020,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010827244490264247,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010827244490264247
     },
     {
       "close": 16360,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0015798347575557458,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0015798347575557458
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011451734145737854,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011451734145737854
     },
     {
       "close": 16300,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12636610213904664,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12636610213904664
     },
     {
       "close": 16370,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007427704776361569,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007427704776361569
     },
     {
       "close": 16190,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21424130875827302,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21424130875827302
     },
     {
       "close": 15950,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04599304277166871,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04599304277166871
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018023350453999845,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018023350453999845
     },
     {
       "close": 16070,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06811486507053177,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06811486507053177
     },
     {
       "close": 16100,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05959947301344465,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05959947301344465
     },
     {
       "close": 15680,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011100200233716287,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011100200233716287
     },
     {
       "close": 15190,
@@ -9255,15 +9228,15 @@
       "short_value": 764756200,
       "short_volume_ratio_pct": 1.2021146041627753,
       "short_value_ratio_pct": 1.190916406721927,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 665727,
+      "balance_value": 13148108250,
+      "balance_ratio_pct": 2.75,
       "lending_quantity": 2020697,
       "lending_change": -52667,
       "return_pct": 4.111755403268319,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "한컴",
       "lending_published_at": null,
@@ -9298,6 +9271,28 @@
       "lending_updated_at": "2026-12-10T19:00:32+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.17706556363872172
+    },
+    {
+      "close": null,
+      "market_cap": null,
+      "listed_shares": null,
+      "volume": null,
+      "trading_value": null,
+      "short_volume": null,
+      "short_value": null,
+      "short_volume_ratio_pct": null,
+      "short_value_ratio_pct": null,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": null,
+      "date": "2026-12-11",
+      "session_status": "no_observation",
+      "balance_status": "unavailable",
+      "lending_status": "unavailable",
+      "lending_published_at": null
     }
   ]
 }

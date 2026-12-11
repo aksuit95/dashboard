@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "041510",
   "rows": [
-    {
-      "close": 103800,
-      "market_cap": 2376468822000,
-      "listed_shares": 22894690,
-      "volume": 105851,
-      "trading_value": 10988316800,
-      "short_volume": 12305,
-      "short_value": 1279097000,
-      "short_volume_ratio_pct": 11.624831130551435,
-      "short_value_ratio_pct": 11.640518045493556,
-      "balance_quantity": 209244,
-      "balance_value": 21719527200,
-      "balance_ratio_pct": 0.91,
-      "lending_quantity": 1485313,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "에스엠",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 102200,
       "market_cap": 2339837318000,
@@ -63,18 +36,18 @@
       "balance_value": 21723223200,
       "balance_ratio_pct": 0.93,
       "lending_quantity": 1477330,
-      "lending_change": -7983,
-      "return_pct": -1.5414258188824732,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03486834720190577,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 103800,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010024158440232212,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010024158440232212
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08850960637597625,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08850960637597625
     },
     {
       "close": 111700,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12927451736625392,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12927451736625392
     },
     {
       "close": 118200,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04864446734155387,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04864446734155387
     },
     {
       "close": 118400,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.25020648892821873,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.25020648892821873
     },
     {
       "close": 117100,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5744345086131326,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5744345086131326
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21119307577433893,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21119307577433893
     },
     {
       "close": 127700,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22641057817336685,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22641057817336685
     },
     {
       "close": 128900,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009631054187674086,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009631054187674086
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1424347741768943,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1424347741768943
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.39627529352876145,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.39627529352876145
     },
     {
       "close": 135000,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14215086555004677,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14215086555004677
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3162523711830123,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3162523711830123
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.0081813730607403,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.0081813730607403
     },
     {
       "close": 117100,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7020798272437845,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7020798272437845
     },
     {
       "close": 115500,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2874989790208996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2874989790208996
     },
     {
       "close": 117900,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.109911949015252,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.109911949015252
     },
     {
       "close": 114400,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.51190472550622,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.51190472550622
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07562015471709815,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07562015471709815
     },
     {
       "close": 113900,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5335997124224001,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5335997124224001
     },
     {
       "close": 112700,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0270149978008001,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0270149978008001
     },
     {
       "close": 112900,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03914008007970407,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03914008007970407
     },
     {
       "close": 112300,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04772722408558491,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04772722408558491
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05424838685302137,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05424838685302137
     },
     {
       "close": 113400,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08852707767608996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08852707767608996
     },
     {
       "close": 108800,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1615920547515603,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1615920547515603
     },
     {
       "close": 108100,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13483039080240877,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13483039080240877
     },
     {
       "close": 109300,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.045285609894696106,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.045285609894696106
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10837884243027532,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10837884243027532
     },
     {
       "close": 114100,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011849909302113285,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011849909302113285
     },
     {
       "close": 118100,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6137493016939736,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6137493016939736
     },
     {
       "close": 119300,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011561632850237325,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011561632850237325
     },
     {
       "close": 116000,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019834293454071665,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019834293454071665
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06939163622656608,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06939163622656608
     },
     {
       "close": 108700,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10792022080229084,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10792022080229084
     },
     {
       "close": 108400,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1191542667753964,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1191542667753964
     },
     {
       "close": 106200,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024656372285451342,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024656372285451342
     },
     {
       "close": 105400,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1880130283484948,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1880130283484948
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14801248673819126,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14801248673819126
     },
     {
       "close": 114400,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22698713107711876,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22698713107711876
     },
     {
       "close": 120200,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15797986345305395,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15797986345305395
     },
     {
       "close": 120400,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23926508723201753,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23926508723201753
     },
     {
       "close": 116600,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02551246599102237,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02551246599102237
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029146496414670823,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029146496414670823
     },
     {
       "close": 114700,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0003275868771317716,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0003275868771317716
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005599551686439083,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005599551686439083
     },
     {
       "close": 114800,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.331766885683973,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.331766885683973
     },
     {
       "close": 114000,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.053724247849610544,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.053724247849610544
     },
     {
       "close": 114300,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.46526508985271253,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.46526508985271253
     },
     {
       "close": 115500,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.031225581128200466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.031225581128200466
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03185018010726505,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03185018010726505
     },
     {
       "close": 95900,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1337821127955871,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1337821127955871
     },
     {
       "close": 98600,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012221174429529294,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012221174429529294
     },
     {
       "close": 104700,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006857485294625086,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006857485294625086
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21405400116795642,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21405400116795642
     },
     {
       "close": 103100,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6031835329502169,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6031835329502169
     },
     {
       "close": 98700,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009120018659348523,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009120018659348523
     },
     {
       "close": 99000,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00901082303363793,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00901082303363793
     },
     {
       "close": 101700,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10660113764370689,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10660113764370689
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16504700434904337,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16504700434904337
     },
     {
       "close": 99500,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.25340373684902484,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.25340373684902484
     },
     {
       "close": 99700,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.30976615101580324,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.30976615101580324
     },
     {
       "close": 97100,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.053732983499667396,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.053732983499667396
     },
     {
       "close": 98200,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09193398119826038,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09193398119826038
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1762941537972342,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1762941537972342
     },
     {
       "close": 93300,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09959514629811542,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09959514629811542
     },
     {
       "close": 93400,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.346150133502572,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.346150133502572
     },
     {
       "close": 91800,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04017525461144047,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04017525461144047
     },
     {
       "close": 91000,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04050720931360066,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04050720931360066
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09461145794068405,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09461145794068405
     },
     {
       "close": 88800,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14048672421421737,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14048672421421737
     },
     {
       "close": 90000,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01383290186501761,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01383290186501761
     },
     {
       "close": 85400,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06070403224503149,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06070403224503149
     },
     {
       "close": 85000,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1589145780091366,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1589145780091366
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.035379382730231335,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.035379382730231335
     },
     {
       "close": 83000,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013946465315756624,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013946465315756624
     },
     {
       "close": 87000,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005660701236837013,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005660701236837013
     },
     {
       "close": 84800,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010050365390402754,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010050365390402754
     },
     {
       "close": 85600,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05477689368146064,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05477689368146064
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11726299853808897,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11726299853808897
     },
     {
       "close": 88000,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0330993780653942,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0330993780653942
     },
     {
       "close": 90900,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017169920186733256,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017169920186733256
     },
     {
       "close": 97000,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.041018244841926225,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.041018244841926225
     },
     {
       "close": 94700,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019484867451797776,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019484867451797776
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08213258183447777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08213258183447777
     },
     {
       "close": 92200,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14008051648657396,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14008051648657396
     },
     {
       "close": 92700,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009622318537617238,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009622318537617238
     },
     {
       "close": 92700,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01799543911710532,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01799543911710532
     },
     {
       "close": 93200,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06913393454988909,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06913393454988909
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006184840240247848,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006184840240247848
     },
     {
       "close": 96100,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14972467414933333,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14972467414933333
     },
     {
       "close": 97500,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12232530774603195,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12232530774603195
     },
     {
       "close": 96600,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23409795022339241,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23409795022339241
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.031714777531383916,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.031714777531383916
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13456832130070334,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13456832130070334
     },
     {
       "close": 92300,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.031042132477006677,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.031042132477006677
     },
     {
       "close": 92200,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04757871803461851,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04757871803461851
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10573194046305061,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10573194046305061
     },
     {
       "close": 87500,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08285327296416767,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08285327296416767
     },
     {
       "close": 85100,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03286788333888775,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03286788333888775
     },
     {
       "close": 93500,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13164624635668795,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13164624635668795
     },
     {
       "close": 91700,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03590352173364217,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03590352173364217
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.042485834051476566,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.042485834051476566
     },
     {
       "close": 90500,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13515360985451214,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13515360985451214
     },
     {
       "close": 84400,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2688396304994739,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2688396304994739
     },
     {
       "close": 84800,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008163464978123747,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008163464978123747
     },
     {
       "close": 88200,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00953932986207719,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00953932986207719
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05420907642776557,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05420907642776557
     },
     {
       "close": 83600,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015331065849766911,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015331065849766911
     },
     {
       "close": 81200,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.053606316573843106,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.053606316573843106
     },
     {
       "close": 79700,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024057980256557306,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024057980256557306
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011089907747167574,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011089907747167574
     },
     {
       "close": 78300,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06538634067550161,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06538634067550161
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02432878540831957,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02432878540831957
     },
     {
       "close": 74400,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0040315025012350025,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0040315025012350025
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005071044857999824,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005071044857999824
     },
     {
       "close": 73300,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1418407499730287,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1418407499730287
     },
     {
       "close": 73300,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019157280574666,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019157280574666
     },
     {
       "close": 88800,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06356932546367738,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06356932546367738
     },
     {
       "close": 83600,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001166209282589107,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001166209282589107
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.63179715471142,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.63179715471142
     },
     {
       "close": 82800,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19127579364472724,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19127579364472724
     },
     {
       "close": 82200,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.048539639540871704,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.048539639540871704
     },
     {
       "close": 79300,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05452355982981206,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05452355982981206
     },
     {
       "close": 76400,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11749449326459542,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11749449326459542
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009735881988356251,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009735881988356251
     },
     {
       "close": 70600,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.037816629096091715,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.037816629096091715
     },
     {
       "close": 70600,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0270149978008001,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0270149978008001
     },
     {
       "close": 68500,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004354721553338351,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004354721553338351
     },
     {
       "close": 66500,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022280275469988894,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022280275469988894
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00893657000815473,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00893657000815473
     },
     {
       "close": 70800,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010731746094836837,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010731746094836837
     },
     {
       "close": 73400,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02017498380628871,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02017498380628871
     },
     {
       "close": 78600,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05272838374312996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05272838374312996
     },
     {
       "close": 75800,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07285968929913443,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07285968929913443
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0663822047819822,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0663822047819822
     },
     {
       "close": 81900,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06427691311828201,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06427691311828201
     },
     {
       "close": 78800,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0019174751874779699,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0019174751874779699
     },
     {
       "close": 74600,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1171406994372931,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1171406994372931
     },
     {
       "close": 77500,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07032198295762031,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07032198295762031
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027067411701141183,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027067411701141183
     },
     {
       "close": 72300,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012684163882542197,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012684163882542197
     },
     {
       "close": 71000,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.032889722464029866,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.032889722464029866
     },
     {
       "close": 69100,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03887801057799865,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03887801057799865
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17463874811146166,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17463874811146166
     },
     {
       "close": 67100,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0009827606313953148,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0009827606313953148
     },
     {
       "close": 67000,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09940732982189321,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09940732982189321
     },
     {
       "close": 71500,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05054883905394657,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05054883905394657
     },
     {
       "close": 69800,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6216900075956477,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6216900075956477
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005394263910103172,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005394263910103172
     },
     {
       "close": 70100,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03005500402058294,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03005500402058294
     },
     {
       "close": 66700,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06948336055216296,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06948336055216296
     },
     {
       "close": 66600,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.33722666696950254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.33722666696950254
     },
     {
       "close": 68400,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025018901762810502,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025018901762810502
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003948513825694953,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003948513825694953
     },
     {
       "close": 76700,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03767685869518216,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03767685869518216
     },
     {
       "close": 73700,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03541432533045872,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03541432533045872
     },
     {
       "close": 73700,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0020354064632454073,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0020354064632454073
     },
     {
       "close": 75600,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007254957372211635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007254957372211635
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029198910315011907,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029198910315011907
     },
     {
       "close": 76300,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.042424684501078634,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.042424684501078634
     },
     {
       "close": 75500,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003952881650723377,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003952881650723377
     },
     {
       "close": 71900,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08072177435029694,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08072177435029694
     },
     {
       "close": 73400,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017536817489120837,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017536817489120837
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10698113842117975,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10698113842117975
     },
     {
       "close": 72800,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11465103917109164,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11465103917109164
     },
     {
       "close": 74700,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0950788152187254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0950788152187254
     },
     {
       "close": 71300,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004463917179048941,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004463917179048941
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015837733553064053,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015837733553064053
     },
     {
       "close": 72100,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.8823006557415716,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.8823006557415716
     },
     {
       "close": 77000,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018327393819265514,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018327393819265514
     },
     {
       "close": 74600,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03494696805241739,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03494696805241739
     },
     {
       "close": 75800,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1567088263697827,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1567088263697827
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005564609086211694,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005564609086211694
     },
     {
       "close": 73900,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00955243333716246,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00955243333716246
     },
     {
       "close": 74300,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.056148390740385655,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.056148390740385655
     },
     {
       "close": 75300,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017191759311875374,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017191759311875374
     },
     {
       "close": 79000,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.044136871912220696,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.044136871912220696
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04610676100003975,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04610676100003975
     },
     {
       "close": 82700,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07384681775555817,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07384681775555817
     },
     {
       "close": 80200,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20709168807264916,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20709168807264916
     },
     {
       "close": 80900,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030391326547771554,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030391326547771554
     },
     {
       "close": 84000,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014798191196299229,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014798191196299229
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023062116150076722,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023062116150076722
     },
     {
       "close": 87500,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1252386470399905,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1252386470399905
     },
     {
       "close": 87000,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08342545804289117,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08342545804289117
     },
     {
       "close": 81700,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11093838789693156,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11093838789693156
     },
     {
       "close": 80700,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11458115397063687,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11458115397063687
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029399830266319395,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029399830266319395
     },
     {
       "close": 81600,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08430339087360432,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08430339087360432
     },
     {
       "close": 82600,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03924490788038624,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03924490788038624
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05436631812878881,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05436631812878881
     },
     {
       "close": 83800,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13617568091116325,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13617568091116325
     },
     {
       "close": 81500,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05315206277088705,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05315206277088705
     },
     {
       "close": 77700,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002004831688046442,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002004831688046442
     },
     {
       "close": 79200,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15058513567993276,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15058513567993276
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002952649719214368,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002952649719214368
     },
     {
       "close": 79000,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10827838245462157,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10827838245462157
     },
     {
       "close": 77500,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03879502190245861,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03879502190245861
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.061726103301682614,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.061726103301682614
     },
     {
       "close": 78100,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03782536474614856,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03782536474614856
     },
     {
       "close": 79500,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011303931173560332,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011303931173560332
     },
     {
       "close": 78600,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13127934905430036,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13127934905430036
     },
     {
       "close": 84700,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021017974036774467,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021017974036774467
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005914035088485583,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005914035088485583
     },
     {
       "close": 85700,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.033431332767554396,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.033431332767554396
     },
     {
       "close": 85900,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0837443092699661,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0837443092699661
     },
     {
       "close": 85100,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19446430591547648,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19446430591547648
     },
     {
       "close": 82900,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04392721631085636,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04392721631085636
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.055169997934018764,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.055169997934018764
     },
     {
       "close": 79500,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03513915235366803,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03513915235366803
     },
     {
       "close": 80300,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01981682215395797,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01981682215395797
     },
     {
       "close": 78800,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004367825028423621,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004367825028423621
     },
     {
       "close": 76400,
@@ -9255,15 +9228,15 @@
       "short_value": 1159613200,
       "short_volume_ratio_pct": 11.645383408806927,
       "short_value_ratio_pct": 11.652917248397303,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 662082,
+      "balance_value": 58395632400,
+      "balance_ratio_pct": 2.89,
       "lending_quantity": 2758579,
       "lending_change": -22807,
       "return_pct": 0.0,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "에스엠",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:28+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.08101441862720132
+    },
+    {
+      "close": 88700,
+      "market_cap": 2030759003000,
+      "listed_shares": 22894690,
+      "volume": 91916,
+      "trading_value": 8069479200,
+      "short_volume": 10109,
+      "short_value": 887865700,
+      "short_volume_ratio_pct": 10.998085208233604,
+      "short_value_ratio_pct": 11.002763350576577,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": 0.11286681715576208,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "에스엠",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

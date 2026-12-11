@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "277810",
   "rows": [
-    {
-      "close": 471500,
-      "market_cap": 9147033047000,
-      "listed_shares": 19399858,
-      "volume": 424541,
-      "trading_value": 198010106250,
-      "short_volume": 6442,
-      "short_value": 3005212000,
-      "short_volume_ratio_pct": 1.5174035016641503,
-      "short_value_ratio_pct": 1.5177063721210946,
-      "balance_quantity": 230563,
-      "balance_value": 108710454500,
-      "balance_ratio_pct": 1.19,
-      "lending_quantity": 883784,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "레인보우로보틱스",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 470000,
       "market_cap": 9117933260000,
@@ -63,18 +36,18 @@
       "balance_value": 97263210000,
       "balance_ratio_pct": 1.07,
       "lending_quantity": 879045,
-      "lending_change": -4739,
-      "return_pct": -0.31813361611877156,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024428013854534397,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 479000,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028386805717856282,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028386805717856282
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020670254390521826,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020670254390521826
     },
     {
       "close": 460000,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006814482868895226,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006814482868895226
     },
     {
       "close": 447000,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.8429133862732398,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.8429133862732398
     },
     {
       "close": 434500,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07593870016986723,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07593870016986723
     },
     {
       "close": 450500,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09223778854463781,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09223778854463781
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2838010463787931,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2838010463787931
     },
     {
       "close": 502000,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20869224919068996,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20869224919068996
     },
     {
       "close": 482500,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02319089139724631,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02319089139724631
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.046567351163085836,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.046567351163085836
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04428382929400823,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04428382929400823
     },
     {
       "close": 470500,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0021237268850112204,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0021237268850112204
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04512919630648843,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04512919630648843
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04576322156584857,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04576322156584857
     },
     {
       "close": 460000,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22615629454607347,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22615629454607347
     },
     {
       "close": 466000,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02218057472379437,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02218057472379437
     },
     {
       "close": 447000,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04871685143262389,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04871685143262389
     },
     {
       "close": 445000,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.511101679197858,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.511101679197858
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11124308229472607,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11124308229472607
     },
     {
       "close": 453500,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.205589133693659,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.205589133693659
     },
     {
       "close": 459000,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12409884649671146,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12409884649671146
     },
     {
       "close": 519000,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12096995761515367,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12096995761515367
     },
     {
       "close": 493000,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003572191095419358,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003572191095419358
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18318690786293385,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18318690786293385
     },
     {
       "close": 523000,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11296474438111867,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11296474438111867
     },
     {
       "close": 514000,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4031472807687561,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4031472807687561
     },
     {
       "close": 501000,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1609547863700858,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1609547863700858
     },
     {
       "close": 539000,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04787663909704906,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04787663909704906
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11564002169500416,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11564002169500416
     },
     {
       "close": 650000,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03210332776662592,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03210332776662592
     },
     {
       "close": 695000,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0498714990594261,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0498714990594261
     },
     {
       "close": 760000,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.051912751113951446,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.051912751113951446
     },
     {
       "close": 728000,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05116016828576787,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05116016828576787
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05834063321494415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05834063321494415
     },
     {
       "close": 756000,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009912443689020816,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009912443689020816
     },
     {
       "close": 757000,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06117055083599065,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06117055083599065
     },
     {
       "close": 711000,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04201061677874137,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04201061677874137
     },
     {
       "close": 658000,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08349545651313531,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08349545651313531
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15115059089607769,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15115059089607769
     },
     {
       "close": 668000,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.058917957028345264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.058917957028345264
     },
     {
       "close": 671000,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.022015625062822626,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.022015625062822626
     },
     {
       "close": 675000,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01056708765600243,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01056708765600243
     },
     {
       "close": 670000,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3602294408546702,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3602294408546702
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023263056873921446,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023263056873921446
     },
     {
       "close": 712000,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10774305667598186,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10774305667598186
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04859313918689508,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04859313918689508
     },
     {
       "close": 729000,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15444442943860723,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15444442943860723
     },
     {
       "close": 788000,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.055082877410752185,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.055082877410752185
     },
     {
       "close": 880000,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05042820416520574,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05042820416520574
     },
     {
       "close": 860000,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0013608347030168984,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0013608347030168984
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10431004185700742,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10431004185700742
     },
     {
       "close": 704000,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04658281519380193,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04658281519380193
     },
     {
       "close": 837000,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06251076683138608,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06251076683138608
     },
     {
       "close": 832000,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3034145920037147,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3034145920037147
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06134065517386777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06134065517386777
     },
     {
       "close": 766000,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011690807221372444,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011690807221372444
     },
     {
       "close": 748000,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06609842195752154,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06609842195752154
     },
     {
       "close": 760000,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08572743161315922,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08572743161315922
     },
     {
       "close": 751000,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14708870549464845,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14708870549464845
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20741904399506428,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20741904399506428
     },
     {
       "close": 721000,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05699010786573799,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05699010786573799
     },
     {
       "close": 740000,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.046721991470246846,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.046721991470246846
     },
     {
       "close": 718000,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08340267232883869,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08340267232883869
     },
     {
       "close": 659000,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011582559006359737,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011582559006359737
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1332896354189809,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1332896354189809
     },
     {
       "close": 602000,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01417020681285399,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01417020681285399
     },
     {
       "close": 605000,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003675284633526699,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003675284633526699
     },
     {
       "close": 558000,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009757803381859805,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009757803381859805
     },
     {
       "close": 567000,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011546476268022167,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011546476268022167
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19446534093187692,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19446534093187692
     },
     {
       "close": 521000,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.36640989846420524,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.36640989846420524
     },
     {
       "close": 561000,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12521225670827074,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12521225670827074
     },
     {
       "close": 543000,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09473265216683545,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09473265216683545
     },
     {
       "close": 540000,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13787214318785218,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13787214318785218
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028634230209313907,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028634230209313907
     },
     {
       "close": 545000,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04310340828267918,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04310340828267918
     },
     {
       "close": 606000,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0049536445060577245,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0049536445060577245
     },
     {
       "close": 579000,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03683532116575286,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03683532116575286
     },
     {
       "close": 589000,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18238793294260194,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18238793294260194
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13261437274437782,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13261437274437782
     },
     {
       "close": 603000,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03136105429225307,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03136105429225307
     },
     {
       "close": 611000,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05829424112279585,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05829424112279585
     },
     {
       "close": 616000,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10359354176716139,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10359354176716139
     },
     {
       "close": 615000,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14219176243454978,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14219176243454978
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0005360863981581721,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:06+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0005360863981581721
     },
     {
       "close": 601000,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.15848270641981,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.15848270641981
     },
     {
       "close": 596000,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11242350330605512,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11242350330605512
     },
     {
       "close": 600000,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.45413219003974153,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.45413219003974153
     },
     {
       "close": 612000,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.053943693814666065,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.053943693814666065
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0035000256187442194,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0035000256187442194
     },
     {
       "close": 668000,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.41271951578202276,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.41271951578202276
     },
     {
       "close": 664000,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11367093511715394,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11367093511715394
     },
     {
       "close": 664000,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005324781243244152,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005324781243244152
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0070825260679743115,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0070825260679743115
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010933069716283491,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010933069716283491
     },
     {
       "close": 697000,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2237593697850778,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2237593697850778
     },
     {
       "close": 784000,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3266003287240556,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3266003287240556
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02365996699563471,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02365996699563471
     },
     {
       "close": 855000,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.29036295007932533,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.29036295007932533
     },
     {
       "close": 878000,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03530953680176422,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03530953680176422
     },
     {
       "close": 841000,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3140383811056761,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3140383811056761
     },
     {
       "close": 810000,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05427359313660956,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05427359313660956
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5007150052335435,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5007150052335435
     },
     {
       "close": 666000,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.28335774416493154,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.28335774416493154
     },
     {
       "close": 638000,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.30330634378870197,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.30330634378870197
     },
     {
       "close": 743000,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07746448453385588,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07746448453385588
     },
     {
       "close": 754000,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13769688417306972,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13769688417306972
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0783974810537273,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0783974810537273
     },
     {
       "close": 732000,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1244081271110335,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1244081271110335
     },
     {
       "close": 700000,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02136613577274638,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02136613577274638
     },
     {
       "close": 702000,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.8131193537602182,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.8131193537602182
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08596970142771149,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08596970142771149
     },
     {
       "close": 763000,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028783715839569547,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028783715839569547
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.486720057435472,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.486720057435472
     },
     {
       "close": 668000,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1540423646399886,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1540423646399886
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.9528884180492456,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.9528884180492456
     },
     {
       "close": 623000,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0225671754916969,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0225671754916969
     },
     {
       "close": 598000,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020185714761417325,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020185714761417325
     },
     {
       "close": 605000,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08522227327643327,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08522227327643327
     },
     {
       "close": 624000,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.051165322962673225,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.051165322962673225
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15653722826218625,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15653722826218625
     },
     {
       "close": 616000,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18771271418584612,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18771271418584612
     },
     {
       "close": 625000,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10907296331756655,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10907296331756655
     },
     {
       "close": 615000,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013252674323698657,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013252674323698657
     },
     {
       "close": 590000,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012855764201985396,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012855764201985396
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02176304589445964,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02176304589445964
     },
     {
       "close": 503000,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1956096792048684,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1956096792048684
     },
     {
       "close": 515000,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004726838722221575,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004726838722221575
     },
     {
       "close": 516000,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06348500076650046,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06348500076650046
     },
     {
       "close": 480000,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04531991935198701,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04531991935198701
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015237224932264967,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015237224932264967
     },
     {
       "close": 519000,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.34509530946051253,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.34509530946051253
     },
     {
       "close": 519000,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07710365715048018,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07710365715048018
     },
     {
       "close": 485000,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11518125545042648,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11518125545042648
     },
     {
       "close": 492500,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11077400669633768,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11077400669633768
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1945478157623628,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1945478157623628
     },
     {
       "close": 459500,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03569613756966675,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03569613756966675
     },
     {
       "close": 428500,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09997495857959372,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09997495857959372
     },
     {
       "close": 431000,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029536298667753137,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:06+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029536298667753137
     },
     {
       "close": 453500,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08368617955863389,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08368617955863389
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05843341739924075,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05843341739924075
     },
     {
       "close": 400500,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06523759091432525,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06523759091432525
     },
     {
       "close": 430000,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07068608440329821,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07068608440329821
     },
     {
       "close": 397000,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01187637558996566,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01187637558996566
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06362933171985073,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06362933171985073
     },
     {
       "close": 411500,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05832516918422805,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05832516918422805
     },
     {
       "close": 478500,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.34026022252327826,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.34026022252327826
     },
     {
       "close": 508000,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2534863914983295,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2534863914983295
     },
     {
       "close": 418500,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3153270503320179,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3153270503320179
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4756632754734596,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4756632754734596
     },
     {
       "close": 400500,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2958062888913929,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2958062888913929
     },
     {
       "close": 410500,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.38144609099716087,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.38144609099716087
     },
     {
       "close": 373000,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16610946327545284,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16610946327545284
     },
     {
       "close": 433000,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3391107295733814,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3391107295733814
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.043618875973215884,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.043618875973215884
     },
     {
       "close": 467000,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07493869285022602,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07493869285022602
     },
     {
       "close": 484000,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01123204097679478,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01123204097679478
     },
     {
       "close": 489500,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014500106134797481,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014500106134797481
     },
     {
       "close": 465000,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06957267419173893,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06957267419173893
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14486188507152992,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14486188507152992
     },
     {
       "close": 480000,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13379479375570688,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13379479375570688
     },
     {
       "close": 490000,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08843363698847694,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08843363698847694
     },
     {
       "close": 497000,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23374913362767913,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23374913362767913
     },
     {
       "close": 501000,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04697457063860983,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04697457063860983
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05976847871773082,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05976847871773082
     },
     {
       "close": 462500,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0004278381831454643,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0004278381831454643
     },
     {
       "close": 471500,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13506284427442716,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13506284427442716
     },
     {
       "close": 454000,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08179956781126956,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08179956781126956
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08919652917047124,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08919652917047124
     },
     {
       "close": 454500,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02702081633793402,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02702081633793402
     },
     {
       "close": 450500,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008958828461527913,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008958828461527913
     },
     {
       "close": 471000,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1493206805946724,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1493206805946724
     },
     {
       "close": 456000,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.054778751473335524,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.054778751473335524
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13533088747350625,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13533088747350625
     },
     {
       "close": 449500,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22521298867239134,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22521298867239134
     },
     {
       "close": 436500,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06736131779933648,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06736131779933648
     },
     {
       "close": 436500,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21346548000505983,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21346548000505983
     },
     {
       "close": 459000,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007726860681145193,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007726860681145193
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012840300171269295,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012840300171269295
     },
     {
       "close": 433000,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06144374871197511,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06144374871197511
     },
     {
       "close": 445500,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3171775793410447,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3171775793410447
     },
     {
       "close": 449000,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.050691092687379466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.050691092687379466
     },
     {
       "close": 436000,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09577905157862496,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09577905157862496
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03579923110777409,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03579923110777409
     },
     {
       "close": 433500,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10986678356099307,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10986678356099307
     },
     {
       "close": 423500,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08798518009770999,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08798518009770999
     },
     {
       "close": 428500,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024958945575787202,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024958945575787202
     },
     {
       "close": 436000,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02378367924136352,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02378367924136352
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.027958967534710822,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.027958967534710822
     },
     {
       "close": 438000,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.25641940265748336,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.25641940265748336
     },
     {
       "close": 433000,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06925823890051154,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06925823890051154
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0429126852371806,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0429126852371806
     },
     {
       "close": 416500,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0028092989134250366,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0028092989134250366
     },
     {
       "close": 418000,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2180995345429848,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2180995345429848
     },
     {
       "close": 439000,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12724319940898537,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12724319940898537
     },
     {
       "close": 449500,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05951589954936783,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05951589954936783
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10039248740892845,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10039248740892845
     },
     {
       "close": 447000,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02381976197970109,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02381976197970109
     },
     {
       "close": 429000,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010572242332907798,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010572242332907798
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01592795163758415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01592795163758415
     },
     {
       "close": 383500,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00021649643002541566,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00021649643002541566
     },
     {
       "close": 381500,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029062068392459367,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029062068392459367
     },
     {
       "close": 345500,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019582617563489384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019582617563489384
     },
     {
       "close": 352500,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04651064971712679,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04651064971712679
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.025335236989878995,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.025335236989878995
     },
     {
       "close": 371500,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030716719679082186,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030716719679082186
     },
     {
       "close": 374000,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.052794200864769214,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.052794200864769214
     },
     {
       "close": 365000,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11735652910449137,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11735652910449137
     },
     {
       "close": 352500,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02381976197970109,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02381976197970109
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.000917532489155333,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.000917532489155333
     },
     {
       "close": 351500,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01044337541027362,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01044337541027362
     },
     {
       "close": 404500,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07483559931211868,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07483559931211868
     },
     {
       "close": 378000,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15007841809976133,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15007841809976133
     },
     {
       "close": 363000,
@@ -9255,15 +9228,15 @@
       "short_value": 9000541000,
       "short_volume_ratio_pct": 5.6637938481370975,
       "short_value_ratio_pct": 5.634702066587138,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 698547,
+      "balance_value": 369531363000,
+      "balance_ratio_pct": 3.6,
       "lending_quantity": 1783521,
       "lending_change": 45179,
       "return_pct": 1.9267822736030809,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "레인보우로보틱스",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:32+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.036149749137339045
+    },
+    {
+      "close": 551000,
+      "market_cap": 10689321758000,
+      "listed_shares": 19399858,
+      "volume": 399904,
+      "trading_value": 219693927500,
+      "short_volume": 22762,
+      "short_value": 12468546500,
+      "short_volume_ratio_pct": 5.691866047851484,
+      "short_value_ratio_pct": 5.67541699576562,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": 0.18181818181817277,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "레인보우로보틱스",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

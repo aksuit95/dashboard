@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "098460",
   "rows": [
-    {
-      "close": 26950,
-      "market_cap": 1850245647250,
-      "listed_shares": 68654755,
-      "volume": 4759614,
-      "trading_value": 128648150050,
-      "short_volume": 183682,
-      "short_value": 4980150025,
-      "short_volume_ratio_pct": 3.859178496407482,
-      "short_value_ratio_pct": 3.871140022662145,
-      "balance_quantity": 747431,
-      "balance_value": 20143265450,
-      "balance_ratio_pct": 1.09,
-      "lending_quantity": 6950802,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "고영",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 27250,
       "market_cap": 1870842073750,
@@ -63,18 +36,18 @@
       "balance_value": 22807514250,
       "balance_ratio_pct": 1.22,
       "lending_quantity": 6954343,
-      "lending_change": 3541,
-      "return_pct": 1.113172541743964,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005157690825639098,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 26550,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0223116374095283,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0223116374095283
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4848185679200224,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4848185679200224
     },
     {
       "close": 24650,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05341800433196506,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05341800433196506
     },
     {
       "close": 24450,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.42618024053832837,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.42618024053832837
     },
     {
       "close": 23900,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0024135254724891235,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0024135254724891235
     },
     {
       "close": 23700,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005036796067512003,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005036796067512003
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17309507549768405,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17309507549768405
     },
     {
       "close": 23650,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.8990637283608396,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.8990637283608396
     },
     {
       "close": 23200,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1788120866500798,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1788120866500798
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00040783773826008114,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00040783773826008114
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028959392543167622,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028959392543167622
     },
     {
       "close": 22900,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.042922008825171686,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.042922008825171686
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06409024400422084,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06409024400422084
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1046642727076952,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1046642727076952
     },
     {
       "close": 25800,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.054117154740410914,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.054117154740410914
     },
     {
       "close": 26200,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.27657661876442496,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.27657661876442496
     },
     {
       "close": 26650,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6431965273199213,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6431965273199213
     },
     {
       "close": 25550,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009920652983176475,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009920652983176475
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.046123535070513325,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.046123535070513325
     },
     {
       "close": 29750,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2856131377935876,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2856131377935876
     },
     {
       "close": 28100,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08541433146181936,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08541433146181936
     },
     {
       "close": 28300,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18310603540861808,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18310603540861808
     },
     {
       "close": 28400,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04705136592505501,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04705136592505501
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13176946010513035,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13176946010513035
     },
     {
       "close": 29900,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.38716619118369877,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.38716619118369877
     },
     {
       "close": 29050,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.622603634664489,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.622603634664489
     },
     {
       "close": 29050,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5825321203170851,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5825321203170851
     },
     {
       "close": 28900,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2507124233419812,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2507124233419812
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.825326665283417,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.825326665283417
     },
     {
       "close": 31950,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.0231833177468916,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.0231833177468916
     },
     {
       "close": 33850,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5524366083601929,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5524366083601929
     },
     {
       "close": 32800,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2404218032676688,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2404218032676688
     },
     {
       "close": 33650,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05281790023138237,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05281790023138237
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.8508645905152528,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.8508645905152528
     },
     {
       "close": 32550,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06651542198351738,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06651542198351738
     },
     {
       "close": 33800,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2492893609481237,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2492893609481237
     },
     {
       "close": 34850,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014555437565832113,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014555437565832113
     },
     {
       "close": 32800,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07959536087485855,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07959536087485855
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15241333247784514,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15241333247784514
     },
     {
       "close": 32550,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22668495430505872,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22668495430505872
     },
     {
       "close": 32000,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18272004612062195,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18272004612062195
     },
     {
       "close": 32200,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05182743715275074,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05182743715275074
     },
     {
       "close": 31050,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.29765600357906746,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.29765600357906746
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03869797510747799,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03869797510747799
     },
     {
       "close": 31900,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18406445409352928,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18406445409352928
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2643225512930605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2643225512930605
     },
     {
       "close": 31450,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6241184605494551,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6241184605494551
     },
     {
       "close": 31150,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7600988453021208,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7600988453021208
     },
     {
       "close": 32200,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06511420803992382,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06511420803992382
     },
     {
       "close": 31850,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12952343941799807,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12952343941799807
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3556490733963001,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3556490733963001
     },
     {
       "close": 25550,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030340214599848182,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030340214599848182
     },
     {
       "close": 30600,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08921596180774369,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08921596180774369
     },
     {
       "close": 33100,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1362775236762552,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1362775236762552
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.45052232725905145,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.45052232725905145
     },
     {
       "close": 31200,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07779796169981235,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07779796169981235
     },
     {
       "close": 30000,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17546490406964527,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17546490406964527
     },
     {
       "close": 29950,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06401013301991974,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06401013301991974
     },
     {
       "close": 29000,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2413321553619993,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2413321553619993
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04943721669387649,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04943721669387649
     },
     {
       "close": 29150,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15987821965135554,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15987821965135554
     },
     {
       "close": 30150,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0723955682312172,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0723955682312172
     },
     {
       "close": 29700,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024157103175155167,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024157103175155167
     },
     {
       "close": 29050,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.156040175221658,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.156040175221658
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.37328077275929394,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.37328077275929394
     },
     {
       "close": 27600,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.363185332174006,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.363185332174006
     },
     {
       "close": 29100,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06805063975539641,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06805063975539641
     },
     {
       "close": 27100,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004741113707273444,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004741113707273444
     },
     {
       "close": 27300,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7007205837381547,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7007205837381547
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3008517035710054,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3008517035710054
     },
     {
       "close": 24450,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04378720745562343,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04378720745562343
     },
     {
       "close": 27300,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3520280569058909,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3520280569058909
     },
     {
       "close": 26200,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.8907991879076694,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.8907991879076694
     },
     {
       "close": 26450,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2196599492635288,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2196599492635288
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07537715341056858,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07537715341056858
     },
     {
       "close": 26150,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3774392611261958,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3774392611261958
     },
     {
       "close": 28350,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002196497533200723,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002196497533200723
     },
     {
       "close": 27100,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0011448587938300851,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0011448587938300851
     },
     {
       "close": 27350,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10690301057807285,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10690301057807285
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.053728252325712905,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.053728252325712905
     },
     {
       "close": 28250,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20146019019367267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20146019019367267
     },
     {
       "close": 29050,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09713092705669112,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09713092705669112
     },
     {
       "close": 29600,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.205609939180469,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.205609939180469
     },
     {
       "close": 33000,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20616780294387474,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20616780294387474
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008279106086679647,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008279106086679647
     },
     {
       "close": 32000,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.050021298597598955,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.050021298597598955
     },
     {
       "close": 33100,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15324211702452364,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15324211702452364
     },
     {
       "close": 32550,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.032125961268086964,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.032125961268086964
     },
     {
       "close": 42300,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020860900312003154,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020860900312003154
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12820961927546023,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12820961927546023
     },
     {
       "close": 39950,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19880924489498217,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19880924489498217
     },
     {
       "close": 41950,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2048190252809146,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2048190252809146
     },
     {
       "close": 40250,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11327693180173755,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11327693180173755
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.39032402052851256,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.39032402052851256
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.035736781815039614,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.035736781815039614
     },
     {
       "close": 40150,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13754764691826518,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13754764691826518
     },
     {
       "close": 40700,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.025128630930224716,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.025128630930224716
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006939067803825095,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006939067803825095
     },
     {
       "close": 41400,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.128828658699605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.128828658699605
     },
     {
       "close": 42450,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09895454437205406,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09895454437205406
     },
     {
       "close": 40150,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06837690994600447,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06837690994600447
     },
     {
       "close": 36400,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2111055527035236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2111055527035236
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01409807667364045,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01409807667364045
     },
     {
       "close": 34550,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.36501186261607077,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.36501186261607077
     },
     {
       "close": 33850,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028901130009130464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028901130009130464
     },
     {
       "close": 37500,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1643178247449867,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1643178247449867
     },
     {
       "close": 39400,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12882720213625407,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12882720213625407
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18126785245974586,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18126785245974586
     },
     {
       "close": 37000,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09289524083218999,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09289524083218999
     },
     {
       "close": 35500,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21334283401055035,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21334283401055035
     },
     {
       "close": 34300,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2871891393392927,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2871891393392927
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.049119685883373995,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.049119685883373995
     },
     {
       "close": 32300,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2967179767810693,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2967179767810693
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11622355946066663,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11622355946066663
     },
     {
       "close": 31350,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1702271022597051,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1702271022597051
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030965080277396664,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030965080277396664
     },
     {
       "close": 33450,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03482497315735815,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03482497315735815
     },
     {
       "close": 30950,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.033205274711125256,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.033205274711125256
     },
     {
       "close": 34200,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10954667306000875,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10954667306000875
     },
     {
       "close": 39150,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6307021268956534,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6307021268956534
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05183471996950539,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05183471996950539
     },
     {
       "close": 35750,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04004529620708718,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04004529620708718
     },
     {
       "close": 35500,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23508786827656727,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23508786827656727
     },
     {
       "close": 34650,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19499887516895223,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19499887516895223
     },
     {
       "close": 33050,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023864333941618465,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023864333941618465
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.055113444072446255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.055113444072446255
     },
     {
       "close": 31400,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.32015116797081283,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.32015116797081283
     },
     {
       "close": 31050,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3814637456648123,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3814637456648123
     },
     {
       "close": 30600,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09324190290971107,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09324190290971107
     },
     {
       "close": 29550,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13681645211609889,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13681645211609889
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15187184991050331,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15187184991050331
     },
     {
       "close": 31950,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.044201081830531494,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.044201081830531494
     },
     {
       "close": 33650,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11311031475430998,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11311031475430998
     },
     {
       "close": 29650,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04334922829473892,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04334922829473892
     },
     {
       "close": 30100,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03012570499127378,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03012570499127378
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14897760054793097,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14897760054793097
     },
     {
       "close": 27100,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4233770720292601,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4233770720292601
     },
     {
       "close": 25000,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005691730509374838,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005691730509374838
     },
     {
       "close": 25350,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03506968110606305,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03506968110606305
     },
     {
       "close": 28800,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10767663282032153,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10767663282032153
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08860596338821475,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08860596338821475
     },
     {
       "close": 25250,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11497383600042418,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11497383600042418
     },
     {
       "close": 28400,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.055870448941328595,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.055870448941328595
     },
     {
       "close": 26400,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009706145278738133,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009706145278738133
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020023689738931524,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020023689738931524
     },
     {
       "close": 25600,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05493209048537808,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05493209048537808
     },
     {
       "close": 26500,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04757330753160365,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04757330753160365
     },
     {
       "close": 27550,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09036538549312197,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09036538549312197
     },
     {
       "close": 25800,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14302928764825715,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14302928764825715
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.37860857656989605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.37860857656989605
     },
     {
       "close": 24250,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.051037902893183454,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.051037902893183454
     },
     {
       "close": 22750,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10310066916247534,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10310066916247534
     },
     {
       "close": 22550,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12890845907128934,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12890845907128934
     },
     {
       "close": 27250,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22843163662045335,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22843163662045335
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010688489287311328,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010688489287311328
     },
     {
       "close": 29900,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13239944576444274,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13239944576444274
     },
     {
       "close": 31000,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.031014213154251923,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.031014213154251923
     },
     {
       "close": 31050,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.29954747810080296,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.29954747810080296
     },
     {
       "close": 29600,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11881084237420934,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11881084237420934
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09242830791112566,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09242830791112566
     },
     {
       "close": 32800,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06714687844869642,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06714687844869642
     },
     {
       "close": 31800,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2105207195924979,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2105207195924979
     },
     {
       "close": 31900,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10477065397704978,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10477065397704978
     },
     {
       "close": 32350,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1215687365236514,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1215687365236514
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13132766446553676,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13132766446553676
     },
     {
       "close": 29250,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005656542067276694,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005656542067276694
     },
     {
       "close": 29900,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020457680524808636,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020457680524808636
     },
     {
       "close": 28300,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.053612523906697664,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.053612523906697664
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06458838547114384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06458838547114384
     },
     {
       "close": 29450,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06430394556418385,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06430394556418385
     },
     {
       "close": 28650,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07086219146022549,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07086219146022549
     },
     {
       "close": 29150,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006870543319662672,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006870543319662672
     },
     {
       "close": 28700,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013909697924378952,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013909697924378952
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07231518088186137,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07231518088186137
     },
     {
       "close": 28050,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06250493646191621,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06250493646191621
     },
     {
       "close": 28050,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21374339441465295,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21374339441465295
     },
     {
       "close": 27550,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11951021266090997,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11951021266090997
     },
     {
       "close": 27900,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09656294985765762,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09656294985765762
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012877503622833386,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012877503622833386
     },
     {
       "close": 27150,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07880011752353186,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07880011752353186
     },
     {
       "close": 27350,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14285334543776643,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14285334543776643
     },
     {
       "close": 28900,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.9151766035332745,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.9151766035332745
     },
     {
       "close": 27650,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5104904589984787,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5104904589984787
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.730151185821908,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.730151185821908
     },
     {
       "close": 27500,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18276876825776145,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18276876825776145
     },
     {
       "close": 27300,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05641880216402467,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05641880216402467
     },
     {
       "close": 28300,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014351019635693178,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014351019635693178
     },
     {
       "close": 27650,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05808732079351168,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05808732079351168
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029753293979068417,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029753293979068417
     },
     {
       "close": 28900,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027339953325170693,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027339953325170693
     },
     {
       "close": 29150,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.062774714518002,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.062774714518002
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006552381155691952,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006552381155691952
     },
     {
       "close": 30750,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04458228995326139,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04458228995326139
     },
     {
       "close": 30950,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019553044325868844,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019553044325868844
     },
     {
       "close": 34050,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02017470680293606,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02017470680293606
     },
     {
       "close": 34100,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0001304904727806184,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0001304904727806184
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005634549290965354,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005634549290965354
     },
     {
       "close": 36200,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0037387719729278304,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0037387719729278304
     },
     {
       "close": 37500,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3744402123663534,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3744402123663534
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0054923293374853546,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0054923293374853546
     },
     {
       "close": 37150,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17684391431948637,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17684391431948637
     },
     {
       "close": 36150,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.9830741687467313,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.9830741687467313
     },
     {
       "close": 31550,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11660716618781305,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11660716618781305
     },
     {
       "close": 32800,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007012763273142673,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007012763273142673
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03685842691271872,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03685842691271872
     },
     {
       "close": 30300,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014195604016426375,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014195604016426375
     },
     {
       "close": 31000,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05889225640650674,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05889225640650674
     },
     {
       "close": 29850,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.33814480052720497,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.33814480052720497
     },
     {
       "close": 29250,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21201916075184388,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21201916075184388
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0029323701748453575,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0029323701748453575
     },
     {
       "close": 29700,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003143500827434223,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003143500827434223
     },
     {
       "close": 31050,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006204895289972777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006204895289972777
     },
     {
       "close": 30950,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5001318613558373,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5001318613558373
     },
     {
       "close": 28600,
@@ -9255,15 +9228,15 @@
       "short_value": 2847065325,
       "short_volume_ratio_pct": 5.9079054090151875,
       "short_value_ratio_pct": 5.925804054230753,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 114948,
+      "balance_value": 2689783200,
+      "balance_ratio_pct": 0.17,
       "lending_quantity": 4464854,
       "lending_change": 249279,
       "return_pct": -5.6451612903225765,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "고영",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:28+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.26093842619370156
+    },
+    {
+      "close": 23850,
+      "market_cap": 1626670480050,
+      "listed_shares": 68204213,
+      "volume": 677666,
+      "trading_value": 16187058150,
+      "short_volume": 22404,
+      "short_value": 535600700,
+      "short_volume_ratio_pct": 3.306053424548376,
+      "short_value_ratio_pct": 3.3088205097972048,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -3.6363636363636402,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "고영",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

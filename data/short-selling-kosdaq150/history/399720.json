@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "399720",
   "rows": [
-    {
-      "close": 48700,
-      "market_cap": 564940454000,
-      "listed_shares": 11600420,
-      "volume": 143644,
-      "trading_value": 7042755825,
-      "short_volume": 6994,
-      "short_value": 342078850,
-      "short_volume_ratio_pct": 4.8689816490768845,
-      "short_value_ratio_pct": 4.857173221677042,
-      "balance_quantity": 208097,
-      "balance_value": 10134323900,
-      "balance_ratio_pct": 1.79,
-      "lending_quantity": 668212,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "가온칩스",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 49250,
       "market_cap": 571320685000,
@@ -63,18 +36,18 @@
       "balance_value": 10078224500,
       "balance_ratio_pct": 1.76,
       "lending_quantity": 667951,
-      "lending_change": -261,
-      "return_pct": 1.1293634496919935,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0022499185374322654,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 48950,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014516715774084041,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014516715774084041
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012387482522184542,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012387482522184542
     },
     {
       "close": 46000,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02686109640857831,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02686109640857831
     },
     {
       "close": 46750,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0018620015482198058,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0018620015482198058
     },
     {
       "close": 45750,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03476598261097443,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03476598261097443
     },
     {
       "close": 45300,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007973849222700558,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007973849222700558
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02789554171314487,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02789554171314487
     },
     {
       "close": 47750,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09748784957786011,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09748784957786011
     },
     {
       "close": 47050,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06428215530127358,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06428215530127358
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0007154913356585365,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0007154913356585365
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026723170367969437,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026723170367969437
     },
     {
       "close": 51700,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0014482234263931825,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0014482234263931825
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024706002024064647,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024706002024064647
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17147654998698322,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17147654998698322
     },
     {
       "close": 54000,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00814625677346165,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00814625677346165
     },
     {
       "close": 53300,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06758375989834851,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06758375989834851
     },
     {
       "close": 64300,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03068854403547458,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03068854403547458
     },
     {
       "close": 61400,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004853272553924771,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004853272553924771
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12091803572629267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12091803572629267
     },
     {
       "close": 62100,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03980890347073641,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03980890347073641
     },
     {
       "close": 59400,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02669730923535527,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02669730923535527
     },
     {
       "close": 60100,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0168442177093588,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0168442177093588
     },
     {
       "close": 60400,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11465102125612693,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11465102125612693
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012232315726499557,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012232315726499557
     },
     {
       "close": 60700,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0668251666749997,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0668251666749997
     },
     {
       "close": 59000,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.031774711605269464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.031774711605269464
     },
     {
       "close": 60400,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0038533087595104317,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0038533087595104317
     },
     {
       "close": 62400,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030102358362886862,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030102358362886862
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0112926945748516,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0112926945748516
     },
     {
       "close": 69700,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010525480973964736,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010525480973964736
     },
     {
       "close": 74100,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03065406252532236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03065406252532236
     },
     {
       "close": 73700,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005620486154811637,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005620486154811637
     },
     {
       "close": 72600,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.043144989577963554,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.043144989577963554
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08118671565339876,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08118671565339876
     },
     {
       "close": 68900,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024421529565308842,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024421529565308842
     },
     {
       "close": 68100,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19457916178896972,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19457916178896972
     },
     {
       "close": 65900,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021792314416202174,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021792314416202174
     },
     {
       "close": 64600,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16554573024080163,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16554573024080163
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015904596557710843,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015904596557710843
     },
     {
       "close": 67300,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017663153575473992,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017663153575473992
     },
     {
       "close": 67300,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00966344322015927,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00966344322015927
     },
     {
       "close": 67600,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004301568391489274,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004301568391489274
     },
     {
       "close": 65700,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019206201154785777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019206201154785777
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0023878445780411398,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0023878445780411398
     },
     {
       "close": 67500,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010792712677644431,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010792712677644431
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00790488620239612,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00790488620239612
     },
     {
       "close": 71700,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04075714499992242,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04075714499992242
     },
     {
       "close": 70000,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06377355302652835,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06377355302652835
     },
     {
       "close": 71100,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0003620558565982956,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0003620558565982956
     },
     {
       "close": 69600,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012103010063428737,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012103010063428737
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1210818228995157,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1210818228995157
     },
     {
       "close": 52800,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0828676892733194,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0828676892733194
     },
     {
       "close": 60500,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006327357112932118,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006327357112932118
     },
     {
       "close": 63500,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0019999275888286806,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0019999275888286806
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006060125409252423,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006060125409252423
     },
     {
       "close": 60500,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05639450985395356,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05639450985395356
     },
     {
       "close": 62800,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06195465336599882,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06195465336599882
     },
     {
       "close": 61000,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04061921895931354,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04061921895931354
     },
     {
       "close": 62100,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.037903800034826324,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.037903800034826324
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002637835526644725,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002637835526644725
     },
     {
       "close": 63000,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003603317810906847,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003603317810906847
     },
     {
       "close": 65900,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.180588289044707,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.180588289044707
     },
     {
       "close": 65400,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002767141189715545,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002767141189715545
     },
     {
       "close": 66300,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13758122550735233,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13758122550735233
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012792640266473112,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012792640266473112
     },
     {
       "close": 65400,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04148125671311901,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04148125671311901
     },
     {
       "close": 68500,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0595237069002674,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0595237069002674
     },
     {
       "close": 65900,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04436908318836732,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04436908318836732
     },
     {
       "close": 64000,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02829207907989538,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02829207907989538
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008654859048206875,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008654859048206875
     },
     {
       "close": 56700,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07729030500619805,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07729030500619805
     },
     {
       "close": 62600,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028188634549438728,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028188634549438728
     },
     {
       "close": 60000,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04476562055511783,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04476562055511783
     },
     {
       "close": 62100,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008611757160516603,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008611757160516603
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015835633537406402,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015835633537406402
     },
     {
       "close": 60600,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011206490799471053,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011206490799471053
     },
     {
       "close": 64800,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008473831119907727,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008473831119907727
     },
     {
       "close": 61300,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002784381944791654,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002784381944791654
     },
     {
       "close": 61000,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029111014946010576,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029111014946010576
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06948024295672053,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06948024295672053
     },
     {
       "close": 61500,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07444558041864002,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07444558041864002
     },
     {
       "close": 61800,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008473831119907727,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008473831119907727
     },
     {
       "close": 62400,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04241225748722891,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04241225748722891
     },
     {
       "close": 63400,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015301170130047016,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015301170130047016
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.033438444470114015,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.033438444470114015
     },
     {
       "close": 67100,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10405657726185777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10405657726185777
     },
     {
       "close": 68300,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00016378717322303846,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00016378717322303846
     },
     {
       "close": 68700,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16508885023128472,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16508885023128472
     },
     {
       "close": 71200,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014594299171926534,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014594299171926534
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011818537604672934,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011818537604672934
     },
     {
       "close": 75200,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023688797474574197,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023688797474574197
     },
     {
       "close": 71700,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.038791698921245954,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.038791698921245954
     },
     {
       "close": 70400,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015482198058346162,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015482198058346162
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05549799058999588,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05549799058999588
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023887066157949454,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023887066157949454
     },
     {
       "close": 71500,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0686699274681434,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0686699274681434
     },
     {
       "close": 71000,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00516942363629422,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00516942363629422
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04736104302075439,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04736104302075439
     },
     {
       "close": 64400,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05546994284239238,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05546994284239238
     },
     {
       "close": 69500,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018413960011636272,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018413960011636272
     },
     {
       "close": 67300,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02860921218321654,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02860921218321654
     },
     {
       "close": 61600,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00792307086739212,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00792307086739212
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05700725510024458,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05700725510024458
     },
     {
       "close": 55100,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0673207620608904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0673207620608904
     },
     {
       "close": 55400,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05930477671637535,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05930477671637535
     },
     {
       "close": 62600,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05478575441994168,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05478575441994168
     },
     {
       "close": 61700,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009291447712293531,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009291447712293531
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0014106106981391089,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0014106106981391089
     },
     {
       "close": 59100,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04603490002909068,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04603490002909068
     },
     {
       "close": 54900,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19876096010725372,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19876096010725372
     },
     {
       "close": 58500,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3649004919737096,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3649004919737096
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1553276654376052,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1553276654376052
     },
     {
       "close": 53300,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022747153353824073,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022747153353824073
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015246421018808931,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015246421018808931
     },
     {
       "close": 50000,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0995282985399588,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0995282985399588
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.42695046915053536,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.42695046915053536
     },
     {
       "close": 48750,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016724605882128356,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016724605882128356
     },
     {
       "close": 47000,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04954875661846714,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04954875661846714
     },
     {
       "close": 50200,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03396446477375663,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03396446477375663
     },
     {
       "close": 57500,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10132746068788473,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10132746068788473
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006672948811556264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006672948811556264
     },
     {
       "close": 56000,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08361458263999424,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08361458263999424
     },
     {
       "close": 54700,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04041779754847686,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04041779754847686
     },
     {
       "close": 52000,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.056838319687293797,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.056838319687293797
     },
     {
       "close": 48400,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06137423552502254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06137423552502254
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09861604731002452,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09861604731002452
     },
     {
       "close": 43650,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.060402856900555496,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.060402856900555496
     },
     {
       "close": 42500,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08975538490075552,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08975538490075552
     },
     {
       "close": 40550,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16688284768343936,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16688284768343936
     },
     {
       "close": 37050,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06941556118148022,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06941556118148022
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06239629477337483,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06239629477337483
     },
     {
       "close": 39950,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0043923207367205785,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0043923207367205785
     },
     {
       "close": 41050,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026894517741766003,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026894517741766003
     },
     {
       "close": 36600,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02808551240306908,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02808551240306908
     },
     {
       "close": 37450,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008970470427687028,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008970470427687028
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020567886526758863,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020567886526758863
     },
     {
       "close": 48950,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11419189238408749,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11419189238408749
     },
     {
       "close": 42800,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013337450852464986,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013337450852464986
     },
     {
       "close": 55600,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09848934575031143,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:06+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09848934575031143
     },
     {
       "close": 57200,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007086840573285702,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007086840573285702
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07228746320164368,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07228746320164368
     },
     {
       "close": 51800,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012260891533778502,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012260891533778502
     },
     {
       "close": 54900,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03811501357130594,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03811501357130594
     },
     {
       "close": 49750,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009275777639034631,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009275777639034631
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01881296355698751,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01881296355698751
     },
     {
       "close": 45200,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013002953744901274,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013002953744901274
     },
     {
       "close": 43100,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06071418091004486,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06071418091004486
     },
     {
       "close": 44200,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005219733053238578,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005219733053238578
     },
     {
       "close": 40000,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006484611822197847,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006484611822197847
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03996173657398647,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03996173657398647
     },
     {
       "close": 48400,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12628549629289332,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12628549629289332
     },
     {
       "close": 43100,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01686505025279024,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01686505025279024
     },
     {
       "close": 42200,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0016021797740150725,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0016021797740150725
     },
     {
       "close": 48450,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05485357594720025,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05485357594720025
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014225669888228565,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014225669888228565
     },
     {
       "close": 47700,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.048141285946589736,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.048141285946589736
     },
     {
       "close": 48100,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021570399273318712,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021570399273318712
     },
     {
       "close": 45050,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0006998995854907949,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0006998995854907949
     },
     {
       "close": 43600,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00024454322866545843,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00024454322866545843
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017472192061890688,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017472192061890688
     },
     {
       "close": 47600,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.039767788496079384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.039767788496079384
     },
     {
       "close": 47800,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0017708302765429749,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0017708302765429749
     },
     {
       "close": 47550,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18812120304474872,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18812120304474872
     },
     {
       "close": 48800,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13979440154537828,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13979440154537828
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004755944171286847,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004755944171286847
     },
     {
       "close": 44550,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02197516047938568,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02197516047938568
     },
     {
       "close": 47150,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0005396816080892877,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0005396816080892877
     },
     {
       "close": 45000,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00026984080404464383,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00026984080404464383
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00494145972406754,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00494145972406754
     },
     {
       "close": 45450,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008938476633978827,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008938476633978827
     },
     {
       "close": 44400,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 46050,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0052787607291233446,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0052787607291233446
     },
     {
       "close": 44500,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027599654738691224,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027599654738691224
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006197905967900413,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006197905967900413
     },
     {
       "close": 43550,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01307884647103883,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01307884647103883
     },
     {
       "close": 41400,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05681835430165032,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05681835430165032
     },
     {
       "close": 40300,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.034278214638796156,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.034278214638796156
     },
     {
       "close": 42100,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19847634389996194,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19847634389996194
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13863914560306215,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13863914560306215
     },
     {
       "close": 42050,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11728799198302972,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11728799198302972
     },
     {
       "close": 42700,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16249475918563394,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16249475918563394
     },
     {
       "close": 44150,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10302015946916916,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10302015946916916
     },
     {
       "close": 40950,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2687698733535916,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2687698733535916
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.0346033728076698,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.0346033728076698
     },
     {
       "close": 39500,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.29238937623262434,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.29238937623262434
     },
     {
       "close": 40050,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020381413230497004,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020381413230497004
     },
     {
       "close": 40400,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0229786309694267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0229786309694267
     },
     {
       "close": 42750,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12097300546326437,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12097300546326437
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02684916000244206,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02684916000244206
     },
     {
       "close": 45200,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008390362500763143,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008390362500763143
     },
     {
       "close": 47400,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03668148429981877,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03668148429981877
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07044531490590483,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07044531490590483
     },
     {
       "close": 46250,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0036765809551082716,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0036765809551082716
     },
     {
       "close": 45600,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08140759757021848,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08140759757021848
     },
     {
       "close": 48400,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02963189329415245,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02963189329415245
     },
     {
       "close": 48200,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002976681369617477,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002976681369617477
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020828337062195945,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020828337062195945
     },
     {
       "close": 46750,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018256416898645433,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018256416898645433
     },
     {
       "close": 47950,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025820391937021854,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025820391937021854
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0037609062063722228,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0037609062063722228
     },
     {
       "close": 41850,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025078329725899084,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025078329725899084
     },
     {
       "close": 40350,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03626829056862541,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03626829056862541
     },
     {
       "close": 36000,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02242208431108462,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02242208431108462
     },
     {
       "close": 37400,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -5.9027675884765835e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -5.9027675884765835e-05
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00421626256319756,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00421626256319756
     },
     {
       "close": 36650,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0037187435807402476,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0037187435807402476
     },
     {
       "close": 37300,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3486005887251742,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3486005887251742
     },
     {
       "close": 34850,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04454903024274542,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04454903024274542
     },
     {
       "close": 34250,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04411897146129926,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04411897146129926
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0017202351257846044,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0017202351257846044
     },
     {
       "close": 33850,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002909221168606316,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002909221168606316
     },
     {
       "close": 36100,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00849998532740628,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00849998532740628
     },
     {
       "close": 34900,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 32900,
@@ -9255,15 +9228,15 @@
       "short_value": 177662100,
       "short_volume_ratio_pct": 3.915067030579177,
       "short_value_ratio_pct": 3.9063311301425907,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 114081,
+      "balance_value": 3924386400,
+      "balance_ratio_pct": 0.96,
       "lending_quantity": 651555,
       "lending_change": -1531,
       "return_pct": 0.4379562043795602,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "가온칩스",
       "lending_published_at": null,
@@ -9298,6 +9271,28 @@
       "lending_updated_at": "2026-12-10T19:00:31+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.35042114959183585
+    },
+    {
+      "close": null,
+      "market_cap": null,
+      "listed_shares": null,
+      "volume": null,
+      "trading_value": null,
+      "short_volume": null,
+      "short_value": null,
+      "short_volume_ratio_pct": null,
+      "short_value_ratio_pct": null,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": null,
+      "date": "2026-12-11",
+      "session_status": "no_observation",
+      "balance_status": "unavailable",
+      "lending_status": "unavailable",
+      "lending_published_at": null
     }
   ]
 }

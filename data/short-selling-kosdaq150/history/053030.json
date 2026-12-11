@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "053030",
   "rows": [
-    {
-      "close": 15270,
-      "market_cap": 499087550760,
-      "listed_shares": 32684188,
-      "volume": 301430,
-      "trading_value": 4583473370,
-      "short_volume": 32577,
-      "short_value": 495004960,
-      "short_volume_ratio_pct": 10.807484324718839,
-      "short_value_ratio_pct": 10.799778247648026,
-      "balance_quantity": 856278,
-      "balance_value": 13075365060,
-      "balance_ratio_pct": 2.62,
-      "lending_quantity": 2916508,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "바이넥스",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 15420,
       "market_cap": 503990178960,
@@ -63,18 +36,18 @@
       "balance_value": 12026304720,
       "balance_ratio_pct": 2.39,
       "lending_quantity": 2916991,
-      "lending_change": 483,
-      "return_pct": 0.9823182711198513,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0014777787962791061,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 15410,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0773095540877442,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0773095540877442
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13696531178929702,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13696531178929702
     },
     {
       "close": 16250,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.45459290590300117,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.45459290590300117
     },
     {
       "close": 15590,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0562963350963469,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0562963350963469
     },
     {
       "close": 15950,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13795355723691222,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13795355723691222
     },
     {
       "close": 15990,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02369953324219038,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02369953324219038
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028460245057946677,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028460245057946677
     },
     {
       "close": 15720,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4116455333080326,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4116455333080326
     },
     {
       "close": 15330,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010898236174629762,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010898236174629762
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.036427400307451424,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.036427400307451424
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008383258595869049,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008383258595869049
     },
     {
       "close": 14980,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06425125201213504,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06425125201213504
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22368920408853357,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22368920408853357
     },
     {
       "close": 15050,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07495979401415755,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07495979401415755
     },
     {
       "close": 14560,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08235786674584052,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08235786674584052
     },
     {
       "close": 14950,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010904355341488061,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010904355341488061
     },
     {
       "close": 14800,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028812097152298842,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028812097152298842
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04618135227957935,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04618135227957935
     },
     {
       "close": 14190,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0520006799618213,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0520006799618213
     },
     {
       "close": 13990,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07392259523167595,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07392259523167595
     },
     {
       "close": 14050,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02006780771179018,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02006780771179018
     },
     {
       "close": 13890,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10883550174169845,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10883550174169845
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009288895290897237,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009288895290897237
     },
     {
       "close": 14070,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00313301343144887,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00313301343144887
     },
     {
       "close": 13410,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16435470264704144,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16435470264704144
     },
     {
       "close": 13410,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10593195706743577,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10593195706743577
     },
     {
       "close": 14340,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20571721102571067,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20571721102571067
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017730285971920123,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017730285971920123
     },
     {
       "close": 15440,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13308270041770656,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13308270041770656
     },
     {
       "close": 16170,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10232776778789793,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10232776778789793
     },
     {
       "close": 16400,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12759380774581275,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12759380774581275
     },
     {
       "close": 16300,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11726465408900474,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11726465408900474
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021472156505769703,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021472156505769703
     },
     {
       "close": 15800,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03239792893126181,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03239792893126181
     },
     {
       "close": 15530,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5024600886520417,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5024600886520417
     },
     {
       "close": 15100,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11545338069894838,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11545338069894838
     },
     {
       "close": 14280,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08317171593799423,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08317171593799423
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10431343743341581,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10431343743341581
     },
     {
       "close": 15150,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01654010801798105,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01654010801798105
     },
     {
       "close": 15100,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03230308184495818,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03230308184495818
     },
     {
       "close": 15040,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019039787679596017,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019039787679596017
     },
     {
       "close": 14690,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002937200091983316,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002937200091983316
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020609353978749603,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020609353978749603
     },
     {
       "close": 15050,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07456816733522645,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07456816733522645
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2942095425469955,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2942095425469955
     },
     {
       "close": 15100,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.32070553504342836,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.32070553504342836
     },
     {
       "close": 14880,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03563496819930176,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03563496819930176
     },
     {
       "close": 14930,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006541389371521177,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006541389371521177
     },
     {
       "close": 15890,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00403559054304791,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00403559054304791
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00510950432667931,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00510950432667931
     },
     {
       "close": 12820,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06257765987639038,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06257765987639038
     },
     {
       "close": 13600,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03506588568147999,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03506588568147999
     },
     {
       "close": 13840,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.9816673432425489,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.9816673432425489
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01322963874764152,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01322963874764152
     },
     {
       "close": 13460,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0562963350963469,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0562963350963469
     },
     {
       "close": 13530,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06104174899495744,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06104174899495744
     },
     {
       "close": 13170,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023133510307797766,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023133510307797766
     },
     {
       "close": 13050,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03837635495181952,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03837635495181952
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04235381340971359,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04235381340971359
     },
     {
       "close": 12220,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13310717708513975,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13310717708513975
     },
     {
       "close": 13000,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.045700997681202914,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.045700997681202914
     },
     {
       "close": 12400,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2111938653638879,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2111938653638879
     },
     {
       "close": 12570,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.031994063918614105,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.031994063918614105
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015349930064041976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015349930064041976
     },
     {
       "close": 11850,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11062535804775081,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11062535804775081
     },
     {
       "close": 12000,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09093693868117513,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09093693868117513
     },
     {
       "close": 11900,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08257815675273927,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08257815675273927
     },
     {
       "close": 11860,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025660726220275078,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025660726220275078
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0098824544761522,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0098824544761522
     },
     {
       "close": 11200,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09470022629902874,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09470022629902874
     },
     {
       "close": 11750,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04130437629351538,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04130437629351538
     },
     {
       "close": 11170,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10356383949327425,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10356383949327425
     },
     {
       "close": 10970,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05189359454180107,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05189359454180107
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04221919173883102,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04221919173883102
     },
     {
       "close": 10820,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003371660938922515,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003371660938922515
     },
     {
       "close": 11250,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0416531688044384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0416531688044384
     },
     {
       "close": 10950,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.33108058245167354,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.33108058245167354
     },
     {
       "close": 11130,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1722545470611049,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1722545470611049
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12820266484821344,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12820266484821344
     },
     {
       "close": 11300,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07913918497837548,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07913918497837548
     },
     {
       "close": 11720,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13164163662257725,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13164163662257725
     },
     {
       "close": 11800,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0865647939609208,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0865647939609208
     },
     {
       "close": 11910,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04428747013693594,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04428747013693594
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.051866058290938724,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.051866058290938724
     },
     {
       "close": 11480,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020597115645033005,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020597115645033005
     },
     {
       "close": 11500,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06663772708687149,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06663772708687149
     },
     {
       "close": 11530,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14193101569480632,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14193101569480632
     },
     {
       "close": 11570,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004589375143723932,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004589375143723932
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03319648020626977,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03319648020626977
     },
     {
       "close": 11570,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03250501435128204,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03250501435128204
     },
     {
       "close": 11420,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005920293935403872,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005920293935403872
     },
     {
       "close": 11020,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.31232533603098844,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.31232533603098844
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08988750156497693,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08988750156497693
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.055191825478424,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.055191825478424
     },
     {
       "close": 10660,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14010138480417503,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14010138480417503
     },
     {
       "close": 10560,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0022457342369955773,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0022457342369955773
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009992599479601573,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009992599479601573
     },
     {
       "close": 10260,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12649541729474814,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12649541729474814
     },
     {
       "close": 9910,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.051235784104533964,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.051235784104533964
     },
     {
       "close": 10180,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06382291033205414,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06382291033205414
     },
     {
       "close": 10180,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0702327376161219,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0702327376161219
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16901138862620665,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16901138862620665
     },
     {
       "close": 9300,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0052288280804161326,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0052288280804161326
     },
     {
       "close": 9040,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08312276260312786,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08312276260312786
     },
     {
       "close": 8920,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15563183029053682,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15563183029053682
     },
     {
       "close": 9830,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009291954874326387,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009291954874326387
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004136556796209836,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004136556796209836
     },
     {
       "close": 9220,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014435114618726338,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014435114618726338
     },
     {
       "close": 9030,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03950228165374645,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03950228165374645
     },
     {
       "close": 8890,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0674209804447337,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0674209804447337
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16884005195417431,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16884005195417431
     },
     {
       "close": 8500,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1075902512860347,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1075902512860347
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03642434072402227,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03642434072402227
     },
     {
       "close": 8210,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012568768726945276,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012568768726945276
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1147037827588068,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1147037827588068
     },
     {
       "close": 8100,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.049299067793882476,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.049299067793882476
     },
     {
       "close": 7850,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3983852987260996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3983852987260996
     },
     {
       "close": 7820,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "바이넥스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6964162609761025,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6964162609761025
     },
     {
       "close": null,
@@ -8674,6 +8647,28 @@
       "lending_change": null,
       "return_pct": null,
       "date": "2026-12-10",
+      "session_status": "no_observation",
+      "balance_status": "unavailable",
+      "lending_status": "unavailable",
+      "lending_published_at": null
+    },
+    {
+      "close": null,
+      "market_cap": null,
+      "listed_shares": null,
+      "volume": null,
+      "trading_value": null,
+      "short_volume": null,
+      "short_value": null,
+      "short_volume_ratio_pct": null,
+      "short_value_ratio_pct": null,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": null,
+      "date": "2026-12-11",
       "session_status": "no_observation",
       "balance_status": "unavailable",
       "lending_status": "unavailable",

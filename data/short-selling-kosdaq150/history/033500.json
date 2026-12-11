@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -26,33 +26,6 @@
       "close": 25650,
       "market_cap": 769230521100,
       "listed_shares": 29989494,
-      "volume": 178325,
-      "trading_value": 4615167700,
-      "short_volume": 12702,
-      "short_value": 327918850,
-      "short_volume_ratio_pct": 7.122949670545353,
-      "short_value_ratio_pct": 7.105242351215104,
-      "balance_quantity": 0,
-      "balance_value": 0,
-      "balance_ratio_pct": 0,
-      "lending_quantity": 1323436,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "동성화인텍",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
-    {
-      "close": 25650,
-      "market_cap": 769230521100,
-      "listed_shares": 29989494,
       "volume": 175417,
       "trading_value": 4509205275,
       "short_volume": 13289,
@@ -63,18 +36,18 @@
       "balance_value": 0,
       "balance_ratio_pct": 0,
       "lending_quantity": 1305529,
-      "lending_change": -17907,
-      "return_pct": 0.0,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05971091076094849,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 26500,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.035312366390710025,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.035312366390710025
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07164842461163233,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07164842461163233
     },
     {
       "close": 27250,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03945715122769327,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03945715122769327
     },
     {
       "close": 26750,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16460431109641263,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16460431109641263
     },
     {
       "close": 26700,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11145569845226463,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11145569845226463
     },
     {
       "close": 28300,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020210411019272283,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020210411019272283
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.057830252154304436,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.057830252154304436
     },
     {
       "close": 28000,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.0394406787923798,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.0394406787923798
     },
     {
       "close": 26800,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4002201570990161,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4002201570990161
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13442707636214202,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13442707636214202
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3541706972448418,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3541706972448418
     },
     {
       "close": 25350,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3972857961524793,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3972857961524793
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09558013883128538,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09558013883128538
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 3.3345010756100117e-06,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 3.3345010756100117e-06
     },
     {
       "close": 26050,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07662016571536685,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07662016571536685
     },
     {
       "close": 26700,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02497541305631899,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02497541305631899
     },
     {
       "close": 26450,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03325831372813426,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03325831372813426
     },
     {
       "close": 28750,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012611083067957064,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012611083067957064
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2010304008463764,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2010304008463764
     },
     {
       "close": 28200,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17744880923966241,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17744880923966241
     },
     {
       "close": 27300,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.036666173827407694,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.036666173827407694
     },
     {
       "close": 27600,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02535554617893853,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02535554617893853
     },
     {
       "close": 26750,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00836959769978113,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00836959769978113
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06047784600833879,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06047784600833879
     },
     {
       "close": 27800,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11428335536438194,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11428335536438194
     },
     {
       "close": 27150,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026555966566158138,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026555966566158138
     },
     {
       "close": 26450,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05207823779887717,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05207823779887717
     },
     {
       "close": 26950,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08081830256955987,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08081830256955987
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012384336994815585,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012384336994815585
     },
     {
       "close": 27900,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07008454360717123,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07008454360717123
     },
     {
       "close": 28900,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026909423680172795,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026909423680172795
     },
     {
       "close": 28850,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009706732631100745,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009706732631100745
     },
     {
       "close": 28350,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05518265830027008,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05518265830027008
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04737325678119144,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04737325678119144
     },
     {
       "close": 27500,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018286403898645307,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018286403898645307
     },
     {
       "close": 28900,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006098802467290712,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006098802467290712
     },
     {
       "close": 28500,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001723937056090376,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001723937056090376
     },
     {
       "close": 28200,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03581587605312714,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03581587605312714
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17263712418755714,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17263712418755714
     },
     {
       "close": 28000,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010276932315030057,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010276932315030057
     },
     {
       "close": 28600,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00033345010756100123,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00033345010756100123
     },
     {
       "close": 28750,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03197119631294879,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03197119631294879
     },
     {
       "close": 27750,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013558081373430309,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013558081373430309
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0195168347955454,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0195168347955454
     },
     {
       "close": 29600,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04779673841779391,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04779673841779391
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.058983989526465504,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.058983989526465504
     },
     {
       "close": 30850,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03282149408722935,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03282149408722935
     },
     {
       "close": 30000,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0014671804732684054,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0014671804732684054
     },
     {
       "close": 29200,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030017178682641327,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030017178682641327
     },
     {
       "close": 29450,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0054285677510931,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0054285677510931
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023108092453977384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023108092453977384
     },
     {
       "close": 25050,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.041394496352622684,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.041394496352622684
     },
     {
       "close": 26850,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007075811282444445,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007075811282444445
     },
     {
       "close": 24800,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.081928691427738,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.081928691427738
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002237450221734318,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002237450221734318
     },
     {
       "close": 25050,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2161156837124361,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2161156837124361
     },
     {
       "close": 26700,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03572251002301006,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03572251002301006
     },
     {
       "close": 27550,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.037903273726459005,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.037903273726459005
     },
     {
       "close": 29050,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04271495877856425,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04271495877856425
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.034888884754107556,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.034888884754107556
     },
     {
       "close": 27600,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05162808015366982,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05162808015366982
     },
     {
       "close": 27050,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13706133221187394,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13706133221187394
     },
     {
       "close": 26250,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013688126915379099,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013688126915379099
     },
     {
       "close": 26800,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10030846135650037,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10030846135650037
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02820321009750948,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02820321009750948
     },
     {
       "close": 25100,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07795730064668646,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07795730064668646
     },
     {
       "close": 24500,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.667250537805006e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.667250537805006e-05
     },
     {
       "close": 24000,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04713984170589874,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04713984170589874
     },
     {
       "close": 23300,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020213745520347895,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020213745520347895
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05070108885465023,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05070108885465023
     },
     {
       "close": 23150,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.051591400641838106,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.051591400641838106
     },
     {
       "close": 25000,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16910588754848616,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16910588754848616
     },
     {
       "close": 23700,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.39874964212467207,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.39874964212467207
     },
     {
       "close": 25850,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0045282524606783964,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0045282524606783964
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026499280047872765,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026499280047872765
     },
     {
       "close": 24650,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021104057307535767,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021104057307535767
     },
     {
       "close": 25650,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016065626182289038,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016065626182289038
     },
     {
       "close": 25300,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03167776021829512,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03167776021829512
     },
     {
       "close": 25550,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004204805856344225,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004204805856344225
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02267460731414808,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02267460731414808
     },
     {
       "close": 26500,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03583921756065641,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03583921756065641
     },
     {
       "close": 26450,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026656001598426435,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026656001598426435
     },
     {
       "close": 26450,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00812951362233721,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00812951362233721
     },
     {
       "close": 27050,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0024541927916489686,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0024541927916489686
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 28150,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 28850,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00266760086048801,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00266760086048801
     },
     {
       "close": 28700,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0052284976865564995,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0052284976865564995
     },
     {
       "close": 29700,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.031807805760243904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.031807805760243904
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006845730708227355,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006845730708227355
     },
     {
       "close": 29750,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0170859835114257,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0170859835114257
     },
     {
       "close": 29250,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05632639216920433,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05632639216920433
     },
     {
       "close": 29000,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6037647717564024,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6037647717564024
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006992448755554195,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006992448755554195
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03184448527207561,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03184448527207561
     },
     {
       "close": 27900,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008002802581464028,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008002802581464028
     },
     {
       "close": 27100,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003974725282127134,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003974725282127134
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029416968489031525,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029416968489031525
     },
     {
       "close": 24950,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0056219688134784805,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0056219688134784805
     },
     {
       "close": 24700,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22551897674565635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22551897674565635
     },
     {
       "close": 23950,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02499208556169704,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02499208556169704
     },
     {
       "close": 22350,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.44267835929475835,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.44267835929475835
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2742960584796796,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2742960584796796
     },
     {
       "close": 22900,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.34859541144642187,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.34859541144642187
     },
     {
       "close": 21650,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10190568737171758,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10190568737171758
     },
     {
       "close": 22050,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18480138411138247,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18480138411138247
     },
     {
       "close": 22850,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23008057421709086,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23008057421709086
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08138850225348916,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08138850225348916
     },
     {
       "close": 21800,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00548191976830286,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00548191976830286
     },
     {
       "close": 21150,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.062055065017102326,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.062055065017102326
     },
     {
       "close": 20500,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09326266058373642,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09326266058373642
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004341520400444236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004341520400444236
     },
     {
       "close": 19590,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.048283575574832975,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.048283575574832975
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22512884011980996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22512884011980996
     },
     {
       "close": 18930,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06613649433364897,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06613649433364897
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.032724793556036656,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.032724793556036656
     },
     {
       "close": 17890,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07017790963728832,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07017790963728832
     },
     {
       "close": 18190,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1092716002477401,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1092716002477401
     },
     {
       "close": 18150,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11828475665511394,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11828475665511394
     },
     {
       "close": 18660,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10782776128200094,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10782776128200094
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.29850120178753264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.29850120178753264
     },
     {
       "close": 20250,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008849765854668972,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008849765854668972
     },
     {
       "close": 20200,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01649244231996712,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01649244231996712
     },
     {
       "close": 19620,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06812385697471254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06812385697471254
     },
     {
       "close": 18810,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1494723452152944,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1494723452152944
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08488639388180408,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08488639388180408
     },
     {
       "close": 17110,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07035463819429565,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07035463819429565
     },
     {
       "close": 18000,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02251788576359441,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02251788576359441
     },
     {
       "close": 17090,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12518717388162667,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12518717388162667
     },
     {
       "close": 16200,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05097118344177464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05097118344177464
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06783375538113448,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06783375538113448
     },
     {
       "close": 17360,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005965422424266312,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005965422424266312
     },
     {
       "close": 18250,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02826990011902168,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02826990011902168
     },
     {
       "close": 17490,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.052181607332221075,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.052181607332221075
     },
     {
       "close": 17620,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 6.6690021512200235e-06,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 6.6690021512200235e-06
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03334167625502451,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03334167625502451
     },
     {
       "close": 17150,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6783475573145715,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6783475573145715
     },
     {
       "close": 16170,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0029643714562173004,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0029643714562173004
     },
     {
       "close": 15700,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00278764289920997,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00278764289920997
     },
     {
       "close": 16670,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00015338704947806054,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00015338704947806054
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0938862122848755,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0938862122848755
     },
     {
       "close": 15590,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11153239197700367,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11153239197700367
     },
     {
       "close": 15970,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018826593072894127,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018826593072894127
     },
     {
       "close": 16050,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09610365550015616,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09610365550015616
     },
     {
       "close": 15450,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08848098604131167,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08848098604131167
     },
     {
       "close": 15600,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0016939265464098862,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0016939265464098862
     },
     {
       "close": 17050,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07051135974484932,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07051135974484932
     },
     {
       "close": 17160,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17780893535582828,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17780893535582828
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01397489400788156,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01397489400788156
     },
     {
       "close": 15790,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.32794484628516907,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.32794484628516907
     },
     {
       "close": 14700,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01691592395656959,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01691592395656959
     },
     {
       "close": 14720,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012067559392632633,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012067559392632633
     },
     {
       "close": 15690,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.137154698241991,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.137154698241991
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15484089194702652,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15484089194702652
     },
     {
       "close": 16780,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06089799314386565,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06089799314386565
     },
     {
       "close": 17070,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.052851842048418696,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.052851842048418696
     },
     {
       "close": 17140,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00029343609465368105,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00029343609465368105
     },
     {
       "close": 17000,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.032961543132404965,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.032961543132404965
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03591257658431983,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03591257658431983
     },
     {
       "close": 17480,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01661248435868908,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01661248435868908
     },
     {
       "close": 17350,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0037112996971539434,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0037112996971539434
     },
     {
       "close": 17170,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5319029390759311,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5319029390759311
     },
     {
       "close": 17350,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0009936813205317836,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0009936813205317836
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0009603363097756834,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0009603363097756834
     },
     {
       "close": 17380,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004741660529517437,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004741660529517437
     },
     {
       "close": 17450,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.34155294517473356,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.34155294517473356
     },
     {
       "close": 16700,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026612653084443508,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026612653084443508
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01988029541278689,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01988029541278689
     },
     {
       "close": 17550,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0911219108931948,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0911219108931948
     },
     {
       "close": 17790,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009269912990195833,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009269912990195833
     },
     {
       "close": 17770,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00266760086048801,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00266760086048801
     },
     {
       "close": 18360,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.033598432837846484,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.033598432837846484
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5648544787051092,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5648544787051092
     },
     {
       "close": 17750,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.032548064999029326,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.032548064999029326
     },
     {
       "close": 16540,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09765753300139042,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09765753300139042
     },
     {
       "close": 17030,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0037813242197417534,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0037813242197417534
     },
     {
       "close": 17160,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05981094579321679,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05981094579321679
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004538255963905226,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004538255963905226
     },
     {
       "close": 16760,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06409577967537565,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06409577967537565
     },
     {
       "close": 16830,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0624118566321926,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0624118566321926
     },
     {
       "close": 16810,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05209491030425522,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05209491030425522
     },
     {
       "close": 16790,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019503496791242962,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019503496791242962
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004901716581146718,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004901716581146718
     },
     {
       "close": 16260,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.046983120155345066,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.046983120155345066
     },
     {
       "close": 16280,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05975425927493141,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05975425927493141
     },
     {
       "close": 16670,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0957868778979732,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0957868778979732
     },
     {
       "close": 16570,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008869772861122631,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008869772861122631
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02558562675315562,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02558562675315562
     },
     {
       "close": 16220,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01121392711727647,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01121392711727647
     },
     {
       "close": 15930,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01133063465492282,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01133063465492282
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00024008407744392085,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00024008407744392085
     },
     {
       "close": 15650,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0010570368409683738,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0010570368409683738
     },
     {
       "close": 15840,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0053285327188248,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0053285327188248
     },
     {
       "close": 16130,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04506911653794492,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04506911653794492
     },
     {
       "close": 16370,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00045015764520735165,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00045015764520735165
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018373100926611166,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018373100926611166
     },
     {
       "close": 15660,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04149119688381538,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04149119688381538
     },
     {
       "close": 15210,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09841113024447827,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09841113024447827
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0042581578735539855,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0042581578735539855
     },
     {
       "close": 14200,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010223580297820297,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010223580297820297
     },
     {
       "close": 14740,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03582921405742957,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03582921405742957
     },
     {
       "close": 14100,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005365212230656509,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005365212230656509
     },
     {
       "close": 14450,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018069661328730655,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018069661328730655
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011270613635561842,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011270613635561842
     },
     {
       "close": 13810,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001143733868934234,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001143733868934234
     },
     {
       "close": 13660,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002144084191617238,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002144084191617238
     },
     {
       "close": 13270,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20941667105153558,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20941667105153558
     },
     {
       "close": 13030,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026575973572611794,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026575973572611794
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0025442243206904394,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0025442243206904394
     },
     {
       "close": 12820,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0021174081830123577,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0021174081830123577
     },
     {
       "close": 12910,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003818003731573464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003818003731573464
     },
     {
       "close": 12640,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0015772190087635358,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0015772190087635358
     },
     {
       "close": 12300,
@@ -9255,15 +9228,15 @@
       "short_value": 183469370,
       "short_volume_ratio_pct": 9.890457275588602,
       "short_value_ratio_pct": 9.881227581319074,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 13553,
+      "balance_value": 173478400,
+      "balance_ratio_pct": 0.05,
       "lending_quantity": 1532560,
       "lending_change": -3561,
       "return_pct": -0.7751937984496067,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "동성화인텍",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:31+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.026129150428480054
+    },
+    {
+      "close": 12300,
+      "market_cap": 368870776200,
+      "listed_shares": 29989494,
+      "volume": 92894,
+      "trading_value": 1153285630,
+      "short_volume": 2528,
+      "short_value": 31273840,
+      "short_volume_ratio_pct": 2.721381359398885,
+      "short_value_ratio_pct": 2.711716784332083,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -3.3018867924528337,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "동성화인텍",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

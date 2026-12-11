@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "124500",
   "rows": [
-    {
-      "close": 25750,
-      "market_cap": 597516570250,
-      "listed_shares": 23204527,
-      "volume": 5430798,
-      "trading_value": 139928562650,
-      "short_volume": 14076,
-      "short_value": 357420275,
-      "short_volume_ratio_pct": 0.25918842866186514,
-      "short_value_ratio_pct": 0.2554305341462035,
-      "balance_quantity": 273906,
-      "balance_value": 7053079500,
-      "balance_ratio_pct": 1.18,
-      "lending_quantity": 957840,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "아이티센글로벌",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 26850,
       "market_cap": 623041549950,
@@ -63,18 +36,18 @@
       "balance_value": 6052688100,
       "balance_ratio_pct": 0.97,
       "lending_quantity": 980897,
-      "lending_change": 23057,
-      "return_pct": 4.271844660194162,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09936423181562805,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 26450,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1536251956353172,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1536251956353172
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.043095039170589426,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.043095039170589426
     },
     {
       "close": 22850,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0823115248158258,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0823115248158258
     },
     {
       "close": 22100,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6092302592507057,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6092302592507057
     },
     {
       "close": 21750,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.24029793841520664,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.24029793841520664
     },
     {
       "close": 23950,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04050933682035406,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04050933682035406
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21418234467782946,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21418234467782946
     },
     {
       "close": 31050,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09830409385203154,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09830409385203154
     },
     {
       "close": 33200,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002559845326733012,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002559845326733012
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04844313353165958,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04844313353165958
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023883270708340662,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023883270708340662
     },
     {
       "close": 30300,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10143279369581634,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10143279369581634
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15165144284130422,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15165144284130422
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1836322714097986,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1836322714097986
     },
     {
       "close": 33950,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 32600,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 31950,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13833507573759207,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13833507573759207
     },
     {
       "close": 33050,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0823115248158258,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0823115248158258
     },
     {
       "close": 37000,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013359462142882722,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013359462142882722
     },
     {
       "close": 33600,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07128350429207198,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07128350429207198
     },
     {
       "close": 33750,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0301665274194126,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0301665274194126
     },
     {
       "close": 32200,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021547519585294713,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021547519585294713
     },
     {
       "close": 32250,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.043095039170589426,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.043095039170589426
     },
     {
       "close": 32650,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06438829802477766,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06438829802477766
     },
     {
       "close": 33500,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019392767626765242,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019392767626765242
     },
     {
       "close": 40000,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13488747260394493,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13488747260394493
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00904995822582378,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00904995822582378
     },
     {
       "close": 48300,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004494812585492477,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004494812585492477
     },
     {
       "close": 49700,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.041802187995471744,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.041802187995471744
     },
     {
       "close": 48500,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 53800,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10300576262554287,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10300576262554287
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01259667994956329,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01259667994956329
     },
     {
       "close": 50800,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.21418234467782946,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.21418234467782946
     },
     {
       "close": 51200,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0021547519585294714,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0021547519585294714
     },
     {
       "close": 50100,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008192366946329051,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008192366946329051
     },
     {
       "close": 45450,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0016031354571459267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0016031354571459267
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028934009299133742,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028934009299133742
     },
     {
       "close": 49800,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024611576870323625,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024611576870323625
     },
     {
       "close": 49450,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 49600,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008261319009001993,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008261319009001993
     },
     {
       "close": 48800,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08643572006445122,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08643572006445122
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005878163342868398,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005878163342868398
     },
     {
       "close": 47700,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 53100,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07832092418862922,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07832092418862922
     },
     {
       "close": 55000,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.047835493479354264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.047835493479354264
     },
     {
       "close": 59200,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11869666638755447,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11869666638755447
     },
     {
       "close": 58500,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00603330548388252,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00603330548388252
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13209922356960777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13209922356960777
     },
     {
       "close": 47900,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 60800,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3375720608310611,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3375720608310611
     },
     {
       "close": 59600,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0032752229769647963,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0032752229769647963
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11635660576059147,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11635660576059147
     },
     {
       "close": 62300,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011321066790113844,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011321066790113844
     },
     {
       "close": 67200,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023012750917094753,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023012750917094753
     },
     {
       "close": 71900,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1248851140124511,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1248851140124511
     },
     {
       "close": 70500,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06481493891256651,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06481493891256651
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005817830288029573,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005817830288029573
     },
     {
       "close": 70100,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.033924414835088,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.033924414835088
     },
     {
       "close": 67000,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04805958768304133,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04805958768304133
     },
     {
       "close": 65200,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07357185087203028,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07357185087203028
     },
     {
       "close": 61500,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002646035405074191,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002646035405074191
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016552804545423398,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016552804545423398
     },
     {
       "close": 55600,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4120575265335079,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4120575265335079
     },
     {
       "close": 51200,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16926007584640704,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16926007584640704
     },
     {
       "close": 48000,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13040989803412067,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13040989803412067
     },
     {
       "close": 46900,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00892929211614613,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00892929211614613
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06851680277732013,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06851680277732013
     },
     {
       "close": 45650,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.044387890345707115,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.044387890345707115
     },
     {
       "close": 49650,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07669624121189801,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07669624121189801
     },
     {
       "close": 47750,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030269955513422014,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030269955513422014
     },
     {
       "close": 46550,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014902264545189824,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014902264545189824
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0005171404700470731,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0005171404700470731
     },
     {
       "close": 43750,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0038268394783483413,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0038268394783483413
     },
     {
       "close": 48550,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05289916058189853,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05289916058189853
     },
     {
       "close": 49750,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1508110895774777,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1508110895774777
     },
     {
       "close": 52000,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02625780736664014,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02625780736664014
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.037695230762514575,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.037695230762514575
     },
     {
       "close": 53100,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02050461963736645,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02050461963736645
     },
     {
       "close": 54000,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16686399166852228,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16686399166852228
     },
     {
       "close": 53500,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0032148899221259714,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0032148899221259714
     },
     {
       "close": 53200,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3692598431331955,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3692598431331955
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019552219271696425,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019552219271696425
     },
     {
       "close": 46700,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2218403331384432,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2218403331384432
     },
     {
       "close": 47600,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05537281583029035,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05537281583029035
     },
     {
       "close": 46850,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.057643924394580416,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.057643924394580416
     },
     {
       "close": 46250,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011062496555090307,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011062496555090307
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019879741569392904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019879741569392904
     },
     {
       "close": 52000,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10522946664674526,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10522946664674526
     },
     {
       "close": 54800,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02604233217078719,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02604233217078719
     },
     {
       "close": 54100,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.000913614830416496,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.000913614830416496
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005774735248858983,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005774735248858983
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010424689975365583,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010424689975365583
     },
     {
       "close": 57800,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008619007834117886,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008619007834117886
     },
     {
       "close": 58100,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09043924920339898,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09043924920339898
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01536338146431513,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01536338146431513
     },
     {
       "close": 54600,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03298063347725209,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03298063347725209
     },
     {
       "close": 54800,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.057531877292736885,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.057531877292736885
     },
     {
       "close": 53100,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07599379207341739,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07599379207341739
     },
     {
       "close": 51200,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5729011412298989,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5729011412298989
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 45900,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05875577640518162,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05875577640518162
     },
     {
       "close": 43200,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015971021516620443,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015971021516620443
     },
     {
       "close": 48100,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11968354278456096,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11968354278456096
     },
     {
       "close": 52200,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1140854971963014,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1140854971963014
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018130082979066972,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018130082979066972
     },
     {
       "close": 47800,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13480128252560372,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13480128252560372
     },
     {
       "close": 45850,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0482836818867284,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0482836818867284
     },
     {
       "close": 43850,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005710092690103099,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005710092690103099
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0048826679380277824,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0048826679380277824
     },
     {
       "close": 43300,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04549543285239126,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04549543285239126
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05021864914548786,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05021864914548786
     },
     {
       "close": 43000,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4352598956229532,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4352598956229532
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0724772368770973,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0724772368770973
     },
     {
       "close": 45050,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04536614773487949,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04536614773487949
     },
     {
       "close": 43400,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0941842081073232,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0941842081073232
     },
     {
       "close": 43400,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23444994159975766,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23444994159975766
     },
     {
       "close": 43700,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05537712533420742,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05537712533420742
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2688656398813904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2688656398813904
     },
     {
       "close": 35200,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.31806724610245235,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.31806724610245235
     },
     {
       "close": 36350,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09389978084879731,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09389978084879731
     },
     {
       "close": 33150,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03400198590559506,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03400198590559506
     },
     {
       "close": 31200,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009101672272828487,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009101672272828487
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01488071702560453,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01488071702560453
     },
     {
       "close": 26450,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12797933782489943,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12797933782489943
     },
     {
       "close": 24800,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11014230111219246,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11014230111219246
     },
     {
       "close": 21800,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13482283004518902,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13482283004518902
     },
     {
       "close": 21500,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007778654570291392,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007778654570291392
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.2928511751176829e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.2928511751176829e-05
     },
     {
       "close": 24200,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014859169506019235,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014859169506019235
     },
     {
       "close": 23400,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00941626605877379,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00941626605877379
     },
     {
       "close": 21500,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02639140198806897,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02639140198806897
     },
     {
       "close": 22900,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012928511751176828,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012928511751176828
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.038785535253530484,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.038785535253530484
     },
     {
       "close": 21250,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010915973421910303,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010915973421910303
     },
     {
       "close": 19610,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00546445096683074,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00546445096683074
     },
     {
       "close": 20050,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0026805114364106624,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0026805114364106624
     },
     {
       "close": 21250,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03101549969107321,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03101549969107321
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0005817830288029573,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0005817830288029573
     },
     {
       "close": 20000,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -6.464255875588414e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -6.464255875588414e-05
     },
     {
       "close": 21650,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 20400,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.043095039170589426,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.043095039170589426
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0029046056400977276,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0029046056400977276
     },
     {
       "close": 19350,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.060453720948502855,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.060453720948502855
     },
     {
       "close": 20100,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1878426567367652,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1878426567367652
     },
     {
       "close": 23500,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04365527467980709,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04365527467980709
     },
     {
       "close": 21050,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04567212251299068,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04567212251299068
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021939684441747077,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021939684441747077
     },
     {
       "close": 19920,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03576026350375511,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03576026350375511
     },
     {
       "close": 18690,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01594516449311809,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01594516449311809
     },
     {
       "close": 18460,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009920478017069686,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009920478017069686
     },
     {
       "close": 21050,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07570505531097445,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07570505531097445
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0038268394783483413,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0038268394783483413
     },
     {
       "close": 23300,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09902809051009745,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09902809051009745
     },
     {
       "close": 23450,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1471264637283923,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1471264637283923
     },
     {
       "close": 25300,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03102842820282439,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03102842820282439
     },
     {
       "close": 22700,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06606469504851359,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06606469504851359
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02995536172747671,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02995536172747671
     },
     {
       "close": 28150,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016738113213856935,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016738113213856935
     },
     {
       "close": 27300,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002779630026503018,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002779630026503018
     },
     {
       "close": 27150,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23698823940690536,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23698823940690536
     },
     {
       "close": 27000,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001292851175117683,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001292851175117683
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12756562544886177,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12756562544886177
     },
     {
       "close": 25550,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0038354584861824592,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0038354584861824592
     },
     {
       "close": 31350,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010342809400941464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010342809400941464
     },
     {
       "close": 32550,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02771872919452312,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02771872919452312
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09424885066607908,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09424885066607908
     },
     {
       "close": 40500,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015923616973532794,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015923616973532794
     },
     {
       "close": 39750,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010855640367071477,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010855640367071477
     },
     {
       "close": 37750,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1393262616385156,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1393262616385156
     },
     {
       "close": 38800,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1334222412721449,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1334222412721449
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07717028664277449,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07717028664277449
     },
     {
       "close": 33550,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027580825069177237,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027580825069177237
     },
     {
       "close": 33750,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08534541557343531,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08534541557343531
     },
     {
       "close": 32700,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005516165013835447,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005516165013835447
     },
     {
       "close": 35650,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012661322508319176,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012661322508319176
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0146738608375857,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0146738608375857
     },
     {
       "close": 31200,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1113662002246372,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1113662002246372
     },
     {
       "close": 32100,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17724558660471726,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17724558660471726
     },
     {
       "close": 32300,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04502569692543184,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04502569692543184
     },
     {
       "close": 32100,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00578766376061016,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00578766376061016
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0003275222976964797,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0003275222976964797
     },
     {
       "close": 30500,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05564000507314801,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05564000507314801
     },
     {
       "close": 28750,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009519694152783205,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009519694152783205
     },
     {
       "close": 28900,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06827116105404776,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06827116105404776
     },
     {
       "close": 29650,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02651206809774662,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02651206809774662
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007261514100244318,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007261514100244318
     },
     {
       "close": 29300,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00823546198549964,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00823546198549964
     },
     {
       "close": 29750,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018798056086211108,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018798056086211108
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0013962792691270976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0013962792691270976
     },
     {
       "close": 28600,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0258311664788513,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0258311664788513
     },
     {
       "close": 28700,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05678202361116863,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05678202361116863
     },
     {
       "close": 29450,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.043375156925198256,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.043375156925198256
     },
     {
       "close": 29250,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009265433421676727,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009265433421676727
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04603412084202363,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04603412084202363
     },
     {
       "close": 27950,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008338890079509055,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008338890079509055
     },
     {
       "close": 26500,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02273694266640298,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02273694266640298
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0466245228786607,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0466245228786607
     },
     {
       "close": 23850,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01466955133366864,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01466955133366864
     },
     {
       "close": 23100,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.022396491856955327,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.022396491856955327
     },
     {
       "close": 21100,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011622732064307969,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011622732064307969
     },
     {
       "close": 22100,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0061798286170625235,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0061798286170625235
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 21450,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.040289552120584056,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.040289552120584056
     },
     {
       "close": 21850,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6415601576364819,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6415601576364819
     },
     {
       "close": 21700,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04722785342704895,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04722785342704895
     },
     {
       "close": 21000,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005029191071207787,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005029191071207787
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019784932483217606,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019784932483217606
     },
     {
       "close": 20550,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.091684695835429,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.091684695835429
     },
     {
       "close": 21750,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0056023550921766255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0056023550921766255
     },
     {
       "close": 21450,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05979867635310989,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05979867635310989
     },
     {
       "close": 20500,
@@ -9255,15 +9228,15 @@
       "short_value": 292117700,
       "short_volume_ratio_pct": 5.1764267759054094,
       "short_value_ratio_pct": 5.176037377124292,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 161745,
+      "balance_value": 3550302750,
+      "balance_ratio_pct": 0.7,
       "lending_quantity": 1662033,
       "lending_change": -2292,
       "return_pct": -1.3483146067415674,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "아이티센글로벌",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:27+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.06443139306394825
+    },
+    {
+      "close": 21750,
+      "market_cap": 504698462250,
+      "listed_shares": 23204527,
+      "volume": 649308,
+      "trading_value": 14579504100,
+      "short_volume": 35386,
+      "short_value": 797711850,
+      "short_volume_ratio_pct": 5.449801942991616,
+      "short_value_ratio_pct": 5.471460788573735,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -10.677618069815196,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "아이티센글로벌",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

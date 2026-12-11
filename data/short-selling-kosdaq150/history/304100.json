@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,28 +22,6 @@
   },
   "code": "304100",
   "rows": [
-    {
-      "close": null,
-      "market_cap": null,
-      "listed_shares": null,
-      "volume": null,
-      "trading_value": null,
-      "short_volume": null,
-      "short_value": null,
-      "short_volume_ratio_pct": null,
-      "short_value_ratio_pct": null,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
-      "lending_quantity": null,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "no_observation",
-      "balance_status": "unavailable",
-      "lending_status": "unavailable",
-      "lending_published_at": null
-    },
     {
       "close": null,
       "market_cap": null,
@@ -88,10 +66,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": null,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": null,
@@ -159,10 +137,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4219756381187492,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4219756381187492
     },
     {
       "close": 28650,
@@ -186,10 +164,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23237523379457678,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23237523379457678
     },
     {
       "close": 28150,
@@ -213,10 +191,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03123745668026192,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03123745668026192
     },
     {
       "close": 27800,
@@ -240,10 +218,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03244439450827408,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03244439450827408
     },
     {
       "close": 27750,
@@ -267,10 +245,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0036128731035890123,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0036128731035890123
     },
     {
       "close": null,
@@ -338,10 +316,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005590027835003658,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005590027835003658
     },
     {
       "close": 28000,
@@ -365,10 +343,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09208459204905885,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09208459204905885
     },
     {
       "close": 27150,
@@ -392,10 +370,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07760927849336045,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07760927849336045
     },
     {
       "close": null,
@@ -441,10 +419,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0022550680470753395,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0022550680470753395
     },
     {
       "close": null,
@@ -512,10 +490,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005883821911559248,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005883821911559248
     },
     {
       "close": 26650,
@@ -539,10 +517,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -610,10 +588,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004549837996387921,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004549837996387921
     },
     {
       "close": null,
@@ -681,10 +659,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01302222393381534,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01302222393381534
     },
     {
       "close": 27400,
@@ -708,10 +686,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1942931691686144,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1942931691686144
     },
     {
       "close": 26900,
@@ -735,10 +713,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013895665783034663,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013895665783034663
     },
     {
       "close": 26300,
@@ -762,10 +740,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03259526173677559,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03259526173677559
     },
     {
       "close": 26350,
@@ -789,10 +767,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03169799874621393,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03169799874621393
     },
     {
       "close": null,
@@ -860,10 +838,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004446613050571092,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004446613050571092
     },
     {
       "close": 26150,
@@ -887,10 +865,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.035104421958169284,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.035104421958169284
     },
     {
       "close": 26250,
@@ -914,10 +892,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05758363900489564,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05758363900489564
     },
     {
       "close": 26700,
@@ -941,10 +919,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006352304357958702,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006352304357958702
     },
     {
       "close": 27200,
@@ -968,10 +946,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026004745965393438,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026004745965393438
     },
     {
       "close": null,
@@ -1039,10 +1017,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01919983992193018,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01919983992193018
     },
     {
       "close": 27000,
@@ -1066,10 +1044,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04102000539151832,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04102000539151832
     },
     {
       "close": 26000,
@@ -1093,10 +1071,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.034612118370427485,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.034612118370427485
     },
     {
       "close": 25750,
@@ -1120,10 +1098,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020605287261128542,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020605287261128542
     },
     {
       "close": 27400,
@@ -1147,10 +1125,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03239675222558938,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03239675222558938
     },
     {
       "close": null,
@@ -1218,10 +1196,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -3.970190223724189e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -3.970190223724189e-05
     },
     {
       "close": 29350,
@@ -1245,10 +1223,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.043275073438593666,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.043275073438593666
     },
     {
       "close": 30900,
@@ -1272,10 +1250,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01630954143905897,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01630954143905897
     },
     {
       "close": 32400,
@@ -1299,10 +1277,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05790919460324103,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05790919460324103
     },
     {
       "close": 31050,
@@ -1326,10 +1304,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0925054322127736,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0925054322127736
     },
     {
       "close": null,
@@ -1397,10 +1375,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016476289428455384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016476289428455384
     },
     {
       "close": 29500,
@@ -1424,10 +1402,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.036962470982872205,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.036962470982872205
     },
     {
       "close": 29000,
@@ -1451,10 +1429,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023979948951294103,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023979948951294103
     },
     {
       "close": 28300,
@@ -1478,10 +1456,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010314554201235443,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010314554201235443
     },
     {
       "close": 26850,
@@ -1505,10 +1483,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05744865253728902,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05744865253728902
     },
     {
       "close": null,
@@ -1576,10 +1554,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20587818424144155,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20587818424144155
     },
     {
       "close": 28650,
@@ -1603,10 +1581,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0019850951118620948,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0019850951118620948
     },
     {
       "close": 28050,
@@ -1630,10 +1608,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0011910570671172568,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0011910570671172568
     },
     {
       "close": 27650,
@@ -1657,10 +1635,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04780109029363924,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04780109029363924
     },
     {
       "close": 26950,
@@ -1684,10 +1662,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03612873103589012,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03612873103589012
     },
     {
       "close": null,
@@ -1821,10 +1799,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09966765537637205,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09966765537637205
     },
     {
       "close": 27300,
@@ -1848,10 +1826,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0377168071253798,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0377168071253798
     },
     {
       "close": null,
@@ -1919,10 +1897,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06312602455721461,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06312602455721461
     },
     {
       "close": 26700,
@@ -1946,10 +1924,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13590755173852645,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13590755173852645
     },
     {
       "close": 26500,
@@ -1973,10 +1951,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0064793504451178775,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0064793504451178775
     },
     {
       "close": 26150,
@@ -2000,10 +1978,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007892738164763689,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007892738164763689
     },
     {
       "close": 25750,
@@ -2027,10 +2005,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -2120,10 +2098,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05003233719937223,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05003233719937223
     },
     {
       "close": 19430,
@@ -2147,10 +2125,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029379407655559,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029379407655559
     },
     {
       "close": 22100,
@@ -2174,10 +2152,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07324206924726386,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07324206924726386
     },
     {
       "close": 22100,
@@ -2201,10 +2179,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08061074230249594,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08061074230249594
     },
     {
       "close": null,
@@ -2272,10 +2250,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06177615988114839,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06177615988114839
     },
     {
       "close": 21750,
@@ -2299,10 +2277,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.24229276897343982,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.24229276897343982
     },
     {
       "close": 21200,
@@ -2326,10 +2304,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08099188056397345,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08099188056397345
     },
     {
       "close": 21250,
@@ -2353,10 +2331,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009266423982172258,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009266423982172258
     },
     {
       "close": 24700,
@@ -2380,10 +2358,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01136268442029863,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01136268442029863
     },
     {
       "close": null,
@@ -2451,10 +2429,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023519406885342098,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023519406885342098
     },
     {
       "close": 24650,
@@ -2478,10 +2456,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21002306283500963,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21002306283500963
     },
     {
       "close": 24550,
@@ -2505,10 +2483,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1893383717694066,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1893383717694066
     },
     {
       "close": 23600,
@@ -2532,10 +2510,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2754756188633266,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2754756188633266
     },
     {
       "close": 23300,
@@ -2559,10 +2537,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12113050372582501,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12113050372582501
     },
     {
       "close": null,
@@ -2630,10 +2608,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004271924680727227,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004271924680727227
     },
     {
       "close": 22150,
@@ -2657,10 +2635,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0827070027406223,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0827070027406223
     },
     {
       "close": 22900,
@@ -2684,10 +2662,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02041471813038978,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02041471813038978
     },
     {
       "close": 22850,
@@ -2711,10 +2689,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017405313940806848,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017405313940806848
     },
     {
       "close": 23000,
@@ -2738,10 +2716,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05735336797191964,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05735336797191964
     },
     {
       "close": null,
@@ -2809,10 +2787,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03284935391109394,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03284935391109394
     },
     {
       "close": 21200,
@@ -2836,10 +2814,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004549837996387921,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004549837996387921
     },
     {
       "close": 22050,
@@ -2863,10 +2841,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0756638852837356,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0756638852837356
     },
     {
       "close": 21000,
@@ -2890,10 +2868,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18265257143265504,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18265257143265504
     },
     {
       "close": 20950,
@@ -2917,10 +2895,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.027306968358774976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.027306968358774976
     },
     {
       "close": null,
@@ -2988,10 +2966,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02699729352132449,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02699729352132449
     },
     {
       "close": 20850,
@@ -3015,10 +2993,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024964556126777705,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024964556126777705
     },
     {
       "close": 21450,
@@ -3042,10 +3020,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020827617913657098,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020827617913657098
     },
     {
       "close": 20800,
@@ -3069,10 +3047,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004097236310883364,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004097236310883364
     },
     {
       "close": 21550,
@@ -3096,10 +3074,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02812482754486216,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02812482754486216
     },
     {
       "close": null,
@@ -3167,10 +3145,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08015814061699138,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08015814061699138
     },
     {
       "close": 22800,
@@ -3194,10 +3172,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0023821141342345135,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0023821141342345135
     },
     {
       "close": 23200,
@@ -3221,10 +3199,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006669919575856638,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006669919575856638
     },
     {
       "close": 25450,
@@ -3248,10 +3226,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010409838766604824,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010409838766604824
     },
     {
       "close": 24400,
@@ -3275,10 +3253,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1419898831612719,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1419898831612719
     },
     {
       "close": null,
@@ -3346,10 +3324,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020216208619203573,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020216208619203573
     },
     {
       "close": 24000,
@@ -3373,10 +3351,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009528456536938054,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009528456536938054
     },
     {
       "close": 24800,
@@ -3400,10 +3378,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029188838524820238,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029188838524820238
     },
     {
       "close": 24200,
@@ -3427,10 +3405,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20679926837334556,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20679926837334556
     },
     {
       "close": 24100,
@@ -3454,10 +3432,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030808676136099708,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030808676136099708
     },
     {
       "close": null,
@@ -3525,10 +3503,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006447588923328084,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006447588923328084
     },
     {
       "close": 24400,
@@ -3552,10 +3530,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1104109901217697,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1104109901217697
     },
     {
       "close": 24200,
@@ -3579,10 +3557,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021073769707527997,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021073769707527997
     },
     {
       "close": 23400,
@@ -3606,10 +3584,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01923160144371997,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01923160144371997
     },
     {
       "close": null,
@@ -3699,10 +3677,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18890959122524437,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18890959122524437
     },
     {
       "close": null,
@@ -3748,10 +3726,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.30257613733046795,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.30257613733046795
     },
     {
       "close": 22100,
@@ -3775,10 +3753,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19994672004719763,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19994672004719763
     },
     {
       "close": 22100,
@@ -3802,10 +3780,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01620631649324214,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01620631649324214
     },
     {
       "close": null,
@@ -3873,10 +3851,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014245042522722393,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014245042522722393
     },
     {
       "close": 20700,
@@ -3900,10 +3878,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001905691307387611,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001905691307387611
     },
     {
       "close": 20400,
@@ -3927,10 +3905,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004367209246096608,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004367209246096608
     },
     {
       "close": 20450,
@@ -3954,10 +3932,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23951363581683288,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23951363581683288
     },
     {
       "close": 19050,
@@ -3981,10 +3959,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05690076628641508,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05690076628641508
     },
     {
       "close": null,
@@ -4052,10 +4030,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0920131286250318,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0920131286250318
     },
     {
       "close": 18200,
@@ -4079,10 +4057,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2498520111594107,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2498520111594107
     },
     {
       "close": 17550,
@@ -4106,10 +4084,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.047483475075741306,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.047483475075741306
     },
     {
       "close": 18290,
@@ -4133,10 +4111,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021176994653344824,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021176994653344824
     },
     {
       "close": 20550,
@@ -4160,10 +4138,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10371724940457072,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10371724940457072
     },
     {
       "close": null,
@@ -4253,10 +4231,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030133743798066593,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030133743798066593
     },
     {
       "close": 18750,
@@ -4280,10 +4258,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06684212260662045,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06684212260662045
     },
     {
       "close": 18410,
@@ -4307,10 +4285,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06654038814961741,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06654038814961741
     },
     {
       "close": 18800,
@@ -4334,10 +4312,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.031126291353997644,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.031126291353997644
     },
     {
       "close": null,
@@ -4405,10 +4383,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03120569515847213,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03120569515847213
     },
     {
       "close": 18630,
@@ -4432,10 +4410,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002143902720811062,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002143902720811062
     },
     {
       "close": null,
@@ -4481,10 +4459,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011108592245980282,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011108592245980282
     },
     {
       "close": 17080,
@@ -4508,10 +4486,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06656420929095976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06656420929095976
     },
     {
       "close": null,
@@ -4579,10 +4557,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1295631877610152,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1295631877610152
     },
     {
       "close": 16500,
@@ -4606,10 +4584,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17159162146935947,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17159162146935947
     },
     {
       "close": 15870,
@@ -4633,10 +4611,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1909820305220284,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1909820305220284
     },
     {
       "close": 15540,
@@ -4660,10 +4638,10 @@
       "lending_status": "reported",
       "name": "솔트룩스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3542362525215671,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3542362525215671
     },
     {
       "close": null,
@@ -8664,6 +8642,28 @@
       "lending_change": null,
       "return_pct": null,
       "date": "2026-12-10",
+      "session_status": "no_observation",
+      "balance_status": "unavailable",
+      "lending_status": "unavailable",
+      "lending_published_at": null
+    },
+    {
+      "close": null,
+      "market_cap": null,
+      "listed_shares": null,
+      "volume": null,
+      "trading_value": null,
+      "short_volume": null,
+      "short_value": null,
+      "short_volume_ratio_pct": null,
+      "short_value_ratio_pct": null,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": null,
+      "date": "2026-12-11",
       "session_status": "no_observation",
       "balance_status": "unavailable",
       "lending_status": "unavailable",

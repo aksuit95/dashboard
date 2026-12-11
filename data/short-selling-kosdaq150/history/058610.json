@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "058610",
   "rows": [
-    {
-      "close": 72900,
-      "market_cap": 1616729544000,
-      "listed_shares": 22177360,
-      "volume": 999513,
-      "trading_value": 73047685700,
-      "short_volume": 2236,
-      "short_value": 161970450,
-      "short_volume_ratio_pct": 0.22370894625682708,
-      "short_value_ratio_pct": 0.22173248672818666,
-      "balance_quantity": 123800,
-      "balance_value": 9025020000,
-      "balance_ratio_pct": 0.56,
-      "lending_quantity": 1289916,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "에스피지",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 73100,
       "market_cap": 1621165016000,
@@ -63,18 +36,18 @@
       "balance_value": 6407799800,
       "balance_ratio_pct": 0.4,
       "lending_quantity": 1294223,
-      "lending_change": 4307,
-      "return_pct": 0.27434842249655844,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019420706522327275,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 75000,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0054109235725081795,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0054109235725081795
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03821915683381611,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03821915683381611
     },
     {
       "close": 81900,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1259302279441737,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1259302279441737
     },
     {
       "close": 71600,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.717560611362218,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.717560611362218
     },
     {
       "close": 70000,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08368895125479318,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08368895125479318
     },
     {
       "close": 89800,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7156758063177944,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7156758063177944
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6961604086329483,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6961604086329483
     },
     {
       "close": 86200,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3465335819953322,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3465335819953322
     },
     {
       "close": 84000,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19124007546434743,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19124007546434743
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3062041649682379,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3062041649682379
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.46152472611708517,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.46152472611708517
     },
     {
       "close": 81300,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.998761800322491,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.998761800322491
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06474170054506037,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06474170054506037
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03188386715100445,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03188386715100445
     },
     {
       "close": 75200,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5847810559958444,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5847810559958444
     },
     {
       "close": 80000,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00241237009274323,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00241237009274323
     },
     {
       "close": 76000,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012413560495929182,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012413560495929182
     },
     {
       "close": 79000,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13646349249865627,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13646349249865627
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12170519845464023,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12170519845464023
     },
     {
       "close": 91000,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10036812316704963,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10036812316704963
     },
     {
       "close": 87100,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05133162829119427,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05133162829119427
     },
     {
       "close": 96900,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05736029897156379,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05736029897156379
     },
     {
       "close": 92400,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03740751829793988,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03740751829793988
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13516036173827722,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13516036173827722
     },
     {
       "close": 106400,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08547455603372088,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08547455603372088
     },
     {
       "close": 110800,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08059119750953224,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08059119750953224
     },
     {
       "close": 105700,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003111281054192203,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003111281054192203
     },
     {
       "close": 103900,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11153717124130194,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11153717124130194
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14653231944649858,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14653231944649858
     },
     {
       "close": 121900,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030026116724443306,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030026116724443306
     },
     {
       "close": 151500,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.32375810285804985,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.32375810285804985
     },
     {
       "close": 158100,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14453929593062476,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14453929593062476
     },
     {
       "close": 153700,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09029478711623025,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09029478711623025
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0031879358048027356,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0031879358048027356
     },
     {
       "close": 156300,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07811569997510975,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07811569997510975
     },
     {
       "close": 155600,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09088998870920614,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09088998870920614
     },
     {
       "close": 148600,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12586710050249442,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12586710050249442
     },
     {
       "close": 136100,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0625773311160571,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0625773311160571
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05576858562065097,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05576858562065097
     },
     {
       "close": 133200,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011989704816082707,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011989704816082707
     },
     {
       "close": 137100,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06103070879491518,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06103070879491518
     },
     {
       "close": 137300,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012143014317303772,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012143014317303772
     },
     {
       "close": 133700,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06310038706139955,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06310038706139955
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026152797267122867,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026152797267122867
     },
     {
       "close": 132700,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16061424804395114,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16061424804395114
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10075590602307939,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10075590602307939
     },
     {
       "close": 132600,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07226739341382384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07226739341382384
     },
     {
       "close": 147300,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03999574340678962,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03999574340678962
     },
     {
       "close": 151700,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026247488429641763,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026247488429641763
     },
     {
       "close": 144600,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05763986335614338,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05763986335614338
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1007017967873543,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1007017967873543
     },
     {
       "close": 108400,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07385910676473664,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07385910676473664
     },
     {
       "close": 126900,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0069530367906730116,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0069530367906730116
     },
     {
       "close": 131400,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024484429165599512,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024484429165599512
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010100390668681935,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010100390668681935
     },
     {
       "close": 135000,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4660789201239462,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4660789201239462
     },
     {
       "close": 131200,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07016615142649982,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07016615142649982
     },
     {
       "close": 131200,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12586259139951733,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12586259139951733
     },
     {
       "close": 130300,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10138718043987201,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10138718043987201
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12294069267036294,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12294069267036294
     },
     {
       "close": 125000,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2655546016297702,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2655546016297702
     },
     {
       "close": 127500,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12255290981433317,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12255290981433317
     },
     {
       "close": 123200,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06656337814780479,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06656337814780479
     },
     {
       "close": 120500,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015475241417373393,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015475241417373393
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.035125912191532264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.035125912191532264
     },
     {
       "close": 113800,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04287255110617314,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04287255110617314
     },
     {
       "close": 114800,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1272559042194382,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1272559042194382
     },
     {
       "close": 108000,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15114513179206182,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15114513179206182
     },
     {
       "close": 111300,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07207350198580895,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07207350198580895
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11016640393626653,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11016640393626653
     },
     {
       "close": 104600,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004355793475869085,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004355793475869085
     },
     {
       "close": 111500,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13113373277973572,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13113373277973572
     },
     {
       "close": 107800,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0943484706926343,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0943484706926343
     },
     {
       "close": 105800,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.29631119303650205,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.29631119303650205
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026436870754679546,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026436870754679546
     },
     {
       "close": 103900,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03895864972205889,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03895864972205889
     },
     {
       "close": 113800,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05315781499691578,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05315781499691578
     },
     {
       "close": 108000,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010930065616466523,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010930065616466523
     },
     {
       "close": 107400,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06241951251185895,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06241951251185895
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03045899061024396,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03045899061024396
     },
     {
       "close": 110200,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.033110343160772965,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.033110343160772965
     },
     {
       "close": 113500,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011286284751656644,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011286284751656644
     },
     {
       "close": 114000,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023366171627281156,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023366171627281156
     },
     {
       "close": 114600,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07573038450022906,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07573038450022906
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05107460942150012,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05107460942150012
     },
     {
       "close": 116800,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07019320604436236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07019320604436236
     },
     {
       "close": 116100,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.33820977789962375,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.33820977789962375
     },
     {
       "close": 113800,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07148731859878724,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07148731859878724
     },
     {
       "close": 118900,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026337670489183566,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026337670489183566
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014090946803406716,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014090946803406716
     },
     {
       "close": 135100,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07359757879206542,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07359757879206542
     },
     {
       "close": 130100,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09825335387079435,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09825335387079435
     },
     {
       "close": 127600,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08364836932799936,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08364836932799936
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03734889995923771,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03734889995923771
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07341721467298182,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07341721467298182
     },
     {
       "close": 124200,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.9116008397753385,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.9116008397753385
     },
     {
       "close": 135300,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.041794875494648595,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.041794875494648595
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0028272075666355236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0028272075666355236
     },
     {
       "close": 135100,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2722055285209782,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2722055285209782
     },
     {
       "close": 132300,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008035221505174646,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008035221505174646
     },
     {
       "close": 130700,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.24560633005912333,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.24560633005912333
     },
     {
       "close": 126600,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02661723487376315,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02661723487376315
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06131027317949477,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06131027317949477
     },
     {
       "close": 109800,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3392874535111483,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3392874535111483
     },
     {
       "close": 101700,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4176466450470209,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4176466450470209
     },
     {
       "close": 125900,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10586021059314545,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10586021059314545
     },
     {
       "close": 128500,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016169643275845275,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016169643275845275
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00811638535876227,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00811638535876227
     },
     {
       "close": 121900,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004252084107396011,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004252084107396011
     },
     {
       "close": 116400,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2859673108070573,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2859673108070573
     },
     {
       "close": 116600,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1527593906578601,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1527593906578601
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019132123931793504,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019132123931793504
     },
     {
       "close": 123700,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22894970366175235,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22894970366175235
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17031783765064912,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17031783765064912
     },
     {
       "close": 103700,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3267792018527002,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3267792018527002
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.36085900215354755,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.36085900215354755
     },
     {
       "close": 95700,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02641883434277119,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02641883434277119
     },
     {
       "close": 88500,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03644257026084259,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03644257026084259
     },
     {
       "close": 91400,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05141730124775897,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05141730124775897
     },
     {
       "close": 94700,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11614547448388808,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11614547448388808
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.043490298214034495,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.043490298214034495
     },
     {
       "close": 97800,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18216325117146495,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18216325117146495
     },
     {
       "close": 96600,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04009494367228561,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04009494367228561
     },
     {
       "close": 92200,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04257945941266228,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04257945941266228
     },
     {
       "close": 87600,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03200561293138588,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03200561293138588
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008937042100592677,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008937042100592677
     },
     {
       "close": 77000,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015655605536457,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015655605536457
     },
     {
       "close": 80200,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7673050354054766,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7673050354054766
     },
     {
       "close": 78200,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15640725496632601,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15640725496632601
     },
     {
       "close": 72400,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7689914399189083,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7689914399189083
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08340938687021358,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08340938687021358
     },
     {
       "close": 80300,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13667091123560243,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13667091123560243
     },
     {
       "close": 81400,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024908284845445987,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024908284845445987
     },
     {
       "close": 74000,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12136250662838138,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12136250662838138
     },
     {
       "close": 76700,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2136458081575084,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2136458081575084
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14329027440597078,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14329027440597078
     },
     {
       "close": 71600,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2752085911037202,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2752085911037202
     },
     {
       "close": 66200,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07614071287114427,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07614071287114427
     },
     {
       "close": 72000,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03910745012030287,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03910745012030287
     },
     {
       "close": 74000,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15190266109221295,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15190266109221295
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06618010439475212,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06618010439475212
     },
     {
       "close": 66200,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.45147393558115123,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.45147393558115123
     },
     {
       "close": 70600,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007737620708686697,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007737620708686697
     },
     {
       "close": 66000,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.037583373314046396,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.037583373314046396
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.022414750899115134,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.022414750899115134
     },
     {
       "close": 66000,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1458379175880267,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1458379175880267
     },
     {
       "close": 82600,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06876832950360187,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06876832950360187
     },
     {
       "close": 83700,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.45821053542892387,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.45821053542892387
     },
     {
       "close": 71600,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.47867735384193616,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.47867735384193616
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4179532640494631,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4179532640494631
     },
     {
       "close": 68000,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.04542199792942,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.04542199792942
     },
     {
       "close": 81800,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.358800145734208,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.358800145734208
     },
     {
       "close": 76800,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.37743897380030805,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.37743897380030805
     },
     {
       "close": 94600,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3279290231118582,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3279290231118582
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5896779418289643,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5896779418289643
     },
     {
       "close": 108800,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5386754780550976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5386754780550976
     },
     {
       "close": 108900,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2513824909727758,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2513824909727758
     },
     {
       "close": 108400,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04669627043074559,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04669627043074559
     },
     {
       "close": 101700,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13272995523362566,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13272995523362566
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.051696865632338565,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.051696865632338565
     },
     {
       "close": 114000,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04913569514135136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04913569514135136
     },
     {
       "close": 112200,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11177615369908772,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11177615369908772
     },
     {
       "close": 112200,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19806234826868482,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19806234826868482
     },
     {
       "close": 118600,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1899730175277851,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1899730175277851
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19694409073036648,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19694409073036648
     },
     {
       "close": 101500,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19277317047655806,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19277317047655806
     },
     {
       "close": 103400,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028312657593149052,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028312657593149052
     },
     {
       "close": 95500,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5311768398041967,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5311768398041967
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1497202552513013,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1497202552513013
     },
     {
       "close": 96500,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07556805679305383,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07556805679305383
     },
     {
       "close": 94100,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.062338348658271314,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.062338348658271314
     },
     {
       "close": 94200,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13960182817071104,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13960182817071104
     },
     {
       "close": 92700,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09547574643690683,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09547574643690683
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005749106295789941,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005749106295789941
     },
     {
       "close": 90300,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1459416269564998,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1459416269564998
     },
     {
       "close": 85300,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23534361168326615,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23534361168326615
     },
     {
       "close": 83800,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19412590136968513,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19412590136968513
     },
     {
       "close": 94200,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10905716460390236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10905716460390236
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01807248473217732,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01807248473217732
     },
     {
       "close": 91300,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06821821894039688,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06821821894039688
     },
     {
       "close": 93300,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03844010287969352,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03844010287969352
     },
     {
       "close": 97400,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.027338691350097578,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.027338691350097578
     },
     {
       "close": 96800,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010023735918071403,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010023735918071403
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14178874311459977,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14178874311459977
     },
     {
       "close": 102800,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10723999610413504,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10723999610413504
     },
     {
       "close": 98200,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09909655612751023,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09909655612751023
     },
     {
       "close": 98500,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0987403369923201,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0987403369923201
     },
     {
       "close": 99400,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030968519246655148,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030968519246655148
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05865892062896576,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05865892062896576
     },
     {
       "close": 98800,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013626509196766433,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013626509196766433
     },
     {
       "close": 100700,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019452270243166904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019452270243166904
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05618793219752035,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05618793219752035
     },
     {
       "close": 97300,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04271473250197499,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04271473250197499
     },
     {
       "close": 96700,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09603938430904309,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09603938430904309
     },
     {
       "close": 100100,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12009093958884196,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12009093958884196
     },
     {
       "close": 102800,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023122680066518287,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023122680066518287
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08227760202296396,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08227760202296396
     },
     {
       "close": 99900,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08429317105372326,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08429317105372326
     },
     {
       "close": 97400,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08644401317379526,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08644401317379526
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05648102389103121,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05648102389103121
     },
     {
       "close": 85200,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2157335228359011,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2157335228359011
     },
     {
       "close": 83900,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.44603144828780344,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.44603144828780344
     },
     {
       "close": 76200,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10416929697673663,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10416929697673663
     },
     {
       "close": 79400,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.052233448886612285,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.052233448886612285
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01783801137736863,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01783801137736863
     },
     {
       "close": 82700,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07179393760122936,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07179393760122936
     },
     {
       "close": 83100,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2053490586796625,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2053490586796625
     },
     {
       "close": 80400,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06474170054506037,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06474170054506037
     },
     {
       "close": 77800,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08685885064768756,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08685885064768756
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05219286695981848,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05219286695981848
     },
     {
       "close": 80800,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1972507097328086,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1972507097328086
     },
     {
       "close": 88900,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0013707673050354055,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0013707673050354055
     },
     {
       "close": 88100,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20060999145074077,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20060999145074077
     },
     {
       "close": 82500,
@@ -9255,15 +9228,15 @@
       "short_value": 1945875750,
       "short_volume_ratio_pct": 1.711017039106648,
       "short_value_ratio_pct": 1.6902197924011244,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 1360880,
+      "balance_value": 139354112000,
+      "balance_ratio_pct": 6.14,
       "lending_quantity": 3509475,
       "lending_change": 44190,
       "return_pct": 0.5893909626718994,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "에스피지",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:28+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.10884072766100203
+    },
+    {
+      "close": 109200,
+      "market_cap": 2421767712000,
+      "listed_shares": 22177360,
+      "volume": 1685286,
+      "trading_value": 187896385250,
+      "short_volume": 43750,
+      "short_value": 4860640600,
+      "short_volume_ratio_pct": 2.5959985426805896,
+      "short_value_ratio_pct": 2.5868728626858988,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": 0.0,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "에스피지",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

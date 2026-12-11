@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -23,58 +23,26 @@
   "code": "214430",
   "rows": [
     {
-      "close": 72500,
-      "market_cap": 515240100000,
-      "listed_shares": 7106760,
-      "volume": 30320,
-      "trading_value": 2218896600,
-      "short_volume": 2371,
-      "short_value": 173916100,
-      "short_volume_ratio_pct": 7.819920844327177,
-      "short_value_ratio_pct": 7.837954233649283,
-      "balance_quantity": 60685,
-      "balance_value": 4399662500,
-      "balance_ratio_pct": 0.85,
-      "lending_quantity": 306961,
+      "close": null,
+      "market_cap": null,
+      "listed_shares": null,
+      "volume": null,
+      "trading_value": null,
+      "short_volume": null,
+      "short_value": null,
+      "short_volume_ratio_pct": null,
+      "short_value_ratio_pct": null,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
       "lending_change": null,
       "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "아이쓰리시스템",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
-    {
-      "close": 69800,
-      "market_cap": 496051848000,
-      "listed_shares": 7106760,
-      "volume": 162375,
-      "trading_value": 11430422950,
-      "short_volume": 32018,
-      "short_value": 2253200800,
-      "short_volume_ratio_pct": 19.718552732871437,
-      "short_value_ratio_pct": 19.712313445059355,
-      "balance_quantity": 61186,
-      "balance_value": 4270782800,
-      "balance_ratio_pct": 0.86,
-      "lending_quantity": 307997,
-      "lending_change": 1036,
-      "return_pct": -3.724137931034491,
       "date": "2025-12-11",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "아이쓰리시스템",
-      "lending_published_at": null,
-      "lending_change_shares_pct": 0.014577669711654818,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "session_status": "no_observation",
+      "balance_status": "unavailable",
+      "lending_status": "unavailable",
+      "lending_published_at": null
     },
     {
       "close": 70900,
@@ -90,18 +58,18 @@
       "balance_value": 4352267400,
       "balance_ratio_pct": 0.86,
       "lending_quantity": 317526,
-      "lending_change": 9529,
-      "return_pct": 1.5759312320917047,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-12",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13408360490575172,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": null,
@@ -169,10 +137,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.30162830882146013,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.30162830882146013
     },
     {
       "close": 69800,
@@ -196,10 +164,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17625472085732458,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17625472085732458
     },
     {
       "close": 68300,
@@ -223,10 +191,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010468905661651724,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010468905661651724
     },
     {
       "close": 69000,
@@ -250,10 +218,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18551351107959183,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18551351107959183
     },
     {
       "close": 72200,
@@ -277,10 +245,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024357090995052597,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024357090995052597
     },
     {
       "close": null,
@@ -348,10 +316,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019925511976861224,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019925511976861224
     },
     {
       "close": 74200,
@@ -375,10 +343,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.17768739526618554,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.17768739526618554
     },
     {
       "close": 79100,
@@ -402,10 +370,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10317200191865164,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10317200191865164
     },
     {
       "close": null,
@@ -451,10 +419,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.21251598591255355,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.21251598591255355
     },
     {
       "close": null,
@@ -522,10 +490,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016764252865147666,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016764252865147666
     },
     {
       "close": 76500,
@@ -549,10 +517,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.054740417518849525,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.054740417518849525
     },
     {
       "close": null,
@@ -620,10 +588,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03229684633612122,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03229684633612122
     },
     {
       "close": null,
@@ -691,10 +659,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06990351317157084,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06990351317157084
     },
     {
       "close": 84600,
@@ -718,10 +686,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19159146131597332,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19159146131597332
     },
     {
       "close": 79700,
@@ -745,10 +713,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005282450290568979,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005282450290568979
     },
     {
       "close": 86800,
@@ -772,10 +740,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0026412251452844894,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0026412251452844894
     },
     {
       "close": 91000,
@@ -799,10 +767,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08568243852137922,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08568243852137922
     },
     {
       "close": null,
@@ -870,10 +838,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012754517281891937,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012754517281891937
     },
     {
       "close": 94500,
@@ -897,10 +865,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18529631330130564,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18529631330130564
     },
     {
       "close": 94200,
@@ -924,10 +892,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13258129123065354,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13258129123065354
     },
     {
       "close": 92700,
@@ -951,10 +919,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010674381416175657,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010674381416175657
     },
     {
       "close": 85300,
@@ -978,10 +946,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011468117470198973,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011468117470198973
     },
     {
       "close": null,
@@ -1049,10 +1017,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08009891593445656,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08009891593445656
     },
     {
       "close": 88600,
@@ -1076,10 +1044,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10395205286829524,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10395205286829524
     },
     {
       "close": 87900,
@@ -1103,10 +1071,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1318970360116679,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1318970360116679
     },
     {
       "close": 87500,
@@ -1130,10 +1098,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06913714732630695,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06913714732630695
     },
     {
       "close": 93700,
@@ -1157,10 +1125,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.039987874997519574,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.039987874997519574
     },
     {
       "close": null,
@@ -1228,10 +1196,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.063663105574422,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.063663105574422
     },
     {
       "close": 100600,
@@ -1255,10 +1223,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01650423588193313,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01650423588193313
     },
     {
       "close": 117300,
@@ -1282,10 +1250,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07344795520591635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07344795520591635
     },
     {
       "close": 128500,
@@ -1309,10 +1277,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13516777595841917,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13516777595841917
     },
     {
       "close": 130000,
@@ -1336,10 +1304,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03886569643838316,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03886569643838316
     },
     {
       "close": null,
@@ -1407,10 +1375,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00885426253367391,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00885426253367391
     },
     {
       "close": 129900,
@@ -1434,10 +1402,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08815944241410716,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08815944241410716
     },
     {
       "close": 123600,
@@ -1461,10 +1429,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07225735112488137,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07225735112488137
     },
     {
       "close": 111900,
@@ -1488,10 +1456,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.001231659394174114,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.001231659394174114
     },
     {
       "close": 109700,
@@ -1515,10 +1483,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03292636113758799,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03292636113758799
     },
     {
       "close": null,
@@ -1586,10 +1554,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07822405663443596,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07822405663443596
     },
     {
       "close": 114400,
@@ -1613,10 +1581,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011016509025668465,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011016509025668465
     },
     {
       "close": 116600,
@@ -1640,10 +1608,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0008211062627827429,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0008211062627827429
     },
     {
       "close": 119600,
@@ -1667,10 +1635,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020527656569568568,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020527656569568568
     },
     {
       "close": 115600,
@@ -1694,10 +1662,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004748731219760196,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004748731219760196
     },
     {
       "close": null,
@@ -1831,10 +1799,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.058093268091879056,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.058093268091879056
     },
     {
       "close": 119500,
@@ -1858,10 +1826,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01788643142428408,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01788643142428408
     },
     {
       "close": null,
@@ -1929,10 +1897,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.038318292263194664,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.038318292263194664
     },
     {
       "close": 109100,
@@ -1956,10 +1924,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04336809577930853,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04336809577930853
     },
     {
       "close": 106100,
@@ -1983,10 +1951,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0213350777279716,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0213350777279716
     },
     {
       "close": 105400,
@@ -2010,10 +1978,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005679318317580637,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005679318317580637
     },
     {
       "close": 105500,
@@ -2037,10 +2005,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -2130,10 +2098,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014232508554900875,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014232508554900875
     },
     {
       "close": 89400,
@@ -2157,10 +2125,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13779531599932396,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13779531599932396
     },
     {
       "close": 98300,
@@ -2184,10 +2152,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05045697984799954,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05045697984799954
     },
     {
       "close": 103600,
@@ -2211,10 +2179,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0009853275153392915,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0009853275153392915
     },
     {
       "close": null,
@@ -2282,10 +2250,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08206957096513515,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08206957096513515
     },
     {
       "close": 97900,
@@ -2309,10 +2277,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016600031612591118,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016600031612591118
     },
     {
       "close": 104300,
@@ -2336,10 +2304,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06497687559487438,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06497687559487438
     },
     {
       "close": 100100,
@@ -2363,10 +2331,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15762503224552718,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15762503224552718
     },
     {
       "close": 103500,
@@ -2390,10 +2358,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0228814945228791,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0228814945228791
     },
     {
       "close": null,
@@ -2461,10 +2429,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10225509992521091,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10225509992521091
     },
     {
       "close": 101300,
@@ -2488,10 +2456,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1166107744195292,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1166107744195292
     },
     {
       "close": 101700,
@@ -2515,10 +2483,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3332322916459965,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3332322916459965
     },
     {
       "close": 96400,
@@ -2542,10 +2510,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1904692827568369,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1904692827568369
     },
     {
       "close": 97400,
@@ -2569,10 +2537,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0028328166066004627,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0028328166066004627
     },
     {
       "close": null,
@@ -2640,10 +2608,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005446671543125527,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005446671543125527
     },
     {
       "close": 94000,
@@ -2667,10 +2635,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009237445456305856,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009237445456305856
     },
     {
       "close": 102400,
@@ -2694,10 +2662,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014793597834469083,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014793597834469083
     },
     {
       "close": 98300,
@@ -2721,10 +2689,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021636150024325274,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021636150024325274
     },
     {
       "close": 93300,
@@ -2748,10 +2716,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010304883597923422,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010304883597923422
     },
     {
       "close": null,
@@ -2819,10 +2787,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0159157763936055,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0159157763936055
     },
     {
       "close": 89700,
@@ -2846,10 +2814,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10670275884861742,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10670275884861742
     },
     {
       "close": 97500,
@@ -2873,10 +2841,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010633326103036519,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010633326103036519
     },
     {
       "close": 92400,
@@ -2900,10 +2868,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1128747409238677,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1128747409238677
     },
     {
       "close": 99000,
@@ -2927,10 +2895,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1522467862243002,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1522467862243002
     },
     {
       "close": null,
@@ -2998,10 +2966,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006007760822693735,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006007760822693735
     },
     {
       "close": 93600,
@@ -3025,10 +2993,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05605418753930191,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05605418753930191
     },
     {
       "close": 98500,
@@ -3052,10 +3020,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.049485337437039964,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.049485337437039964
     },
     {
       "close": 98100,
@@ -3079,10 +3047,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.033501135521535906,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.033501135521535906
     },
     {
       "close": 95200,
@@ -3106,10 +3074,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08624352780094742,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08624352780094742
     },
     {
       "close": null,
@@ -3177,10 +3145,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016545291195072268,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016545291195072268
     },
     {
       "close": 102700,
@@ -3204,10 +3172,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12502711361305233,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12502711361305233
     },
     {
       "close": 96700,
@@ -3231,10 +3199,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05245500508743755,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05245500508743755
     },
     {
       "close": 96400,
@@ -3258,10 +3226,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00948377733514068,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00948377733514068
     },
     {
       "close": 98100,
@@ -3285,10 +3253,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008238432836586852,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008238432836586852
     },
     {
       "close": null,
@@ -3356,10 +3324,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0005337190708087828,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0005337190708087828
     },
     {
       "close": 99500,
@@ -3383,10 +3351,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0014232508554900874,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0014232508554900874
     },
     {
       "close": 112400,
@@ -3410,10 +3378,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0257553664426187,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0257553664426187
     },
     {
       "close": 105600,
@@ -3437,10 +3405,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008074211584030305,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008074211584030305
     },
     {
       "close": 108400,
@@ -3464,10 +3432,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03452751835001433,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03452751835001433
     },
     {
       "close": null,
@@ -3535,10 +3503,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009114279516888445,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009114279516888445
     },
     {
       "close": 107700,
@@ -3562,10 +3530,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004666620593481921,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004666620593481921
     },
     {
       "close": 110800,
@@ -3589,10 +3557,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0041055313139137135,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0041055313139137135
     },
     {
       "close": 104000,
@@ -3616,10 +3584,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016750567760767953,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016750567760767953
     },
     {
       "close": null,
@@ -3709,10 +3677,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008662671072357936,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008662671072357936
     },
     {
       "close": null,
@@ -3758,10 +3726,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02827342564848578,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02827342564848578
     },
     {
       "close": 97700,
@@ -3785,10 +3753,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008211062627827429,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008211062627827429
     },
     {
       "close": 93500,
@@ -3812,10 +3780,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0023538379533105296,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0023538379533105296
     },
     {
       "close": null,
@@ -3883,10 +3851,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002737020875942476,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002737020875942476
     },
     {
       "close": 91400,
@@ -3910,10 +3878,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04093214719971973,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04093214719971973
     },
     {
       "close": 88100,
@@ -3937,10 +3905,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03778457319238589,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03778457319238589
     },
     {
       "close": 87900,
@@ -3964,10 +3932,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017434822979753573,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017434822979753573
     },
     {
       "close": 86200,
@@ -3991,10 +3959,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.055397302529075716,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.055397302529075716
     },
     {
       "close": null,
@@ -4062,10 +4030,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010085921927848024,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010085921927848024
     },
     {
       "close": 85500,
@@ -4089,10 +4057,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04011104093693699,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04011104093693699
     },
     {
       "close": 80700,
@@ -4116,10 +4084,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10326779764930963,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10326779764930963
     },
     {
       "close": 82900,
@@ -4143,10 +4111,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.023880507142598106,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.023880507142598106
     },
     {
       "close": 88400,
@@ -4170,10 +4138,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005734058735099487,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005734058735099487
     },
     {
       "close": null,
@@ -4263,10 +4231,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0638820672444974,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0638820672444974
     },
     {
       "close": 77500,
@@ -4290,10 +4258,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 84500,
@@ -4317,10 +4285,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005063488620493581,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005063488620493581
     },
     {
       "close": 80800,
@@ -4344,10 +4312,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0086216157592188,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0086216157592188
     },
     {
       "close": null,
@@ -4415,10 +4383,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0020390805525771446,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0020390805525771446
     },
     {
       "close": 70900,
@@ -4442,10 +4410,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03671713505076832,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03671713505076832
     },
     {
       "close": null,
@@ -4491,10 +4459,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024510021944064875,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024510021944064875
     },
     {
       "close": 68400,
@@ -4518,10 +4486,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011084934547567028,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011084934547567028
     },
     {
       "close": null,
@@ -4589,10 +4557,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.048937933261851474,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.048937933261851474
     },
     {
       "close": 64800,
@@ -4616,10 +4584,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10362361036318216,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10362361036318216
     },
     {
       "close": 65700,
@@ -4643,10 +4611,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.044011295685155015,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.044011295685155015
     },
     {
       "close": 73200,
@@ -4670,10 +4638,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05999549760065907,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05999549760065907
     },
     {
       "close": 74000,
@@ -4697,10 +4665,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007075198964311301,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007075198964311301
     },
     {
       "close": null,
@@ -4768,10 +4736,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03797616465370185,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03797616465370185
     },
     {
       "close": 73100,
@@ -4795,10 +4763,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030394616827341195,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030394616827341195
     },
     {
       "close": 74200,
@@ -4822,10 +4790,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010852287773111919,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010852287773111919
     },
     {
       "close": 71100,
@@ -4849,10 +4817,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.081029503032277,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.081029503032277
     },
     {
       "close": 69700,
@@ -4876,10 +4844,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002668595354043914,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002668595354043914
     },
     {
       "close": null,
@@ -4947,10 +4915,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0200076226031395,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0200076226031395
     },
     {
       "close": 60300,
@@ -4974,10 +4942,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0056382630044415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0056382630044415
     },
     {
       "close": 60800,
@@ -5001,10 +4969,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01092071329501048,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01092071329501048
     },
     {
       "close": 59400,
@@ -5028,10 +4996,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02264884774842399,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02264884774842399
     },
     {
       "close": 55300,
@@ -5055,10 +5023,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06916451753506637,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06916451753506637
     },
     {
       "close": null,
@@ -5126,10 +5094,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 61200,
@@ -5153,10 +5121,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003188629320472984,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003188629320472984
     },
     {
       "close": 63600,
@@ -5180,10 +5148,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0019432848219191582,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0019432848219191582
     },
     {
       "close": 61500,
@@ -5207,10 +5175,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.055944706704264206,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.055944706704264206
     },
     {
       "close": 61000,
@@ -5234,10 +5202,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01115336006946559,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01115336006946559
     },
     {
       "close": null,
@@ -5305,10 +5273,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0010126977240987162,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0010126977240987162
     },
     {
       "close": 62000,
@@ -5332,10 +5300,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05723110651595718,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05723110651595718
     },
     {
       "close": 60700,
@@ -5359,10 +5327,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006322518223427119,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006322518223427119
     },
     {
       "close": 55600,
@@ -5386,10 +5354,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010934398399390192,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010934398399390192
     },
     {
       "close": 60400,
@@ -5413,10 +5381,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03887938154276287,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03887938154276287
     },
     {
       "close": null,
@@ -5484,10 +5452,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07699239724026186,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07699239724026186
     },
     {
       "close": 56900,
@@ -5511,10 +5479,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.142598787636603,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.142598787636603
     },
     {
       "close": 60400,
@@ -5538,10 +5506,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016394755046895432,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016394755046895432
     },
     {
       "close": 58300,
@@ -5565,10 +5533,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.24604449164284886,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.24604449164284886
     },
     {
       "close": null,
@@ -5658,10 +5626,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024126839021432925,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024126839021432925
     },
     {
       "close": 55700,
@@ -5685,10 +5653,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003352850573029533,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003352850573029533
     },
     {
       "close": 58300,
@@ -5712,10 +5680,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0012179742897944017,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0012179742897944017
     },
     {
       "close": 63600,
@@ -5739,10 +5707,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04932111618448342,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04932111618448342
     },
     {
       "close": 64900,
@@ -5766,10 +5734,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01074280693807422,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01074280693807422
     },
     {
       "close": null,
@@ -5837,10 +5805,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006089871448972009,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006089871448972009
     },
     {
       "close": 58900,
@@ -5864,10 +5832,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05805221277873991,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05805221277873991
     },
     {
       "close": 55000,
@@ -5891,10 +5859,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019692865202406117,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019692865202406117
     },
     {
       "close": 53000,
@@ -5918,10 +5886,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00024633187883482286,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00024633187883482286
     },
     {
       "close": 58700,
@@ -5945,10 +5913,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.000396868027011659,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.000396868027011659
     },
     {
       "close": null,
@@ -6016,10 +5984,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0035581271387252187,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0035581271387252187
     },
     {
       "close": 67000,
@@ -6043,10 +6011,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008566875341699951,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008566875341699951
     },
     {
       "close": 66500,
@@ -6070,10 +6038,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04435342329464782,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04435342329464782
     },
     {
       "close": 65600,
@@ -6097,10 +6065,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010455419746100258,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010455419746100258
     },
     {
       "close": 63900,
@@ -6124,10 +6092,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00023264677445511046,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00023264677445511046
     },
     {
       "close": null,
@@ -6195,10 +6163,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008170007314688291,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008170007314688291
     },
     {
       "close": 73100,
@@ -6222,10 +6190,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01959706947174813,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01959706947174813
     },
     {
       "close": 72500,
@@ -6249,10 +6217,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13340239749343627,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13340239749343627
     },
     {
       "close": 73800,
@@ -6276,10 +6244,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010496475059239395,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010496475059239395
     },
     {
       "close": 72000,
@@ -6303,10 +6271,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0010948083503769905,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0010948083503769905
     },
     {
       "close": null,
@@ -6396,10 +6364,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003065463381055573,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003065463381055573
     },
     {
       "close": 63000,
@@ -6423,10 +6391,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0374698157916525,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0374698157916525
     },
     {
       "close": 64200,
@@ -6450,10 +6418,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002737020875942476,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002737020875942476
     },
     {
       "close": 60000,
@@ -6477,10 +6445,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007143624486209863,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007143624486209863
     },
     {
       "close": null,
@@ -6548,10 +6516,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0004789786532899333,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0004789786532899333
     },
     {
       "close": 61700,
@@ -6575,10 +6543,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0007526807408841809,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0007526807408841809
     },
     {
       "close": 61400,
@@ -6602,10 +6570,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012918738534448488,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012918738534448488
     },
     {
       "close": 62300,
@@ -6629,10 +6597,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0029559825460178744,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0029559825460178744
     },
     {
       "close": 59800,
@@ -6656,10 +6624,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011084934547567028,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011084934547567028
     },
     {
       "close": null,
@@ -6727,10 +6695,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05432986438745815,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05432986438745815
     },
     {
       "close": 59900,
@@ -6754,10 +6722,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010099607032227736,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010099607032227736
     },
     {
       "close": 58100,
@@ -6781,10 +6749,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07294160634386698,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07294160634386698
     },
     {
       "close": 56700,
@@ -6808,10 +6776,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004707675906621059,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004707675906621059
     },
     {
       "close": 59800,
@@ -6835,10 +6803,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04427131266836955,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04427131266836955
     },
     {
       "close": null,
@@ -6906,10 +6874,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009647998587697229,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009647998587697229
     },
     {
       "close": 58800,
@@ -6933,10 +6901,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030203025366025222,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030203025366025222
     },
     {
       "close": 59800,
@@ -6960,10 +6928,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005761428943858912,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005761428943858912
     },
     {
       "close": 60700,
@@ -6987,10 +6955,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0034075909905483827,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0034075909905483827
     },
     {
       "close": 60000,
@@ -7014,10 +6982,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0023127826401713922,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0023127826401713922
     },
     {
       "close": null,
@@ -7085,10 +7053,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0017380082562234722,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0017380082562234722
     },
     {
       "close": 58800,
@@ -7112,10 +7080,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02690491521051454,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02690491521051454
     },
     {
       "close": 59600,
@@ -7139,10 +7107,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04087740678220088,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04087740678220088
     },
     {
       "close": 61000,
@@ -7166,10 +7134,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08008523083007685,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08008523083007685
     },
     {
       "close": 62600,
@@ -7193,10 +7161,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007403641469424397,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007403641469424397
     },
     {
       "close": null,
@@ -7264,10 +7232,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024400541109027174,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024400541109027174
     },
     {
       "close": 69600,
@@ -7291,10 +7259,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027151247089349365,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027151247089349365
     },
     {
       "close": 68400,
@@ -7318,10 +7286,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021075060744757065,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021075060744757065
     },
     {
       "close": null,
@@ -7433,10 +7401,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027370208759424763,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027370208759424763
     },
     {
       "close": 68200,
@@ -7460,10 +7428,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11086303058005,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11086303058005
     },
     {
       "close": 68200,
@@ -7487,10 +7455,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010373309119821985,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010373309119821985
     },
     {
       "close": 73300,
@@ -7514,10 +7482,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.036347637232516085,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.036347637232516085
     },
     {
       "close": 78600,
@@ -7541,10 +7509,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05442566011811614,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05442566011811614
     },
     {
       "close": null,
@@ -7634,10 +7602,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026193289782769493,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026193289782769493
     },
     {
       "close": 79300,
@@ -7661,10 +7629,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006664645832919929,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006664645832919929
     },
     {
       "close": 78900,
@@ -7688,10 +7656,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02467424319662142,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02467424319662142
     },
     {
       "close": null,
@@ -7781,10 +7749,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0012179742897944017,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0012179742897944017
     },
     {
       "close": 74800,
@@ -7808,10 +7776,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01661371671697083,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01661371671697083
     },
     {
       "close": 73200,
@@ -7835,10 +7803,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1608410317747596,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1608410317747596
     },
     {
       "close": 66700,
@@ -7862,10 +7830,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.036238156397478384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.036238156397478384
     },
     {
       "close": 68100,
@@ -7889,10 +7857,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -7960,10 +7928,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 68400,
@@ -7987,10 +7955,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003339165468649821,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003339165468649821
     },
     {
       "close": 66200,
@@ -8014,10 +7982,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005474041751884952,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005474041751884952
     },
     {
       "close": 69200,
@@ -8041,10 +8009,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12796941105469045,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12796941105469045
     },
     {
       "close": 66600,
@@ -8068,10 +8036,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0036128675562440682,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0036128675562440682
     },
     {
       "close": null,
@@ -8139,10 +8107,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0041055313139137135,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0041055313139137135
     },
     {
       "close": 64100,
@@ -8166,10 +8134,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0028738719197396,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0028738719197396
     },
     {
       "close": 62300,
@@ -8193,10 +8161,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002668595354043914,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002668595354043914
     },
     {
       "close": 62100,
@@ -8220,10 +8188,10 @@
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07663658452638933,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07663658452638933
     },
     {
       "close": 60100,
@@ -9255,15 +9223,15 @@
       "short_value": 216285400,
       "short_volume_ratio_pct": 11.801332596234978,
       "short_value_ratio_pct": 11.800436618348172,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 44011,
+      "balance_value": 2380995100,
+      "balance_ratio_pct": 0.6,
       "lending_quantity": 379071,
       "lending_change": -1062,
       "return_pct": 1.5009380863039326,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "아이쓰리시스템",
       "lending_published_at": null,
@@ -9298,6 +9266,28 @@
       "lending_updated_at": "2026-12-10T19:00:32+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.21671731295712526
+    },
+    {
+      "close": null,
+      "market_cap": null,
+      "listed_shares": null,
+      "volume": null,
+      "trading_value": null,
+      "short_volume": null,
+      "short_value": null,
+      "short_volume_ratio_pct": null,
+      "short_value_ratio_pct": null,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": null,
+      "date": "2026-12-11",
+      "session_status": "no_observation",
+      "balance_status": "unavailable",
+      "lending_status": "unavailable",
+      "lending_published_at": null
     }
   ]
 }

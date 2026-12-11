@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "218410",
   "rows": [
-    {
-      "close": 31800,
-      "market_cap": 842809455600,
-      "listed_shares": 26503442,
-      "volume": 920766,
-      "trading_value": 29616640575,
-      "short_volume": 33846,
-      "short_value": 1087608925,
-      "short_volume_ratio_pct": 3.6758524967255526,
-      "short_value_ratio_pct": 3.672289982537967,
-      "balance_quantity": 12436,
-      "balance_value": 395464800,
-      "balance_ratio_pct": 0.05,
-      "lending_quantity": 1472247,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "RFHIC",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 31150,
       "market_cap": 825582218300,
@@ -63,18 +36,18 @@
       "balance_value": 468028750,
       "balance_ratio_pct": 0.06,
       "lending_quantity": 1423423,
-      "lending_change": -48824,
-      "return_pct": -2.04402515723271,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18421758200312247,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 32400,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13311855871399647,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13311855871399647
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05411749915350618,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05411749915350618
     },
     {
       "close": 31400,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.024238361190972856,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.024238361190972856
     },
     {
       "close": 31700,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19177131785373386,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19177131785373386
     },
     {
       "close": 30750,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.24305899588438362,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.24305899588438362
     },
     {
       "close": 31850,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01376047684674315,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01376047684674315
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008783764765346327,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008783764765346327
     },
     {
       "close": 33750,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0001131928449142568,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0001131928449142568
     },
     {
       "close": 33600,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006961359962226793,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006961359962226793
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04123615340226375,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04123615340226375
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0583169536998251,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0583169536998251
     },
     {
       "close": 32650,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009130889489750047,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009130889489750047
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008836588092972981,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008836588092972981
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.427514282861826,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.427514282861826
     },
     {
       "close": 37500,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002316680225911789,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002316680225911789
     },
     {
       "close": 37400,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17518856607379527,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17518856607379527
     },
     {
       "close": 38000,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0002263856898285136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0002263856898285136
     },
     {
       "close": 37850,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015281034063424669,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015281034063424669
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11100822300741163,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11100822300741163
     },
     {
       "close": 37150,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04728065132068506,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04728065132068506
     },
     {
       "close": 37400,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008263077678740746,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008263077678740746
     },
     {
       "close": 36600,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0047012761587721325,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0047012761587721325
     },
     {
       "close": 35100,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012983219311665255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012983219311665255
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006508588582569766,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006508588582569766
     },
     {
       "close": 34800,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04088148248819908,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04088148248819908
     },
     {
       "close": 34450,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018103308996620136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018103308996620136
     },
     {
       "close": 34500,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.000282982112285642,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.000282982112285642
     },
     {
       "close": 34950,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04768814556237639,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04768814556237639
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004889930900295893,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004889930900295893
     },
     {
       "close": 41800,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.000399948052030374,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.000399948052030374
     },
     {
       "close": 44550,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3759775805723649,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3759775805723649
     },
     {
       "close": 49350,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4107277839610417,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4107277839610417
     },
     {
       "close": 47850,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07261321001249574,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07261321001249574
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1479468213977641,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1479468213977641
     },
     {
       "close": 50600,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10991025241174335,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10991025241174335
     },
     {
       "close": 48000,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11091389563664977,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11091389563664977
     },
     {
       "close": 46050,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0013998181821063091,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0013998181821063091
     },
     {
       "close": 46100,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6031971243584136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6031971243584136
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3296628415282815,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3296628415282815
     },
     {
       "close": 47000,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011583401129558945,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011583401129558945
     },
     {
       "close": 49150,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07606936487721105,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07606936487721105
     },
     {
       "close": 50600,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009157301153563375,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009157301153563375
     },
     {
       "close": 50300,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01621298848655205,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01621298848655205
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04960487773625781,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04960487773625781
     },
     {
       "close": 63200,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0865397030317798,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0865397030317798
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07377909631511258,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07377909631511258
     },
     {
       "close": 57700,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015416865477321776,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015416865477321776
     },
     {
       "close": 56800,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19937033084231098,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19937033084231098
     },
     {
       "close": 57300,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0013922719924453586,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0013922719924453586
     },
     {
       "close": 56800,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06178065475420136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06178065475420136
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03605192110519079,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03605192110519079
     },
     {
       "close": 57000,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13580122913846437,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13580122913846437
     },
     {
       "close": 67200,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21927100825572818,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21927100825572818
     },
     {
       "close": 71500,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0038074160027916533,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0038074160027916533
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09250401511035744,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09250401511035744
     },
     {
       "close": 74700,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02295747572009685,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02295747572009685
     },
     {
       "close": 89600,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0742050691582658,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0742050691582658
     },
     {
       "close": 84100,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005551069424445991,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005551069424445991
     },
     {
       "close": 84800,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16814016051101774,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16814016051101774
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007392638589001005,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007392638589001005
     },
     {
       "close": 77900,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12301983298436414,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12301983298436414
     },
     {
       "close": 78300,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10894632793744781,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10894632793744781
     },
     {
       "close": 78700,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0212364182391119,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0212364182391119
     },
     {
       "close": 80900,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013180965390475556,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013180965390475556
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2511802424710137,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2511802424710137
     },
     {
       "close": 76400,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17511854018774667,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17511854018774667
     },
     {
       "close": 88600,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03457932120438473,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03457932120438473
     },
     {
       "close": 81100,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05101410205125196,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05101410205125196
     },
     {
       "close": 82400,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12178835421788256,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12178835421788256
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23854911163682657,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23854911163682657
     },
     {
       "close": 75000,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12428143967173823,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12428143967173823
     },
     {
       "close": 94200,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07254050152895432,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07254050152895432
     },
     {
       "close": 86400,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2022713288921263,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2022713288921263
     },
     {
       "close": 89000,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1814567015455096,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1814567015455096
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07556835757865214,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07556835757865214
     },
     {
       "close": 82800,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0005460685661768444,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0005460685661768444
     },
     {
       "close": 85100,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23303193612338466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23303193612338466
     },
     {
       "close": 85800,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07591859465902763,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07591859465902763
     },
     {
       "close": 91900,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20950202990633005,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20950202990633005
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2031186766672283,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2031186766672283
     },
     {
       "close": 95700,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008277646265218649,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008277646265218649
     },
     {
       "close": 96600,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05634297805911565,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05634297805911565
     },
     {
       "close": 93400,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002059996591025751,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002059996591025751
     },
     {
       "close": 93300,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017459130157212763,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017459130157212763
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04855491050840038,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04855491050840038
     },
     {
       "close": 99500,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.38616086004970657,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.38616086004970657
     },
     {
       "close": 105500,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4474222211945254,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4474222211945254
     },
     {
       "close": 100100,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08744252440041483,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08744252440041483
     },
     {
       "close": 100200,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.022833198046415225,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.022833198046415225
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005306280067194302,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005306280067194302
     },
     {
       "close": 87800,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04834778105226434,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04834778105226434
     },
     {
       "close": 91600,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5871705822544587,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5871705822544587
     },
     {
       "close": 94300,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06282048105100649,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06282048105100649
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07223169033980605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07223169033980605
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008722033098383253,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008722033098383253
     },
     {
       "close": 100800,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07997833199929409,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07997833199929409
     },
     {
       "close": 99700,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.45075135645314834,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.45075135645314834
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04376833707660197,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04376833707660197
     },
     {
       "close": 112500,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07522565247849977,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07522565247849977
     },
     {
       "close": 105300,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05531486275865856,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05531486275865856
     },
     {
       "close": 108800,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07954524313646419,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07954524313646419
     },
     {
       "close": 97100,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12764446884136527,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12764446884136527
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03917759513060491,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03917759513060491
     },
     {
       "close": 93900,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18862338072781676,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18862338072781676
     },
     {
       "close": 91900,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025864820086224604,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025864820086224604
     },
     {
       "close": 99100,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5934710837111061,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5934710837111061
     },
     {
       "close": 104000,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005633921206900408,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005633921206900408
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026542698306306203,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026542698306306203
     },
     {
       "close": 99000,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4390315952259598,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4390315952259598
     },
     {
       "close": 93100,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22526269852322722,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22526269852322722
     },
     {
       "close": 90100,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3995188269754256,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3995188269754256
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10912332947269132,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10912332947269132
     },
     {
       "close": 82400,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05437713122087901,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05437713122087901
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07223169033980605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07223169033980605
     },
     {
       "close": 82800,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13640416184086415,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13640416184086415
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13330475197904662,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13330475197904662
     },
     {
       "close": 77600,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06389002224269079,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06389002224269079
     },
     {
       "close": 72800,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.022467897005593474,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.022467897005593474
     },
     {
       "close": 74900,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04760588100028614,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04760588100028614
     },
     {
       "close": 77000,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015715476735558426,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015715476735558426
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09080931956015344,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09080931956015344
     },
     {
       "close": 82800,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14855701193088264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14855701193088264
     },
     {
       "close": 78000,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20903128114238448,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20903128114238448
     },
     {
       "close": 75000,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.051119549774375765,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.051119549774375765
     },
     {
       "close": 73100,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00921914379310976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00921914379310976
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04100410033471367,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04100410033471367
     },
     {
       "close": 65800,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1810914005046879,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1810914005046879
     },
     {
       "close": 68100,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012201807961468799,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012201807961468799
     },
     {
       "close": 65000,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011019287066437565,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011019287066437565
     },
     {
       "close": 60600,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06619104220085667,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06619104220085667
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1127386799797932,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1127386799797932
     },
     {
       "close": 63200,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.018479713477446726,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.018479713477446726
     },
     {
       "close": 64500,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04048439369931778,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04048439369931778
     },
     {
       "close": 56200,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00894799250507712,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00894799250507712
     },
     {
       "close": 57800,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07815935877540849,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07815935877540849
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12061336530307445,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12061336530307445
     },
     {
       "close": 54900,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.081345386409792,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.081345386409792
     },
     {
       "close": 49400,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0065641207644568265,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0065641207644568265
     },
     {
       "close": 49000,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.036390762448047224,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.036390762448047224
     },
     {
       "close": 52100,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17950215267760766,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17950215267760766
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06123499921403786,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06123499921403786
     },
     {
       "close": 44750,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7638105824472775,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7638105824472775
     },
     {
       "close": 51200,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03590118373354385,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03590118373354385
     },
     {
       "close": 46250,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.036970724925228154,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.036970724925228154
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4341922979325995,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4341922979325995
     },
     {
       "close": 43550,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030790735152150896,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030790735152150896
     },
     {
       "close": 44950,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3280403346579325,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3280403346579325
     },
     {
       "close": 48200,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.8116348908740344,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.8116348908740344
     },
     {
       "close": 45050,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16273596470092277,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16273596470092277
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7938066936858883,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7938066936858883
     },
     {
       "close": 40000,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0020298686701332356,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0020298686701332356
     },
     {
       "close": 37050,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04474807982497525,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04474807982497525
     },
     {
       "close": 35300,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010396816730273008,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010396816730273008
     },
     {
       "close": 42700,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.29789909044598395,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.29789909044598395
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11559168046951017,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11559168046951017
     },
     {
       "close": 48750,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04288169506268231,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04288169506268231
     },
     {
       "close": 52300,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.21650439529848647,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.21650439529848647
     },
     {
       "close": 49400,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4099687222511671,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4099687222511671
     },
     {
       "close": 48450,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10274147086622304,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10274147086622304
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3397873871674458,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3397873871674458
     },
     {
       "close": 52100,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011977223182214617,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011977223182214617
     },
     {
       "close": 54000,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017937613229537255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017937613229537255
     },
     {
       "close": 54300,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11047793673572767,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11047793673572767
     },
     {
       "close": 53200,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018994980403336283,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018994980403336283
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.25245864208015806,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.25245864208015806
     },
     {
       "close": 49550,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2866970189997216,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2866970189997216
     },
     {
       "close": 50100,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07366575502300207,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07366575502300207
     },
     {
       "close": 47150,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006299048572738696,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006299048572738696
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016221743367429223,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016221743367429223
     },
     {
       "close": 46950,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07232240953885169,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07232240953885169
     },
     {
       "close": 47500,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02486882438305259,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02486882438305259
     },
     {
       "close": 48800,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03941608948592464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03941608948592464
     },
     {
       "close": 46800,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015378859926393698,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015378859926393698
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06178636652590764,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06178636652590764
     },
     {
       "close": 45000,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0563189127766906,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0563189127766906
     },
     {
       "close": 47500,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12336953793656565,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12336953793656565
     },
     {
       "close": 46400,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04781858378874752,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04781858378874752
     },
     {
       "close": 48300,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07398183631339039,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07398183631339039
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011250988788822401,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011250988788822401
     },
     {
       "close": 47400,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.054155261086532444,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.054155261086532444
     },
     {
       "close": 49700,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14080292625048343,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14080292625048343
     },
     {
       "close": 51400,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05208568120898987,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05208568120898987
     },
     {
       "close": 48800,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05937060237793976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05937060237793976
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.1128657803697113,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.1128657803697113
     },
     {
       "close": 49350,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.17048446456694868,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.17048446456694868
     },
     {
       "close": 52700,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2797770964637202,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2797770964637202
     },
     {
       "close": 53400,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10036333544330138,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10036333544330138
     },
     {
       "close": 60100,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008210587805087117,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008210587805087117
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004726167865806334,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004726167865806334
     },
     {
       "close": 59000,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.43236533939868244,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.43236533939868244
     },
     {
       "close": 58600,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03211987969946088,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03211987969946088
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016436227100192727,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016436227100192727
     },
     {
       "close": 57800,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.149088771505663,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.149088771505663
     },
     {
       "close": 58500,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12134511252907852,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12134511252907852
     },
     {
       "close": 60000,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030765245597796642,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030765245597796642
     },
     {
       "close": 62000,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.031182924445809782,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.031182924445809782
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029053138608193235,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029053138608193235
     },
     {
       "close": 58900,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03000514535186282,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03000514535186282
     },
     {
       "close": 58500,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14051318506762747,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14051318506762747
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08463076550147312,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08463076550147312
     },
     {
       "close": 53700,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2467240243831128,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2467240243831128
     },
     {
       "close": 55300,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3335033900847256,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3335033900847256
     },
     {
       "close": 47550,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06056343296190521,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06056343296190521
     },
     {
       "close": 50300,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028345718577324132,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028345718577324132
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017320502138779104,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017320502138779104
     },
     {
       "close": 47450,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0036800893095211736,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0036800893095211736
     },
     {
       "close": 47650,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00508740362625013,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00508740362625013
     },
     {
       "close": 47200,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1624432060245696,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1624432060245696
     },
     {
       "close": 45350,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01579653877440684,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01579653877440684
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1239051396307942,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1239051396307942
     },
     {
       "close": 46900,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2518211771646714,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2518211771646714
     },
     {
       "close": 51500,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19030318399824814,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19030318399824814
     },
     {
       "close": 51800,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2384753470875275,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2384753470875275
     },
     {
       "close": 49500,
@@ -9255,15 +9228,15 @@
       "short_value": 5043969350,
       "short_volume_ratio_pct": 5.404539762868173,
       "short_value_ratio_pct": 5.445489798487351,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 954409,
+      "balance_value": 64422607500,
+      "balance_ratio_pct": 3.59,
       "lending_quantity": 2615165,
       "lending_change": -179557,
       "return_pct": -4.119318181818173,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "RFHIC",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:31+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.08387893710453054
+    },
+    {
+      "close": 70700,
+      "market_cap": 1879035613000,
+      "listed_shares": 26577590,
+      "volume": 1745716,
+      "trading_value": 122454519550,
+      "short_volume": 40824,
+      "short_value": 2880351750,
+      "short_volume_ratio_pct": 2.3385247084863745,
+      "short_value_ratio_pct": 2.352180842801731,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": 4.585798816568044,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "RFHIC",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

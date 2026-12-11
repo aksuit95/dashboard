@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "131970",
   "rows": [
-    {
-      "close": 43000,
-      "market_cap": 831071234000,
-      "listed_shares": 19327238,
-      "volume": 133856,
-      "trading_value": 5795032625,
-      "short_volume": 6516,
-      "short_value": 281630300,
-      "short_volume_ratio_pct": 4.867917762371503,
-      "short_value_ratio_pct": 4.859857022806667,
-      "balance_quantity": 209796,
-      "balance_value": 9021228000,
-      "balance_ratio_pct": 1.09,
-      "lending_quantity": 1747754,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "두산테스나",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 43350,
       "market_cap": 837835767300,
@@ -63,18 +36,18 @@
       "balance_value": 8635840200,
       "balance_ratio_pct": 1.03,
       "lending_quantity": 1741669,
-      "lending_change": -6085,
-      "return_pct": 0.8139534883720927,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03148406409648394,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 43850,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2422177447186194,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2422177447186194
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05007440794178661,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05007440794178661
     },
     {
       "close": 41100,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0008019769819153674,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0008019769819153674
     },
     {
       "close": 44800,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.38993673074238544,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.38993673074238544
     },
     {
       "close": 43000,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1190133841162405,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1190133841162405
     },
     {
       "close": 42700,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014611503205993533,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014611503205993533
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010389482449587468,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010389482449587468
     },
     {
       "close": 44950,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013307643854750483,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013307643854750483
     },
     {
       "close": 46450,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.20948673576638316,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.20948673576638316
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030526865763230115,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030526865763230115
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0018109157656153454,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0018109157656153454
     },
     {
       "close": 53200,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 9.313281080307492e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 9.313281080307492e-05
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0498984904102697,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0498984904102697
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1957134278576173,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1957134278576173
     },
     {
       "close": 56200,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6809095019164145,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6809095019164145
     },
     {
       "close": 52300,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10888777796392841,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10888777796392841
     },
     {
       "close": 52100,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10004533498268091,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10004533498268091
     },
     {
       "close": 50100,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0973651796495702,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0973651796495702
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027210302889631718,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027210302889631718
     },
     {
       "close": 49450,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6148628169219006,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6148628169219006
     },
     {
       "close": 50500,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11354959254912679,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11354959254912679
     },
     {
       "close": 51100,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0017333050899461164,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0017333050899461164
     },
     {
       "close": 51300,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016536247962590414,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016536247962590414
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07863513658806293,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07863513658806293
     },
     {
       "close": 52700,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011688167755785902,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011688167755785902
     },
     {
       "close": 51600,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.042101204528034473,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.042101204528034473
     },
     {
       "close": 53900,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0003207907927661469,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0003207907927661469
     },
     {
       "close": 54500,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06820426177811853,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06820426177811853
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0048739504320275875,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0048739504320275875
     },
     {
       "close": 60900,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15097863440187367,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15097863440187367
     },
     {
       "close": 68700,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10694233702715308,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10694233702715308
     },
     {
       "close": 68400,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03690646330324074,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03690646330324074
     },
     {
       "close": 67800,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04146997103259141,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04146997103259141
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06248694200381865,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06248694200381865
     },
     {
       "close": 65100,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05825457315732336,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05825457315732336
     },
     {
       "close": 64500,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023386683601661035,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023386683601661035
     },
     {
       "close": 62000,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008071510269599826,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008071510269599826
     },
     {
       "close": 60800,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07094133160672,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07094133160672
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15123733665410444,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15123733665410444
     },
     {
       "close": 61800,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04523150178002672,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04523150178002672
     },
     {
       "close": 65300,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04532463459082979,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04532463459082979
     },
     {
       "close": 63300,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00022248393691845674,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00022248393691845674
     },
     {
       "close": 62700,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05913416081490796,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05913416081490796
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027479353231951713,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027479353231951713
     },
     {
       "close": 64000,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.019806244430787264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.019806244430787264
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04547985594216825,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04547985594216825
     },
     {
       "close": 66600,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04427947749181751,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04427947749181751
     },
     {
       "close": 68200,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07494086842620762,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07494086842620762
     },
     {
       "close": 70400,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21046463027981546,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21046463027981546
     },
     {
       "close": 68000,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013607738467338168,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013607738467338168
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0024421492610584086,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0024421492610584086
     },
     {
       "close": 54300,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10463988698229927,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10463988698229927
     },
     {
       "close": 61700,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0019247447565968814,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0019247447565968814
     },
     {
       "close": 68600,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06319061212988633,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06319061212988633
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03860872412291917,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03860872412291917
     },
     {
       "close": 62600,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1397768268802816,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1397768268802816
     },
     {
       "close": 64300,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01613267244911042,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01613267244911042
     },
     {
       "close": 64600,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11452748706255907,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11452748706255907
     },
     {
       "close": 68600,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2611599236269559,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2611599236269559
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.048211751725725116,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.048211751725725116
     },
     {
       "close": 82700,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4456249775575796,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4456249775575796
     },
     {
       "close": 87300,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0734093510930015,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0734093510930015
     },
     {
       "close": 91900,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.026361759502314817,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.026361759502314817
     },
     {
       "close": 102400,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2157628524055015,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2157628524055015
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2732102745358649,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2732102745358649
     },
     {
       "close": 104200,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00016556944142768874,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00016556944142768874
     },
     {
       "close": 103400,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011983088323328972,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011983088323328972
     },
     {
       "close": 100000,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012583277548504343,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012583277548504343
     },
     {
       "close": 108300,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22979486256649814,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22979486256649814
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07272637714711228,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07272637714711228
     },
     {
       "close": 101300,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04117505046504834,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04117505046504834
     },
     {
       "close": 102900,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.25396800101494066,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.25396800101494066
     },
     {
       "close": 97200,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022269089872024136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.022269089872024136
     },
     {
       "close": 94700,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12906137959288336,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12906137959288336
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.12681584404352034,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.12681584404352034
     },
     {
       "close": 92200,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03473336438450233,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03473336438450233
     },
     {
       "close": 91000,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02124462895319031,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02124462895319031
     },
     {
       "close": 86200,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.023112459214296426,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.023112459214296426
     },
     {
       "close": 88200,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0553208896170265,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0553208896170265
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019444061277664196,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019444061277664196
     },
     {
       "close": 97800,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07802459927279833,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07802459927279833
     },
     {
       "close": 97000,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07579458585856913,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07579458585856913
     },
     {
       "close": 100500,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00293368354029686,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00293368354029686
     },
     {
       "close": 111800,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5436990013782621,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5436990013782621
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16092314897762422,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16092314897762422
     },
     {
       "close": 108000,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1581395127436212,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1581395127436212
     },
     {
       "close": 124900,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01816089810659961,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01816089810659961
     },
     {
       "close": 125700,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3079695091455903,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3079695091455903
     },
     {
       "close": 122400,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12803174462900493,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12803174462900493
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.49975583681434466,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.49975583681434466
     },
     {
       "close": 129800,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014171709377201231,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014171709377201231
     },
     {
       "close": 131900,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.37388166896894426,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.37388166896894426
     },
     {
       "close": 130700,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08154812394818131,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08154812394818131
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10385343213551776,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10385343213551776
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23102628528711655,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23102628528711655
     },
     {
       "close": 134500,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02105836333158416,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02105836333158416
     },
     {
       "close": 144900,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1890647799752867,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1890647799752867
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10587648374796232,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10587648374796232
     },
     {
       "close": 144800,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010161824467624396,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010161824467624396
     },
     {
       "close": 182000,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019288839926325737,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019288839926325737
     },
     {
       "close": 190100,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.029331661357923984,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.029331661357923984
     },
     {
       "close": 177800,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04688202214925899,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04688202214925899
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.061612528391278676,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.061612528391278676
     },
     {
       "close": 162400,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12203502642229583,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12203502642229583
     },
     {
       "close": 165600,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04543846358181133,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04543846358181133
     },
     {
       "close": 170500,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.024669846772725622,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.024669846772725622
     },
     {
       "close": 171600,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.002716373648423018,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.002716373648423018
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2933424838044629,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2933424838044629
     },
     {
       "close": 164100,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03546290473579308,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03546290473579308
     },
     {
       "close": 153900,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2183757451530322,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2183757451530322
     },
     {
       "close": 157300,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11911169097208821,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11911169097208821
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.052418250346997326,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.052418250346997326
     },
     {
       "close": 149400,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19537711492971732,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19537711492971732
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00920462613437057,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00920462613437057
     },
     {
       "close": 135600,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07468216617397685,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07468216617397685
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14152048006031695,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14152048006031695
     },
     {
       "close": 125300,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.15843443331116427,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.15843443331116427
     },
     {
       "close": 135500,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09175651482120725,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09175651482120725
     },
     {
       "close": 152200,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07953542042582598,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07953542042582598
     },
     {
       "close": 175000,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.045847213140335935,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.045847213140335935
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05003301558142969,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05003301558142969
     },
     {
       "close": 150300,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11091600362141761,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11091600362141761
     },
     {
       "close": 146700,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.13047389389006334,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.13047389389006334
     },
     {
       "close": 142800,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1475741127625168,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1475741127625168
     },
     {
       "close": 134400,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02505272610602715,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02505272610602715
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.029874936087608585,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.029874936087608585
     },
     {
       "close": 125000,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.043011836455886764,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.043011836455886764
     },
     {
       "close": 119600,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18660710857909443,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18660710857909443
     },
     {
       "close": 119300,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016049887728396578,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016049887728396578
     },
     {
       "close": 115700,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16678016796812872,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16678016796812872
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02243983335849644,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02243983335849644
     },
     {
       "close": 116300,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02191208076394568,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02191208076394568
     },
     {
       "close": 112600,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04420186681614827,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04420186681614827
     },
     {
       "close": 101000,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015884318286968888,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015884318286968888
     },
     {
       "close": 107500,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2918057924262122,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2918057924262122
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.054513738590066516,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.054513738590066516
     },
     {
       "close": 103200,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020659961863148786,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020659961863148786
     },
     {
       "close": 91000,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.042727263978432926,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.042727263978432926
     },
     {
       "close": 90700,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08375744118223204,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08375744118223204
     },
     {
       "close": 99900,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.043855205798159054,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.043855205798159054
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04160967024879603,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04160967024879603
     },
     {
       "close": 87900,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.24517729848413933,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.24517729848413933
     },
     {
       "close": 96700,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030630346664122416,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030630346664122416
     },
     {
       "close": 86900,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.23613824179119647,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.23613824179119647
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0010917235044138227,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0010917235044138227
     },
     {
       "close": 81900,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11014507090976994,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11014507090976994
     },
     {
       "close": 80000,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2394806748900179,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2394806748900179
     },
     {
       "close": 83300,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4327519534865768,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4327519534865768
     },
     {
       "close": 76400,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.027903624925610167,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.027903624925610167
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4755878724109467,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4755878724109467
     },
     {
       "close": 66400,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3655307602669352,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3655307602669352
     },
     {
       "close": 55900,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5829286109065351,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5829286109065351
     },
     {
       "close": 51800,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.8641017407660628,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.8641017407660628
     },
     {
       "close": 64100,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008045640044376749,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008045640044376749
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09042678524474113,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09042678524474113
     },
     {
       "close": 67600,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20851401529799551,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20851401529799551
     },
     {
       "close": 69100,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2683518462389711,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2683518462389711
     },
     {
       "close": 66500,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05655748638268955,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05655748638268955
     },
     {
       "close": 63700,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2727704807070726,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2727704807070726
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18341472278656681,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18341472278656681
     },
     {
       "close": 73300,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04163036642897449,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04163036642897449
     },
     {
       "close": 84400,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.31365578464962246,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.31365578464962246
     },
     {
       "close": 84000,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0018057417205707303,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0018057417205707303
     },
     {
       "close": 84000,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.31921788307258386,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.31921788307258386
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3745025543742981,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3745025543742981
     },
     {
       "close": 76300,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.057318071004247996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.057318071004247996
     },
     {
       "close": 82100,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.251986341762853,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.251986341762853
     },
     {
       "close": 76900,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06028279881481255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06028279881481255
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026480762538340964,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026480762538340964
     },
     {
       "close": 79700,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.35852510327652615,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.35852510327652615
     },
     {
       "close": 79800,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22121629588252598,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22121629588252598
     },
     {
       "close": 83100,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6132381667778913,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6132381667778913
     },
     {
       "close": 81700,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.14250354861879386,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.14250354861879386
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7001931677976957,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7001931677976957
     },
     {
       "close": 78400,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2437492620518255,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2437492620518255
     },
     {
       "close": 78200,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07599119957026451,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07599119957026451
     },
     {
       "close": 74900,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.052656256419049634,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.052656256419049634
     },
     {
       "close": 74300,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.019490627683065732,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.019490627683065732
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13039110916934948,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13039110916934948
     },
     {
       "close": 81000,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04097843675335296,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04097843675335296
     },
     {
       "close": 83800,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18028959957961918,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18028959957961918
     },
     {
       "close": 89100,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22682496071088895,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22682496071088895
     },
     {
       "close": 83800,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.39894991721010525,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.39894991721010525
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.21668900646848763,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.21668900646848763
     },
     {
       "close": 74400,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6745350784214486,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6745350784214486
     },
     {
       "close": 78500,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6110702419041976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6110702419041976
     },
     {
       "close": 78900,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.23723513934065488,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.23723513934065488
     },
     {
       "close": 86100,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10829793682884227,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10829793682884227
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08203965822741976,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08203965822741976
     },
     {
       "close": 93400,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2115563537842293,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2115563537842293
     },
     {
       "close": 93700,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.35379602610574773,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.35379602610574773
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04938108590580816,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04938108590580816
     },
     {
       "close": 96300,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03385377672691773,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03385377672691773
     },
     {
       "close": 97700,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08972311511867345,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08972311511867345
     },
     {
       "close": 105800,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15712539991487662,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15712539991487662
     },
     {
       "close": 106900,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00018626562160614985,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00018626562160614985
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04154240766321603,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04154240766321603
     },
     {
       "close": 109100,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03536977192499001,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03536977192499001
     },
     {
       "close": 125300,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7118813355534815,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7118813355534815
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22133012487350756,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22133012487350756
     },
     {
       "close": 133000,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.28066089940011085,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.28066089940011085
     },
     {
       "close": 126200,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18146410780474687,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18146410780474687
     },
     {
       "close": 120600,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4319913688650184,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4319913688650184
     },
     {
       "close": 114500,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.29834578536260586,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.29834578536260586
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.29758520074104744,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.29758520074104744
     },
     {
       "close": 102400,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2885099257327922,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2885099257327922
     },
     {
       "close": 112200,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2595973620234821,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2595973620234821
     },
     {
       "close": 103500,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06152974367056483,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06152974367056483
     },
     {
       "close": 101400,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08383505185790127,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08383505185790127
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.031877291519874694,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.031877291519874694
     },
     {
       "close": 97100,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002618066792575328,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002618066792575328
     },
     {
       "close": 105500,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10249783233382856,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10249783233382856
     },
     {
       "close": 96800,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005422399206756806,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005422399206756806
     },
     {
       "close": 90100,
@@ -9255,15 +9228,15 @@
       "short_value": 580710800,
       "short_volume_ratio_pct": 5.343426883308715,
       "short_value_ratio_pct": 5.341874236828524,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 503804,
+      "balance_value": 33704487600,
+      "balance_ratio_pct": 2.61,
       "lending_quantity": 2418741,
       "lending_change": -3623,
       "return_pct": -2.620087336244538,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "두산테스나",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:32+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.11239578050417758
+    },
+    {
+      "close": 61600,
+      "market_cap": 1190557860800,
+      "listed_shares": 19327238,
+      "volume": 366289,
+      "trading_value": 22869696450,
+      "short_volume": 11422,
+      "short_value": 711857600,
+      "short_volume_ratio_pct": 3.1183027609346716,
+      "short_value_ratio_pct": 3.112667461749367,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -9.544787077826726,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "두산테스나",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

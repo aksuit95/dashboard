@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "328130",
   "rows": [
-    {
-      "close": 37100,
-      "market_cap": 1085425276600,
-      "listed_shares": 29256746,
-      "volume": 277702,
-      "trading_value": 10252845025,
-      "short_volume": 51536,
-      "short_value": 1901430175,
-      "short_volume_ratio_pct": 18.558022628573077,
-      "short_value_ratio_pct": 18.54539077069489,
-      "balance_quantity": 1519569,
-      "balance_value": 56376009900,
-      "balance_ratio_pct": 5.19,
-      "lending_quantity": 3206352,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "루닛",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 37550,
       "market_cap": 1098590812300,
@@ -63,18 +36,18 @@
       "balance_value": 56113781250,
       "balance_ratio_pct": 5.11,
       "lending_quantity": 3231033,
-      "lending_change": 24681,
-      "return_pct": 1.2129380053908392,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08436003101643635,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 38800,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11245269723434041,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11245269723434041
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07510404608906267,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07510404608906267
     },
     {
       "close": 38650,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07911337781720497,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07911337781720497
     },
     {
       "close": 37300,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1547369622035205,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1547369622035205
     },
     {
       "close": 36850,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05005683133729226,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05005683133729226
     },
     {
       "close": 40500,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1962487557570483,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1962487557570483
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.037389667326639814,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.037389667326639814
     },
     {
       "close": 43150,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1780033910811544,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1780033910811544
     },
     {
       "close": 44500,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0568689354585093,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0568689354585093
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4119118373588095,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4119118373588095
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.30546801069401225,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.30546801069401225
     },
     {
       "close": 41100,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2010339769159564,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2010339769159564
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06859614531294765,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06859614531294765
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10391107746568946,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10391107746568946
     },
     {
       "close": 45000,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07342238265321784,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07342238265321784
     },
     {
       "close": 38650,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11989713415155602,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11989713415155602
     },
     {
       "close": 40000,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1704290695896256,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1704290695896256
     },
     {
       "close": 39150,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.9087647683033513,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.9087647683033513
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2075897299036605,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2075897299036605
     },
     {
       "close": 38600,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05574099047105239,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05574099047105239
     },
     {
       "close": 38150,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030003336666353804,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030003336666353804
     },
     {
       "close": 38750,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.004494689874260111,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.004494689874260111
     },
     {
       "close": 38900,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.041887775216013425,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.041887775216013425
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02678698444454486,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02678698444454486
     },
     {
       "close": 39050,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.230015327063372,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.230015327063372
     },
     {
       "close": 37700,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11505722475083181,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11505722475083181
     },
     {
       "close": 37800,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025976914862643984,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025976914862643984
     },
     {
       "close": 39300,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.038780799477836664,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.038780799477836664
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08844797709218927,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08844797709218927
     },
     {
       "close": 44200,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.22714077635291363,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.22714077635291363
     },
     {
       "close": 46900,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.8145266736088832,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.8145266736088832
     },
     {
       "close": 49050,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0315380254523179,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0315380254523179
     },
     {
       "close": 40200,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3813445281987272,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3813445281987272
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 5.251243593528822,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 5.251243593528822
     },
     {
       "close": 40750,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.9078589942982723,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.9078589942982723
     },
     {
       "close": 40400,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5237492918727189,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5237492918727189
     },
     {
       "close": 41900,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5552087029774261,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5552087029774261
     },
     {
       "close": 40250,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6851855636987108,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6851855636987108
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4355850100349506,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4355850100349506
     },
     {
       "close": 42200,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.122914775877015,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.122914775877015
     },
     {
       "close": 41450,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2374532440401411,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2374532440401411
     },
     {
       "close": 41400,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.261394166784875,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.261394166784875
     },
     {
       "close": 41000,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.340330185570511,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.340330185570511
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2309037046284755,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2309037046284755
     },
     {
       "close": 43100,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.63153882555353,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.63153882555353
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08514742712715416,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08514742712715416
     },
     {
       "close": 42400,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1666956808758435,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1666956808758435
     },
     {
       "close": 40900,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1776502806843019,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1776502806843019
     },
     {
       "close": 40700,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5547405245272738,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5547405245272738
     },
     {
       "close": 40700,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.19253870187036132,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.19253870187036132
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00022196040759033566,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00022196040759033566
     },
     {
       "close": 33200,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.367593753173607,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.367593753173607
     },
     {
       "close": 36100,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.016387507631169553,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.016387507631169553
     },
     {
       "close": 36100,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03789034896342099,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03789034896342099
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05484470932782125,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05484470932782125
     },
     {
       "close": 36300,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06780036758009407,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06780036758009407
     },
     {
       "close": 36100,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3107650592794783,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3107650592794783
     },
     {
       "close": 38800,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0023766837489672867,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0023766837489672867
     },
     {
       "close": 37300,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02896412580278811,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02896412580278811
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09585274832401111,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09585274832401111
     },
     {
       "close": 38500,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.9913059132779517,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.9913059132779517
     },
     {
       "close": 38000,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3119670602559675,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3119670602559675
     },
     {
       "close": 38900,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.1107581750920674,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.1107581750920674
     },
     {
       "close": 36400,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.36308966428727385,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.36308966428727385
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.15337122686942056,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.15337122686942056
     },
     {
       "close": 34750,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2574296807232713,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2574296807232713
     },
     {
       "close": 35100,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3144632611474834,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3144632611474834
     },
     {
       "close": 34600,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0872031219789908,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0872031219789908
     },
     {
       "close": 34600,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05458177161421423,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05458177161421423
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20779933358607228,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20779933358607228
     },
     {
       "close": 32650,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13610270715889244,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13610270715889244
     },
     {
       "close": 35300,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5018422372352447,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5018422372352447
     },
     {
       "close": 33150,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2851644873455591,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2851644873455591
     },
     {
       "close": 32650,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0015332342001240112,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0015332342001240112
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06157523184106051,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06157523184106051
     },
     {
       "close": 31950,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0004985572232029078,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0004985572232029078
     },
     {
       "close": 33900,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3406272710391319,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3406272710391319
     },
     {
       "close": 34450,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0249585941396579,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0249585941396579
     },
     {
       "close": 37100,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.21419520810017528,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.21419520810017528
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1327391532900235,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1327391532900235
     },
     {
       "close": 36950,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.5088731916970963,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.5088731916970963
     },
     {
       "close": 38900,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06259966449147743,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06259966449147743
     },
     {
       "close": 38900,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.880134482054706,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.880134482054706
     },
     {
       "close": 37250,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.036599563823895655,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.036599563823895655
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2609059221836861,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2609059221836861
     },
     {
       "close": 36600,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01518209187917896,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01518209187917896
     },
     {
       "close": 35950,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2528436372249048,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2528436372249048
     },
     {
       "close": 35750,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08287660141872995,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08287660141872995
     },
     {
       "close": 36450,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06649592333856318,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06649592333856318
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5398316146882061,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5398316146882061
     },
     {
       "close": 38450,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2288889870826555,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2288889870826555
     },
     {
       "close": 41200,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.40855740008827873,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.40855740008827873
     },
     {
       "close": 41450,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.29296041981523196,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.29296041981523196
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.8931037311134744,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.8931037311134744
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02846215380408381,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02846215380408381
     },
     {
       "close": 20850,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.6703648230043319,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.6703648230043319
     },
     {
       "close": 19770,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.35050621656465253,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.35050621656465253
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.017592923383160146,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.017592923383160146
     },
     {
       "close": 17630,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2756679966761941,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2756679966761941
     },
     {
       "close": 17900,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01241270894755185,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01241270894755185
     },
     {
       "close": 18510,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.7202751817326448,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.7202751817326448
     },
     {
       "close": 18290,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -2.5600168297342947,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -2.5600168297342947
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09452206022921801,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09452206022921801
     },
     {
       "close": 17660,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.4025724498389651,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.4025724498389651
     },
     {
       "close": 16940,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07140913908993492,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07140913908993492
     },
     {
       "close": 16550,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1526700398195084,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1526700398195084
     },
     {
       "close": 18430,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.5347049545272904,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.5347049545272904
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 5.37340596533847,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 5.37340596533847
     },
     {
       "close": 17180,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.5344212861722188,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.5344212861722188
     },
     {
       "close": 16660,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.176719523626455,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.176719523626455
     },
     {
       "close": 16760,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 2.383841304037679,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 2.383841304037679
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5637135527167927,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5637135527167927
     },
     {
       "close": 15060,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2979243704135465,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2979243704135465
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.432060030784604,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.432060030784604
     },
     {
       "close": 14700,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -1.0967304250954484,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -1.0967304250954484
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.4003394017926442,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.4003394017926442
     },
     {
       "close": 14630,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12334599166396847,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12334599166396847
     },
     {
       "close": 15530,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2278327431149388,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2278327431149388
     },
     {
       "close": 16120,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.696817198035305,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.696817198035305
     },
     {
       "close": 14760,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16841161692629447,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16841161692629447
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1672809767053698,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1672809767053698
     },
     {
       "close": 14470,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.1373667370433067,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.1373667370433067
     },
     {
       "close": 14710,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10730461340466611,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10730461340466611
     },
     {
       "close": 13610,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.9463861969075686,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.9463861969075686
     },
     {
       "close": 12830,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.943678720054667,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.943678720054667
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05222797548905977,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05222797548905977
     },
     {
       "close": 11480,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08303855936312168,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08303855936312168
     },
     {
       "close": 11140,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005913386547992444,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005913386547992444
     },
     {
       "close": 10640,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2076078142119509,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2076078142119509
     },
     {
       "close": 9880,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011857662918970086,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011857662918970086
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08017117796862615,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08017117796862615
     },
     {
       "close": 11440,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04158844602433205,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04158844602433205
     },
     {
       "close": 11170,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.046263553581352646,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.046263553581352646
     },
     {
       "close": 11110,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07944325257480106,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07944325257480106
     },
     {
       "close": 11080,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010744286255720997,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010744286255720997
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3258862894580555,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3258862894580555
     },
     {
       "close": 11070,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2993814783009738,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2993814783009738
     },
     {
       "close": 10690,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.22416610236779896,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.22416610236779896
     },
     {
       "close": 10550,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013857443198316157,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013857443198316157
     },
     {
       "close": 10840,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07370848978580996,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07370848978580996
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0714777073519659,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0714777073519659
     },
     {
       "close": 9550,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03513918819933552,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03513918819933552
     },
     {
       "close": 10040,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007024077139677601,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007024077139677601
     },
     {
       "close": 10040,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.021587957159307412,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.021587957159307412
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1368553461822462,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1368553461822462
     },
     {
       "close": 9250,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.13121728196955662,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.13121728196955662
     },
     {
       "close": 9200,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.7887649147481177,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.7887649147481177
     },
     {
       "close": 9840,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.5132961885450329,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.5132961885450329
     },
     {
       "close": 9320,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.8920685410253111,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.8920685410253111
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0266794058087372,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0266794058087372
     },
     {
       "close": 9170,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1338899231756672,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1338899231756672
     },
     {
       "close": 9000,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.47236717308964576,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.47236717308964576
     },
     {
       "close": 8520,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0020481295674968153,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0020481295674968153
     },
     {
       "close": 9250,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006186022811731364,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006186022811731364
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16545126405184762,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16545126405184762
     },
     {
       "close": 10750,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.21919418390296408,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.21919418390296408
     },
     {
       "close": 10760,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3622839021850924,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3622839021850924
     },
     {
       "close": 10740,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.007260451437303463,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.007260451437303463
     },
     {
       "close": 10860,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003892117696134931,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003892117696134931
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1487922482123522,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1487922482123522
     },
     {
       "close": 11640,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028399834645434524,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028399834645434524
     },
     {
       "close": 10740,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013736569977939293,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013736569977939293
     },
     {
       "close": 10520,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.3003796224941304,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.3003796224941304
     },
     {
       "close": 10560,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.29876368184126983,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.29876368184126983
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18340765245672136,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18340765245672136
     },
     {
       "close": 9020,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2105154866799054,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2105154866799054
     },
     {
       "close": 9710,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02003540779535573,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02003540779535573
     },
     {
       "close": 9210,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011485642007365746,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011485642007365746
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020424888172125615,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020424888172125615
     },
     {
       "close": 9180,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02278460204103834,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02278460204103834
     },
     {
       "close": 9170,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0040291073458953745,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0040291073458953745
     },
     {
       "close": 9050,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0038652569804956288,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0038652569804956288
     },
     {
       "close": 9230,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014464495371764393,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014464495371764393
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011023637698369743,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011023637698369743
     },
     {
       "close": 9090,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.026864744746648385,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.026864744746648385
     },
     {
       "close": 8640,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5607080377199657,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5607080377199657
     },
     {
       "close": 8560,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.5320583984190858,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.5320583984190858
     },
     {
       "close": 9000,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02997118651033372,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02997118651033372
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010111716402415424,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010111716402415424
     },
     {
       "close": 8700,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.19970942077821402,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.19970942077821402
     },
     {
       "close": 8630,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2685843247847315,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2685843247847315
     },
     {
       "close": 8480,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.11979207657237928,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.11979207657237928
     },
     {
       "close": 8490,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07244872222232668,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07244872222232668
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08960869040849508,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08960869040849508
     },
     {
       "close": 8530,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06839812630391987,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06839812630391987
     },
     {
       "close": 8210,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.0987133985815931,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.0987133985815931
     },
     {
       "close": 8300,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6528644670068486,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6528644670068486
     },
     {
       "close": 8840,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2538727108290855,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2538727108290855
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18875024879737862,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18875024879737862
     },
     {
       "close": 9500,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.47765604799902445,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.47765604799902445
     },
     {
       "close": 9810,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020712297829466153,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020712297829466153
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00012758839928668684,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00012758839928668684
     },
     {
       "close": 11800,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10148649886419464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10148649886419464
     },
     {
       "close": 10890,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3120113867945738,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3120113867945738
     },
     {
       "close": 11100,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.44652716464463676,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.44652716464463676
     },
     {
       "close": 10570,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03494713408251451,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03494713408251451
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11910041314466724,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11910041314466724
     },
     {
       "close": 11170,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.3012026348213185,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.3012026348213185
     },
     {
       "close": 11370,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03536481821070566,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03536481821070566
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.01337663638837264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.01337663638837264
     },
     {
       "close": 11350,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.16141812759860635,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.16141812759860635
     },
     {
       "close": 11720,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18157843772168483,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18157843772168483
     },
     {
       "close": 11040,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11678501945655936,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11678501945655936
     },
     {
       "close": 11840,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.6643705231581003,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.6643705231581003
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012543954203554265,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012543954203554265
     },
     {
       "close": 12660,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0406738386568138,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0406738386568138
     },
     {
       "close": 11510,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2389865022217841,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2389865022217841
     },
     {
       "close": 11270,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 1.2499123669152268,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 1.2499123669152268
     },
     {
       "close": 11300,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.6173895198620218,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.6173895198620218
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1396005113205829,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1396005113205829
     },
     {
       "close": 14650,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.8489490342095389,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.8489490342095389
     },
     {
       "close": 14390,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.120650276437055,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.120650276437055
     },
     {
       "close": 14980,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0491994298007284,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0491994298007284
     },
     {
       "close": 15690,
@@ -9255,15 +9228,15 @@
       "short_value": 2367160300,
       "short_volume_ratio_pct": 7.584121410168161,
       "short_value_ratio_pct": 7.600971116317753,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 4171377,
+      "balance_value": 65699187750,
+      "balance_ratio_pct": 5.6,
       "lending_quantity": 10943504,
       "lending_change": 77658,
       "return_pct": 1.0262989095574113,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "루닛",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:31+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": -0.11968866281716797
+    },
+    {
+      "close": 16570,
+      "market_cap": 1233772042600,
+      "listed_shares": 74458180,
+      "volume": 2693562,
+      "trading_value": 44778369365,
+      "short_volume": 79329,
+      "short_value": 1317681285,
+      "short_volume_ratio_pct": 2.945133618606143,
+      "short_value_ratio_pct": 2.9426736696444684,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -2.985948477751748,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "루닛",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }

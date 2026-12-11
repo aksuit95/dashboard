@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "39f71bfe41c53359daca",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:19:57.080059+09:00",
+  "dataset_id": "22df430bffc416a2bec2",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T21:15:26.314153+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,33 +22,6 @@
   },
   "code": "052400",
   "rows": [
-    {
-      "close": 50200,
-      "market_cap": 731077208200,
-      "listed_shares": 14563291,
-      "volume": 52495,
-      "trading_value": 2647990800,
-      "short_volume": 3204,
-      "short_value": 161385000,
-      "short_volume_ratio_pct": 6.103438422706924,
-      "short_value_ratio_pct": 6.094620872549859,
-      "balance_quantity": 19678,
-      "balance_value": 987835600,
-      "balance_ratio_pct": 0.14,
-      "lending_quantity": 468712,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "balance_status": "reported",
-      "lending_status": "reported",
-      "name": "코나아이",
-      "lending_published_at": null,
-      "lending_change_shares_pct": null,
-      "lending_source": "토스증권",
-      "lending_updated_at": "2025-12-10T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
-    },
     {
       "close": 49450,
       "market_cap": 720154739950,
@@ -63,18 +36,18 @@
       "balance_value": 1156487150,
       "balance_ratio_pct": 0.16,
       "lending_quantity": 472468,
-      "lending_change": 3756,
-      "return_pct": -1.4940239043824732,
+      "lending_change": null,
+      "return_pct": null,
       "date": "2025-12-11",
       "session_status": "trading",
       "balance_status": "reported",
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025790873779834515,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": null
     },
     {
       "close": 49900,
@@ -98,10 +71,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009990873628769761,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-14T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009990873628769761
     },
     {
       "close": null,
@@ -169,10 +142,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.3075335101111418,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.3075335101111418
     },
     {
       "close": 46100,
@@ -196,10 +169,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09140791047847632,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09140791047847632
     },
     {
       "close": 48000,
@@ -223,10 +196,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.040155758749859494,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-17T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.040155758749859494
     },
     {
       "close": 47500,
@@ -250,10 +223,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 4.8066058695112244e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-18T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 4.8066058695112244e-05
     },
     {
       "close": 47000,
@@ -277,10 +250,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 6.179921832228718e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-21T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 6.179921832228718e-05
     },
     {
       "close": null,
@@ -348,10 +321,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.004291612383492165,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-22T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.004291612383492165
     },
     {
       "close": 46500,
@@ -375,10 +348,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08655323855026999,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08655323855026999
     },
     {
       "close": 46200,
@@ -402,10 +375,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013534028812580893,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-25T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013534028812580893
     },
     {
       "close": null,
@@ -451,10 +424,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07910299945252759,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-28T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.07910299945252759
     },
     {
       "close": null,
@@ -522,10 +495,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0010025206527837698,
       "lending_source": "토스증권",
       "lending_updated_at": "2025-12-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0010025206527837698
     },
     {
       "close": 45400,
@@ -549,10 +522,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-01T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -620,10 +593,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013527162232767304,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-04T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013527162232767304
     },
     {
       "close": null,
@@ -691,10 +664,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014028422559159188,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-05T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014028422559159188
     },
     {
       "close": 46850,
@@ -718,10 +691,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2794217323543147,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-06T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2794217323543147
     },
     {
       "close": 44800,
@@ -745,10 +718,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04438557191502937,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-07T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04438557191502937
     },
     {
       "close": 44200,
@@ -772,10 +745,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.021444328757833652,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-08T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.021444328757833652
     },
     {
       "close": 44050,
@@ -799,10 +772,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003563754923251894,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-11T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003563754923251894
     },
     {
       "close": null,
@@ -870,10 +843,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08538591998196012,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08538591998196012
     },
     {
       "close": 45150,
@@ -897,10 +870,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.048711517197589475,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-13T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.048711517197589475
     },
     {
       "close": 43800,
@@ -924,10 +897,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0012977835847680307,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0012977835847680307
     },
     {
       "close": 45000,
@@ -951,10 +924,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0032341590921996957,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-15T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0032341590921996957
     },
     {
       "close": 43900,
@@ -978,10 +951,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01786684067495458,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-18T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01786684067495458
     },
     {
       "close": null,
@@ -1049,10 +1022,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06273307317693508,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-19T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06273307317693508
     },
     {
       "close": 44050,
@@ -1076,10 +1049,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03995662793526546,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-20T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03995662793526546
     },
     {
       "close": 42350,
@@ -1103,10 +1076,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02076453735628849,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-21T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02076453735628849
     },
     {
       "close": 42400,
@@ -1130,10 +1103,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07434445964171148,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-22T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07434445964171148
     },
     {
       "close": 52000,
@@ -1157,10 +1130,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05288639772425065,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-25T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05288639772425065
     },
     {
       "close": null,
@@ -1228,10 +1201,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.014859278716603273,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-26T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.014859278716603273
     },
     {
       "close": 56100,
@@ -1255,10 +1228,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08208996167143814,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08208996167143814
     },
     {
       "close": 63100,
@@ -1282,10 +1255,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.10244937081872497,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-28T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.10244937081872497
     },
     {
       "close": 62200,
@@ -1309,10 +1282,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006530117402721678,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-01-29T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006530117402721678
     },
     {
       "close": 61500,
@@ -1336,10 +1309,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04104841412562586,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-01T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04104841412562586
     },
     {
       "close": null,
@@ -1407,10 +1380,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002973229059283372,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-02T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002973229059283372
     },
     {
       "close": 60300,
@@ -1434,10 +1407,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025413211890087207,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025413211890087207
     },
     {
       "close": 60400,
@@ -1461,10 +1434,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.670370454040917,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.670370454040917
     },
     {
       "close": 58500,
@@ -1488,10 +1461,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0007209908804266837,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0007209908804266837
     },
     {
       "close": 55300,
@@ -1515,10 +1488,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030624945968600093,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030624945968600093
     },
     {
       "close": null,
@@ -1586,10 +1559,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010601999232179046,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-09T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010601999232179046
     },
     {
       "close": 60500,
@@ -1613,10 +1586,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.010704997929382858,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-10T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.010704997929382858
     },
     {
       "close": 59300,
@@ -1640,10 +1613,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0644703178697727,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-11T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0644703178697727
     },
     {
       "close": 61500,
@@ -1667,10 +1640,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008995219555799579,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008995219555799579
     },
     {
       "close": 60000,
@@ -1694,10 +1667,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.16310187031214304,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-18T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.16310187031214304
     },
     {
       "close": null,
@@ -1831,10 +1804,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020881269213119478,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-19T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020881269213119478
     },
     {
       "close": 64600,
@@ -1858,10 +1831,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03479295991544768,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-22T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03479295991544768
     },
     {
       "close": null,
@@ -1929,10 +1902,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03131160394995884,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-23T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03131160394995884
     },
     {
       "close": 69500,
@@ -1956,10 +1929,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.030006953785377218,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-24T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.030006953785377218
     },
     {
       "close": 68600,
@@ -1983,10 +1956,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0002609300329163236,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0002609300329163236
     },
     {
       "close": 68200,
@@ -2010,10 +1983,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0052186006583264735,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-02-26T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0052186006583264735
     },
     {
       "close": 66800,
@@ -2037,10 +2010,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006001390757075444,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-02T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006001390757075444
     },
     {
       "close": null,
@@ -2130,10 +2103,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015360539042995157,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-03T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015360539042995157
     },
     {
       "close": 55600,
@@ -2157,10 +2130,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.18589204871343984,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-04T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.18589204871343984
     },
     {
       "close": 61400,
@@ -2184,10 +2157,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08371734108725837,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-05T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08371734108725837
     },
     {
       "close": 64200,
@@ -2211,10 +2184,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.010251803661686085,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-08T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.010251803661686085
     },
     {
       "close": null,
@@ -2282,10 +2255,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.022213385696955447,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-09T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.022213385696955447
     },
     {
       "close": 69700,
@@ -2309,10 +2282,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02964989163507067,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-10T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02964989163507067
     },
     {
       "close": 68500,
@@ -2336,10 +2309,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06466258210455315,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-11T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06466258210455315
     },
     {
       "close": 66000,
@@ -2363,10 +2336,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.011062060079689405,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-12T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.011062060079689405
     },
     {
       "close": 66500,
@@ -2390,10 +2363,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01237357682408461,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-15T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01237357682408461
     },
     {
       "close": null,
@@ -2461,10 +2434,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013877357803260265,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-16T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013877357803260265
     },
     {
       "close": 59600,
@@ -2488,10 +2461,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.12501295208617338,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-17T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.12501295208617338
     },
     {
       "close": 60100,
@@ -2515,10 +2488,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009434680663869176,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-18T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009434680663869176
     },
     {
       "close": 58500,
@@ -2542,10 +2515,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04281312513771784,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-19T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04281312513771784
     },
     {
       "close": 57600,
@@ -2569,10 +2542,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008974619816358817,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-22T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008974619816358817
     },
     {
       "close": null,
@@ -2640,10 +2613,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015127075329333186,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-23T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015127075329333186
     },
     {
       "close": 55600,
@@ -2667,10 +2640,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006468318184399391,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-24T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006468318184399391
     },
     {
       "close": 57500,
@@ -2694,10 +2667,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-25T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 57100,
@@ -2721,10 +2694,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.015511603798894083,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-26T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.015511603798894083
     },
     {
       "close": 56200,
@@ -2748,10 +2721,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09151090917568014,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-29T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09151090917568014
     },
     {
       "close": null,
@@ -2819,10 +2792,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007889700205811997,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-30T19:00:55+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007889700205811997
     },
     {
       "close": 54500,
@@ -2846,10 +2819,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.000295262931984261,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-03-31T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.000295262931984261
     },
     {
       "close": 56400,
@@ -2873,10 +2846,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0336874405654601,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-01T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0336874405654601
     },
     {
       "close": 55000,
@@ -2900,10 +2873,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08042138277673638,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-02T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08042138277673638
     },
     {
       "close": 54400,
@@ -2927,10 +2900,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0013389830636495556,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-05T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0013389830636495556
     },
     {
       "close": null,
@@ -2998,10 +2971,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03172359873877409,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-06T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03172359873877409
     },
     {
       "close": 51900,
@@ -3025,10 +2998,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00048066058695112247,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-07T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00048066058695112247
     },
     {
       "close": 55400,
@@ -3052,10 +3025,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.002719165606180636,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-08T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.002719165606180636
     },
     {
       "close": 55400,
@@ -3079,10 +3052,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0006935245611723339,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-09T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0006935245611723339
     },
     {
       "close": 58900,
@@ -3106,10 +3079,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0017647110120919784,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-12T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0017647110120919784
     },
     {
       "close": null,
@@ -3177,10 +3150,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.013630160929971118,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-13T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.013630160929971118
     },
     {
       "close": 59700,
@@ -3204,10 +3177,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001078053030733232,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-14T19:01:01+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001078053030733232
     },
     {
       "close": 60700,
@@ -3231,10 +3204,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008164363398355495,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008164363398355495
     },
     {
       "close": 71100,
@@ -3258,10 +3231,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0006523250822908092,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-17T08:50:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0006523250822908092
     },
     {
       "close": 67300,
@@ -3285,10 +3258,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007889700205811997,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-19T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007889700205811997
     },
     {
       "close": null,
@@ -3356,10 +3329,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008246762356118544,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-20T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008246762356118544
     },
     {
       "close": 62200,
@@ -3383,10 +3356,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001799043911159916,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-21T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001799043911159916
     },
     {
       "close": 61200,
@@ -3410,10 +3383,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03419556747166557,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-22T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03419556747166557
     },
     {
       "close": 60000,
@@ -3437,10 +3410,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0013046501645816184,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-23T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0013046501645816184
     },
     {
       "close": 58900,
@@ -3464,10 +3437,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0043328118623736905,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-26T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0043328118623736905
     },
     {
       "close": null,
@@ -3535,10 +3508,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0027122990263670483,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-27T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0027122990263670483
     },
     {
       "close": 56500,
@@ -3562,10 +3535,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09083798435394858,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-28T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09083798435394858
     },
     {
       "close": 55700,
@@ -3589,10 +3562,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03128413763070449,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-04-29T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03128413763070449
     },
     {
       "close": 54400,
@@ -3616,10 +3589,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014090221777481477,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-03T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014090221777481477
     },
     {
       "close": null,
@@ -3709,10 +3682,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0020187744651947144,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-05T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0020187744651947144
     },
     {
       "close": null,
@@ -3758,10 +3731,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00024033029347556123,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-06T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00024033029347556123
     },
     {
       "close": 58100,
@@ -3785,10 +3758,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0028427640428252106,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-07T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0028427640428252106
     },
     {
       "close": 59500,
@@ -3812,10 +3785,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020325076248218894,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-10T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020325076248218894
     },
     {
       "close": null,
@@ -3883,10 +3856,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0026093003291632368,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-11T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0026093003291632368
     },
     {
       "close": 59700,
@@ -3910,10 +3883,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.001256584105886506,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-12T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.001256584105886506
     },
     {
       "close": 59600,
@@ -3937,10 +3910,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008988352975985991,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-13T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008988352975985991
     },
     {
       "close": 61400,
@@ -3964,10 +3937,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03661260356604836,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-14T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03661260356604836
     },
     {
       "close": 70000,
@@ -3991,10 +3964,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01142598880980954,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-17T19:00:39+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01142598880980954
     },
     {
       "close": null,
@@ -4062,10 +4035,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.058063798903695604,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-18T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.058063798903695604
     },
     {
       "close": 63700,
@@ -4089,10 +4062,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.020153411752879206,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-19T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.020153411752879206
     },
     {
       "close": 61300,
@@ -4116,10 +4089,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.018347501261905708,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-20T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.018347501261905708
     },
     {
       "close": 60400,
@@ -4143,10 +4116,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1691444605481,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-21T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1691444605481
     },
     {
       "close": 59900,
@@ -4170,10 +4143,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.09791742814175723,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-25T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.09791742814175723
     },
     {
       "close": null,
@@ -4263,10 +4236,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00032959583105219827,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-26T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00032959583105219827
     },
     {
       "close": 56200,
@@ -4290,10 +4263,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0007553237794946211,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-27T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0007553237794946211
     },
     {
       "close": 57300,
@@ -4317,10 +4290,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.06287040477320684,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-28T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.06287040477320684
     },
     {
       "close": 55400,
@@ -4344,10 +4317,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.08237835802360882,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-05-31T19:00:48+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.08237835802360882
     },
     {
       "close": null,
@@ -4415,10 +4388,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0033371577894035077,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-01T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0033371577894035077
     },
     {
       "close": 55500,
@@ -4442,10 +4415,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.009929074410447474,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-03T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.009929074410447474
     },
     {
       "close": null,
@@ -4491,10 +4464,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.025687875082630703,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-04T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.025687875082630703
     },
     {
       "close": 49250,
@@ -4518,10 +4491,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.1033626259339321,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-07T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.1033626259339321
     },
     {
       "close": null,
@@ -4589,10 +4562,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.04738626729356709,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-08T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.04738626729356709
     },
     {
       "close": 50800,
@@ -4616,10 +4589,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06330299930146284,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-09T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06330299930146284
     },
     {
       "close": 49900,
@@ -4643,10 +4616,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.007875967046184821,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-10T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.007875967046184821
     },
     {
       "close": 49850,
@@ -4670,10 +4643,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.016266927578388705,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-11T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.016266927578388705
     },
     {
       "close": 49950,
@@ -4697,10 +4670,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-14T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -4768,10 +4741,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.005294133036275935,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-15T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.005294133036275935
     },
     {
       "close": 47400,
@@ -4795,10 +4768,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02845510674750645,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-16T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02845510674750645
     },
     {
       "close": 48300,
@@ -4822,10 +4795,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00977800965454855,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-17T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00977800965454855
     },
     {
       "close": 46550,
@@ -4849,10 +4822,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.06243781024495082,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-18T19:01:14+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.06243781024495082
     },
     {
       "close": 44650,
@@ -4876,10 +4849,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02047614100411782,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-21T19:00:36+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02047614100411782
     },
     {
       "close": null,
@@ -4947,10 +4920,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006193654991855893,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-22T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006193654991855893
     },
     {
       "close": 41000,
@@ -4974,10 +4947,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.015882399108827806,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-23T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.015882399108827806
     },
     {
       "close": 40650,
@@ -5001,10 +4974,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0008102564180033208,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-24T19:00:49+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0008102564180033208
     },
     {
       "close": 39450,
@@ -5028,10 +5001,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.028867101536321698,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-25T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.028867101536321698
     },
     {
       "close": 39450,
@@ -5055,10 +5028,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006894046132841815,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-28T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006894046132841815
     },
     {
       "close": null,
@@ -5126,10 +5099,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-29T19:00:53+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 45650,
@@ -5153,10 +5126,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.02883963521706735,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-06-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.02883963521706735
     },
     {
       "close": 45500,
@@ -5180,10 +5153,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.008892220858595767,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-01T19:00:54+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.008892220858595767
     },
     {
       "close": 46400,
@@ -5207,10 +5180,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012016514673778064,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-02T19:00:45+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012016514673778064
     },
     {
       "close": 47050,
@@ -5234,10 +5207,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14797479498280985,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-05T19:00:50+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14797479498280985
     },
     {
       "close": null,
@@ -5305,10 +5278,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11673185683098689,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-06T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11673185683098689
     },
     {
       "close": 44900,
@@ -5332,10 +5305,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003625554141574181,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-07T19:00:51+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003625554141574181
     },
     {
       "close": 41850,
@@ -5359,10 +5332,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0007484571996810337,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-08T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0007484571996810337
     },
     {
       "close": 40650,
@@ -5386,10 +5359,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-09T19:01:05+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 44900,
@@ -5413,10 +5386,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00034332899067937323,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-12T19:00:52+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00034332899067937323
     },
     {
       "close": null,
@@ -5484,10 +5457,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.017853107515327406,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-13T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.017853107515327406
     },
     {
       "close": 41650,
@@ -5511,10 +5484,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0036049544021334186,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-14T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0036049544021334186
     },
     {
       "close": 42900,
@@ -5538,10 +5511,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-15T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 41150,
@@ -5565,10 +5538,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.003433289906793732,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-19T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.003433289906793732
     },
     {
       "close": null,
@@ -5658,10 +5631,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02574967430095299,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-20T19:00:42+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02574967430095299
     },
     {
       "close": 40200,
@@ -5685,10 +5658,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0009613211739022449,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-21T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0009613211739022449
     },
     {
       "close": 39050,
@@ -5712,10 +5685,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05385458547796649,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-22T19:00:46+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05385458547796649
     },
     {
       "close": 41350,
@@ -5739,10 +5712,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10231203922245322,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-23T19:01:02+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10231203922245322
     },
     {
       "close": 40050,
@@ -5766,10 +5739,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.08767249105988474,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-26T19:01:03+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.08767249105988474
     },
     {
       "close": null,
@@ -5837,10 +5810,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.20032559948160067,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-27T19:01:00+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.20032559948160067
     },
     {
       "close": 37650,
@@ -5864,10 +5837,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003433289906793732,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-28T19:00:44+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003433289906793732
     },
     {
       "close": 35450,
@@ -5891,10 +5864,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0037766188974731056,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-29T19:00:47+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0037766188974731056
     },
     {
       "close": 36800,
@@ -5918,10 +5891,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00021973055403479885,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-07-30T19:00:57+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00021973055403479885
     },
     {
       "close": 39700,
@@ -5945,10 +5918,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-02T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": null,
@@ -6016,10 +5989,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.21054307024421884,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-03T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.21054307024421884
     },
     {
       "close": 41050,
@@ -6043,10 +6016,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.2362103455874088,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-04T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.2362103455874088
     },
     {
       "close": 41750,
@@ -6070,10 +6043,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.005493263850869972,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-05T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.005493263850869972
     },
     {
       "close": 43200,
@@ -6097,10 +6070,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 41400,
@@ -6124,10 +6097,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0037079530993372307,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-09T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0037079530993372307
     },
     {
       "close": null,
@@ -6195,10 +6168,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.012359843664457436,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-10T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.012359843664457436
     },
     {
       "close": 43300,
@@ -6222,10 +6195,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.01476314659921305,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-11T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.01476314659921305
     },
     {
       "close": 43400,
@@ -6249,10 +6222,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.003913950493744855,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-12T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.003913950493744855
     },
     {
       "close": 41200,
@@ -6276,10 +6249,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0759237729988366,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-13T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0759237729988366
     },
     {
       "close": 39950,
@@ -6303,10 +6276,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.027342720817705283,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-17T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.027342720817705283
     },
     {
       "close": null,
@@ -6396,10 +6369,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011522120927199765,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011522120927199765
     },
     {
       "close": 38950,
@@ -6423,10 +6396,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09608405133152939,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09608405133152939
     },
     {
       "close": 40500,
@@ -6450,10 +6423,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.030212951179784845,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-20T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.030212951179784845
     },
     {
       "close": 39400,
@@ -6477,10 +6450,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0047379400713753505,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-23T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0047379400713753505
     },
     {
       "close": null,
@@ -6548,10 +6521,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013952890181209729,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-24T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013952890181209729
     },
     {
       "close": 39700,
@@ -6575,10 +6548,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.012517775000169947,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-25T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.012517775000169947
     },
     {
       "close": 39350,
@@ -6602,10 +6575,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-26T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0
     },
     {
       "close": 39450,
@@ -6629,10 +6602,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0025955671695360614,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-27T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0025955671695360614
     },
     {
       "close": 40550,
@@ -6656,10 +6629,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03040521541456529,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-30T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03040521541456529
     },
     {
       "close": null,
@@ -6727,10 +6700,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.009297349067597426,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-08-31T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.009297349067597426
     },
     {
       "close": 39550,
@@ -6754,10 +6727,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.031188005513314264,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-01T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.031188005513314264
     },
     {
       "close": 37600,
@@ -6781,10 +6754,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.05843459421362932,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-02T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.05843459421362932
     },
     {
       "close": 36400,
@@ -6808,10 +6781,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0024445024136371374,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-03T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0024445024136371374
     },
     {
       "close": 37800,
@@ -6835,10 +6808,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.011721251741793802,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-06T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.011721251741793802
     },
     {
       "close": null,
@@ -6906,10 +6879,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0038315515359818057,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-07T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0038315515359818057
     },
     {
       "close": 36300,
@@ -6933,10 +6906,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.18287075359546134,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-08T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.18287075359546134
     },
     {
       "close": 35950,
@@ -6960,10 +6933,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.050675359024275494,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-09T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.050675359024275494
     },
     {
       "close": 36000,
@@ -6987,10 +6960,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02269404628390657,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-10T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02269404628390657
     },
     {
       "close": 35000,
@@ -7014,10 +6987,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0022385050192295134,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-13T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0022385050192295134
     },
     {
       "close": null,
@@ -7085,10 +7058,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.35428118548204524,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-14T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.35428118548204524
     },
     {
       "close": 37800,
@@ -7112,10 +7085,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0027946979841300982,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-15T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0027946979841300982
     },
     {
       "close": 36250,
@@ -7139,10 +7112,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.11686918842725864,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-16T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.11686918842725864
     },
     {
       "close": 37500,
@@ -7166,10 +7139,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -4.8066058695112244e-05,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-17T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -4.8066058695112244e-05
     },
     {
       "close": 37950,
@@ -7193,10 +7166,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.006207388151483068,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-20T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.006207388151483068
     },
     {
       "close": null,
@@ -7264,10 +7237,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0005218600658326472,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-21T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0005218600658326472
     },
     {
       "close": 37700,
@@ -7291,10 +7264,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.07180382511068412,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-22T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.07180382511068412
     },
     {
       "close": 36900,
@@ -7318,10 +7291,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.013499695913512955,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-27T19:00:26+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.013499695913512955
     },
     {
       "close": null,
@@ -7433,10 +7406,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.00189517602855014,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.00189517602855014
     },
     {
       "close": 38250,
@@ -7460,10 +7433,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.014776879758840223,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-29T19:00:35+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.014776879758840223
     },
     {
       "close": 37650,
@@ -7487,10 +7460,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00017853107515327407,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-09-30T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00017853107515327407
     },
     {
       "close": 38250,
@@ -7514,10 +7487,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03287718414745678,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-01T19:00:33+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03287718414745678
     },
     {
       "close": 37700,
@@ -7541,10 +7514,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.0289769668133391,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-05T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.0289769668133391
     },
     {
       "close": null,
@@ -7634,10 +7607,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.05673854899967322,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-06T19:00:43+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.05673854899967322
     },
     {
       "close": 35950,
@@ -7661,10 +7634,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.028043111958691202,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-07T19:00:34+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.028043111958691202
     },
     {
       "close": 35950,
@@ -7688,10 +7661,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.03959956578495891,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-11T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.03959956578495891
     },
     {
       "close": null,
@@ -7781,10 +7754,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.00438774450088239,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-12T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.00438774450088239
     },
     {
       "close": 33300,
@@ -7808,10 +7781,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.10681651558016658,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-13T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.10681651558016658
     },
     {
       "close": 34000,
@@ -7835,10 +7808,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.04073941803401443,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-14T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.04073941803401443
     },
     {
       "close": 31850,
@@ -7862,10 +7835,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.03260938753472687,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-15T19:00:40+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.03260938753472687
     },
     {
       "close": 33550,
@@ -7889,10 +7862,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.006866579813587464,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-18T19:00:29+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.006866579813587464
     },
     {
       "close": null,
@@ -7960,10 +7933,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.020929151837170215,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-19T19:00:30+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.020929151837170215
     },
     {
       "close": 34200,
@@ -7987,10 +7960,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.14507883044726108,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-20T19:00:38+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.14507883044726108
     },
     {
       "close": 34900,
@@ -8014,10 +7987,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.008319706449864711,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-21T19:00:28+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.008319706449864711
     },
     {
       "close": 34700,
@@ -8041,10 +8014,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.26744521332885773,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-22T19:00:37+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.26744521332885773
     },
     {
       "close": 34650,
@@ -8068,10 +8041,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0339738898826121,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-25T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0339738898826121
     },
     {
       "close": null,
@@ -8139,10 +8112,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.02992988067153862,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-26T19:00:41+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.02992988067153862
     },
     {
       "close": 33700,
@@ -8166,10 +8139,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.0019237127149898153,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-27T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.0019237127149898153
     },
     {
       "close": 33950,
@@ -8193,10 +8166,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.2190645406317964,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-28T19:00:32+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": -0.2190645406317964
     },
     {
       "close": 20600,
@@ -8220,10 +8193,10 @@
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.09880441254763384,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-10-29T19:00:31+09:00",
-      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00"
+      "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
+      "lending_change_shares_pct": 0.09880441254763384
     },
     {
       "close": 19760,
@@ -9255,15 +9228,15 @@
       "short_value": 6067100,
       "short_volume_ratio_pct": 0.037653018151118614,
       "short_value_ratio_pct": 0.03729195126351763,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 278029,
+      "balance_value": 7562388800,
+      "balance_ratio_pct": 1.3,
       "lending_quantity": 1123622,
       "lending_change": -10535,
       "return_pct": -0.729927007299267,
       "date": "2026-12-09",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "코나아이",
       "lending_published_at": null,
@@ -9298,6 +9271,30 @@
       "lending_updated_at": "2026-12-10T19:00:27+09:00",
       "lending_collected_at": "2026-12-10T23:36:25.816019+09:00",
       "lending_change_shares_pct": 0.09319239213159998
+    },
+    {
+      "close": 25700,
+      "market_cap": 547989689200,
+      "listed_shares": 21322556,
+      "volume": 407694,
+      "trading_value": 10528249825,
+      "short_volume": 40729,
+      "short_value": 1050808575,
+      "short_volume_ratio_pct": 9.990090607171066,
+      "short_value_ratio_pct": 9.980847647676331,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -4.283054003724402,
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "코나아이",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }
