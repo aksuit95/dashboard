@@ -72,6 +72,9 @@ jobs:
       - name: Collect ADR from Naver KRX closes
         id: adr
         continue-on-error: true
+        env:
+          KRX_ID: ${{ secrets.KRX_ID }}
+          KRX_PW: ${{ secrets.KRX_PW }}
         run: npm run adr:export
       - name: Collect Korean cash index closes from Naver
         id: cash-index

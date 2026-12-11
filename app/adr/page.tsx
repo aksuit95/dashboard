@@ -23,11 +23,11 @@ export default async function AdrPage() {
         return <section key={market} className="rounded-xl border border-white/10 bg-[#151a22] p-5">
           <h2 className="text-lg font-semibold">{market}</h2>
           <p className={`mt-2 text-3xl font-semibold ${last?.value != null && last.value >= 120 ? "text-rose-400" : last?.value != null && last.value <= 80 ? "text-sky-400" : "text-zinc-100"}`}>{last?.value == null ? "—" : `${last.value.toFixed(2)}%`}</p>
-          <p className="mt-1 text-sm text-zinc-400">상승 {last?.advancers ?? "—"} · 하락 {last?.decliners ?? "—"} · 보합 {last?.unchanged ?? "—"} · 현재 거래 가능 종목 {entry.universeSize.toLocaleString()}개</p>
+          <p className="mt-1 text-sm text-zinc-400">상승 {last?.advancers ?? "—"} · 하락 {last?.decliners ?? "—"} · 보합 {last?.unchanged ?? "—"} · 집계 대상 {entry.universeSize.toLocaleString()}종목</p>
           <div className="mt-4"><RangeChart points={points} color="#a1a1aa" thresholds={[80, 120]} ranges={["6M", "1Y", "3Y", "5Y"]} /></div>
         </section>;
       })}</div>
-      <p className="mt-4 text-xs leading-6 text-zinc-500">현재 상장된 거래 가능 종목의 과거 정규장 종가로 계산합니다. 과거 상장폐지·편입 변동을 재현하지 않으므로 다른 ADR 제공처와 수치가 다를 수 있습니다. 휴장일·장중에는 직전 완료 거래일 기준입니다.</p>
+      <p className="mt-4 text-xs leading-6 text-zinc-500">거래 가능으로 확인한 종목의 정규장 종가로 계산합니다. 과거 상장폐지·편입 변동을 재현하지 않으므로 다른 ADR 제공처와 수치가 다를 수 있습니다. 휴장일·장중에는 직전 완료 거래일 기준입니다.</p>
     </>}
   </div>;
 }

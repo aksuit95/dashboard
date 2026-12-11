@@ -1,5 +1,7 @@
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
 import { fetchKrxDailyCloses, type KrxDailyClose } from "@/lib/sources/krx-daily-prices";
+import { fetchNaverKrxStockBatch } from "@/lib/sources/naver-market-live";
+import { fetchValuationMarketCaps, readMarketCaps, type ValuationMarketCaps } from "@/lib/valuation/market-caps";
 import fs from "node:fs/promises";
 import { atomicJson } from "@/lib/atomic-json";
 import path from "node:path";
@@ -7,6 +9,7 @@ import path from "node:path";
 export type AdrDay = { date: string; advancers: number; decliners: number; unchanged: number; value: number | null };
 export type AdrPublication = { version: 1; source: "NAVER_KRX_REGULAR"; asOf: string; fetchedAt: string; membershipAt: string; markets: Record<"KOSPI" | "KOSDAQ", { universeSize: number; days: AdrDay[] }> };
 export const adrPath = path.join(process.cwd(), "data", "adr", "board.json");
+const minimumStocks = { KOSPI: 500, KOSDAQ: 1000 };
 
 /** Preserve older validated sessions only when the refreshed history overlaps them. */
 export function mergeAdrHistory(previous: AdrDay[], fresh: AdrDay[], asOf: string): AdrDay[] {
@@ -64,19 +67,21 @@ export async function listStocksOnce(market: "KOSPI" | "KOSDAQ", fetchImpl: type
   }
   for (const [index, body] of pages.entries()) {
     const expected = Math.min(100, total - index * 100);
-    if (body.totalCount !== total || body.stocks.length !== expected) throw new Error(`${market} 목록 누락`);
+    if (body.totalCount !== total || body.stocks.length !== expected) {
+      throw new Error(`${market} 목록 누락 · ${index + 1}쪽 ${body.stocks.length}/${expected}종목 · 전체 ${body.totalCount}/${total}`);
+    }
     for (const row of body.stocks) {
       if (row.stockEndType !== "stock") continue;
       const venue = row.stockExchangeType as { name?: string } | undefined;
       if (venue?.name !== market || !/^[0-9A-Z]{6}$/.test(String(row.itemCode))) throw new Error(`${market} 종목 정보 오류`);
       const code = String(row.itemCode);
-      if (seen.has(code)) throw new Error(`${market} 종목 중복`);
+      if (seen.has(code)) throw new Error(`${market} 종목 중복 · ${index + 1}쪽 ${code}`);
       seen.add(code);
       // Trading suspensions are not active issues and must not enter breadth counts.
       if (row.tradableStatus === "tradable") codes.add(code);
     }
   }
-  if (codes.size < (market === "KOSPI" ? 500 : 1000)) throw new Error(`${market} 종목 수 부족`);
+  if (codes.size < minimumStocks[market]) throw new Error(`${market} 종목 수 부족`);
   return [...codes].sort();
 }
 
@@ -92,6 +97,72 @@ async function listStocks(market: "KOSPI" | "KOSDAQ", fetchImpl: typeof fetch): 
     catch (error) { last = error; }
   }
   throw last;
+}
+
+export async function listStocksFromVerifiedMarketCaps(market: "KOSPI" | "KOSDAQ", asOf: string, snapshot: ValuationMarketCaps | null, fetchImpl: typeof fetch): Promise<string[]> {
+  if (snapshot?.asOf !== asOf || snapshot.source !== "KRX_WEB_VERIFIED" || !snapshot.securities) {
+    throw new Error(`${asOf} KRX 웹 종목 목록 없음`);
+  }
+  const codes = Object.keys(snapshot.values);
+  const securities = snapshot.securities;
+  if (codes.length !== Object.keys(securities).length || codes.some(code => {
+    const venue = securities[code]?.market;
+    return venue !== "KOSPI" && venue !== "KOSDAQ";
+  })) throw new Error(`${asOf} KRX 웹 종목 목록 검증 실패`);
+
+  const members = codes.filter(code => securities[code].market === market);
+  if (members.length < minimumStocks[market]) throw new Error(`${market} KRX 웹 종목 수 부족`);
+  const active: string[] = [];
+  const missing: string[] = [];
+  let checked = 0;
+  for (let start = 0; start < members.length; start += 400) {
+    const chunk = members.slice(start, start + 400);
+    const batches = Array.from({ length: Math.ceil(chunk.length / 100) }, (_, index) => chunk.slice(index * 100, (index + 1) * 100));
+    const results = await Promise.all(batches.map(batch => fetchNaverKrxStockBatch(batch, fetchImpl)));
+    for (const [index, quotes] of results.entries()) {
+      for (const code of batches[index]) {
+        const row = quotes[code] as Record<string, unknown> | undefined;
+        if (row?.itemCode !== code || row.stockEndType !== "stock" || row.stockExchangeType !== market ||
+            row.currencyType !== "KRW" || (row.tradableStatus !== "tradable" && row.tradableStatus !== "halt")) {
+          missing.push(code);
+          continue;
+        }
+        checked++;
+        if (row.tradableStatus === "tradable") active.push(code);
+      }
+    }
+  }
+  if (checked < Math.ceil(members.length * 0.99) || active.length < minimumStocks[market]) {
+    throw new Error(`${asOf} ${market} 네이버 KRX 거래 상태 확인 부족 (${checked}/${members.length})`);
+  }
+  if (missing.length) console.warn(`${asOf} ${market} 거래 상태 미확인 ${missing.length}종목 제외 · ${missing.join(", ")}`);
+  console.log(`${asOf} ${market} KRX 웹 목록과 네이버 거래 상태 확인 · 거래 가능 ${active.length}/${members.length}종목`);
+  return active.sort();
+}
+
+async function collectStockLists(asOf: string, fetchImpl: typeof fetch) {
+  const saved = await readMarketCaps().catch(() => null);
+  let verified = saved?.asOf === asOf && saved.source === "KRX_WEB_VERIFIED" ? saved : null;
+  const lists = { KOSPI: [] as string[], KOSDAQ: [] as string[] };
+  for (const market of ["KOSPI", "KOSDAQ"] as const) {
+    if (verified) {
+      try {
+        lists[market] = await listStocksFromVerifiedMarketCaps(market, asOf, verified, fetchImpl);
+        continue;
+      } catch (error) {
+        console.warn(`${asOf} ${market} 검증된 KRX 목록 사용 보류 · ${(error as Error).message}`);
+      }
+    }
+    try {
+      lists[market] = await listStocks(market, fetchImpl);
+    } catch (error) {
+      if (verified) throw error;
+      console.warn(`${asOf} ${market} 네이버 순위 목록 검증 실패 · ${(error as Error).message} · KRX 웹 통계 재조회`);
+      verified = await fetchValuationMarketCaps(asOf);
+      lists[market] = await listStocksFromVerifiedMarketCaps(market, asOf, verified, fetchImpl);
+    }
+  }
+  return lists;
 }
 
 async function loadHistory(code: string, asOf: string, count: number, fetchImpl: typeof fetch): Promise<KrxDailyClose[]> {
@@ -122,8 +193,9 @@ export async function collectAdr(now = new Date(), fetchImpl: typeof fetch = fet
   if (dates.length < 21) throw new Error("ADR 거래일 이력 부족");
   const incremental = !options.backfill5y && existing?.asOf === dates.at(-2);
   const markets = {} as AdrPublication["markets"];
+  const lists = await collectStockLists(asOf, fetchImpl);
   for (const market of ["KOSPI", "KOSDAQ"] as const) {
-    const codes = await listStocks(market, fetchImpl);
+    const codes = lists[market];
     const histories: KrxDailyClose[][] = [];
     const concurrency = options.backfill5y ? 16 : 8;
     for (let i = 0; i < codes.length; i += concurrency) {
