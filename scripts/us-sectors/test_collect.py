@@ -53,4 +53,17 @@ class CollectorTest(unittest.TestCase):
         self.assertIsNone(collector.estimate_market_cap("2026-10-31", 40, shares, splits))
         self.assertEqual(collector.estimate_market_cap("2026-11-10", 40, shares, splits), 8000)
         self.assertEqual(collector.estimate_market_cap("2026-11-19", 41, shares, splits), 8200)
+
+    def test_index_returns_use_the_selected_sessions_exact_comparison_dates(self):
+        sessions = [str(i) for i in range(285)]
+        closes = {day: 1000 + i for i, day in enumerate(sessions)}
+        selected = sessions[275]
+        del closes[sessions[275 - 21]]
+        returns = collector.index_period_returns(sessions, closes, [selected])[selected]
+        self.assertEqual(returns['1w']['previousDate'], sessions[270])
+        self.assertAlmostEqual(returns['1w']['change'], (1275 / 1270 - 1) * 100)
+        self.assertEqual(returns['1y']['previousDate'], sessions[23])
+        self.assertAlmostEqual(returns['1y']['change'], (1275 / 1023 - 1) * 100)
+        self.assertNotIn('1m', returns)
+
 if __name__ == '__main__': unittest.main()

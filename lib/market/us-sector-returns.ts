@@ -1,4 +1,6 @@
-import type { Returns } from "./sector-returns";
+import type { Returns, ReturnPeriod } from "./sector-returns";
+
+type IndexReturn = { change: number; previousDate: string };
 
 export type UsReturnRow = {
   code: string;
@@ -19,7 +21,8 @@ export type UsSectorBoard = {
   dates: string[];
   fetchedAt: string;
   rows: UsReturnRow[];
-  indexDaily: { change: number; previousDate: string } | null;
+  indexDaily: IndexReturn | null;
+  indexReturns?: Partial<Record<ReturnPeriod, IndexReturn>>;
 };
 
 export const usUniverseName = "S&P 500 + NASDAQ 100";

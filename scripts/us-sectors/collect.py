@@ -12,6 +12,7 @@ SP = 'https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data
 NASDAQ = 'https://raw.githubusercontent.com/Gary-Strauss/NASDAQ100_Constituents/master/data/nasdaq100_constituents.csv'
 OUT = 'data/us-sectors/board.json'
 METRICS_VERSION = 1
+RETURN_OFFSETS = {'1d': 1, '3d': 3, '1w': 5, '1m': 21, '3m': 63, '6m': 126, '1y': 252}
 HEADERS = {'User-Agent': 'Mozilla/5.0 dashboard research contact', 'Cache-Control': 'no-cache', 'Pragma': 'no-cache'}
 
 def get(url):
@@ -104,6 +105,25 @@ def estimate_market_cap(day, close, shares, splits):
             count *= ratio
     return round(close * count)
 
+def index_period_returns(dates, closes, snapshot_dates):
+    positions = {day: index for index, day in enumerate(dates)}
+    result = {}
+    for day in snapshot_dates:
+        position = positions.get(day)
+        close = closes.get(day)
+        if position is None or close is None:
+            continue
+        periods = {}
+        for label, offset in RETURN_OFFSETS.items():
+            if label == '3d' or position < offset:
+                continue
+            previous_day = dates[position - offset]
+            base = closes.get(previous_day)
+            if base is not None:
+                periods[label] = dict(change=(close / base - 1) * 100, previousDate=previous_day)
+        result[day] = periods
+    return result
+
 def main():
     now = datetime.now(timezone.utc)
     et = eastern(now)
@@ -117,7 +137,7 @@ def main():
     if os.environ.get('SKIP_IF_CURRENT') == 'true' and os.path.exists(OUT):
         with open(OUT, encoding='utf-8') as f: previous = json.load(f)
         if (previous.get('priceBasis') == 'US_REGULAR_CLOSE' and previous.get('latestDate') == expected
-                and previous.get('metricsVersion') == METRICS_VERSION):
+                and previous.get('metricsVersion') == METRICS_VERSION and expected in previous.get('indexReturns', {})):
             print(f'Already published {expected}')
             return
     members = universe()
@@ -162,23 +182,22 @@ def main():
     if cap_coverage < len(members) * .90:
         raise ValueError(f'최신 시가총액 수집 부족 {cap_coverage}/{len(members)}')
     snapshots = {}
-    index_daily = {}
     for ix in range(max(252,len(dates)-30), len(dates)):
         day = dates[ix]
         rows = []
-        previous_day = dates[ix - 1]
-        if day in index and previous_day in index:
-            index_daily[day] = dict(change=(index[day] / index[previous_day] - 1) * 100, previousDate=previous_day)
         for m, (h, caps, representative) in zip(members, histories):
             price = h.get(day)
             returns = {}
-            for label, offset in [('1d',1),('3d',3),('1w',5),('1m',21),('3m',63),('6m',126),('1y',252)]:
+            for label, offset in RETURN_OFFSETS.items():
                 base = h.get(dates[ix-offset])
                 returns[label] = (price/base-1)*100 if price and base else None
             rows.append({**m, 'price':price, 'returns':returns, 'marketCap':caps[day], 'sectorCapEligible':representative})
         snapshots[day] = rows
+    index_returns = index_period_returns(dates, index, snapshots)
+    index_daily = {day: periods['1d'] for day, periods in index_returns.items() if '1d' in periods}
     publication = dict(schemaVersion=1, metricsVersion=METRICS_VERSION, latestDate=latest,
-                       fetchedAt=now.isoformat(), priceBasis='US_REGULAR_CLOSE', snapshots=snapshots, indexDaily=index_daily)
+                       fetchedAt=now.isoformat(), priceBasis='US_REGULAR_CLOSE', snapshots=snapshots,
+                       indexDaily=index_daily, indexReturns=index_returns)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     fd, temp = tempfile.mkstemp(dir=os.path.dirname(OUT), suffix='.tmp')
     try:
