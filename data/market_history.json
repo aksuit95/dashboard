@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "886d19973773d546eafc",
-  "as_of": "2026-12-10",
-  "collected_at": "2026-12-11T14:15:40.296170+09:00",
+  "dataset_id": "c0d687f266fddad6e44d",
+  "as_of": "2026-12-11",
+  "collected_at": "2026-12-11T20:44:49.805538+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-10",
+  "period_start": "2025-12-11",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kospi200",
   "membership_basis": "point_in_time",
@@ -21,20 +21,6 @@
     "ratio": "percent_0_100"
   },
   "rows": [
-    {
-      "date": "2025-12-10",
-      "session_status": "trading",
-      "index_close": 585.52,
-      "short_value": 620412064198,
-      "trading_value": 13403451055682,
-      "short_volume": 8334322,
-      "volume": 113615548,
-      "short_value_ratio_pct": 4.628748682862497,
-      "short_volume_ratio_pct": 7.335547067906586,
-      "expected_count": 200,
-      "observed_count": 200,
-      "coverage": "complete"
-    },
     {
       "date": "2025-12-11",
       "session_status": "trading",
@@ -346,7 +332,7 @@
     {
       "date": "2026-01-02",
       "session_status": "trading",
-      "index_close": 624.17,
+      "index_close": null,
       "short_value": 640365057776,
       "trading_value": 19599235257940,
       "short_volume": 6762614,
@@ -5143,6 +5129,20 @@
       "short_volume_ratio_pct": 6.600342813497203,
       "expected_count": 201,
       "observed_count": 201,
+      "coverage": "complete"
+    },
+    {
+      "date": "2026-12-11",
+      "session_status": "trading",
+      "index_close": 776.22,
+      "short_value": 1218897370441,
+      "trading_value": 18010977633796,
+      "short_volume": 10380993,
+      "volume": 133181665,
+      "short_value_ratio_pct": 6.767524757533691,
+      "short_volume_ratio_pct": 7.794611217692765,
+      "expected_count": 200,
+      "observed_count": 200,
       "coverage": "complete"
     }
   ]
