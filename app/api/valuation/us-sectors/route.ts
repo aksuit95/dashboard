@@ -14,6 +14,7 @@ export async function GET(request: Request) {
       asOf, requestedDate: requested, latestDate: data.latestDate, dates, fetchedAt: data.fetchedAt,
       rows: data.snapshots[asOf], indexDaily: data.indexDaily?.[asOf] ?? null,
       indexReturns: data.indexReturns?.[asOf] ?? {},
+      nasdaqReturns: data.nasdaqReturns?.[asOf] ?? {},
     }, { headers: { "Cache-Control": "no-store" } });
   } catch { return Response.json({ error: "미국 섹터 데이터 수집·배포 대기 중입니다." }, { status: 503 }); }
 }

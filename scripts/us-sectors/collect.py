@@ -105,8 +105,15 @@ def estimate_market_cap(day, close, shares, splits):
             count *= ratio
     return round(close * count)
 
+def year_end_sessions(dates):
+    return {day[:4]: day for day in dates}
+
+def ytd_base_date(day, year_ends):
+    return year_ends.get(str(int(day[:4]) - 1))
+
 def index_period_returns(dates, closes, snapshot_dates):
     positions = {day: index for index, day in enumerate(dates)}
+    year_ends = year_end_sessions(dates)
     result = {}
     for day in snapshot_dates:
         position = positions.get(day)
@@ -121,6 +128,10 @@ def index_period_returns(dates, closes, snapshot_dates):
             base = closes.get(previous_day)
             if base is not None:
                 periods[label] = dict(change=(close / base - 1) * 100, previousDate=previous_day)
+        previous_year = ytd_base_date(day, year_ends)
+        base = closes.get(previous_year)
+        if base is not None:
+            periods['ytd'] = dict(change=(close / base - 1) * 100, previousDate=previous_year)
         result[day] = periods
     return result
 
@@ -137,7 +148,9 @@ def main():
     if os.environ.get('SKIP_IF_CURRENT') == 'true' and os.path.exists(OUT):
         with open(OUT, encoding='utf-8') as f: previous = json.load(f)
         if (previous.get('priceBasis') == 'US_REGULAR_CLOSE' and previous.get('latestDate') == expected
-                and previous.get('metricsVersion') == METRICS_VERSION and expected in previous.get('indexReturns', {})):
+                and previous.get('metricsVersion') == METRICS_VERSION
+                and 'ytd' in previous.get('indexReturns', {}).get(expected, {})
+                and 'ytd' in previous.get('nasdaqReturns', {}).get(expected, {})):
             print(f'Already published {expected}')
             return
     members = universe()
@@ -178,12 +191,17 @@ def main():
     index = closes_from_chart(chart('^GSPC'))
     if latest not in index or dates[-2] not in index:
         raise ValueError(f'S&P 500 지수 종가 미반영: {latest}')
+    nasdaq = closes_from_chart(chart('^IXIC'))
+    if latest not in nasdaq or dates[-2] not in nasdaq:
+        raise ValueError(f'나스닥 종합지수 종가 미반영: {latest}')
     cap_coverage = sum(caps.get(latest) is not None for _, caps, _ in histories)
     if cap_coverage < len(members) * .90:
         raise ValueError(f'최신 시가총액 수집 부족 {cap_coverage}/{len(members)}')
     snapshots = {}
+    year_ends = year_end_sessions(dates)
     for ix in range(max(252,len(dates)-30), len(dates)):
         day = dates[ix]
+        ytd_base = ytd_base_date(day, year_ends)
         rows = []
         for m, (h, caps, representative) in zip(members, histories):
             price = h.get(day)
@@ -191,13 +209,16 @@ def main():
             for label, offset in RETURN_OFFSETS.items():
                 base = h.get(dates[ix-offset])
                 returns[label] = (price/base-1)*100 if price and base else None
+            base = h.get(ytd_base)
+            returns['ytd'] = (price/base-1)*100 if price and base else None
             rows.append({**m, 'price':price, 'returns':returns, 'marketCap':caps[day], 'sectorCapEligible':representative})
         snapshots[day] = rows
     index_returns = index_period_returns(dates, index, snapshots)
     index_daily = {day: periods['1d'] for day, periods in index_returns.items() if '1d' in periods}
     publication = dict(schemaVersion=1, metricsVersion=METRICS_VERSION, latestDate=latest,
                        fetchedAt=now.isoformat(), priceBasis='US_REGULAR_CLOSE', snapshots=snapshots,
-                       indexDaily=index_daily, indexReturns=index_returns)
+                       indexDaily=index_daily, indexReturns=index_returns,
+                       nasdaqReturns=index_period_returns(dates, nasdaq, snapshots))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     fd, temp = tempfile.mkstemp(dir=os.path.dirname(OUT), suffix='.tmp')
     try:

@@ -7,13 +7,13 @@ import { DataFreshness, krxCloseDetail } from "@/components/DataFreshness";
 import { useEffect, useMemo, useState } from "react";
 import { minerviniUniverses, type MinerviniUniverse } from "@/config/minervini";
 import { usRegularClose, usStockUrl, usUniverseName, type UsSectorBoard } from "@/lib/market/us-sector-returns";
-import { returnPeriods, summarizeSectors, type ReturnPeriod, type SectorWeight } from "@/lib/market/sector-returns";
+import { sectorReturnPeriods, summarizeSectors, type ReturnPeriod, type SectorWeight } from "@/lib/market/sector-returns";
 import type { SectorBoard } from "@/lib/sources/sector-returns-daily";
 import { nextSectorRefreshAt } from "@/lib/market/sector-refresh";
 
-const percent = (v: number | null) => v == null ? "—" : `${v > 0 ? "+" : ""}${v.toFixed(2)}%`;
-const color = (v: number | null) => v == null || v === 0 ? "text-zinc-400" : v > 0 ? "text-rose-400" : "text-sky-400";
-const heat = (v: number | null) => v == null || v === 0 ? undefined : { backgroundColor: `rgba(${v > 0 ? "244,63,94" : "56,189,248"},${Math.min(0.25, 0.035 + Math.abs(v) / 180)})` };
+const percent = (v: number | null | undefined) => v == null ? "—" : `${v > 0 ? "+" : ""}${v.toFixed(2)}%`;
+const color = (v: number | null | undefined) => v == null || v === 0 ? "text-zinc-400" : v > 0 ? "text-rose-400" : "text-sky-400";
+const heat = (v: number | null | undefined) => v == null || v === 0 ? undefined : { backgroundColor: `rgba(${v > 0 ? "244,63,94" : "56,189,248"},${Math.min(0.25, 0.035 + Math.abs(v) / 180)})` };
 
 export function SectorReturnsBoard({ market = "kr" }: { market?: "kr" | "us" }) {
   const isUs = market === "us";
@@ -100,6 +100,7 @@ export function SectorReturnsBoard({ market = "kr" }: { market?: "kr" | "us" }) 
   const indexReturn = isUs
     ? usBoard?.indexReturns?.[period] ?? (period === "1d" ? usBoard?.indexDaily : undefined)
     : board?.indexReturns?.[period];
+  const nasdaq = usBoard?.nasdaqReturns?.[period];
   const requestedDate = isUs ? usBoard?.requestedDate : board?.requestedDate;
   const ranked = [...summaries].sort((a, b) => compare(a.returns[period], b.returns[period], true));
   const visible = rows.filter(r => (!selected || r.sector === selected) && `${r.name} ${r.code}`.toLowerCase().includes(query.trim().toLowerCase()))
@@ -107,7 +108,7 @@ export function SectorReturnsBoard({ market = "kr" }: { market?: "kr" | "us" }) 
   const values = rows.flatMap(r => r.returns[period] == null ? [] : [r.returns[period]!]);
   const average = values.length ? values.reduce((s, v) => s + v, 0) / values.length : null;
   const leader = ranked.find(s => s.returns[period] != null);
-  const periodLabel = returnPeriods.find(p => p.id === period)!.label;
+  const periodLabel = sectorReturnPeriods.find(p => p.id === period)!.label;
   const latestDate = isUs ? latestUsBoard?.latestDate : dateRange?.latestDate;
   const dates = isUs ? [...(latestUsBoard?.dates ?? [])].reverse() : dateRange ? Array.from({ length: 30 }, (_, i) => new Date(Date.parse(`${dateRange.latestDate}T00:00:00Z`) - i * 86400000).toISOString().slice(0, 10)).filter(d => d >= dateRange.earliestDate) : [];
   const dateLabel = (d: string) => `${Number(d.slice(5, 7))}월 ${Number(d.slice(8))}일`;
@@ -137,13 +138,14 @@ export function SectorReturnsBoard({ market = "kr" }: { market?: "kr" | "us" }) 
     {date && <p className="mb-4 text-xs text-zinc-500">과거 가격 비교 · 구성종목과 섹터는 수집 시점 기준이며 과거 편입·편출을 재현하지 않습니다.</p>}
     {(error || board?.stale) && <p role="status" className="mb-4 rounded-lg border border-amber-500/20 bg-amber-500/5 p-3 text-sm text-amber-200">{snapshot ? `${snapshot.asOf} 이전 결과 표시 중. ` : "수집된 결과가 없습니다. "}{error ?? board?.error}</p>}
     <div className="mb-5 flex flex-wrap items-center gap-2" aria-label="비교 기간">
-      {returnPeriods.map(p => <button key={p.id} type="button" aria-pressed={period === p.id} onClick={() => { setPeriod(p.id); setDescending(true); }} className={`min-w-14 rounded-md px-3 py-2 text-xs ${period === p.id ? "bg-zinc-100 font-semibold text-zinc-950" : "bg-white/5 text-zinc-400 hover:bg-white/10"}`}>{p.label}</button>)}
+      {sectorReturnPeriods.map(p => <button key={p.id} type="button" aria-pressed={period === p.id} onClick={() => { setPeriod(p.id); setDescending(true); }} className={`min-w-14 rounded-md px-3 py-2 text-xs ${period === p.id ? "bg-zinc-100 font-semibold text-zinc-950" : "bg-white/5 text-zinc-400 hover:bg-white/10"}`}>{p.label}</button>)}
       <span className="ml-2 text-xs text-zinc-500">섹터·종목 모두 선택 기간으로 정렬</span>
     </div>
-    <div className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-5">
+    <div className={`mb-6 grid grid-cols-2 gap-3 ${isUs ? "md:grid-cols-3 xl:grid-cols-6" : "lg:grid-cols-5"}`}>
       <Metric label="구성종목" value={snapshot ? `${rows.length}종목` : "—"} note={isUs ? usUniverseName : minerviniUniverses[universe].label} />
       <Metric label={`${periodLabel} 평균 등락률`} value={percent(average)} tone={color(average)} note={`동일가중 · ${values.length}/${rows.length}종목 산정`} />
       <Metric label={`${isUs ? "S&P 500" : universeName} 지수 · ${periodLabel}`} value={percent(indexReturn?.change ?? null)} tone={color(indexReturn?.change ?? null)} note={indexReturn ? `${isUs ? "S&P 500" : "KRX"} 지수 · ${indexReturn.previousDate}${!isUs && krxCloseTime(indexReturn.previousDate) !== "15:30" ? " 16:30 KST 종가" : ""} 대비` : "선택 기간 지수 자료 없음"} />
+      {isUs && <Metric label={`나스닥 종합지수 · ${periodLabel}`} value={percent(nasdaq?.change)} tone={color(nasdaq?.change)} note={nasdaq ? `나스닥 종합 · ${nasdaq.previousDate} 대비` : "선택 기간 지수 자료 없음"} />}
       <Metric label="상승 / 하락" value={values.length ? `${values.filter(v => v > 0).length} / ${values.filter(v => v < 0).length}` : "—"} note={`보합 ${values.filter(v => v === 0).length} · 미산정 ${rows.length - values.length}`} />
       <Metric label={`${periodLabel} 선도 섹터`} value={leader?.sector ?? "—"} tone={color(leader?.returns[period] ?? null)} note={leader ? `${percent(leader.returns[period])} · ${weight === "marketCap" ? "시총가중" : "동일가중"}` : "데이터 대기"} />
     </div>
@@ -161,16 +163,17 @@ export function SectorReturnsBoard({ market = "kr" }: { market?: "kr" | "us" }) 
       </div>
       <div className="overflow-x-auto"><table className="w-full whitespace-nowrap text-right text-xs tabular-nums">
         <caption className="sr-only">{universeName} {selected ?? "전체 섹터"} 종목별 기간 등락률</caption>
-        <thead className="bg-white/[0.025] text-zinc-400"><tr><th scope="col" className="px-4 py-3 text-left font-medium">종목</th><th scope="col" className="px-3 py-3 text-left font-medium">섹터</th><th scope="col" className="px-3 py-3 font-medium">종가({isUs ? "USD" : "원"})</th>{returnPeriods.map(p => <th scope="col" key={p.id} aria-sort={period === p.id ? descending ? "descending" : "ascending" : "none"} className="px-3 py-3 font-medium"><button type="button" onClick={() => sortBy(p.id)} className={period === p.id ? "text-zinc-100" : "hover:text-zinc-100"}>{p.label} {period === p.id ? descending ? "↓" : "↑" : "↕"}</button></th>)}</tr></thead>
+        <thead className="bg-white/[0.025] text-zinc-400"><tr><th scope="col" className="px-4 py-3 text-left font-medium">종목</th><th scope="col" className="px-3 py-3 text-left font-medium">섹터</th><th scope="col" className="px-3 py-3 font-medium">종가({isUs ? "USD" : "원"})</th>{sectorReturnPeriods.map(p => <th scope="col" key={p.id} aria-sort={period === p.id ? descending ? "descending" : "ascending" : "none"} className="px-3 py-3 font-medium"><button type="button" onClick={() => sortBy(p.id)} className={period === p.id ? "text-zinc-100" : "hover:text-zinc-100"}>{p.label} {period === p.id ? descending ? "↓" : "↑" : "↕"}</button></th>)}</tr></thead>
         <tbody>{visible.map(r => <tr key={r.code} className="border-t border-white/5 hover:bg-white/[0.025]">
           <td className="px-4 py-3 text-left">{isUs ? <a href={usStockUrl(r.code)} target="_blank" rel="noreferrer" className="font-medium text-zinc-100 hover:underline">{r.name} ↗</a> : <StockChartButton code={r.code} name={r.name} className="font-medium text-zinc-100" />}<p className="mt-1 text-[10px] text-zinc-500">{r.code}{"membership" in r ? ` · ${r.membership}` : !r.tradable ? " · 거래 제한" : ""}</p></td>
           <td className="px-3 py-3 text-left text-zinc-400" title={r.industry ?? "업종 미확인"}>{r.sector}</td><td className="px-3 py-3 text-zinc-200">{r.price?.toLocaleString(isUs ? "en-US" : "ko-KR", isUs ? { maximumFractionDigits: 2 } : undefined) ?? "—"}</td>
-          {returnPeriods.map(p => <td key={p.id} style={period === p.id ? heat(r.returns[p.id]) : undefined} className={`px-3 py-3 ${color(r.returns[p.id])} ${period === p.id ? "font-semibold" : ""}`}>{percent(r.returns[p.id])}</td>)}
+          {sectorReturnPeriods.map(p => <td key={p.id} style={period === p.id ? heat(r.returns[p.id]) : undefined} className={`px-3 py-3 ${color(r.returns[p.id])} ${period === p.id ? "font-semibold" : ""}`}>{percent(r.returns[p.id])}</td>)}
         </tr>)}</tbody>
       </table></div>
       {!visible.length && <p role="status" className="px-4 py-14 text-center text-sm text-zinc-500">{busy && !snapshot ? isUs ? "미국 종가를 불러오는 중입니다." : "선택한 날짜의 전체 구성종목 시세를 수집하고 있습니다. 첫 조회는 1~2분 정도 걸릴 수 있습니다." : !snapshot ? "수집된 결과가 없습니다. 결과 새로고침으로 다시 시도해 주세요." : "조건에 맞는 종목이 없습니다."}</p>}
     </div>
     <details className="mt-4 rounded-lg border border-white/10 p-4 text-xs text-zinc-500"><summary className="cursor-pointer text-zinc-400">산정 기준과 섹터 분류 안내</summary><div className="mt-3 space-y-2 leading-relaxed">
+      <p>YTD는 해당 시장의 전년도 마지막 거래일 정규장 종가 대비 등락률입니다.</p>
       {isUs ? <>
         <p>S&amp;P 500과 NASDAQ 100 구성종목을 티커 기준으로 합칩니다. 선택일과 1 / 5 / 21 / 63 / 126 / 252거래일 전의 미국 정규장 종가를 비교합니다. 구성종목과 섹터는 수집 시점 기준입니다.</p>
         <p>시총은 선택일 종가와 해당 날짜까지 확인된 최근 발행주식 수로 추정합니다. 유효한 시총과 등락률이 있는 종목만 시총가중에 반영하며 복수 주식 클래스는 대표 티커 하나로 계산합니다. 구성종목 평균 카드는 동일가중입니다.</p>
@@ -184,7 +187,7 @@ export function SectorReturnsBoard({ market = "kr" }: { market?: "kr" | "us" }) 
     </div></details>
   </section>;
 }
-function compare(a: number | null, b: number | null, descending: boolean) {
+function compare(a: number | null | undefined, b: number | null | undefined, descending: boolean) {
   if (a == null) return b == null ? 0 : 1;
   if (b == null) return -1;
   return descending ? b - a : a - b;

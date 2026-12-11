@@ -7,7 +7,7 @@ async function main() {
   loadEnv();
   const asOf = minerviniSession(), previous = await readStockReturns();
   const needsBackfill = previous?.version === 1 && Object.values(previous.baseDates).some(date => krxCloseTime(date) !== "15:30");
-  if (previous?.asOf === asOf && !needsBackfill && !process.argv.includes("--force")) { console.log(`${asOf} 종목 등락률 유지`); return; }
+  if (previous?.asOf === asOf && !needsBackfill && previous.baseDates.ytd && !process.argv.includes("--force")) { console.log(`${asOf} 종목 등락률 유지`); return; }
   if (previous && previous.asOf > asOf) throw new Error("KRX 기준일 역행");
   const publication = await collectStockReturns(asOf);
   await atomicJson(stockReturnsPath, publication);

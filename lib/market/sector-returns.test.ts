@@ -1,8 +1,16 @@
 import { describe, expect, it } from "vitest";
 import { classifySector } from "@/config/sectors";
-import { calculateReturns, summarizeSectors, returnPeriods, type SectorStock } from "./sector-returns";
+import { calculateReturns, previousYearEndSession, summarizeSectors, returnPeriods, type SectorStock } from "./sector-returns";
 
 describe("섹터별 기간 수익률", () => {
+  it("YTD는 해당 연도의 전년 마지막 거래일 종가만 사용한다", () => {
+    const dates = ["2025-12-29", "2025-12-30", "2026-01-02", "2026-01-05"];
+    const base = previousYearEndSession(dates, dates[3]);
+    const bars = dates.map((date, i) => ({ date, close: 90 + i * 10 }));
+    expect(base).toBe("2025-12-30");
+    expect(calculateReturns(bars, base).ytd).toBeCloseTo(20);
+    expect(calculateReturns(bars.filter(bar => bar.date !== base), base).ytd).toBeNull();
+  });
   it("최근 종가와 각 기간 전 종가를 비교하고 경계의 부족 이력을 결측 처리한다", () => {
     const bars = Array.from({ length: 253 }, (_, i) => ({ close: 100 + i }));
     const result = calculateReturns(bars);

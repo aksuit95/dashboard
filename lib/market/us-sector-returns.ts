@@ -23,6 +23,7 @@ export type UsSectorBoard = {
   rows: UsReturnRow[];
   indexDaily: IndexReturn | null;
   indexReturns?: Partial<Record<ReturnPeriod, IndexReturn>>;
+  nasdaqReturns?: Partial<Record<ReturnPeriod, IndexReturn>>;
 };
 
 export const usUniverseName = "S&P 500 + NASDAQ 100";

@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { krxCloseTime } from "@/config/market-calendar";
 import type { MinerviniUniverse } from "@/config/minervini";
-import { returnPeriods, type ReturnPeriod } from "@/lib/market/sector-returns";
+import { previousYearEndSession, sectorReturnPeriods, type ReturnPeriod } from "@/lib/market/sector-returns";
 import { readNaverSectorJson } from "@/lib/sources/naver-sector-data";
 import { fetchKrxDailyCloses } from "@/lib/sources/krx-daily-prices";
 
@@ -23,10 +23,11 @@ export function indexPeriodReturns(publication: IndexPublication | null, univers
   const sessions = publication?.sessions ?? [];
   const end = sessions.indexOf(asOf);
   const result: IndexPeriodReturns = {};
-  for (const { id, days } of returnPeriods) {
-    const date = sessions[end - days];
+  for (const period of sectorReturnPeriods) {
+    const { id } = period;
+    const date = id === "ytd" ? previousYearEndSession(sessions, asOf) : sessions[end - period.days];
     const base = date ? series?.[date] : undefined;
-    if (base && hasRegularClose(date, base) && Number.isFinite(base.close) && base.close > 0) {
+    if (date && base && hasRegularClose(date, base) && Number.isFinite(base.close) && base.close > 0) {
       result[id] = { change: (current.close / base.close - 1) * 100, previousDate: date };
     } else if (id === "1d" && end === -1 && Number.isFinite(current.change) &&
         (krxCloseTime(current.previousDate) === "15:30" || publication?.source === "NAVER_KRX_INDEX" &&

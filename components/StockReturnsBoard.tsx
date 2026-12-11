@@ -7,15 +7,15 @@ import { usRegularClose, usStockUrl, usUniverseName, type UsSectorBoard } from "
 
 const periods = [
   { id: "1d", label: "1D" }, { id: "3d", label: "3D" }, { id: "1w", label: "1W" },
-  { id: "1m", label: "1M" }, { id: "3m", label: "3M" }, { id: "6m", label: "6M" }, { id: "1y", label: "1Y" },
+  { id: "1m", label: "1M" }, { id: "3m", label: "3M" }, { id: "6m", label: "6M" }, { id: "1y", label: "1Y" }, { id: "ytd", label: "YTD" },
 ] as const;
 type Period = typeof periods[number]["id"];
 type Market = "kospi" | "kosdaq" | "us";
-type Row = { code: string; name: string; price: number | null; marketCap: number | null; returns: Record<Period, number | null> };
+type Row = { code: string; name: string; price: number | null; marketCap: number | null; returns: Record<Exclude<Period, "ytd">, number | null> & { ytd?: number | null } };
 type Board = { snapshot: { market: Market; asOf: string; fetchedAt: string; priceBasis: string; rows: Row[] } | null; stale?: boolean; error?: string | null };
 type SortKey = Period | "marketCap";
-const formatPercent = (value: number | null) => value == null ? "—" : `${value > 0 ? "+" : ""}${value.toFixed(2)}%`;
-const tone = (value: number | null) => value == null || value === 0 ? "text-zinc-400" : value > 0 ? "text-rose-400" : "text-sky-400";
+const formatPercent = (value: number | null | undefined) => value == null ? "—" : `${value > 0 ? "+" : ""}${value.toFixed(2)}%`;
+const tone = (value: number | null | undefined) => value == null || value === 0 ? "text-zinc-400" : value > 0 ? "text-rose-400" : "text-sky-400";
 
 
 export function StockReturnsBoard({ region = "kr" }: { region?: "kr" | "us" }) {
@@ -105,6 +105,6 @@ export function StockReturnsBoard({ region = "kr" }: { region?: "kr" | "us" }) {
       {!visible.length && <p role="status" className="px-4 py-14 text-center text-sm text-zinc-500">{busy ? "종목 데이터를 불러오는 중입니다." : snapshot ? "조건에 맞는 종목이 없습니다." : "수집된 결과가 없습니다. 새로고침으로 다시 시도해 주세요."}</p>}
       {visible.length > pageSize && <div className="flex items-center justify-center gap-4 border-t border-white/10 p-4 text-xs text-zinc-400"><button type="button" disabled={currentPage === 1} onClick={() => setPage(currentPage - 1)} className="rounded border border-white/10 px-3 py-2 disabled:opacity-30">이전</button><span>{currentPage} / {pages}</span><button type="button" disabled={currentPage === pages} onClick={() => setPage(currentPage + 1)} className="rounded border border-white/10 px-3 py-2 disabled:opacity-30">다음</button></div>}
     </div>
-    <p className="mt-4 text-xs leading-relaxed text-zinc-500">모든 비교 가격은 {isUs ? "미국(뉴욕 거래일 기준)" : "KRX"} 정규장 종가 기준입니다. 1D / 3D / 1W / 1M / 3M / 6M / 1Y는 각각 1 / 3 / 5 / 21 / 63 / 126 / 252거래일 전 종가와 비교합니다. 이력이 부족하면 —로 표시합니다. {isUs ? "배당은 포함하지 않습니다. 시총은 기준일의 종가와 최근 발행주식 수로 추정합니다." : "배당과 액면분할 등은 별도로 보정하지 않아 실제 투자 수익률과 다를 수 있습니다."} 시가총액 필터는 {capUnit} 단위입니다.</p>
+    <p className="mt-4 text-xs leading-relaxed text-zinc-500">모든 비교 가격은 {isUs ? "미국(뉴욕 거래일 기준)" : "KRX"} 정규장 종가 기준입니다. 1D / 3D / 1W / 1M / 3M / 6M / 1Y는 각각 1 / 3 / 5 / 21 / 63 / 126 / 252거래일 전 종가와 비교합니다. YTD는 전년도 마지막 거래일 정규장 종가 대비입니다. 이력이 부족하면 —로 표시합니다. {isUs ? "배당은 포함하지 않습니다. 시총은 기준일의 종가와 최근 발행주식 수로 추정합니다." : "배당과 액면분할 등은 별도로 보정하지 않아 실제 투자 수익률과 다를 수 있습니다."} 시가총액 필터는 {capUnit} 단위입니다.</p>
   </section>;
 }

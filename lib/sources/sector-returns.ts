@@ -1,7 +1,7 @@
 import type { MinerviniUniverse } from "@/config/minervini";
 import { krxCloseTimeKst } from "@/config/market-calendar";
 import { classifySector } from "@/config/sectors";
-import { calculateReturns, type SectorStock } from "@/lib/market/sector-returns";
+import { calculateReturns, previousYearEndSession, type SectorStock } from "@/lib/market/sector-returns";
 import { fetchIndexMembers } from "@/lib/sources/minervini";
 import { fetchKrxDailyCloses } from "./krx-daily-prices";
 
@@ -35,10 +35,12 @@ export async function fetchSectorSnapshots(dates: string[], universe: MinerviniU
   const sessions = [...new Set(dates)].sort();
   const asOf = sessions.at(-1);
   if (!asOf || sessions.some(d => !/^\d{4}-\d{2}-\d{2}$/.test(d)) || Date.parse(`${asOf}T00:00:00Z`) - Date.parse(`${sessions[0]}T00:00:00Z`) > 40 * 86400000) throw new Error("섹터 과거 조회 범위 오류");
-  const [stocks, groups] = await Promise.all([
+  const [stocks, groups, calendar] = await Promise.all([
     fetchIndexMembers(universe, fetchImpl),
     request("https://m.stock.naver.com/api/stocks/industry?page=1&pageSize=100", fetchImpl).then(r => r.json()).then(parseIndustryGroups),
+    fetchKrxDailyCloses("005930", asOf, fetchImpl, 300).then(bars => bars.map(bar => bar.date)),
   ]);
+  const ytdBaseDates = new Map(sessions.map(date => [date, previousYearEndSession(calendar, date)]));
   const rows = new Map(sessions.map(date => [date, [] as SectorStock[]]));
   for (let i = 0; i < stocks.length; i += 4) {
     const batch = await Promise.all(stocks.slice(i, i + 4).map(async stock => {
@@ -51,7 +53,7 @@ export async function fetchSectorSnapshots(dates: string[], universe: MinerviniU
       return sessions.map(date => {
         const history = bars.filter(bar => bar.date <= date);
         const available = history.at(-1)?.date === date && history.at(-1)?.close != null;
-        return { date, row: { ...stock, industry, sector: classifySector(stock.code, industry), price: available ? history.at(-1)!.close : null, returns: calculateReturns(available ? history : []) } };
+        return { date, row: { ...stock, industry, sector: classifySector(stock.code, industry), price: available ? history.at(-1)!.close : null, returns: calculateReturns(available ? history : [], ytdBaseDates.get(date)) } };
       });
     }));
     for (const stock of batch) for (const entry of stock) rows.get(entry.date)!.push(entry.row);

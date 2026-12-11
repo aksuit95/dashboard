@@ -66,4 +66,15 @@ class CollectorTest(unittest.TestCase):
         self.assertAlmostEqual(returns['1y']['change'], (1275 / 1023 - 1) * 100)
         self.assertNotIn('1m', returns)
 
+    def test_index_ytd_requires_the_previous_year_final_session(self):
+        sessions = ['2025-12-30', '2025-12-31', '2026-01-02']
+        closes = dict(zip(sessions, [90, 100, 110]))
+        selected = sessions[-1]
+        result = collector.index_period_returns(sessions, closes, [selected])[selected]
+        self.assertEqual(result['ytd']['previousDate'], '2025-12-31')
+        self.assertAlmostEqual(result['ytd']['change'], 10)
+        del closes['2025-12-31']
+        result = collector.index_period_returns(sessions, closes, [selected])[selected]
+        self.assertNotIn('ytd', result)
+
 if __name__ == '__main__': unittest.main()
