@@ -97,7 +97,7 @@ export function SectorReturnsBoard({ market = "kr" }: { market?: "kr" | "us" }) 
   const summaries = useMemo(() => summarizeSectors(rows, weight, marketCaps,
     isUs ? [...new Set(rows.map(row => row.sector))] : undefined), [isUs, rows, weight, marketCaps]);
   const universeName = isUs ? usUniverseName : minerviniUniverses[universe].name;
-  const indexDaily = isUs ? usBoard?.indexDaily : board?.indexDaily;
+  const indexReturn = isUs ? usBoard?.indexDaily : board?.indexReturns?.[period];
   const requestedDate = isUs ? usBoard?.requestedDate : board?.requestedDate;
   const ranked = [...summaries].sort((a, b) => compare(a.returns[period], b.returns[period], true));
   const visible = rows.filter(r => (!selected || r.sector === selected) && `${r.name} ${r.code}`.toLowerCase().includes(query.trim().toLowerCase()))
@@ -141,7 +141,7 @@ export function SectorReturnsBoard({ market = "kr" }: { market?: "kr" | "us" }) 
     <div className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-5">
       <Metric label="구성종목" value={snapshot ? `${rows.length}종목` : "—"} note={isUs ? usUniverseName : minerviniUniverses[universe].label} />
       <Metric label={`${periodLabel} 평균 등락률`} value={percent(average)} tone={color(average)} note={`동일가중 · ${values.length}/${rows.length}종목 산정`} />
-      <Metric label={`${isUs ? "S&P 500" : universeName} 지수 · 일간`} value={percent(indexDaily?.change ?? null)} tone={color(indexDaily?.change ?? null)} note={indexDaily ? `${isUs ? "S&P 500" : "KRX"} 지수 · ${indexDaily.previousDate}${!isUs && krxCloseTime(indexDaily.previousDate) !== "15:30" ? " 16:30 KST 종가" : ""} 대비` : "지수 자료 없음"} />
+      <Metric label={`${isUs ? "S&P 500" : universeName} 지수 · ${isUs ? "일간" : periodLabel}`} value={percent(indexReturn?.change ?? null)} tone={color(indexReturn?.change ?? null)} note={indexReturn ? `${isUs ? "S&P 500" : "KRX"} 지수 · ${indexReturn.previousDate}${!isUs && krxCloseTime(indexReturn.previousDate) !== "15:30" ? " 16:30 KST 종가" : ""} 대비` : "선택 기간 지수 자료 없음"} />
       <Metric label="상승 / 하락" value={values.length ? `${values.filter(v => v > 0).length} / ${values.filter(v => v < 0).length}` : "—"} note={`보합 ${values.filter(v => v === 0).length} · 미산정 ${rows.length - values.length}`} />
       <Metric label={`${periodLabel} 선도 섹터`} value={leader?.sector ?? "—"} tone={color(leader?.returns[period] ?? null)} note={leader ? `${percent(leader.returns[period])} · ${weight === "marketCap" ? "시총가중" : "동일가중"}` : "데이터 대기"} />
     </div>

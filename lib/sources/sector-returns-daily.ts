@@ -4,7 +4,7 @@ import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-
 import { fetchSectorSnapshot, sectorSnapshotVersion, type SectorSnapshot } from "./sector-returns";
 import { createDailyCollection } from "./daily-collection";
 
-export type SectorBoard = { snapshot: SectorSnapshot | null; indexDaily?: import("./sector-index").IndexDaily | null; marketCaps?: Record<string, number>; stale: boolean; expectedDate: string | null; error: string | null; requestedDate?: string; latestDate?: string; earliestDate?: string };
+export type SectorBoard = { snapshot: SectorSnapshot | null; indexDaily?: import("./sector-index").IndexDaily | null; indexReturns?: import("./sector-index").IndexPeriodReturns; marketCaps?: Record<string, number>; stale: boolean; expectedDate: string | null; error: string | null; requestedDate?: string; latestDate?: string; earliestDate?: string };
 function ensureTable(db: AppDatabase) {
   db.exec("CREATE TABLE IF NOT EXISTS sector_return_snapshots (universe TEXT NOT NULL, as_of TEXT NOT NULL, payload TEXT NOT NULL, PRIMARY KEY (universe, as_of))");
 }
