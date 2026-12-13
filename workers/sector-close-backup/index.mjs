@@ -20,7 +20,7 @@ async function github(fetcher, token, path, operation) {
       accept: "application/vnd.github+json",
       "user-agent": "dashboard-sector-close-backup",
       "x-github-api-version": "2022-11-28",
-      ...(token ? { authorization: `Bearer ${token}` } : {}),
+      authorization: `Bearer ${token}`,
       ...(operation?.body ? { "content-type": "application/json" } : {}),
     },
   });
@@ -28,8 +28,8 @@ async function github(fetcher, token, path, operation) {
   return response;
 }
 
-async function branchHead(fetcher) {
-  const response = await github(fetcher, null, branchApi);
+async function branchHead(fetcher, token) {
+  const response = await github(fetcher, token, branchApi);
   const head = (await response.json()).object?.sha;
   if (!/^[0-9a-f]{40}$/.test(head)) throw new Error("Invalid production branch reference");
   return head;
@@ -85,11 +85,11 @@ export async function checkSectorClose(env, scheduledTime, fetcher = fetch, now 
 
   const token = env.GITHUB_WORKFLOW_TOKEN;
   if (!token) throw new Error("Missing GITHUB_WORKFLOW_TOKEN");
-  const head = await branchHead(fetcher);
+  const head = await branchHead(fetcher, token);
   let publishedDate = await sectorDate(fetcher, head);
   if (publishedDate >= date) return { result: "already_published", date, publishedDate };
 
-  const latestHead = await branchHead(fetcher);
+  const latestHead = await branchHead(fetcher, token);
   if (latestHead !== head) {
     publishedDate = await sectorDate(fetcher, latestHead);
     if (publishedDate >= date) return { result: "already_published", date, publishedDate };

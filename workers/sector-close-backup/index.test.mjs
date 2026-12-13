@@ -13,7 +13,7 @@ function githubFixture({ dates = ["2026-11-30"], statuses = [], moved = false, b
   return vi.fn(async (url, options) => {
     const target = new URL(url);
     if (target.pathname.includes("/git/ref/")) {
-      expect(options.headers.authorization).toBeUndefined();
+      expect(options.headers.authorization).toBe(`Bearer ${token}`);
       const sha = moved && heads > 0 ? newerHead : head;
       heads++;
       return Response.json({ object: { sha } });
