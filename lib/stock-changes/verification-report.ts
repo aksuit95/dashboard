@@ -1,7 +1,10 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { krxCloseAt } from "@/config/market-calendar";
-import { median } from "./rank";
+import { readKrxCashIndexPublication } from "@/lib/sources/krx-cash-index-publication";
+import type { RecommendationHistory } from "./recommendation-history";
+import type { RecommendationPerformance } from "./recommendation-performance";
+import { median, percent, positive } from "./rank";
 import {
   isValidVerificationReturn, verificationHorizons, verificationSchedule, type VerificationHorizon, type VerifiedPerformance,
 } from "./verified-performance";
@@ -33,6 +36,7 @@ export function summarizeVerificationReport(publications: VerifiedPublication[],
   function buckets() {
     return { day1: bucket(), day5: bucket(), day20: bucket() };
   }
+  const firstTargets: VerifiedPerformance["targets"] = { day1: null, day5: null, day20: null };
   const overall = { buy: buckets(), sell: buckets() };
   function select(publication: VerifiedPublication, result: VerifiedPerformance | null) {
     const { entry, targets } = verificationSchedule(publication.publishedAt);
@@ -48,6 +52,8 @@ export function summarizeVerificationReport(publications: VerifiedPublication[],
             summary.unscheduled++;
             continue;
           }
+          const first = firstTargets[key];
+          if (!first || target < first) firstTargets[key] = target;
           if (!(krxCloseAt(target) <= nowMs)) continue;
           summary.due++;
           const value = matching?.targets[key] === target ? matching.rows[candidate.code]?.[key] : null;
@@ -75,7 +81,7 @@ export function summarizeVerificationReport(publications: VerifiedPublication[],
   const bySide = (side: typeof sides[number]) => ({
     day1: summarize(side, "day1"), day5: summarize(side, "day5"), day20: summarize(side, "day20"),
   });
-  return { publications: publications.length, periods: { buy: bySide("buy"), sell: bySide("sell") }, selected };
+  return { firstTargets, publications: publications.length, periods: { buy: bySide("buy"), sell: bySide("sell") }, selected };
 }
 
 export async function loadVerificationReport(period: VerifiedPublication["period"], date?: string, now = new Date()) {
@@ -85,3 +91,31 @@ export async function loadVerificationReport(period: VerifiedPublication["period
 }
 
 export type VerificationReport = Awaited<ReturnType<typeof loadVerificationReport>>;
+
+export async function archivedMarketPerformance(snapshot: RecommendationHistory, performance: RecommendationPerformance) {
+  const indices = new Map(await Promise.all((["KOSPI", "KOSDAQ"] as const).map(async market => {
+    const points = await readKrxCashIndexPublication(market).then(data => data.points).catch(() => []);
+    return [market, new Map(points.map(point => [point.date, point.value]))] as const;
+  })));
+  const entry = snapshot.date;
+  const targets = performance.targets;
+  function collect(side: typeof sides[number]) {
+    return snapshot.recommendations[side].map(({ rank, stock }) => {
+      const { code, name, market } = stock;
+      const prices = indices.get(market);
+      const base = prices?.get(entry);
+      const values: VerifiedPerformance["rows"][string] = {};
+      for (const key of summaryKeys) {
+        const target = targets[key];
+        const change = performance.byCode.get(code)?.[key];
+        if (!target || target > performance.asOf || !Number.isFinite(change) || change == null) continue;
+        const close = prices?.get(target);
+        if (!positive(base) || !positive(close)) continue;
+        const benchmark = percent(close, base);
+        values[key] = { stock: change, market: benchmark, excess: change - benchmark };
+      }
+      return { rank, code, name, market, values };
+    });
+  }
+  return { entry, targets, bySide: { buy: collect("buy"), sell: collect("sell") } };
+}

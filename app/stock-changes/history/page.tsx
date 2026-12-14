@@ -8,7 +8,7 @@ import { fiveSessionHistoryDirectory, listRecommendationHistory, readRecommendat
 import {
   loadRecommendationPerformance, performanceColumns, performanceStatus, summarizePerformance, type RecommendationPerformance,
 } from "@/lib/stock-changes/recommendation-performance";
-import { loadVerificationReport } from "@/lib/stock-changes/verification-report";
+import { archivedMarketPerformance, loadVerificationReport } from "@/lib/stock-changes/verification-report";
 import { RecommendationList } from "../Lists";
 import { MarketContextCards } from "../MarketContextCards";
 import { SectorLeaders } from "../SectorLeaders";
@@ -79,6 +79,8 @@ export default async function StockChangeHistoryPage({ searchParams }: { searchP
     snapshotPromise.then(value => value && loadRecommendationPerformance(value, now, cachedKrxRange)),
     loadVerificationReport(period, date, now).catch(() => null),
   ]);
+  const archived = snapshot && performance && verification && !verification.selected
+    ? await archivedMarketPerformance(snapshot, performance) : null;
   const followUp = snapshot && performance ? { basis: snapshot.date, data: performance } : undefined;
 
   return <div>
@@ -102,7 +104,7 @@ export default async function StockChangeHistoryPage({ searchParams }: { searchP
       </label>
       <button className="h-10 rounded-lg bg-emerald-400 px-4 text-sm font-semibold text-[#092019] hover:bg-emerald-300">조회</button>
     </form>}
-    <VerifiedPerformance report={verification} date={date} reconstructed={snapshot?.reconstructed} now={now} />
+    <VerifiedPerformance report={verification} archived={archived} date={date} reconstructed={snapshot?.reconstructed} now={now} />
     {snapshot ? <>
       <DataFreshness basis={snapshot.date} updatedAt={snapshot.savedAt} basisDetail={`KRX 정규장 15:30 KST 종가 · 비교일 ${snapshot.previous}`}
         updateDetail={snapshot.reconstructed ? "검증된 저장 자료로 복원한 순위" : "순위 저장 시각"} />

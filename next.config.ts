@@ -34,6 +34,7 @@ const nextConfig: NextConfig = {
     "/stock-radar": ["./data/stock-radar/board.json"],
     "/stock-changes": stockChangeFiles,
     "/stock-changes/history": [
+      "./public/data/market-indicators-live/kospi*.json", "./public/data/market-indicators-live/kosdaq*.json",
       "./data/stock-changes/history/*.json", "./data/stock-changes/history/five-session/*.json",
       "./data/stock-changes/verified-publications/*/*.json", "./data/stock-changes/verified-performance/*/*.json",
     ],
