@@ -13,7 +13,7 @@
 | ETF 보유종목·발행 좌수·순자산 | KRX 거래일 10:05에 직전 거래일 자료 수집 | GitHub Actions `etf-holdings-daily.yml` |
 | CNN 공포·탐욕 지수 | 매일 오전 8시 | Vercel Cron `/api/cron/fear-greed` (`0 23 * * *`, UTC) |
 
-국내 종가 보완 Worker는 저장소 운영 브랜치의 `data/sectors/board.json` 기준일과 국내 종가 워크플로의 대기·실행 상태를 확인합니다. 당일 섹터 자료가 이미 커밋되어 있거나 해당 워크플로가 진행 중이면 건너뜁니다. 휴장일, 16:20까지 정규장이 끝나지 않은 날, 상태를 확인할 수 없는 경우도 건너뜁니다. 배포 설정은 `workers/sector-close-backup/wrangler.toml`에 있습니다. GitHub의 해당 저장소에만 적용되는 Actions 읽기·쓰기 토큰을 Worker secret `GITHUB_WORKFLOW_TOKEN`으로 추가합니다. 연도별 KRX 캘린더를 갱신할 때 Worker도 다시 배포합니다.
+국내 종가 보완 Worker는 저장소 운영 브랜치의 `data/sectors/board.json` 기준일과 국내 종가 워크플로의 대기·실행 상태를 확인합니다. 당일 섹터 자료가 이미 커밋되어 있거나 해당 워크플로가 진행 중이면 건너뜁니다. 평일 20:40 KST에는 같은 GitHub Actions 워크플로가 공통·섹터 시총, 가치투자 가격, 국내 종목별 등락률, ADR 저장 결과의 기준일을 확인하고 누락분만 재수집합니다. 휴장일, 16:20까지 정규장이 끝나지 않은 날, 상태를 확인할 수 없는 경우도 건너뜁니다. 배포 설정은 `workers/sector-close-backup/wrangler.toml`에 있습니다. GitHub의 해당 저장소에만 적용되는 Actions 읽기·쓰기 토큰을 Worker secret `GITHUB_WORKFLOW_TOKEN`으로 추가합니다. 연도별 KRX 캘린더를 갱신할 때 Worker도 다시 배포합니다.
 
 프록시 작업은 `data/proxy-close/board.json`을 검증 후 커밋해 Vercel에 배포합니다. 한국 종가는 KRX Open API와 네이버 KRX 정규장 이력을 대조합니다. Open API 접속 실패·미발표 시 네이버 KRX 정규장 종가를 사용하고 화면에 출처를 표시합니다. 통상 가격 기준은 **KRX 15:30**이고 수집 시각은 별도로 표시합니다. 국내 배치는 저장된 ADR·환율을 유지합니다.
 

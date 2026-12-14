@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { ValuationMarketCaps } from "@/lib/valuation/market-caps";
-import { calculateAdr, listStocksFromVerifiedMarketCaps, listStocksOnce, mergeAdrHistory } from "./adr-naver";
+import { appendAdrFromStockReturns, calculateAdr, listStocksFromVerifiedMarketCaps, listStocksOnce, mergeAdrHistory, type AdrPublication } from "./adr-naver";
+import type { StockReturnsPublication } from "@/lib/stock-returns/publication";
 describe("네이버 ADR 계산", () => {
   it("20거래일 상승과 하락의 합을 사용하고 결측은 제외한다", () => {
     const dates = Array.from({length: 22}, (_, i) => new Date(Date.UTC(2026, 0, 1 + i)).toISOString().slice(0, 10));
@@ -19,6 +20,20 @@ describe("네이버 ADR 계산", () => {
     expect(mergeAdrHistory(old,updated,"2026-01-01").map(x=>x.date)).toEqual(["2022-01-01","2025-01-01","2026-01-01"]);
     expect(mergeAdrHistory(old,[day("2026-01-01")],"2026-01-01").map(x=>x.date)).toEqual(["2026-01-01"]);
     expect(mergeAdrHistory(old,[{...day("2025-01-01"),value:null},day("2026-01-01")],"2026-01-01").find(x=>x.date === "2025-01-01")?.value).toBe(100);
+  });
+  it("직전 완료 거래일과 일치하며 집계 범위를 충족한 등락률만 ADR에 사용한다", () => {
+    const days = Array.from({ length: 19 }, (_, i) => ({
+      date: `2026-11-${String(i + 1).padStart(2, "0")}`, advancers: 3, decliners: 3, unchanged: 0, value: 100,
+    }));
+    const existing = { asOf: "2026-11-19", markets: { KOSPI: { days }, KOSDAQ: { days } } } as AdrPublication;
+    const asOf = "2026-11-20";
+    const rows = [4, -3, 0, 5].map((change, i) => ({ code: String(i), returns: { "1d": change } }));
+    const returns = { asOf, baseDates: { "1d": existing.asOf }, markets: { kospi: rows, kosdaq: rows } } as StockReturnsPublication;
+    const lists = { KOSPI: ["0", "1", "2"], KOSDAQ: ["0", "1", "2"] };
+    expect(appendAdrFromStockReturns(asOf, existing, returns, lists)?.KOSPI.days.at(-1))
+      .toEqual({ date: asOf, advancers: 1, decliners: 1, unchanged: 1, value: 100 });
+    expect(appendAdrFromStockReturns(asOf, existing, returns, { ...lists, KOSDAQ: ["0", "1", "2", "missing"] })).toBeNull();
+    expect(appendAdrFromStockReturns("2026-11-21", existing, returns, lists)).toBeNull();
   });
   it("시장 목록의 페이지 누락이나 중복을 허용하지 않는다", async () => {
     const response = (duplicate: boolean) => (async (input: RequestInfo | URL) => {

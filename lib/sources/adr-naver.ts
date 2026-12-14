@@ -4,6 +4,7 @@ import { fetchNaverKrxStockBatch } from "@/lib/sources/naver-market-live";
 import { fetchValuationMarketCaps, readMarketCaps, type ValuationMarketCaps } from "@/lib/valuation/market-caps";
 import fs from "node:fs/promises";
 import { atomicJson } from "@/lib/atomic-json";
+import { readStockReturns, type StockReturnsPublication } from "@/lib/stock-returns/publication";
 import path from "node:path";
 
 export type AdrDay = { date: string; advancers: number; decliners: number; unchanged: number; value: number | null };
@@ -183,17 +184,67 @@ async function loadHistory(code: string, asOf: string, count: number, fetchImpl:
   throw last;
 }
 
+export function appendAdrFromStockReturns(
+  asOf: string,
+  previous: AdrPublication,
+  returns: StockReturnsPublication,
+  lists: Record<"KOSPI" | "KOSDAQ", string[]>,
+): AdrPublication["markets"] | null {
+  if (returns.asOf !== asOf || returns.baseDates["1d"] !== previous.asOf) return null;
+  const markets = {} as AdrPublication["markets"];
+  for (const market of ["KOSPI", "KOSDAQ"] as const) {
+    const key = market === "KOSPI" ? "kospi" : "kosdaq";
+    const active = new Set(lists[market]);
+    const day: AdrDay = { date: asOf, advancers: 0, decliners: 0, unchanged: 0, value: null };
+    for (const row of returns.markets[key]) {
+      const change = row.returns["1d"];
+      if (!active.has(row.code) || change == null || !Number.isFinite(change)) continue;
+      if (change > 0) day.advancers++;
+      else if (change < 0) day.decliners++;
+      else day.unchanged++;
+    }
+    const earlier = previous.markets[market].days;
+    if (day.advancers + day.decliners + day.unchanged < active.size * 0.9 || !setLatestAdrValue(earlier, day)) return null;
+    markets[market] = { universeSize: active.size, days: mergeAdrHistory(earlier, [...earlier, day], asOf) };
+  }
+  return markets;
+}
+
+function setLatestAdrValue(earlier: AdrDay[], latest: AdrDay) {
+  const window = [...earlier.slice(-19), latest];
+  const down = window.reduce((n, day) => n + day.decliners, 0);
+  if (window.length !== 20 || window.some(day => day.advancers + day.decliners + day.unchanged === 0) || down === 0) return false;
+  latest.value = window.reduce((n, day) => n + day.advancers, 0) / down * 100;
+  return true;
+}
+
 export async function collectAdr(now = new Date(), fetchImpl: typeof fetch = fetch, options: { backfill5y?: boolean } = {}): Promise<AdrPublication> {
   const asOf = minerviniSession(now);
   const existing = await readAdr();
   if (existing?.asOf === asOf && !options.backfill5y) return existing;
+  let lists: Awaited<ReturnType<typeof collectStockLists>> | undefined;
+  if (existing && !options.backfill5y) {
+    const returns = await readStockReturns().catch(error => {
+      console.warn("ADR 등락률 저장 자료 확인 실패", (error as Error).message);
+      return null;
+    });
+    if (returns?.asOf === asOf && returns.baseDates["1d"] === existing.asOf) {
+      lists = await collectStockLists(asOf, fetchImpl);
+      const markets = appendAdrFromStockReturns(asOf, existing, returns, lists);
+      if (markets) {
+        console.log(asOf, "검증된 KRX 일간 등락률로 ADR 증분 갱신");
+        return { version: 1, source: "NAVER_KRX_REGULAR", asOf, fetchedAt: new Date().toISOString(), membershipAt: now.toISOString(), markets };
+      }
+      console.warn(asOf, "ADR 등락률 집계 범위 부족 · 네이버 정규장 일봉 재조회");
+    }
+  }
   const historyCount = options.backfill5y ? 1350 : 300;
   const reference = await fetchKrxDailyCloses("005930", asOf, fetchImpl, historyCount);
   const dates = reference.map(p => p.date);
   if (dates.length < 21) throw new Error("ADR 거래일 이력 부족");
   const incremental = !options.backfill5y && existing?.asOf === dates.at(-2);
   const markets = {} as AdrPublication["markets"];
-  const lists = await collectStockLists(asOf, fetchImpl);
+  lists ??= await collectStockLists(asOf, fetchImpl);
   for (const market of ["KOSPI", "KOSDAQ"] as const) {
     const codes = lists[market];
     const histories: KrxDailyClose[][] = [];
@@ -205,12 +256,10 @@ export async function collectAdr(now = new Date(), fetchImpl: typeof fetch = fet
     }
     let days = calculateAdr(incremental ? dates.slice(-2) : dates, histories);
     if (incremental && existing) {
-      days = [...existing.markets[market].days, ...days];
+      const earlier = existing.markets[market].days;
       const latest = days.at(-1)!;
-      const window = days.slice(-20);
-      const down = window.reduce((n, day) => n + day.decliners, 0);
-      latest.value = window.length === 20 && window.every(day => day.advancers + day.decliners + day.unchanged > 0) && down > 0
-        ? window.reduce((n, day) => n + day.advancers, 0) / down * 100 : null;
+      setLatestAdrValue(earlier, latest);
+      days = [...earlier, latest];
     }
     if (existing && !options.backfill5y) days = mergeAdrHistory(existing.markets[market].days, days, asOf);
     if (options.backfill5y) {

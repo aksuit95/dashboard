@@ -84,6 +84,7 @@ export async function collectSectorCaps() {
   const latest = dates.at(-1);
   if (!latest) throw new Error("섹터 거래일 없음");
   const old = await readSectorCaps().catch(() => null);
+  const marketCaps = await readMarketCaps().catch(() => null);
   const collected: Publication["dates"] = {};
   const sourceByDate: NonNullable<Publication["sourceByDate"]> = {};
   const failures: string[] = [];
@@ -111,13 +112,24 @@ export async function collectSectorCaps() {
       const fromKrx = () => readDay("KRX_WEB", async (market) => parseSectorCaps(
         await krxClient.query("MDCSTAT01501", { trdDd: date.replaceAll("-", ""), mktId: market }), market,
       ));
-      const result = date === latest
-        ? await readDay("NAVER_KRX_CLOSE", (market, rows) => collectNaverSectorCaps(market === "STK" ? "KOSPI" : "KOSDAQ", date, rows))
-          .catch(error => {
-            console.warn(date, "네이버 시총 확인 실패 · KRX 기준일 자료로 재조회", (error as Error).message);
-            return fromKrx();
-          })
-        : await fromKrx();
+      const fromNaver = () => readDay("NAVER_KRX_CLOSE", (market, rows) =>
+        collectNaverSectorCaps(market === "STK" ? "KOSPI" : "KOSDAQ", date, rows),
+      ).catch(error => {
+        console.warn(date, "네이버 시총 확인 실패 · KRX 기준일 자료로 재조회", (error as Error).message);
+        return fromKrx();
+      });
+      const result = marketCaps?.asOf === date
+        ? await readDay(marketCaps.source === "KRX_WEB_VERIFIED" ? "KRX_WEB" : "NAVER_KRX_CLOSE", async (market, rows) =>
+          Object.fromEntries(rows.flatMap(({ code }) => {
+            const close = marketCaps.closes[code], cap = marketCaps.values[code];
+            return close != null && cap != null && marketCaps.securities?.[code]?.market === (market === "STK" ? "KOSPI" : "KOSDAQ")
+              ? [[code, { close, cap }]] : [];
+          })),
+        ).catch(error => {
+          console.warn(date, "공통 시총 대조 실패 · 기준일 자료로 재조회", (error as Error).message);
+          return date === latest ? fromNaver() : fromKrx();
+        })
+        : date === latest ? await fromNaver() : await fromKrx();
       collected[date] = result.day;
       sourceByDate[date] = result.source;
       changed = true;
