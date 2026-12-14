@@ -3,7 +3,7 @@
 import { ColorType, createChart, CrosshairMode, LineStyle, type Time } from "lightweight-charts";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { tradeIndicators, tradeSeries, tradeSourceDetails } from "@/lib/market/korea-trade";
-import { TradePeriod, useTradePeriod, preliminaryUrls } from "./TradePeriod";
+import { TradePeriod, useTradePeriod, preliminaryUrl } from "./TradePeriod";
 import { periods } from "@/lib/market/trade-preliminary";
 import config from "@/config/market-indicators.json";
 import { krxCloseTime, KR_HOLIDAYS, US_HOLIDAYS } from "@/config/market-calendar";
@@ -100,9 +100,9 @@ export function MarketIndicatorChart({ expectedKrxDate, liquidity }: { expectedK
   const tradeData: DataState = preliminary ? trade.view?.series ?? {} : monthlyData;
   const tradeError = preliminary ? trade.error : monthlyError;
   const tradeLabel = preliminary && trade.view ? trade.item + " " + periods[trade.view.cut] + " 잠정치" : "월간";
-  const definitions = useMemo(() => !preliminary ? tradeIndicators : tradeIndicators.map(item => ({
+  const definitions = useMemo(() => !preliminary ? tradeIndicators : tradeIndicators.filter(item => item.id === "exports").map(item => ({
     ...item, label: trade.item + " " + item.label.replace("한국 ", ""),
-    sourceUrl: item.id === "imports" ? preliminaryUrls.imports : preliminaryUrls.exports,
+    sourceUrl: preliminaryUrl,
   })), [preliminary, trade.item]);
   const [loading, setLoading] = useState(true);
   const [hoverDate, setHoverDate] = useState<string | null>(null);
@@ -204,7 +204,7 @@ export function MarketIndicatorChart({ expectedKrxDate, liquidity }: { expectedK
     <header className="flex flex-wrap items-center justify-between gap-3">
       <div>
         <h2 className="text-lg font-semibold tracking-tight text-white">시장 지표 장기 비교</h2>
-        <p className="mt-1 text-xs leading-5 text-zinc-400">국내 지수·ADR은 KRX 정규장 15:30 KST 기준 · 한국 수출입은 {tradeLabel} 상품 교역액</p>
+        <p className="mt-1 text-xs leading-5 text-zinc-400">국내 지수·ADR은 KRX 정규장 15:30 KST 기준 · {preliminary ? tradeLabel + " 수출액" : "한국 수출입은 월간 상품 교역액"}</p>
       </div>
       <button type="button" className="rounded-lg border border-white/10 px-3 py-2 text-xs text-zinc-300 hover:bg-white/5"
         onClick={() => { trade.reset(); setSelected(defaults); setMode("normalized"); setRange("1Y"); setHoverDate(null); }}>기본 설정 복원</button>
@@ -213,7 +213,7 @@ export function MarketIndicatorChart({ expectedKrxDate, liquidity }: { expectedK
       <TradePeriod state={trade} onChange={() => setHoverDate(null)} />
       <div className="flex flex-wrap items-center gap-2">
         <span className="mr-1 text-xs font-medium text-zinc-300">한국 수출입</span>
-        {tradeIndicators.map(item => {
+        {definitions.map(item => {
           const active = selected.includes(item.id);
           return <button key={item.id} type="button" onClick={() => toggle(item.id)} aria-pressed={active}
             className="rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors hover:bg-white/5"
@@ -249,7 +249,7 @@ export function MarketIndicatorChart({ expectedKrxDate, liquidity }: { expectedK
     {selectedItems.some(item => staleKrxClose(item, data[item.id], expectedKrxDate)) &&
       <p className="mt-2 text-xs text-amber-300" role="status">KRX 최신 완료 거래일({expectedKrxDate}) 미반영 · 각 지표의 기준일을 확인해 주세요.</p>}
     {hasTrade && latestMonth && <p className="mt-1 text-xs leading-5 text-zinc-400">
-      수출입은 {preliminary ? "누계 종료일" : "집계월 말"}에 점으로 표시합니다. 발표일과 다르며 점 사이의 선은 추세를 나타냅니다.
+      {preliminary ? "수출 잠정치는 누계 종료일" : "수출입은 집계월 말"}에 점으로 표시합니다. 발표일과 다르며 점 사이의 선은 추세를 나타냅니다.
       {!selectedItems.some(item => item.group === "trade" && (windowed[item.id]?.length ?? 0) > 1) &&
         <span className="ml-1 text-amber-300">월간 추이를 보려면 기간을 늘려 주세요.</span>}
     </p>}
@@ -260,7 +260,7 @@ export function MarketIndicatorChart({ expectedKrxDate, liquidity }: { expectedK
         const point = hoverDate ? monthly ? points.findLast(p => p.date <= hoverDate) : points.find(p => p.date === hoverDate) : points.findLast(p => p.value !== null && p.date === p.sourceDate);
         const base = points.find(p => p.value !== null);
         const delta = point?.value != null && base?.value != null ? indicatorChange(point.value, base.value, item.change, item.differenceUnit) : "—";
-        const unavailable = monthly && preliminary && trade.view && !tradeData[item.id] ? "—" : data[item.id]?.error || (monthly && tradeError) ? "자료 확인 실패" : data[item.id]?.meta.status === "not_configured" ? "출처 미설정" : "—";
+        const unavailable = data[item.id]?.error || (monthly && tradeError) ? "자료 확인 실패" : data[item.id]?.meta.status === "not_configured" ? "출처 미설정" : "—";
         const actualDate = point?.sourceDate;
         const shortDate = (date: string) => monthly && !preliminary ? date.slice(0, 7) : date.slice(2).replaceAll("-", ".");
         return <div key={item.id} className="min-w-0 break-words rounded-lg border border-white/5 bg-white/[0.035] p-2.5 text-xs leading-5 tabular-nums" title={`${item.label} · 시작 ${base?.sourceDate ? shortDate(base.sourceDate) : "—"}${actualDate ? ` · 기준 ${shortDate(actualDate)}` : ""}`}>

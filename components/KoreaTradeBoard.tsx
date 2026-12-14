@@ -23,7 +23,7 @@ function chartMonth(time: Time | undefined) {
   return null;
 }
 
-function Chart({ points, onMonth }: { points: TradeObservation[]; onMonth: (month: string | null) => void }) {
+function Chart({ points, onMonth, preliminary }: { preliminary: boolean; points: TradeObservation[]; onMonth: (month: string | null) => void }) {
   const host = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const element = host.current;
@@ -38,6 +38,7 @@ function Chart({ points, onMonth }: { points: TradeObservation[]; onMonth: (mont
       localization: { timeFormatter: (value: Time) => chartMonth(value) ?? "" },
     });
     for (const flow of ["exports", "imports"] as const) {
+      if (preliminary && flow === "imports") continue;
       const line = chart.addLineSeries({
         color: colors[flow], lineWidth: 2, pointMarkersVisible: points.length <= 12,
         lastValueVisible: false, priceLineVisible: false,
@@ -56,9 +57,9 @@ function Chart({ points, onMonth }: { points: TradeObservation[]; onMonth: (mont
     });
     observer.observe(element);
     return () => { observer.disconnect(); chart.remove(); };
-  }, [points, onMonth]);
+  }, [points, onMonth, preliminary]);
 
-  return <div ref={host} className="h-64 w-full sm:h-80" aria-label="월별 수출입 추이 그래프" />;
+  return <div ref={host} className="h-64 w-full sm:h-80" aria-label={preliminary ? "수출 잠정치 추이 그래프" : "월별 수출입 추이 그래프"} />;
 }
 
 type LoadStatus = "loading" | "ready" | "missing" | "error";
@@ -108,7 +109,7 @@ export function KoreaTradeBoard() {
   const isTotal = selected === "total";
   const product = items.find(item => item.code === selected);
   const status = isTotal ? totalStatus : itemStatus;
-  const snapshot = preliminary ? trade.snapshot?.exports ?? trade.snapshot?.imports : isTotal ? totals : itemsSnapshot;
+  const snapshot = preliminary ? trade.snapshot?.exports : isTotal ? totals : itemsSnapshot;
   const history = preliminary ? trade.view?.points : isTotal ? totals?.points : itemsSnapshot?.items.find(item => item.code === selected)?.points;
   const byMonth = useMemo(() => new Map(history?.map(point => [point.month, point])), [history]);
   const points = useMemo(() => tradeMonths(history ?? [], range), [history, range]);
@@ -132,7 +133,7 @@ export function KoreaTradeBoard() {
       <div className="rounded-xl border border-white/10 bg-[#151a22] p-4 sm:p-5">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
-            <h2 className="font-semibold text-white">{preliminary ? trade.item + " · " + windowLabel + " 잠정치" : (product?.label ?? "전체 상품") + " 월별 추이"}</h2>
+            <h2 className="font-semibold text-white">{preliminary ? trade.item + " · " + windowLabel + " 수출 잠정치" : (product?.label ?? "전체 상품") + " 월별 추이"}</h2>
             <p className="mt-1 text-xs text-zinc-400">
               {!preliminary && product && `HS ${product.code} · `}한국의 대세계 교역 · 억 달러
             </p>
@@ -152,13 +153,10 @@ export function KoreaTradeBoard() {
           <>
             <div className="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-xs text-zinc-400">
               <p className="text-zinc-300">집계월 <time dateTime={period}>{period}</time></p>
-              <p>최신 {recent?.month} · 수집 {preliminary ? (["exports", "imports"] as const).map(flow => {
-                const stamp = trade.snapshot?.[flow]?.fetchedAt;
-                return stamp ? (flow === "exports" ? "수출 " : "수입 ") + collectedAt.format(new Date(stamp)) : null;
-              }).filter(Boolean).join(" · ") : collectedAt.format(new Date(snapshot.fetchedAt))} KST</p>
+              <p>최신 {recent?.month} · 수집 {collectedAt.format(new Date(snapshot.fetchedAt))} KST</p>
             </div>
-            <div className="mb-3 mt-2 grid gap-2 sm:grid-cols-3">
-              {(["exports", "imports", "balance"] as const).map(flow => {
+            <div className={preliminary ? "mb-3 mt-2" : "mb-3 mt-2 grid gap-2 sm:grid-cols-3"}>
+              {(preliminary ? ["exports"] as const : ["exports", "imports", "balance"] as const).map(flow => {
                 const balance = flow === "balance";
                 const label = flow === "exports" ? "수출액" : flow === "imports" ? "수입액" : "무역수지";
                 return <div key={flow} className="rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2.5">
@@ -171,13 +169,13 @@ export function KoreaTradeBoard() {
                 </div>;
               })}
             </div>
-            <Chart points={points} onMonth={setHoverMonth} />
+            <Chart preliminary={preliminary} points={points} onMonth={setHoverMonth} />
             <details className="mt-4 border-t border-white/10 pt-3">
-              <summary className="cursor-pointer text-sm text-zinc-200">{preliminary ? windowLabel + " 잠정치" : "월별"} 데이터 표</summary>
+              <summary className="cursor-pointer text-sm text-zinc-200">{preliminary ? windowLabel + " 수출 잠정치" : "월별"} 데이터 표</summary>
               <div className="mt-3 max-h-96 overflow-auto">
-                <table className="w-full min-w-[29rem] text-right text-xs tabular-nums">
+                <table className={`w-full text-right text-xs tabular-nums ${preliminary ? "" : "min-w-[29rem]"}`}>
                   <thead className="sticky top-0 bg-[#151a22] text-zinc-400">
-                    <tr>{["집계월", "수출액", "수출 전년비", "수입액", "수입 전년비", "무역수지"].map(label =>
+                    <tr>{["집계월", "수출액", "수출 전년비", ...preliminary ? [] : ["수입액", "수입 전년비", "무역수지"]].map(label =>
                       <th key={label} scope="col" className="px-2 py-2 first:text-left">{label}</th>
                     )}</tr>
                   </thead>
@@ -186,9 +184,11 @@ export function KoreaTradeBoard() {
                       <th scope="row" className="px-2 py-2 text-left font-medium">{point.month}</th>
                       <td className="px-2">{formatAmount(point.exports)}</td>
                       <td className="px-2">{formatGrowth(tradeGrowth(byMonth, point.month, "exports"))}</td>
-                      <td className="px-2">{formatAmount(point.imports)}</td>
-                      <td className="px-2">{formatGrowth(tradeGrowth(byMonth, point.month, "imports"))}</td>
-                      <td className="px-2">{formatAmount(tradeBalance(point))}</td>
+                      {!preliminary && <>
+                        <td className="px-2">{formatAmount(point.imports)}</td>
+                        <td className="px-2">{formatGrowth(tradeGrowth(byMonth, point.month, "imports"))}</td>
+                        <td className="px-2">{formatAmount(tradeBalance(point))}</td>
+                      </>}
                     </tr>
                   ))}</tbody>
                 </table>

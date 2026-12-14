@@ -3,10 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { periods, preliminaryView, type Cut, type Preliminary } from "@/lib/market/trade-preliminary";
 
-export const preliminaryUrls = {
-  exports: "https://www.data.go.kr/data/15157908/openapi.do",
-  imports: "https://www.data.go.kr/data/15157901/openapi.do",
-};
+export const preliminaryUrl = "https://www.data.go.kr/data/15157908/openapi.do";
 
 export function useTradePeriod() {
   const [active, setActive] = useState(false);
@@ -34,11 +31,11 @@ export function useTradePeriod() {
 }
 
 export function TradePeriod({ state, onChange }: { state: ReturnType<typeof useTradePeriod>; onChange: () => void }) {
-  const { active, setActive, view, snapshot, item } = state;
+  const { active, setActive, view, item } = state;
   return <div className="mb-3 space-y-2">
     <div className="flex flex-wrap items-center gap-2">
       <div role="group" aria-label="수출입 통계 구분" className="flex rounded-lg bg-black/25 p-1">
-        {["월별", "10일 단위 잠정치"].map((label, index) =>
+        {["월별", "10일 단위 수출 잠정치"].map((label, index) =>
           <button key={label} type="button" aria-pressed={active === !!index}
             onClick={() => { setActive(!!index); onChange(); }}
             className={"rounded-md px-3 py-2 text-sm " + (active === !!index ? "bg-sky-400/20 font-semibold text-sky-100" : "text-zinc-400 hover:text-white")}>{label}</button>)}
@@ -57,14 +54,8 @@ export function TradePeriod({ state, onChange }: { state: ReturnType<typeof useT
     </div>
     {active && <p role="status" className="text-xs leading-5 text-zinc-400">
       {!view ? state.error ? "잠정치를 불러오지 못했습니다." : "잠정치를 불러오는 중입니다." : <>
-        관세청 {(["exports", "imports"] as const).map(flow =>
-          <a key={flow} className="mr-1 underline underline-offset-2" href={preliminaryUrls[flow]} target="_blank" rel="noreferrer">{flow === "exports" ? "수출" : "수입"}</a>)}
+        <a className="mr-1 underline underline-offset-2" href={preliminaryUrl} target="_blank" rel="noreferrer">관세청 수출 잠정치</a>
         · 매월 같은 기간의 누계 · 성질별 분류로 월별 HS 품목과 범위가 다릅니다.
-        {(["exports", "imports"] as const).map(flow => {
-          const date = view.series[flow]?.meta.asOf;
-          const label = flow === "exports" ? "수출" : "수입";
-          return date === view.latest ? null : <span key={flow} className="ml-2 text-amber-300">{label} {date ? date + "까지 수집" : snapshot?.[flow] ? "미제공 품목" : "자료 수집 대기"}</span>;
-        })}
       </>}
     </p>}
   </div>;
