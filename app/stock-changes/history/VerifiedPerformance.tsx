@@ -1,6 +1,6 @@
 import { StockChartButton } from "@/components/StockChartProvider";
 import { krxCloseAt, krxCloseTime } from "@/config/market-calendar";
-import { signed } from "@/lib/stock-changes/rank";
+import { median, signed } from "@/lib/stock-changes/rank";
 import type { loadVerificationReport } from "@/lib/stock-changes/verification-report";
 import { verificationHorizons as horizons } from "@/lib/stock-changes/verified-performance";
 
@@ -36,6 +36,34 @@ function PublishedCandidates({ selected, now }: { selected: Selected; now: Date 
       <span>운영 공개 확인 <time dateTime={publishedAt} className="tabular-nums">{seoulTime.format(new Date(publishedAt))} KST</time></span>
       <span>성과 기준 종가 {selected.entry ? `${selected.entry} 15:30 KST` : "일정 미확인"}</span>
     </div>
+    {hasCandidates && <div className="mt-3 overflow-x-auto">
+      <table className="w-full min-w-[29rem] text-left text-xs tabular-nums">
+        <caption className="pb-2 text-left font-medium">{selected.publication.date} 공개 순위 · 시장 대비 중앙값</caption>
+        <thead className="text-zinc-400">
+          <tr>
+            <th scope="col" className="pb-2 pr-3">후보</th>
+            {horizons.map(({ key, label }) => <th key={key} scope="col" className="pb-2 pr-3 font-medium">
+              {label}<span className="block text-[11px]">{selected.targets[key]}</span>
+            </th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {sides.map(({ key: side, label }) => <tr key={side} className="border-t border-white/10">
+            <th scope="row" className="py-2 pr-3">{label} 후보</th>
+            {horizons.map(({ key }) => {
+              const rows = selected.bySide[side];
+              const values = rows.flatMap(row => row.values[key] ? [row.values[key].excess] : []);
+              return <td key={key} className="py-2 pr-3">
+                {values.length ? <>
+                  <RelativeReturn value={median(values)} />
+                  <span className="block text-[11px] text-zinc-400">비교 {values.length}/{rows.length}건</span>
+                </> : <span className="text-zinc-400">{rows.length ? status(selected.targets[key]) : "해당 없음"}</span>}
+              </td>;
+            })}
+          </tr>)}
+        </tbody>
+      </table>
+    </div>}
     {hasCandidates ? <details className="mt-2">
       <summary className="cursor-pointer text-sm font-medium text-zinc-200">선택 거래일의 최초 공개 종목과 성과</summary>
       <div className="mt-3 overflow-x-auto">
@@ -83,8 +111,11 @@ export function VerifiedPerformance({ report, date, reconstructed, now }: {
     <h2 id="published-performance-title" className="font-semibold">실제 공개 후 시장 대비 성과</h2>
     <p className="mt-1 text-xs text-zinc-400">공개 확인 후 처음 도래하는 KRX 15:30 종가를 기준으로 삼습니다. 종목 등락률에서 같은 기간 소속 시장 지수 등락률을 뺀 값의 중앙값입니다.</p>
     {!report ? <p role="status" className="mt-3 text-sm text-zinc-400">공개 검증 기록을 불러오지 못했습니다.</p> : <>
-      {report.publications > 0 ? <>
-        <p className="mt-3 text-xs text-zinc-300">운영 공개를 확인한 순위 {readableNumber.format(report.publications)}건</p>
+      {report.selected ? <PublishedCandidates selected={report.selected} now={now} /> : date && reconstructed !== undefined &&
+        <p className="mt-2 text-xs text-zinc-400">{reconstructed ? "선택 거래일의 복원 순위는 공개 후 성과 집계에서 제외됩니다." :
+          "선택 거래일의 최초 공개 순위를 확인할 수 없습니다."}</p>}
+      {report.publications > 0 ? <details className="mt-4 border-t border-white/10 pt-3" open={!report.selected}>
+        <summary className="cursor-pointer text-sm font-medium">전체 거래일 누적 성과 · 공개 순위 {readableNumber.format(report.publications)}건</summary>
         <div className="mt-2 overflow-x-auto">
           <table className="w-full min-w-[29rem] text-left text-xs tabular-nums">
             <caption className="sr-only">최초 공개 순위 기준 기간별 시장 대비 등락률 중앙값과 표본 수</caption>
@@ -105,9 +136,9 @@ export function VerifiedPerformance({ report, date, reconstructed, now }: {
                       {!total ? "해당 없음" : due ? "비교 자료 부족" : waiting ? "마감 대기" : "일정 미확인"}
                     </span>}
                     {total > 0 && <span className="block text-[11px] text-zinc-400">
-                      비교 {readableNumber.format(paired)}/{readableNumber.format(due)}건
-                      {waiting > 0 && ` · 대기 ${readableNumber.format(waiting)}건`}
-                      {unscheduled > 0 && ` · 일정 미확인 ${readableNumber.format(unscheduled)}건`}
+                      {due > 0 && `비교 ${readableNumber.format(paired)}/${readableNumber.format(due)}건`}
+                      {waiting > 0 && `${due ? " · " : ""}대기 ${readableNumber.format(waiting)}건`}
+                      {unscheduled > 0 && `${due || waiting ? " · " : ""}일정 미확인 ${readableNumber.format(unscheduled)}건`}
                     </span>}
                   </td>;
                 })}
@@ -116,10 +147,8 @@ export function VerifiedPerformance({ report, date, reconstructed, now }: {
           </table>
         </div>
         <p className="mt-2 text-xs text-zinc-400">표본 수는 마감이 지난 후보 중 종목과 시장 종가를 모두 확인한 추천 건수입니다.</p>
-      </> : <p role="status" className="mt-3 text-sm text-zinc-400">운영 공개를 확인한 순위가 아직 없습니다.</p>}
-      {report.selected ? <PublishedCandidates selected={report.selected} now={now} /> : date && reconstructed !== undefined &&
-        <p className="mt-2 text-xs text-zinc-400">{reconstructed ? "선택 거래일의 복원 순위는 공개 후 성과 집계에서 제외됩니다." :
-          "선택 거래일은 최초 공개 시각 기록이 없는 기존 보관본입니다."}</p>}
+      </details> : <p role="status" className="mt-3 text-sm text-zinc-400">운영 공개를 확인한 순위가 아직 없습니다.</p>}
+
     </>}
   </section>;
 }

@@ -4,7 +4,7 @@ import { localDate, shiftDate } from "@/lib/market/market-hours";
 import { readKrxCashIndexPublication } from "@/lib/sources/krx-cash-index-publication";
 import { fetchKrxDailyObservationRange } from "@/lib/sources/krx-daily-prices";
 import { finite, percent, positive } from "./rank";
-import { returnsFromRecommendation } from "./recommendation-performance";
+import { performanceTargets, returnsFromRecommendation } from "./recommendation-performance";
 import type { VerifiedPublication } from "./verified-publication";
 
 export const verificationHorizons = [
@@ -39,22 +39,19 @@ export function verificationSchedule(publishedAt: string): { entry: string | nul
 
   const publishedDate = localDate(timestamp);
   const firstPossible = timestamp >= Date.parse(`${publishedDate}T15:30:00+09:00`) ? shiftDate(publishedDate, 1) : publishedDate;
-  let elapsed = 0;
-  for (let date = firstPossible; elapsed < 20; date = shiftDate(date, 1)) {
+  for (let date = firstPossible; ; date = shiftDate(date, 1)) {
     try {
       if (!tradingDay(date)) continue;
     } catch {
-      // An unconfirmed session can change both the entry and later horizon dates.
+      // Entry requires a confirmed regular close.
       break;
     }
-    if (!entry) {
-      if (krxCloseTime(date) === "15:30" && krxCloseAt(date) > timestamp) entry = date;
-      continue;
-    }
-    elapsed++;
-    if (elapsed === 1) targets.day1 = date;
-    if (elapsed === 5) targets.day5 = date;
-    if (elapsed === 20) targets.day20 = date;
+    if (krxCloseTime(date) !== "15:30" || krxCloseAt(date) <= timestamp) continue;
+    entry = date;
+    // A scheduled session still counts when its opening time is under review.
+    // Actual returns require verified regular closes at both endpoints.
+    const { day1, day5, day20 } = performanceTargets(entry, entry);
+    return { entry, targets: { day1, day5, day20 } };
   }
   return { entry, targets };
 }

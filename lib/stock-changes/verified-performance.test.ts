@@ -25,8 +25,11 @@ describe("최초 공개 이후 성과 검증", () => {
   it("공개 시각 직후의 15:30을 선택하고 이후 KRX 거래일을 고정한다", () => {
     expect(verificationSchedule("2026-12-08T15:29:59+09:00").entry).toBe("2026-12-08");
     expect(verificationSchedule("2026-12-08T06:30:00Z").entry).toBe("2026-12-09");
+    expect(verificationSchedule("2026-12-09T16:36:02+09:00")).toEqual({
+      entry: "2026-12-10", targets: { day1: "2026-12-11", day5: "2026-12-17", day20: "2027-01-12" },
+    });
     expect(verificationSchedule("2026-12-24T18:00:00+09:00")).toEqual({
-      entry: "2026-12-28", targets: { day1: "2026-12-29", day5: null, day20: null },
+      entry: "2026-12-28", targets: { day1: "2026-12-29", day5: "2027-01-06", day20: "2027-01-27" },
     });
     expect(verificationSchedule("2026-12-08T15:30:00").entry).toBeNull();
     expect(verificationSchedule("2026-12-30T18:00:00+09:00").entry).toBeNull();
