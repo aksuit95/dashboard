@@ -19,6 +19,7 @@ const groups: { icon: IconName; title: { ko: string; en: string }; items: { href
       { href: "/rising", ko: "연속 상승 섹터/종목", en: "Rising sectors & stocks" },
       { href: "/stock-radar", ko: "신고가·신저가 레이더 / MDD", en: "Highs, lows & MDD" },
       { href: "/adr", ko: "시장지표 비교(ADR등)", en: "KOSPI · KOSDAQ ADR" },
+      { href: "/trade", ko: "한국 수출입", en: "Korea trade" },
       { href: "/risk", ko: "공포 · 탐욕 지수", en: "Fear & greed" },
     ],
   },

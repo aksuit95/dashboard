@@ -32,6 +32,8 @@
 
 `python scripts/market_indicators/trade.py`로 갱신합니다. 국내 시장 일일 수집 워크플로에서도 실행합니다. 최근 6개 관측월과 이후 기간을 재조회하고, 수출과 수입이 모두 검증된 자료만 `public/data/market-indicators-live/korea-trade.json`에 저장합니다. 수집 실패 시 기존 파일과 수집 시각을 유지합니다.
 
+`/trade`에서 전체 상품과 주요 HS 품목의 월별 수출·수입, 무역수지, 전년 동월 대비를 봅니다. 품목별 자료는 [관세청 품목별 수출입실적 API](https://www.data.go.kr/data/15101609/openapi.do)를 활용합니다. 서비스키를 `CUSTOMS_TRADE_API_KEY` 환경 변수로 설정하고 `python scripts/market_indicators/trade_items.py`를 실행합니다. 자동 갱신은 같은 이름의 GitHub Actions secret을 사용합니다. 기간은 최근 60개월이며 품목 목록은 `config/korea-trade-items.json`에서 관리합니다.
+
 ## 장중 시장과 자동 기록
 
 **종목 변화 레이더**는 장전과 장중에는 직전 완료 KRX 거래일을 사용합니다. 확인된 KRX 종가와 비교가를 바탕으로 두 영역 이상의 신호가 같은 방향을 지지하면 매수추천 또는 매도추천에 올립니다. 수급·공매도·대차에는 종가 기준일과 같은 날의 자료를 적용합니다. 상반된 신호는 점수에서 차감하고 거래량·거래대금은 방향과 일치할 때 가산합니다. 각 목록은 점수가 높은 순으로 최대 10종목과 핵심 근거를 표시합니다. `GET /api/stock-changes?limit=30`은 기존 변화 감지 순위와 함께 `recommendations.buy`, `recommendations.sell`을 반환합니다.

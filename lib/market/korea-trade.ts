@@ -1,6 +1,6 @@
 import type { IndicatorData, IndicatorDefinition } from "./indicator-chart";
 
-type TradeMonth = { month: string; exports: number; imports: number };
+export type TradeMonth = { month: string; exports: number; imports: number };
 export const tradeIndicators: IndicatorDefinition[] = [
   { id: "exports", label: "한국 수출", color: "#fbb073" },
   { id: "imports", label: "한국 수입", color: "#e998fa" },
