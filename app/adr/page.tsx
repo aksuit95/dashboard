@@ -17,7 +17,7 @@ export default async function AdrPage() {
     <DataFreshness basis={data?.asOf} updatedAt={data?.fetchedAt} basisDetail={`ADR · ${krxCloseDetail(data?.asOf)}`} />
     <MarketIndicatorChart expectedKrxDate={expected} liquidity={liquidity} />
     <Link href="/trade" className="mb-6 inline-block text-sm font-medium text-sky-300 underline underline-offset-4">
-      월별·품목별 수출입 통계 보기
+      월별·잠정치 수출입 통계 보기
     </Link>
     {!data ? <p className="rounded-xl border border-white/10 p-5 text-zinc-400">ADR 데이터 수집 대기 중입니다. 수집이 완료되면 차트가 표시됩니다.</p> : <>
       {expected !== data.asOf && <p role="status" className="mb-4 rounded-lg border border-amber-500/30 p-3 text-sm text-amber-300">최신 완료 거래일의 수집을 확인하지 못했습니다. 마지막 저장 결과를 표시합니다{expected ? ` · 기대 기준일 ${expected}` : " · 거래일 확인 필요"}.</p>}

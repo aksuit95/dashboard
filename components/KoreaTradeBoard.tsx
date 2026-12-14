@@ -2,6 +2,8 @@
 
 import { ColorType, createChart, type Time } from "lightweight-charts";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { TradePeriod, useTradePeriod } from "./TradePeriod";
+import { periods } from "@/lib/market/trade-preliminary";
 import items from "@/config/korea-trade-items.json";
 import { customsTradeSource, tradeSeries, tradeSourceDetails } from "@/lib/market/korea-trade";
 import {
@@ -81,6 +83,9 @@ async function readTradeFile<T>(path: string, signal: AbortSignal, validate: (va
 }
 
 export function KoreaTradeBoard() {
+  const trade = useTradePeriod();
+  const preliminary = trade.active;
+  const windowLabel = preliminary && trade.view ? periods[trade.view.cut] + " 누계" : "";
   const [totals, setTotals] = useState<TradeTotalsSnapshot>();
   const [itemsSnapshot, setItems] = useState<TradeItemsSnapshot>();
   const [totalStatus, setTotalStatus] = useState<LoadStatus>("loading");
@@ -103,8 +108,8 @@ export function KoreaTradeBoard() {
   const isTotal = selected === "total";
   const product = items.find(item => item.code === selected);
   const status = isTotal ? totalStatus : itemStatus;
-  const snapshot = isTotal ? totals : itemsSnapshot;
-  const history = isTotal ? totals?.points : itemsSnapshot?.items.find(item => item.code === selected)?.points;
+  const snapshot = preliminary ? trade.snapshot?.exports ?? trade.snapshot?.imports : isTotal ? totals : itemsSnapshot;
+  const history = preliminary ? trade.view?.points : isTotal ? totals?.points : itemsSnapshot?.items.find(item => item.code === selected)?.points;
   const byMonth = useMemo(() => new Map(history?.map(point => [point.month, point])), [history]);
   const points = useMemo(() => tradeMonths(history ?? [], range), [history, range]);
   const recent = points.at(-1);
@@ -114,21 +119,22 @@ export function KoreaTradeBoard() {
 
   return (
     <section aria-label="수출입 통계">
-      <div className="mb-4 flex flex-wrap gap-2" role="group" aria-label="품목 선택">
+      <TradePeriod state={trade} onChange={() => setHoverMonth(null)} />
+      {!preliminary && <div className="mb-4 flex flex-wrap gap-2" role="group" aria-label="품목 선택">
         {[{ code: "total", label: "전체 상품" }, ...items].map(item => (
           <button key={item.code} type="button" aria-pressed={selected === item.code} onClick={() => select(item.code)}
             className={`rounded-lg border px-3 py-2 text-sm font-medium transition-colors ${selected === item.code ? "border-sky-400/45 bg-sky-400/15 text-sky-100" : "border-white/10 bg-white/[0.03] text-zinc-300 hover:bg-white/10"}`}>
             {item.label}
           </button>
         ))}
-      </div>
+      </div>}
 
       <div className="rounded-xl border border-white/10 bg-[#151a22] p-4 sm:p-5">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
-            <h2 className="font-semibold text-white">{product?.label ?? "전체 상품"} 월별 추이</h2>
+            <h2 className="font-semibold text-white">{preliminary ? trade.item + " · " + windowLabel + " 잠정치" : (product?.label ?? "전체 상품") + " 월별 추이"}</h2>
             <p className="mt-1 text-xs text-zinc-400">
-              {product && `HS ${product.code} · `}한국의 대세계 교역 · 억 달러
+              {!preliminary && product && `HS ${product.code} · `}한국의 대세계 교역 · 억 달러
             </p>
           </div>
           <div className="flex gap-1 rounded-lg bg-black/20 p-1" role="group" aria-label="조회 기간">
@@ -146,7 +152,10 @@ export function KoreaTradeBoard() {
           <>
             <div className="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-xs text-zinc-400">
               <p className="text-zinc-300">집계월 <time dateTime={period}>{period}</time></p>
-              <p>최신 {recent?.month} · 수집 {collectedAt.format(new Date(snapshot.fetchedAt))} KST</p>
+              <p>최신 {recent?.month} · 수집 {preliminary ? (["exports", "imports"] as const).map(flow => {
+                const stamp = trade.snapshot?.[flow]?.fetchedAt;
+                return stamp ? (flow === "exports" ? "수출 " : "수입 ") + collectedAt.format(new Date(stamp)) : null;
+              }).filter(Boolean).join(" · ") : collectedAt.format(new Date(snapshot.fetchedAt))} KST</p>
             </div>
             <div className="mb-3 mt-2 grid gap-2 sm:grid-cols-3">
               {(["exports", "imports", "balance"] as const).map(flow => {
@@ -158,13 +167,13 @@ export function KoreaTradeBoard() {
                     {label}
                   </div>
                   <div className="mt-1 text-lg font-semibold tabular-nums text-white">{formatAmount(balance ? tradeBalance(shown) : shown[flow])}</div>
-                  {!balance && <div className="text-xs text-zinc-400">전년 동월 대비 {formatGrowth(tradeGrowth(byMonth, period, flow))}</div>}
+                  {!balance && <div className="text-xs text-zinc-400">전년 동기 대비 {formatGrowth(tradeGrowth(byMonth, period, flow))}</div>}
                 </div>;
               })}
             </div>
             <Chart points={points} onMonth={setHoverMonth} />
             <details className="mt-4 border-t border-white/10 pt-3">
-              <summary className="cursor-pointer text-sm text-zinc-200">월별 데이터 표</summary>
+              <summary className="cursor-pointer text-sm text-zinc-200">{preliminary ? windowLabel + " 잠정치" : "월별"} 데이터 표</summary>
               <div className="mt-3 max-h-96 overflow-auto">
                 <table className="w-full min-w-[29rem] text-right text-xs tabular-nums">
                   <thead className="sticky top-0 bg-[#151a22] text-zinc-400">
@@ -187,19 +196,19 @@ export function KoreaTradeBoard() {
             </details>
           </>
         ) : (
-          <p role="status" className="my-5 rounded-lg border border-white/10 bg-black/15 p-5 text-sm text-zinc-300">
+          !preliminary && <p role="status" className="my-5 rounded-lg border border-white/10 bg-black/15 p-5 text-sm text-zinc-300">
             {status === "loading" ? "수출입 자료를 불러오고 있습니다."
               : status === "error" ? "저장된 수출입 자료를 확인할 수 없습니다."
               : isTotal ? "월간 전체 수출입 자료를 수집 중입니다."
               : "이 품목의 관세청 자료가 아직 수집되지 않았습니다."}
           </p>
         )}
-        <p className="mt-4 text-xs leading-5 text-zinc-400">
-          출처 <a href={tradeSourceDetails(snapshot?.source)?.url ?? customsTradeSource} target="_blank" rel="noreferrer" className="underline underline-offset-2">
-            {snapshot?.source ?? "관세청 품목별 수출입실적"}
+        {!preliminary && <p className="mt-4 text-xs leading-5 text-zinc-400">
+          출처 <a href={tradeSourceDetails((isTotal ? totals : itemsSnapshot)?.source)?.url ?? customsTradeSource} target="_blank" rel="noreferrer" className="underline underline-offset-2">
+            {(isTotal ? totals : itemsSnapshot)?.source ?? "관세청 품목별 수출입실적"}
           </a>
           {" · "}수출 FOB · 수입 CIF{!isTotal && " · 메모리 집적회로는 전자집적회로에 포함"}
-        </p>
+        </p>}
       </div>
     </section>
   );

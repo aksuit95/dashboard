@@ -91,14 +91,14 @@ def parse_response(payload, code, periods):
     return result
 
 
-def request_trade(periods, key, code=None):
+def request_trade(periods, key, code=None, api=API):
     params = dict(serviceKey=unquote(key), strtYymm=periods[0], endYymm=periods[-1])
     if code is not None:
         params['hsSgn'] = code
     query = urlencode(params)
     for attempt in range(3):
         try:
-            with urlopen(f'{API}?{query}', timeout=30) as response:
+            with urlopen(f'{api}?{query}', timeout=30) as response:
                 return response.read()
         except HTTPError as error:
             if attempt == 2 or (error.code < 500 and error.code != 429):

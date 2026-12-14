@@ -30,9 +30,13 @@
 
 `/adr`에서 한국 수출·수입을 코스피·코스닥과 함께 비교합니다. [관세청 품목별 수출입실적 API](https://www.data.go.kr/data/15101609/openapi.do)에서 HS 조건 없이 한 달씩 조회한 전체 총계를 억 달러로 환산합니다. 월말은 그래프에서 집계월을 나타내는 위치이며 발표일과 다릅니다. 일별 값은 생성하지 않습니다. 정규화 시 각 지표의 구간 첫 값을 100으로 두고 무역수지(수출−수입)는 첫 값 대비 증감액을 별도로 표시합니다.
 
-`CUSTOMS_TRADE_API_KEY`를 설정한 뒤 `python scripts/market_indicators/trade.py`로 갱신합니다. 국내 시장 일일 수집 워크플로에서도 같은 이름의 GitHub Actions secret을 사용합니다. 최근 6개 관측월과 이후 기간을 재조회하고, 전체 총계가 세부 품목 합계와 일치하는 자료만 `public/data/market-indicators-live/korea-trade.json`에 저장합니다. 수집 실패 시 기존 파일과 수집 시각을 유지합니다.
+`CUSTOMS_TRADE_API_KEY`를 설정한 뒤 `python scripts/market_indicators/trade.py`로 갱신합니다. 수출입 전용 워크플로에서도 같은 이름의 GitHub Actions secret을 사용합니다. 최근 6개 관측월과 이후 기간을 재조회하고, 전체 총계가 세부 품목 합계와 일치하는 자료만 `public/data/market-indicators-live/korea-trade.json`에 저장합니다. 수집 실패 시 기존 파일과 수집 시각을 유지합니다.
 
 `/trade`에서 전체 상품과 주요 HS 품목의 월별 수출·수입, 무역수지, 전년 동월 대비를 봅니다. 품목별 자료는 [관세청 품목별 수출입실적 API](https://www.data.go.kr/data/15101609/openapi.do)를 활용합니다. 서비스키를 `CUSTOMS_TRADE_API_KEY` 환경 변수로 설정하고 `python scripts/market_indicators/trade_items.py`를 실행합니다. 자동 갱신은 같은 이름의 GitHub Actions secret을 사용합니다. 기간은 최근 60개월이며 품목 목록은 `config/korea-trade-items.json`에서 관리합니다.
+
+두 화면의 10일 단위 잠정치는 관세청 [수출](https://www.data.go.kr/data/15157908/openapi.do)과 [수입](https://www.data.go.kr/data/15157901/openapi.do) 서비스에 각각 활용 신청한 뒤 같은 키로 `python scripts/market_indicators/trade_preliminary.py`를 실행합니다. 성질별 품목의 1~10일, 1~20일, 1~말일 누계를 같은 기간끼리 비교합니다. 원본 천 달러를 달러로 저장하며 월별 HS 통계와 합치지 않습니다. 미제공 금액과 해당 수지는 공란으로 유지합니다.
+
+`korea-trade.yml`은 한국시간 16시에 매월 1·11·21일 잠정치, 5일 월별 전체 및 HS 품목을 갱신합니다. 지연 공표 시 Actions에서 preliminary를 수동 실행할 수 있습니다. 한쪽 API 실패 시 기존 자료를 보존하고 성공한 방향은 게시한 후 실패를 보고합니다.
 
 ## 장중 시장과 자동 기록
 

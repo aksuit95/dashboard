@@ -1,0 +1,74 @@
+name: Korean customs trade
+
+on:
+  schedule:
+    - cron: '0 7 1,11,21 * *'
+    - cron: '0 7 5 * *'
+  workflow_dispatch:
+    inputs:
+      dataset:
+        type: choice
+        options: [preliminary, monthly]
+        required: true
+        default: preliminary
+
+permissions:
+  contents: write
+
+concurrency:
+  group: korea-trade-production
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MONTHLY: ${{ github.event.schedule == '0 7 5 * *' || inputs.dataset == 'monthly' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect customs data
+        id: collect
+        continue-on-error: true
+        env:
+          CUSTOMS_TRADE_API_KEY: ${{ secrets.CUSTOMS_TRADE_API_KEY }}
+        run: |
+          test -n "$CUSTOMS_TRADE_API_KEY"
+          if [ "$MONTHLY" = true ]; then
+            python scripts/market_indicators/trade.py
+            python scripts/market_indicators/trade_items.py
+            python - <<'PY'
+          import datetime, json, pathlib
+          path = pathlib.Path('public/data/market-indicators-live')
+          previous = (datetime.date.today().replace(day=1) - datetime.timedelta(days=1)).isoformat()[:7]
+          total = json.loads((path / 'korea-trade.json').read_text())
+          items = json.loads((path / 'korea-trade-items.json').read_text())['items']
+          if any(s['points'][-1]['month'] != previous for s in [total, *items]):
+              raise SystemExit('Missing latest month ' + previous)
+          PY
+          else
+            python scripts/market_indicators/trade_preliminary.py
+          fi
+      - name: Publish updated snapshots
+        if: env.MONTHLY != 'true' || steps.collect.outcome == 'success'
+        env:
+          BRANCH: ${{ github.event.repository.default_branch }}
+          OWNER: ${{ github.repository_owner }}
+          OWNER_ID: ${{ github.event.repository.owner.id }}
+        run: |
+          git add -- public/data/market-indicators-live/korea-trade*.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --author="$OWNER <$OWNER_ID+$OWNER@users.noreply.github.com>" -m 'chore(data): update Korean customs trade'
+          git fetch origin "$BRANCH"
+          git rebase "origin/$BRANCH"
+          git push origin "HEAD:$BRANCH"
+      - name: Report missing releases or API failures
+        if: steps.collect.outcome == 'failure'
+        run: exit 1
