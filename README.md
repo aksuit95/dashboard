@@ -26,6 +26,12 @@
 | 기업 분석 | `/valuation`, `/valuation/stocks`, `/financials`, `/value-investing`, `/investment-risk`, `/minervini` | 밸류에이션, 재무건전성, [가치투자 스크리너](docs/value-investing.md), 투자위험, 기술적 분석 |
 | 글로벌·야간 시장 | `/proxy`, `/futures`, `/single-stock`, `/market-hours` | ADR·GDR·야간선물·ETF 프록시와 장 운영시간 |
 
+## 시장 지표 장기 비교와 한국 수출입
+
+`/adr`에서 한국 수출·수입을 코스피·코스닥과 함께 비교합니다. [관세청 · 한국은행 ECOS 901Y118](https://ecos.bok.or.kr/)의 수출입 총괄 통계(천 달러)를 억 달러로 환산합니다. 월말은 그래프에서 집계월을 나타내는 위치이며 발표일과 다릅니다. 일별 값은 생성하지 않습니다. 정규화 시 각 지표의 구간 첫 값을 100으로 두고 무역수지(수출−수입)는 첫 값 대비 증감액을 별도로 표시합니다.
+
+`python scripts/market_indicators/trade.py`로 갱신합니다. 국내 시장 일일 수집 워크플로에서도 실행합니다. 최근 6개 관측월과 이후 기간을 재조회하고, 수출과 수입이 모두 검증된 자료만 `public/data/market-indicators-live/korea-trade.json`에 저장합니다. 수집 실패 시 기존 파일과 수집 시각을 유지합니다.
+
 ## 장중 시장과 자동 기록
 
 **종목 변화 레이더**는 장전과 장중에는 직전 완료 KRX 거래일을 사용합니다. 확인된 KRX 종가와 비교가를 바탕으로 두 영역 이상의 신호가 같은 방향을 지지하면 매수추천 또는 매도추천에 올립니다. 수급·공매도·대차에는 종가 기준일과 같은 날의 자료를 적용합니다. 상반된 신호는 점수에서 차감하고 거래량·거래대금은 방향과 일치할 때 가산합니다. 각 목록은 점수가 높은 순으로 최대 10종목과 핵심 근거를 표시합니다. `GET /api/stock-changes?limit=30`은 기존 변화 감지 순위와 함께 `recommendations.buy`, `recommendations.sell`을 반환합니다.

@@ -87,6 +87,9 @@ jobs:
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
         run: python scripts/market_indicators/collect.py --only adr_kospi adr_kosdaq usdkrw
+      - name: Refresh Korean monthly merchandise trade
+        continue-on-error: true
+        run: python scripts/market_indicators/trade.py
       - name: Collect and validate both indices
         id: sectors
         continue-on-error: true

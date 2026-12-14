@@ -1,11 +1,11 @@
 export type IndicatorPoint = { date: string; value: number };
 export type AlignedIndicatorPoint = { date: string; value: number | null; sourceDate: string | null };
 export type IndicatorRange = "1W" | "1M" | "3M" | "6M" | "1Y" | "3Y" | "5Y";
-export type IndicatorDifferenceUnit = "bp" | "pp" | "억원" | "계약" | "배";
+export type IndicatorDifferenceUnit = "bp" | "pp" | "억원" | "계약" | "배" | "억 달러";
 export type IndicatorDefinition = {
-  id: string; label: string; color: string; unit: "pt" | "%" | "원" | "조원" | "억원" | "계약" | "배";
+  id: string; label: string; color: string; unit: "pt" | "%" | "원" | "조원" | "억원" | "계약" | "배" | "억 달러";
   axis: "left" | "right"; change: ChangeMethod; differenceUnit: IndicatorDifferenceUnit | null;
-  rawGroup: string; calendar: "KRX" | "US" | "FX"; sourceUrl: string;
+  rawGroup: string; calendar: "KRX" | "US" | "FX" | "monthly"; sourceUrl: string;
 };
 export type IndicatorMetadata = {
   status: "ok" | "error" | "not_configured"; source: string; basis: string;
@@ -94,7 +94,7 @@ export function indicatorChange(value: number, base: number, method: ChangeMetho
     return `${delta >= 0 ? "+" : ""}${delta.toFixed(2)}%`;
   }
   const delta = (value - base) * (unit === "bp" ? 100 : 1);
-  const suffix = unit === "pp" || unit === null ? "%p" : unit === "억원" || unit === "계약" ? ` ${unit}` : unit;
+  const suffix = unit === "pp" || unit === null ? "%p" : unit === "억원" || unit === "계약" || unit === "억 달러" ? ` ${unit}` : unit;
   const digits = unit === "bp" || unit === "계약" ? 0 : 2;
   return `${delta >= 0 ? "+" : ""}${delta.toFixed(digits)}${suffix}`;
 }
