@@ -1,7 +1,7 @@
 {
   "feeds": {
     "show": {
-      "updatedAt": "2026-12-14T07:08:06.458Z",
+      "updatedAt": "2026-12-14T17:50:47.567Z",
       "error": null,
       "events": [
         {
@@ -204,7 +204,7 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
-          "forecast": "-0.1%",
+          "forecast": "-0.2%",
           "previous": "0.3%"
         },
         {
@@ -530,12 +530,36 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false
+        },
+        {
+          "id": "smt-usd-core-ppi-mom.20270113T1330",
+          "date": "2027-01-13",
+          "time": "22:30",
+          "country": "US",
+          "category": "매크로",
+          "title": "Producer Price Index ex Food & Energy MoM",
+          "detail": "대상 기간 2026-12",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false
+        },
+        {
+          "id": "smt-usd-ppi-mom.20270113T1330",
+          "date": "2027-01-13",
+          "time": "22:30",
+          "country": "US",
+          "category": "매크로",
+          "title": "Producer Price Index MoM",
+          "detail": "대상 기간 2026-12",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false
         }
       ],
-      "generatedAt": "2026-12-14T07:08:06Z"
+      "generatedAt": "2026-12-14T17:50:48Z"
     },
     "ism": {
-      "updatedAt": "2026-12-14T07:08:06.458Z",
+      "updatedAt": "2026-12-14T17:50:47.567Z",
       "error": null,
       "events": [
         {
@@ -565,11 +589,11 @@
           "previous": "55.8"
         }
       ],
-      "generatedAt": "2026-12-14T07:08:06Z"
+      "generatedAt": "2026-12-14T17:50:48Z"
     },
     "dart": {
       "updatedAt": "2026-12-12T17:50:54.843Z",
-      "error": "코스피 정규장 시총 확인 실패: 2026-12-14 KOSPI 네이버 KRX 종가·상장주식수 확인 부족 (0/936)",
+      "error": "DART 기업 목록 수집 실패: DART 네트워크 연결 실패 (TimeoutError) · 3회 시도",
       "capAsOf": "2026-12-11",
       "companies": [
         {
@@ -793,12 +817,12 @@
       "events": []
     },
     "krRate": {
-      "updatedAt": "2026-12-14T07:08:06.458Z",
+      "updatedAt": "2026-12-14T17:50:47.567Z",
       "error": null,
       "events": []
     },
     "krCpi": {
-      "updatedAt": "2026-12-14T07:08:06.458Z",
+      "updatedAt": "2026-12-14T17:50:47.567Z",
       "error": null,
       "events": [
         {
@@ -816,7 +840,7 @@
       ]
     },
     "krJobs": {
-      "updatedAt": "2026-12-14T07:08:06.458Z",
+      "updatedAt": "2026-12-14T17:50:47.567Z",
       "error": null,
       "events": [
         {
@@ -837,7 +861,7 @@
       ]
     },
     "krIndustry": {
-      "updatedAt": "2026-12-14T07:08:06.458Z",
+      "updatedAt": "2026-12-14T17:50:47.567Z",
       "error": null,
       "events": [
         {
@@ -855,7 +879,7 @@
       ]
     },
     "krGdp": {
-      "updatedAt": "2026-12-14T07:08:06.458Z",
+      "updatedAt": "2026-12-14T17:50:47.567Z",
       "error": null,
       "events": [
         {
@@ -877,7 +901,7 @@
       ]
     },
     "krExports": {
-      "updatedAt": "2026-12-14T07:08:06.458Z",
+      "updatedAt": "2026-12-14T17:50:47.567Z",
       "error": null,
       "events": [
         {
@@ -896,28 +920,14 @@
       ]
     },
     "krConsensus": {
-      "updatedAt": "2026-12-14T07:08:06.458Z",
+      "updatedAt": "2026-12-14T17:50:47.567Z",
       "error": null,
       "events": []
     },
     "usEarnings": {
-      "updatedAt": "2026-12-11T08:37:31.679Z",
-      "error": "The operation was aborted due to timeout",
+      "updatedAt": "2026-12-14T17:50:47.567Z",
+      "error": null,
       "events": [
-        {
-          "id": "us-earnings-cost-2026-12-11",
-          "category": "실적",
-          "country": "US",
-          "title": "코스트코 (COST) 실적 발표",
-          "date": "2026-12-11",
-          "time": null,
-          "tentative": true,
-          "detail": "미국 장 마감 후 예상",
-          "source": "https://www.nasdaq.com/market-activity/earnings?date=2026-12-10",
-          "sourceName": "Nasdaq · Zacks",
-          "forecast": "$4.92",
-          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2026-12-10"
-        },
         {
           "id": "us-earnings-orcl-2026-12-15",
           "category": "실적",
@@ -943,7 +953,7 @@
           "detail": "미국 장 마감 후 예상",
           "source": "https://www.nasdaq.com/market-activity/earnings?date=2026-12-17",
           "sourceName": "Nasdaq · Zacks",
-          "forecast": "$37.95",
+          "forecast": "$38.01",
           "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2026-12-17"
         },
         {
