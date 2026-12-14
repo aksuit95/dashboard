@@ -21,7 +21,6 @@ export type TradeItemsSnapshot = {
 };
 
 export const tradeItemsPath = "/data/market-indicators-live/korea-trade-items.json";
-export const customsTradeSource = "https://www.data.go.kr/data/15101609/openapi.do";
 
 export function parseTradeItems(value: unknown): TradeItemsSnapshot {
   const snapshot = value as TradeItemsSnapshot;

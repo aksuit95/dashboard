@@ -1,6 +1,16 @@
 import type { IndicatorData, IndicatorDefinition } from "./indicator-chart";
 
 export type TradeMonth = { month: string; exports: number; imports: number };
+export const customsTradeSource = "https://www.data.go.kr/data/15101609/openapi.do";
+const tradeSources = new Map([
+  ["관세청 품목별 수출입실적 · 전체 총계", { label: "관세청 API", url: customsTradeSource }],
+  ["관세청 · 한국은행 ECOS 901Y118", { label: "관세청 · ECOS", url: "https://ecos.bok.or.kr/" }],
+]);
+
+export function tradeSourceDetails(source: string | undefined) {
+  return source ? tradeSources.get(source) : undefined;
+}
+
 export const tradeIndicators: IndicatorDefinition[] = [
   { id: "exports", label: "한국 수출", color: "#fbb073" },
   { id: "imports", label: "한국 수입", color: "#e998fa" },
@@ -10,11 +20,11 @@ export const tradeIndicators: IndicatorDefinition[] = [
   rawGroup: item.id === "balance" ? "balance" : "trade",
   change: item.id === "balance" ? "absolute" : "return",
   differenceUnit: item.id === "balance" ? "억 달러" : null,
-  sourceUrl: "https://ecos.bok.or.kr/",
+  sourceUrl: customsTradeSource,
 }));
 
 export function tradeSeries(snapshot: { points: TradeMonth[]; fetchedAt: string; source: string; unit: string }): Record<string, IndicatorData> {
-  if (snapshot.unit !== "USD" || snapshot.source !== "관세청 · 한국은행 ECOS 901Y118" || !snapshot.points.length
+  if (snapshot.unit !== "USD" || !tradeSourceDetails(snapshot.source) || !snapshot.points.length
     || !Number.isFinite(Date.parse(snapshot.fetchedAt))) throw new Error("수출입 자료 확인 필요");
   let previous = 0;
   const rows = snapshot.points.map(row => {

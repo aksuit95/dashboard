@@ -2,7 +2,7 @@
 
 import { ColorType, createChart, CrosshairMode, LineStyle, type Time } from "lightweight-charts";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { tradeIndicators, tradeSeries } from "@/lib/market/korea-trade";
+import { tradeIndicators, tradeSeries, tradeSourceDetails } from "@/lib/market/korea-trade";
 import config from "@/config/market-indicators.json";
 import { krxCloseTime, KR_HOLIDAYS, US_HOLIDAYS } from "@/config/market-calendar";
 import { alignIndicator, calendarDates, downsampleAligned, indicatorChange, selectIndicatorRange, validateIndicatorPoints, type AlignedIndicatorPoint, type IndicatorData, type IndicatorDefinition, type IndicatorMetadata, type IndicatorRange, type SupplementalIndicator } from "@/lib/market/indicator-chart";
@@ -209,7 +209,7 @@ export function MarketIndicatorChart({ expectedKrxDate, liquidity }: { expectedK
             {active ? "✓ " : "+ "}{item.label.replace("한국 ", "")}
           </button>;
         })}
-        <span className="text-xs text-zinc-400 sm:ml-auto">관세청 · ECOS · {tradeError ? "수출입 자료 로드 실패" : latestMonth ? `${latestMonth} 기준` : "조회 중"}</span>
+        <span className="text-xs text-zinc-400 sm:ml-auto">{tradeSourceDetails(tradeData.exports?.meta.source)?.label ?? "관세청 API"} · {tradeError ? "수출입 자료 로드 실패" : latestMonth ? `${latestMonth} 기준` : "조회 중"}</span>
       </div>
       <details open className="mt-3 border-t border-white/10 pt-3">
         <summary className="cursor-pointer text-sm font-medium text-zinc-200">시장 지표 선택 <span className="ml-1 text-xs text-sky-300">{selectedItems.filter(item => item.group !== "trade").length}개 선택</span></summary>
@@ -270,7 +270,7 @@ export function MarketIndicatorChart({ expectedKrxDate, liquidity }: { expectedK
     <div className="mt-4 space-y-1 text-xs leading-5 text-zinc-400">{selectedItems.map(item => {
       const entry = data[item.id]; if (!entry) return null;
       const stale = staleKrxClose(item, entry, expectedKrxDate);
-      return <p key={item.id}><span style={{color:item.color}}>●</span> {item.label} · <a href={item.sourceUrl} target="_blank" rel="noreferrer" className="underline underline-offset-2">{entry.meta.source}</a> · {entry.meta.basis}{entry.meta.asOf ? ` · ${item.group === "trade" ? "집계월" : "기준일"} ${entry.meta.asOf}` : ""}{entry.meta.coverageStart ? ` · 이력 ${entry.meta.coverageStart}부터` : ""}{entry.meta.fetchedAt ? ` · 수집 ${formatTime(entry.meta.fetchedAt)}` : ""}{entry.meta.status === "not_configured" ? " · 출처 미설정" : ""}{entry.error ? ` · 갱신 실패: ${entry.error}` : ""}{stale ? ` · 최신 거래일 ${expectedKrxDate} 미반영` : ""}</p>;
+      return <p key={item.id}><span style={{color:item.color}}>●</span> {item.label} · <a href={tradeSourceDetails(entry.meta.source)?.url ?? item.sourceUrl} target="_blank" rel="noreferrer" className="underline underline-offset-2">{entry.meta.source}</a> · {entry.meta.basis}{entry.meta.asOf ? ` · ${item.group === "trade" ? "집계월" : "기준일"} ${entry.meta.asOf}` : ""}{entry.meta.coverageStart ? ` · 이력 ${entry.meta.coverageStart}부터` : ""}{entry.meta.fetchedAt ? ` · 수집 ${formatTime(entry.meta.fetchedAt)}` : ""}{entry.meta.status === "not_configured" ? " · 출처 미설정" : ""}{entry.error ? ` · 갱신 실패: ${entry.error}` : ""}{stale ? ` · 최신 거래일 ${expectedKrxDate} 미반영` : ""}</p>;
     })}</div>
     {selectedItems.some(item => item.rawGroup === "rate") && <p className="mt-2 text-xs leading-5 text-zinc-500">미국 재무부는 2021-12-06부터 국채 파 수익률 곡선 산출 방식을 변경했습니다.</p>}
     <p className="mt-3 text-xs leading-5 text-zinc-500">기간 시작은 지표별 구간 첫 유효 관측일입니다. 새로 추가한 자금·펀드·파생 지표는 실제 관측일에만 표시합니다. 지수·ADR·금리·환율의 주말과 확인된 휴장일에는 원본 날짜를 함께 표시합니다. ADR 이력은 현재 구성종목으로 과거를 재구성합니다. 미국 지표와 원/달러는 각 원본의 기준 시각을 따릅니다.</p>

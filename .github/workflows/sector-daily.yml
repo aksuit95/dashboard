@@ -89,7 +89,15 @@ jobs:
         run: python scripts/market_indicators/collect.py --only adr_kospi adr_kosdaq usdkrw
       - name: Refresh Korean monthly merchandise trade
         continue-on-error: true
-        run: python scripts/market_indicators/trade.py
+        shell: bash
+        env:
+          CUSTOMS_TRADE_API_KEY: ${{ secrets.CUSTOMS_TRADE_API_KEY }}
+        run: |
+          if [ -z "$CUSTOMS_TRADE_API_KEY" ]; then
+            echo "CUSTOMS_TRADE_API_KEY is not configured"
+            exit 0
+          fi
+          python scripts/market_indicators/trade.py
       - name: Refresh Korean monthly trade by HS code
         continue-on-error: true
         shell: bash

@@ -3,9 +3,9 @@
 import { ColorType, createChart, type Time } from "lightweight-charts";
 import { useEffect, useMemo, useRef, useState } from "react";
 import items from "@/config/korea-trade-items.json";
-import { tradeSeries } from "@/lib/market/korea-trade";
+import { customsTradeSource, tradeSeries, tradeSourceDetails } from "@/lib/market/korea-trade";
 import {
-  customsTradeSource, parseTradeItems, tradeBalance, tradeGrowth, tradeItemsPath, tradeMonths,
+  parseTradeItems, tradeBalance, tradeGrowth, tradeItemsPath, tradeMonths,
   type TradeItemsSnapshot, type TradeObservation, type TradeTotalsSnapshot,
 } from "@/lib/market/korea-trade-items";
 
@@ -195,8 +195,8 @@ export function KoreaTradeBoard() {
           </p>
         )}
         <p className="mt-4 text-xs leading-5 text-zinc-400">
-          출처 <a href={isTotal ? "https://ecos.bok.or.kr/" : customsTradeSource} target="_blank" rel="noreferrer" className="underline underline-offset-2">
-            {isTotal ? "관세청 · 한국은행 ECOS 901Y118" : "관세청 품목별 수출입실적"}
+          출처 <a href={tradeSourceDetails(snapshot?.source)?.url ?? customsTradeSource} target="_blank" rel="noreferrer" className="underline underline-offset-2">
+            {snapshot?.source ?? "관세청 품목별 수출입실적"}
           </a>
           {" · "}수출 FOB · 수입 CIF{!isTotal && " · 메모리 집적회로는 전자집적회로에 포함"}
         </p>

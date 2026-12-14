@@ -91,13 +91,15 @@ def parse_response(payload, code, periods):
     return result
 
 
-def fetch(code, periods, key):
-    query = urlencode(dict(serviceKey=unquote(key), hsSgn=code, strtYymm=periods[0], endYymm=periods[-1]))
+def request_trade(periods, key, code=None):
+    params = dict(serviceKey=unquote(key), strtYymm=periods[0], endYymm=periods[-1])
+    if code is not None:
+        params['hsSgn'] = code
+    query = urlencode(params)
     for attempt in range(3):
         try:
             with urlopen(f'{API}?{query}', timeout=30) as response:
-                payload = response.read()
-            break
+                return response.read()
         except HTTPError as error:
             if attempt == 2 or (error.code < 500 and error.code != 429):
                 raise ValueError(f'관세청 API HTTP {error.code}') from None
@@ -105,12 +107,25 @@ def fetch(code, periods, key):
             if attempt == 2:
                 raise ValueError('관세청 API에 연결할 수 없습니다') from None
         time.sleep(3 * (attempt + 1))
-    return parse_response(payload, code, periods)
 
 
-def past_months(today):
+def fetch(code, periods, key):
+    return parse_response(request_trade(periods, key, code), code, periods)
+
+
+def past_months(today, count=HISTORY_MONTHS):
     current = today.year * 12 + today.month - 1
-    return [f'{number // 12:04}{number % 12 + 1:02}' for number in range(current - HISTORY_MONTHS, current)]
+    return [f'{number // 12:04}{number % 12 + 1:02}' for number in range(current - count, current)]
+
+
+def publish_json(target, snapshot):
+    with tempfile.NamedTemporaryFile('w', dir=target.parent, encoding='utf-8', delete=False) as stream:
+        temp = Path(stream.name)
+    try:
+        temp.write_text(json.dumps(snapshot, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+        temp.replace(target)
+    finally:
+        temp.unlink(missing_ok=True)
 
 
 def collect(today, key):
@@ -141,13 +156,7 @@ def collect(today, key):
         print('품목별 수출입 자료 변경 없음')
         return
     snapshot = dict(source=SOURCE, unit='USD', fetchedAt=dt.datetime.now(dt.timezone.utc).isoformat(), items=items)
-    with tempfile.NamedTemporaryFile('w', dir=DEST.parent, encoding='utf-8', delete=False) as stream:
-        temp = Path(stream.name)
-    try:
-        temp.write_text(json.dumps(snapshot, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
-        temp.replace(DEST)
-    finally:
-        temp.unlink(missing_ok=True)
+    publish_json(DEST, snapshot)
     print(f'관세청 월별 수출입 저장 · {len(items)}개 HS 코드')
 
 

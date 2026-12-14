@@ -1,6 +1,6 @@
 import { expect, it } from "vitest";
 import { indicatorChange, selectIndicatorRange } from "./indicator-chart";
-import { tradeSeries } from "./korea-trade";
+import { customsTradeSource, tradeSeries, tradeSourceDetails } from "./korea-trade";
 
 const sample = {
   source: "관세청 · 한국은행 ECOS 901Y118", unit: "USD", fetchedAt: "2024-04-10T00:00:00Z",
@@ -17,6 +17,12 @@ it("keeps the statistical month separate from retrieval and places only month-en
   expect(data.imports.points[0].value).toBe(2.1);
   expect(selectIndicatorRange(data.exports.points, "1W", "2024-04-10")).toEqual([]);
   expect(selectIndicatorRange(data.exports.points, "1M", "2024-03-10")).toEqual([data.exports.points[0]]);
+});
+
+it("labels the API-backed series with the Customs Service source", () => {
+  const source = "관세청 품목별 수출입실적 · 전체 총계";
+  expect(tradeSeries({ ...sample, source }).exports.meta.source).toBe(source);
+  expect(tradeSourceDetails(source)?.url).toBe(customsTradeSource);
 });
 
 it("preserves deficits and measures balance changes in hundred million USD", () => {
