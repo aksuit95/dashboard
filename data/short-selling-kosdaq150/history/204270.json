@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "d74afac7becf60e48f89",
-  "as_of": "2026-12-14",
-  "collected_at": "2026-12-14T20:32:06.782780+09:00",
+  "dataset_id": "cf19d969916fef52d624",
+  "as_of": "2026-12-15",
+  "collected_at": "2026-12-15T17:23:03.712979+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-14",
+  "period_start": "2025-12-15",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kosdaq150",
   "membership_basis": "point_in_time",
@@ -22,28 +22,6 @@
   },
   "code": "204270",
   "rows": [
-    {
-      "close": null,
-      "market_cap": null,
-      "listed_shares": null,
-      "volume": null,
-      "trading_value": null,
-      "short_volume": null,
-      "short_value": null,
-      "short_volume_ratio_pct": null,
-      "short_value_ratio_pct": null,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
-      "lending_quantity": null,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-14",
-      "session_status": "no_observation",
-      "balance_status": "unavailable",
-      "lending_status": "unavailable",
-      "lending_published_at": null
-    },
     {
       "close": 21600,
       "market_cap": 1249526865600,
@@ -9289,10 +9267,34 @@
       "lending_status": "reported",
       "name": "제이앤티씨",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.022762919936373076,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-12-14T19:00:27+09:00",
-      "lending_collected_at": "2026-12-14T23:36:26.416632+09:00"
+      "lending_collected_at": "2026-12-14T23:36:26.416632+09:00",
+      "lending_change_shares_pct": 0.022762919936373076
+    },
+    {
+      "close": 20100,
+      "market_cap": 1162754166600,
+      "listed_shares": 57848466,
+      "volume": 636076,
+      "trading_value": 12649263740,
+      "short_volume": 19817,
+      "short_value": 393587740,
+      "short_volume_ratio_pct": 3.1155082097107893,
+      "short_value_ratio_pct": 3.11154663299004,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": 1.1066398390342016,
+      "date": "2026-12-15",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "제이앤티씨",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }
