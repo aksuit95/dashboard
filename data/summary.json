@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "0c9642a676cd29b103b1",
-  "as_of": "2026-12-14",
-  "collected_at": "2026-12-14T20:22:19.609158+09:00",
+  "dataset_id": "a38404218caa5a8dd543",
+  "as_of": "2026-12-15",
+  "collected_at": "2026-12-15T17:30:25.132853+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-14",
+  "period_start": "2025-12-15",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kospi200",
   "membership_basis": "point_in_time",
@@ -21,148 +21,148 @@
     "ratio": "percent_0_100"
   },
   "market": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "session_status": "trading",
-    "index_close": 785.42,
-    "short_value": 604668744600,
-    "trading_value": 15504319670594,
-    "short_volume": 6138676,
-    "volume": 115091136,
-    "short_value_ratio_pct": 3.900001789480866,
-    "short_volume_ratio_pct": 5.333752201385865,
+    "index_close": 765.87,
+    "short_value": 956718497623,
+    "trading_value": 19044281899587,
+    "short_volume": 10308887,
+    "volume": 155809620,
+    "short_value_ratio_pct": 5.023652257761148,
+    "short_volume_ratio_pct": 6.616335371333297,
     "expected_count": 200,
     "observed_count": 200,
     "coverage": "complete"
   },
-  "short_value_change_1d_pct": -50.39215283718026,
-  "short_value_mean_20": 956723512925.6,
-  "short_value_vs_mean_20_pct": -36.79796342090922,
-  "short_ratio_change_1d_pp": -2.8675229680528247,
-  "short_ratio_mean_20": 4.655167200536717,
-  "short_ratio_vs_mean_20_pp": -0.7551654110558506,
+  "short_value_change_1d_pct": 58.22192004580751,
+  "short_value_mean_20": 933637838865.15,
+  "short_value_vs_mean_20_pct": 2.47212117986831,
+  "short_ratio_change_1d_pp": 1.1236504682802817,
+  "short_ratio_mean_20": 4.574888172776246,
+  "short_ratio_vs_mean_20_pp": 0.4487640849849015,
   "rankings": {
     "short_ratio": [
       {
-        "code": "007310",
-        "name": "오뚜기",
-        "value": 33.42718294163377,
-        "as_of": "2026-12-14"
+        "code": "443060",
+        "name": "HD현대마린솔루션",
+        "value": 41.548588035250745,
+        "as_of": "2026-12-15"
       },
       {
         "code": "185750",
         "name": "종근당",
-        "value": 30.3866740728181,
-        "as_of": "2026-12-14"
+        "value": 38.20688597946331,
+        "as_of": "2026-12-15"
+      },
+      {
+        "code": "007310",
+        "name": "오뚜기",
+        "value": 34.53780383009389,
+        "as_of": "2026-12-15"
       },
       {
         "code": "002380",
         "name": "KCC",
-        "value": 29.842827899856683,
-        "as_of": "2026-12-14"
-      },
-      {
-        "code": "000880",
-        "name": "한화",
-        "value": 25.70379967634618,
-        "as_of": "2026-12-14"
-      },
-      {
-        "code": "443060",
-        "name": "HD현대마린솔루션",
-        "value": 25.647469501117275,
-        "as_of": "2026-12-14"
-      },
-      {
-        "code": "017800",
-        "name": "현대엘리베이터",
-        "value": 25.08886902704471,
-        "as_of": "2026-12-14"
-      },
-      {
-        "code": "055550",
-        "name": "신한지주",
-        "value": 24.419006254503326,
-        "as_of": "2026-12-14"
+        "value": 30.344780841391316,
+        "as_of": "2026-12-15"
       },
       {
         "code": "005850",
         "name": "에스엘",
-        "value": 23.564604723427447,
-        "as_of": "2026-12-14"
+        "value": 27.946299877156257,
+        "as_of": "2026-12-15"
       },
       {
-        "code": "005940",
-        "name": "NH투자증권",
-        "value": 22.962548268536274,
-        "as_of": "2026-12-14"
+        "code": "271560",
+        "name": "오리온",
+        "value": 26.542104617070027,
+        "as_of": "2026-12-15"
       },
       {
-        "code": "373220",
-        "name": "LG에너지솔루션",
-        "value": 22.315403165801385,
-        "as_of": "2026-12-14"
-      }
-    ],
-    "surge": [
-      {
-        "code": "007310",
-        "name": "오뚜기",
-        "value": 222.10482832774574,
-        "as_of": "2026-12-14"
+        "code": "000080",
+        "name": "하이트진로",
+        "value": 24.283964725562154,
+        "as_of": "2026-12-15"
       },
       {
-        "code": "005490",
-        "name": "POSCO홀딩스",
-        "value": 186.74846065229946,
-        "as_of": "2026-12-14"
+        "code": "450080",
+        "name": "에코프로머티",
+        "value": 24.032994959543203,
+        "as_of": "2026-12-15"
+      },
+      {
+        "code": "161390",
+        "name": "한국타이어앤테크놀로지",
+        "value": 23.103306335125716,
+        "as_of": "2026-12-15"
       },
       {
         "code": "017800",
         "name": "현대엘리베이터",
-        "value": 184.074030492401,
-        "as_of": "2026-12-14"
+        "value": 22.39374723602679,
+        "as_of": "2026-12-15"
+      }
+    ],
+    "surge": [
+      {
+        "code": "036460",
+        "name": "한국가스공사",
+        "value": 341.94235467942684,
+        "as_of": "2026-12-15"
       },
       {
-        "code": "055550",
-        "name": "신한지주",
-        "value": 171.47324569902048,
-        "as_of": "2026-12-14"
-      },
-      {
-        "code": "034230",
-        "name": "파라다이스",
-        "value": 169.64175270197404,
-        "as_of": "2026-12-14"
+        "code": "016360",
+        "name": "삼성증권",
+        "value": 288.12420138784336,
+        "as_of": "2026-12-15"
       },
       {
         "code": "047050",
         "name": "포스코인터내셔널",
-        "value": 157.56870352114197,
-        "as_of": "2026-12-14"
+        "value": 240.41518172528083,
+        "as_of": "2026-12-15"
       },
       {
-        "code": "002380",
-        "name": "KCC",
-        "value": 150.7052187579207,
-        "as_of": "2026-12-14"
+        "code": "006110",
+        "name": "삼아알미늄",
+        "value": 211.4684537542397,
+        "as_of": "2026-12-15"
       },
       {
         "code": "138930",
         "name": "BNK금융지주",
-        "value": 120.8474362547959,
-        "as_of": "2026-12-14"
+        "value": 208.99602325712323,
+        "as_of": "2026-12-15"
       },
       {
-        "code": "000150",
-        "name": "두산",
-        "value": 119.27956142902079,
-        "as_of": "2026-12-14"
+        "code": "007310",
+        "name": "오뚜기",
+        "value": 196.71253541448704,
+        "as_of": "2026-12-15"
       },
       {
-        "code": "009540",
-        "name": "HD한국조선해양",
-        "value": 115.8501166214323,
-        "as_of": "2026-12-14"
+        "code": "069620",
+        "name": "대웅제약",
+        "value": 174.4884608876397,
+        "as_of": "2026-12-15"
+      },
+      {
+        "code": "006260",
+        "name": "LS",
+        "value": 158.9880432544997,
+        "as_of": "2026-12-15"
+      },
+      {
+        "code": "088350",
+        "name": "한화생명",
+        "value": 139.6651345012627,
+        "as_of": "2026-12-15"
+      },
+      {
+        "code": "002380",
+        "name": "KCC",
+        "value": 139.2822980564257,
+        "as_of": "2026-12-15"
       }
     ],
     "balance_ratio": [

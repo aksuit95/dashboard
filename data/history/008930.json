@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "0c9642a676cd29b103b1",
-  "as_of": "2026-12-14",
-  "collected_at": "2026-12-14T20:22:19.609158+09:00",
+  "dataset_id": "a38404218caa5a8dd543",
+  "as_of": "2026-12-15",
+  "collected_at": "2026-12-15T17:30:25.132853+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -11,7 +11,7 @@
     "adjusted": false
   },
   "is_sample": false,
-  "period_start": "2025-12-14",
+  "period_start": "2025-12-15",
   "flow_scope": "KRX short-selling statistics; ratios use denominators from the same source response; venue scope not independently verified",
   "universe": "kospi200",
   "membership_basis": "point_in_time",
@@ -22,28 +22,6 @@
   },
   "code": "008930",
   "rows": [
-    {
-      "close": null,
-      "market_cap": null,
-      "listed_shares": null,
-      "volume": null,
-      "trading_value": null,
-      "short_volume": null,
-      "short_value": null,
-      "short_volume_ratio_pct": null,
-      "short_value_ratio_pct": null,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
-      "lending_quantity": null,
-      "lending_change": null,
-      "return_pct": null,
-      "date": "2025-12-14",
-      "session_status": "no_observation",
-      "balance_status": "unavailable",
-      "lending_status": "unavailable",
-      "lending_published_at": null
-    },
     {
       "close": 37850,
       "market_cap": 2588620167500,
@@ -9289,10 +9267,34 @@
       "lending_status": "reported",
       "name": "한미사이언스",
       "lending_published_at": null,
-      "lending_change_shares_pct": -0.07962673091478208,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-12-14T19:00:32+09:00",
-      "lending_collected_at": "2026-12-14T23:33:20.864012+09:00"
+      "lending_collected_at": "2026-12-14T23:33:20.864012+09:00",
+      "lending_change_shares_pct": -0.07962673091478208
+    },
+    {
+      "close": 57100,
+      "market_cap": null,
+      "listed_shares": 67943264,
+      "volume": 109923,
+      "trading_value": 6222030700,
+      "short_volume": 1948,
+      "short_value": 110227700,
+      "short_volume_ratio_pct": 1.772149595626029,
+      "short_value_ratio_pct": 1.7715711367351499,
+      "balance_quantity": null,
+      "balance_value": null,
+      "balance_ratio_pct": null,
+      "lending_quantity": null,
+      "lending_change": null,
+      "return_pct": -0.6956521739130466,
+      "date": "2026-12-15",
+      "session_status": "trading",
+      "balance_status": "publication_pending",
+      "lending_status": "unavailable",
+      "name": "한미사이언스",
+      "lending_published_at": null,
+      "lending_change_shares_pct": null
     }
   ]
 }
