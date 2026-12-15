@@ -1,10 +1,14 @@
 import fs from "node:fs";
 import { minerviniUniverseIds } from "@/config/minervini";
-import { collectValueBoard, refreshValueBoardPrices, refreshValueBoardRates, refreshValueBoardsFromMarketCaps } from "@/lib/value-investing/board";
+import { syncValueMembership, collectValueBoard, refreshValueBoardPrices, refreshValueBoardRates, refreshValueBoardsFromMarketCaps } from "@/lib/value-investing/board";
 import { collectValuePublication } from "@/lib/value-investing/source";
 
 for (const file of [".env.local", ".env"]) if (fs.existsSync(file)) process.loadEnvFile(file);
 async function main() {
+  if (process.argv.includes("--sync-membership")) {
+    await syncValueMembership();
+    return;
+  }
   if (process.argv.includes("--rates-only")) {
     await refreshValueBoardRates();
     return;

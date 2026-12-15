@@ -9,7 +9,7 @@ import { valueUniverse, type ValueUniverse } from "@/config/value-investing";
 import { minerviniUniverseIds, minerviniUniverses } from "@/config/minervini";
 import { needsOperatingReceiptOriginal, normalizeApiReport, normalizeArchivedReport } from "./dart-api";
 import { collectPeerUniverse } from "./dart-peers";
-import { collectIndexCompanies } from "./index-board";
+import { collectIndexCompanies, indexMembers } from "./index-board";
 import { collectCompanies, createValueMarketCollector } from "./market";
 import { shiftUp, type ValueBoard, type ValuePublication, type ValueReport } from "./model";
 import { loadPeerOriginal, readSavedPeerOriginal } from "./peer-original";
@@ -159,19 +159,47 @@ export async function refreshValueBoardsFromMarketCaps(now = new Date()) {
   }
 }
 
-export async function collectValueBoard(now = new Date(), onProgress: (message: string) => void = () => {}, index?: ValueUniverse, cachedDart = false) {
+export async function syncValueMembership(now = new Date()) {
+  const date = valueMarketDate(now);
+  const failures: string[] = [];
+  for (const index of minerviniUniverseIds) {
+    try {
+      const previous = await readValueBoard(index);
+      if (!previous || previous.marketDate !== date) throw new Error(date + " 정규장 가격 갱신 대기");
+      const members = await indexMembers(date, index);
+      if (members.membership.date !== date) throw new Error(date + " 구성종목 확인 대기");
+      if (members.codes.size === previous.stocks.length && previous.stocks.every(({ company }) => members.codes.has(company.code))) {
+        if (previous.membership?.date !== date) {
+          await saveValueBoard(index, { ...previous, membership: members.membership, publishedAt: new Date().toISOString() }, previous);
+        }
+        console.log(index, date, "구성 동일", members.codes.size);
+        continue;
+      }
+      await collectValueBoard(now, console.log, index, false, members);
+    } catch (error) {
+      failures.push(index + " " + (error as Error).message);
+    }
+  }
+  if (failures.length) throw new Error(failures.join(" · "));
+}
+
+export async function collectValueBoard(now = new Date(), onProgress: (message: string) => void = () => {}, index?: ValueUniverse, cachedDart = false,
+  rebalance?: Awaited<ReturnType<typeof indexMembers>>) {
   const dartKey = process.env.DART_API_KEY?.trim();
   if (!dartKey) throw new Error("DART_API_KEY 설정이 필요합니다.");
   const previous = await readValueBoard(index);
   const oldStocks = new Map(previous?.stocks.map(item => [item.company.code, item.data]));
   const marketDate = valueMarketDate(now);
-  const indexData = index ? await collectIndexCompanies(marketDate, index) : null;
+  const indexData = index ? await collectIndexCompanies(marketDate, index, rebalance) : null;
   if (indexData) onProgress(`${indexData.membership.date} KRX ${minerviniUniverses[indexData.membership.universe].name} 구성 ${indexData.companies.length}종목 대조 완료`);
   const companies = indexData?.companies ?? await collectCompanies(marketDate, previous);
   if (!companies.length) throw new Error("KRX 보통주 비교 목록을 확인할 수 없습니다.");
+  const caps = rebalance ? await readMarketCaps() : null;
+  if (rebalance && (caps?.asOf !== marketDate || caps.priceTime !== "15:30 KST")) throw new Error("정규장 시총 기준일 불일치");
+  const targets = companies.filter(company => !rebalance || !oldStocks.has(company.code));
   const [collectPrices, peers, audited, rate, previousResearch, officialArchive] = await Promise.all([
-    createValueMarketCollector(marketDate, companies),
-    collectPeerUniverse(now, onProgress, indexData?.companies.filter(company => !company.valuationExcluded).map(company => company.code), cachedDart),
+    createValueMarketCollector(marketDate, targets),
+    collectPeerUniverse(now, onProgress, indexData ? targets.filter(company => !company.valuationExcluded).map(company => company.code) : undefined, cachedDart),
     index ? readValuePublication().catch(() => null) : collectValuePublication(now, onProgress).catch(async (error: unknown) => {
       onProgress(error instanceof Error ? "시프트업 원문 갱신 · " + error.message : "시프트업 원문 갱신 실패");
       return readValuePublication();
@@ -185,6 +213,8 @@ export async function collectValueBoard(now = new Date(), onProgress: (message: 
   const stocks: ValueBoard["stocks"] = [];
   for (let i = 0; i < companies.length; i += 6) {
     stocks.push(...await Promise.all(companies.slice(i, i + 6).map(async company => {
+      const retained = oldStocks.get(company.code);
+      if (rebalance && retained) return { company, data: retained };
       const existing = oldStocks.get(company.code) ?? researchStocks.get(company.code) ?? null;
       const source = peers.get(company.code);
       const warnings = cachedDart ? [] : [...(source?.errors ?? [])];
@@ -248,7 +278,18 @@ export async function collectValueBoard(now = new Date(), onProgress: (message: 
         }
       }
       if (!reports.length && !company.valuationExcluded) warnings.push("비교할 DART 재무제표를 확인하지 못했습니다.");
-      const { market, periodQuotes } = await collectPrices(company, reports, existing ?? (company.code === shiftUp.code ? audited : null));
+      const prices = await collectPrices(company, reports, existing ?? (company.code === shiftUp.code ? audited : null));
+      const { periodQuotes } = prices;
+      let market = prices.market;
+      if (caps) {
+        const close = caps.closes[company.code], marketCap = caps.values[company.code];
+        if (!close || !marketCap || caps.securities?.[company.code]?.market !== company.market ||
+            (market && market.close !== close)) throw new Error(company.name + " 편입 종가 대조 실패");
+        market = { date: marketDate, exchange: "KRX", priceTime: "15:30 KST", source: caps.source,
+          close, marketCap, shares: marketCap / close, fetchedAt: caps.fetchedAt };
+        if (!verifiedQuote(market)) throw new Error(company.name + " 편입 시총 검증 실패");
+        if (!company.valuationExcluded && !reports.length) throw new Error(company.name + " 편입 재무자료 미확인");
+      }
       if (!market) warnings.push(missingClose);
       const data: ValuePublication = { version: 1, code: company.code, publishedAt: new Date().toISOString(),
         reports: reports.sort((a, b) => a.end.localeCompare(b.end) || a.scope.localeCompare(b.scope)),

@@ -14,7 +14,20 @@ import type { ValueBoard, ValueCompany } from "./model";
 
 type Membership = NonNullable<ValueBoard["membership"]>;
 
-async function indexMembers(asOf: string, universe: ValueUniverse): Promise<{ codes: Set<string>; membership: Membership }> {
+export async function indexMembers(asOf: string, universe: ValueUniverse): Promise<{ codes: Set<string>; membership: Membership }> {
+  // The short-selling publication stores the KRX constituents for each trading day.
+  const file = universe === "kospi200" ? "data/constituents.json" : "data/short-selling-kosdaq150/constituents.json";
+  try {
+    const archive = JSON.parse(await fs.readFile(file, "utf8"));
+    if (archive.universe === universe && archive.as_of === asOf && archive.is_sample === false &&
+        archive.membership_basis === "point_in_time" && archive.price_basis?.exchange === "KRX") {
+      const day = archive.rows.at(-1);
+      if (day?.date === asOf) {
+        const codes = parseMemberCodes({ output: day.codes.map((code: string) => ({ ISU_SRT_CD: code })) }, universe);
+        return { codes, membership: { universe, date: asOf, source: "KRX" } };
+      }
+    }
+  } catch { /* Verify directly with KRX when the archive is missing or invalid. */ }
   const { indIdx, indIdx2 } = indexParams[universe];
   try {
     const data = await krxClient.query("MDCSTAT00601", { indIdx, indIdx2, trdDd: asOf.replaceAll("-", "") });
@@ -62,8 +75,8 @@ async function companySectors(asOf: string, universe: ValueUniverse) {
   } catch { return new Map<string, { code: string; sector: string; industry: string }>(); }
 }
 
-export async function collectIndexCompanies(asOf: string, universe: ValueUniverse) {
-  const { codes, membership } = await indexMembers(asOf, universe);
+export async function collectIndexCompanies(asOf: string, universe: ValueUniverse, members?: Awaited<ReturnType<typeof indexMembers>>) {
+  const { codes, membership } = members ?? await indexMembers(asOf, universe);
   const [securities, sectors, financials] = await Promise.all([
     indexSecurities(asOf, codes, minerviniUniverses[universe].market), companySectors(asOf, universe),
     readFinancialPublication(financialPath(universe)).catch(() => null),

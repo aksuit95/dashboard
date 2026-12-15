@@ -58,6 +58,8 @@ jobs:
             market_caps: isStale('data/valuation/market-caps.json'),
             value_investing: ['board', 'kospi200', 'kosdaq150'].some(name =>
               isStale(`data/value-investing/${name}.json`, 'marketDate')),
+            membership: ['kospi200', 'kosdaq150'].some(name =>
+              read('data/value-investing/' + name + '.json').membership?.date !== date),
             stock_returns: isStale('data/stock-returns/board.json'),
             adr,
             adr_output: adr || ['adr_kospi', 'adr_kosdaq'].some(name => {
@@ -183,6 +185,16 @@ jobs:
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
         run: npx tsx jobs/index-bars-export.ts
+      - name: Sync value screens with KRX index constituents
+        id: membership
+        if: steps.recovery.outputs.membership != 'false' || steps.value-investing.outcome == 'success'
+        continue-on-error: true
+        env:
+          KRX_ID: ${{ secrets.KRX_ID }}
+          KRX_PW: ${{ secrets.KRX_PW }}
+          KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+        run: npm run value-investing:export -- --sync-membership
       - name: Commit daily snapshots and trigger Vercel Git deployment
         if: steps.recovery.outputs.publish != 'false'
         shell: bash
@@ -238,5 +250,5 @@ jobs:
           git rebase "origin/$BRANCH"
           git push origin "HEAD:$BRANCH"
       - name: Report collection failures after publishing available results
-        if: steps.sectors.outcome == 'failure' || steps.sector-caps.outcome == 'failure' || steps.sector-index.outcome == 'failure' || steps.index-bars.outcome == 'failure' || steps.annual-estimates.outcome == 'failure' || steps.minervini.outcome == 'failure' || steps.proxy-close.outcome == 'failure' || steps.market-caps.outcome == 'failure' || steps.value-investing.outcome == 'failure' || steps.investment-risk.outcome == 'failure' || steps.stock-returns.outcome == 'failure' || steps.adr.outcome == 'failure' || steps.market-indicators.outcome == 'failure' || steps.cash-index.outcome == 'failure'
+        if: steps.membership.outcome == 'failure' || steps.sectors.outcome == 'failure' || steps.sector-caps.outcome == 'failure' || steps.sector-index.outcome == 'failure' || steps.index-bars.outcome == 'failure' || steps.annual-estimates.outcome == 'failure' || steps.minervini.outcome == 'failure' || steps.proxy-close.outcome == 'failure' || steps.market-caps.outcome == 'failure' || steps.value-investing.outcome == 'failure' || steps.investment-risk.outcome == 'failure' || steps.stock-returns.outcome == 'failure' || steps.adr.outcome == 'failure' || steps.market-indicators.outcome == 'failure' || steps.cash-index.outcome == 'failure'
         run: exit 1
