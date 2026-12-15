@@ -14,8 +14,8 @@ async function main() {
   let history: AnnualHistory = {schemaVersion: 1, source: 'Naver Finance annual consensus', priceBasis: 'KRX_REGULAR_CLOSE', records: {}};
   try { history = JSON.parse(await fs.readFile(output, 'utf8')) as AnnualHistory; } catch (e) { if ((e as NodeJS.ErrnoException).code !== 'ENOENT') throw e; }
   if (history.schemaVersion !== 1 || history.priceBasis !== 'KRX_REGULAR_CLOSE' || !history.records) throw new Error('예상연도 이력 형식 오류');
-  const codes = stocks.data.stocks.map(s => s.code);
-  if (codes.every(code => history.records[code]?.some(point => point.date === date))) {
+  const codes = stocks.data.stocks.map(s => s.code).filter(code => !history.records[code]?.some(p => p.date === date));
+  if (!codes.length) {
     console.log(date + ' 예상 재무 저장 자료 유지');
     return;
   }
@@ -34,14 +34,16 @@ async function main() {
     }
   }
   await Promise.all(Array.from({length: 4}, () => worker()));
-  if (successes < codes.length * .8) throw new Error(`예상 재무 수집 실패 과다: ${successes}/${codes.length}`);
+  if (!successes) throw new Error(`예상 재무 수집 실패 과다: ${successes}/${codes.length}`);
   for (const code of codes) {
-    const point = result.get(code) ?? {date, observedAt: now.toISOString(), fiscalPeriod:null, eps:null, bps:null, close:null};
+    const point = result.get(code);
+    if (!point) continue;
     history.records[code] = [...(history.records[code] ?? []).filter(p => p.date !== date), point].sort((a,b) => a.date.localeCompare(b.date));
   }
   await fs.mkdir(path.dirname(output), {recursive:true});
   const tmp = `${output}.${process.pid}.tmp`;
   try { await fs.writeFile(tmp, JSON.stringify(history), {flag:'wx'}); await fs.rename(tmp, output); } finally { await fs.unlink(tmp).catch(()=>{}); }
+  if (failures) process.exitCode = 1;
   console.log(JSON.stringify({date,successes,failures,withEps:[...result.values()].filter(x=>x.eps !== null).length,withBps:[...result.values()].filter(x=>x.bps !== null).length}));
 }
 main().catch(e => {console.error(e);process.exitCode=1});

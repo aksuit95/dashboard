@@ -7,13 +7,15 @@
 | NASDAQ·S&P 500 이격도와 VIX·SOX | 매일 08:00 최초 조회 | GitHub Actions `market-indicators-us.yml` |
 | 미국 장단기 금리차 | 매일 08:00 최초 조회 | GitHub Actions `market-indicators-us.yml` |
 | 미국 ADR·환율 | 정규장 마감 25분 후 (통상 서머타임 05:25, 표준시 06:25). 미반영 시 1시간 후와 09:00 재시도 | GitHub Actions `proxy-us-close.yml` (뉴욕 13:25·16:25·17:25, 평일), `market-indicators-us.yml` (09:00) |
-| 한국 프록시 종가·섹터·미너비니·시가총액 | 평일 16:00 · Worker 설치 시 16:20 보완 확인 | GitHub Actions `sector-daily.yml` · Cloudflare Worker `dashboard-sector-close-backup` |
+| 한국 프록시 종가·섹터·미너비니·시가총액 | 평일 16:00 · 16:20·17:00·다음 날 07:30 Worker 점검, 20:40 Actions 복구 | GitHub Actions `sector-daily.yml` · Cloudflare Worker `dashboard-sector-close-backup` |
 | 증시자금·신용융자·국내 주식형 펀드 | 평일 18:30. 미반영 지표는 19:30·20:30과 21:20에 재시도 | Windows 작업 `Dashboard FreeSIS Market Liquidity`, GitHub Actions `market-liquidity-kofia.yml` (21:20) |
 | 코스피·코스닥 지수와 주간 파생 통계 | 평일 18:30 | GitHub Actions `market-liquidity-daily.yml` |
 | ETF 보유종목·발행 좌수·순자산 | KRX 거래일 10:05에 직전 거래일 자료 수집 | GitHub Actions `etf-holdings-daily.yml` |
 | CNN 공포·탐욕 지수 | 매일 오전 8시 | Vercel Cron `/api/cron/fear-greed` (`0 23 * * *`, UTC) |
 
-국내 종가 보완 Worker는 저장소 운영 브랜치의 `data/sectors/board.json` 기준일과 국내 종가 워크플로의 대기·실행 상태를 확인합니다. 당일 섹터 자료가 이미 커밋되어 있거나 해당 워크플로가 진행 중이면 건너뜁니다. 평일 20:40 KST에는 같은 GitHub Actions 워크플로가 공통·섹터 시총, 가치투자 가격, 국내 종목별 등락률, ADR 저장 결과의 기준일을 확인하고 누락분만 재수집합니다. 휴장일, 16:20까지 정규장이 끝나지 않은 날, 상태를 확인할 수 없는 경우도 건너뜁니다. 배포 설정은 `workers/sector-close-backup/wrangler.toml`에 있습니다. GitHub의 해당 저장소에만 적용되는 Actions 읽기·쓰기 토큰을 Worker secret `GITHUB_WORKFLOW_TOKEN`으로 추가합니다. 연도별 KRX 캘린더를 갱신할 때 Worker도 다시 배포합니다.
+국내 종가 작업은 수집 전후에 jobs/close-status.ts로 각 화면의 기준일과 구성종목, 종가, 시총을 대조합니다. Worker는 운영 브랜치의 data/sectors/board.json과 data/close-status.json을 함께 확인합니다. 미완료 항목이 있고 대기·실행 중인 국내 종가 작업이 없을 때만 실행을 요청합니다. 다음 날 오전 점검은 화~토요일 07:30 KST에 전날 거래분을 확인합니다. 보완 실행 시 완료된 항목은 건너뛰며 당일 가격이 없으면 결측으로 남깁니다.
+
+DART 기업 목록을 받을 수 없으면 7일 이내의 저장된 고유번호를 사용합니다. 실적 일정은 보통주 목록과 대조하고 공시는 다시 조회합니다. USD 재무제표의 분석용 추정치는 FRED DEXKOUS 일별 환율 중 기말 마지막 관측치와 연초부터 해당 기간까지의 평균을 사용합니다. 기초·기말 현금의 환산 차이는 환율효과에 포함합니다. 원문 금액은 USD로 별도 보존합니다.
 
 프록시 작업은 `data/proxy-close/board.json`을 검증 후 커밋해 Vercel에 배포합니다. 한국 종가는 KRX Open API와 네이버 KRX 정규장 이력을 대조합니다. Open API 접속 실패·미발표 시 네이버 KRX 정규장 종가를 사용하고 화면에 출처를 표시합니다. 통상 가격 기준은 **KRX 15:30**이고 수집 시각은 별도로 표시합니다. 국내 배치는 저장된 ADR·환율을 유지합니다.
 
@@ -48,7 +50,7 @@ ADR 일봉의 최신 종가가 비어 있으면 Yahoo의 `regularMarketPrice`만
 | `market-alerts.yml` | 평일 21:30 | 20:10 이후 시장경보 스냅샷 |
 | `etf-holdings-daily.yml` | KRX 거래일 10:25 | 직전 KRX 거래일의 정상 수집 기록 |
 | `pension-disclosures.yml` | 매일 18:50 | 해당 월 DART 공시 조회 완료 시각 |
-| `events-daily.yml` | 매일 02:50 | 한국·미국 전체 피드의 당일 회차 갱신 시각과 수집 오류 |
+| `events-daily.yml` | 매일 02:50·03:30 | 한국·미국 전체 피드의 당일 회차 갱신 시각과 수집 오류 |
 | `proxy-us-close.yml` | 뉴욕 16:45·17:45, 조기 폐장일은 13:45도 확인 | ADR·환율의 뉴욕 거래일 |
 | `us-sector-daily.yml` | 화~토 07:00 | 미국 섹터 종가 저장 파일의 뉴욕 거래일 |
 | `market-indicators-us.yml` | 지수·금리 08:20 | 08:00 회차의 미국 지수·국채 금리 기준일과 성공 상태 |

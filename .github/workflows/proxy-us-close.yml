@@ -10,7 +10,7 @@ permissions:
   contents: write
 concurrency:
   group: sector-daily-production
-  cancel-in-progress: false
+  queue: max
 jobs:
   collect-and-publish:
     runs-on: ubuntu-latest
@@ -39,6 +39,10 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit --author="$OWNER <$OWNER_ID+$OWNER@users.noreply.github.com>" -m 'chore(data): publish US proxy close'
-          git fetch origin "$BRANCH"
-          git rebase "origin/$BRANCH"
-          git push origin "HEAD:$BRANCH"
+          for attempt in 1 2 3; do
+            git fetch origin "$BRANCH"
+            git rebase "origin/$BRANCH"
+            if git push origin "HEAD:$BRANCH"; then exit 0; fi
+            sleep "$((attempt * 5))"
+          done
+          exit 1

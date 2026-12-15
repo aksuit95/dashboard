@@ -1,3 +1,4 @@
+import { convertDart } from "./dart-fx";
 import { localDate } from "@/lib/market/market-hours";
 import fs from "node:fs/promises";
 import { atomicJson } from "@/lib/atomic-json";
@@ -85,14 +86,31 @@ async function cached<T>(name: string, days: number, refresh: boolean, work: () 
   }
   const data = await work(); await atomicJson(file, { at: Date.now(), data }); return data;
 }
+export async function savedCorpCodes(now: Date): Promise<Record<string,string>> {
+  const cache = JSON.parse(await fs.readFile("data/events/dart-codes.json","utf8"));
+  const age = now.getTime() - cache.at;
+  if (!(age >= 0 && age <= 7 * 86400000) || Object.keys(cache.data).length < 1000 ||
+      Object.entries(cache.data).some(([code,id]) => !(/^[0-9A-Z]{6}$/.test(code) && typeof id==="string" && /^\d{8}$/.test(id))))
+    throw new Error("DART 기업 목록 수집 실패 · 유효한 저장본 없음");
+  return cache.data;
+}
 export async function corpCodes(refresh: boolean): Promise<Record<string, string>> {
   return cached("corp-codes", 7, refresh, async () => {
     const key = process.env.DART_API_KEY?.trim(); if (!key) throw new Error("DART_API_KEY 설정이 필요합니다.");
-    let response: Response;
-    try { response = await fetch(`https://opendart.fss.or.kr/api/corpCode.xml?${new URLSearchParams({ crtfc_key: key })}`, { signal: AbortSignal.timeout(30000) }); }
-    catch { throw new Error("DART 고유번호 연결 실패"); }
-    if (!response.ok) throw new Error(`DART 고유번호 HTTP ${response.status}`);
-    return parseCorpCodes(extractCorpXml(Buffer.from(await response.arrayBuffer())));
+    for (let attempt=0; ; attempt++) {
+      try {
+        const response = await fetch(`https://opendart.fss.or.kr/api/corpCode.xml?${new URLSearchParams({ crtfc_key: key })}`, { signal: AbortSignal.timeout(45000) });
+        if (!response.ok) throw new Error(`DART 고유번호 HTTP ${response.status}`);
+        return parseCorpCodes(extractCorpXml(Buffer.from(await response.arrayBuffer())));
+      } catch {
+        if (attempt===2) throw new Error("DART 고유번호 수집 실패 (3회 시도)");
+        await new Promise(resolve=>setTimeout(resolve,2000*(attempt+1)));
+      }
+    }
+  }).catch(async error => {
+    if (!process.env.DART_API_KEY?.trim()) throw error;
+    // Never extend the lifetime of an older fallback by writing it to the local cache.
+    return savedCorpCodes(new Date());
   });
 }
 export function reportRequests(now: Date) {
@@ -119,7 +137,17 @@ async function collectReport(corpCode: string, year: number, quarter: 1 | 2 | 3 
       try {
         const data = await dartRequest("fnlttSinglAcntAll.json", { corp_code: corpCode, bsns_year: String(year), reprt_code: reportCode, fs_div: scope });
         if (!Array.isArray(data.list)) throw new Error("DART 계정 목록 형식 오류");
-        return parseFinancialReport(data.list as DartAccount[], { corpCode, year, quarter, scope, now });
+        const raw = data.list as DartAccount[];
+        const converted = await convertDart(raw, year, quarter);
+        const report = parseFinancialReport(converted.rows, { corpCode, year, quarter, scope, now });
+        if (converted.note) {
+          report.warnings.unshift(converted.note);
+          report.originalAccounts = raw.filter(r => ["BS","CF","IS","CIS"].includes(r.sj_div)).map(r => ({
+            id:r.account_id, name:r.account_nm, statement:r.sj_div, currency:r.currency,
+            amount:quarter !== 4 && ["IS","CIS"].includes(r.sj_div) ? r.thstrm_add_amount ?? "" : r.thstrm_amount ?? ""
+          }));
+        }
+        return report;
       } catch (e) { if (e instanceof DartApiError && e.status === "013") continue; throw e; }
     }
     return null;
@@ -135,7 +163,7 @@ export function applyFinancialMarketCaps(publication: FinancialPublication, caps
 /** Omit detailed evidence from the comparison response; fetch it per company. */
 export function financialSummary(publication: FinancialPublication): FinancialPublication {
   return { ...publication, companies: publication.companies.map(company => ({ ...company, reports: company.reports.map(report => {
-    const { accounts: _accounts, evidence: _evidence, ...rest } = report;
+    const { accounts: _accounts, originalAccounts: _original, evidence: _evidence, ...rest } = report;
     // The comparison's partial-debt calculation needs the bonds classification evidence.
     return { ...rest, evidence: _evidence.bonds ? { bonds: _evidence.bonds } : {} };
   }) })) };
@@ -156,6 +184,7 @@ export async function collectFinancials(options: { universe?: FinancialUniverse;
   try { caps = await readMarketCaps(); } catch { /* failed market data remains missing */ }
   const companies: FinancialCompany[] = [];
   const oldByCode = new Map(previous?.companies.map(c => [c.code, c]) ?? []);
+  if (members.some(m=>!codes[m.code] && oldByCode.get(m.code)?.corpCode)) throw new Error("DART 기존 기업 매핑 누락 · 이전 보고서 보존");
   const candidates = members.filter(m => (!options.codes || options.codes.includes(m.code)) && (!options.retryFailed || !oldByCode.get(m.code)?.reports.length || oldByCode.get(m.code)!.errors.length > 0));
   if (options.retryFailed) candidates.sort((a, b) => Number(!!oldByCode.get(a.code)?.reports.length) - Number(!!oldByCode.get(b.code)?.reports.length));
   const selected = candidates.slice(0, options.limit ?? members.length);

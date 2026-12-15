@@ -62,7 +62,8 @@ async function main() {
     const minuteStart = Math.floor(now / minute) * minute;
     const minuteEnd = Math.min(minuteStart + minute, window.closeAt);
     let error: string | null = null;
-    for (let attempt = 0; attempt < 2; attempt++) {
+    const attempts = minuteStart < window.openAt + 5 * minute ? 6 : 2;
+    for (let attempt = 0; attempt < attempts; attempt++) {
       if (attempt && Date.now() >= minuteEnd) break;
       try {
         const result = await recordMarketLiveArchive({ now: Date.now() });
@@ -75,7 +76,7 @@ async function main() {
       } catch (failure) {
         error = failure instanceof Error ? failure.message : "섹터 기록 수집 실패";
       }
-      if (!error || attempt || Date.now() + MARKET_LIVE_POLL_MS >= minuteEnd) break;
+      if (!error || attempt + 1 >= attempts || Date.now() + MARKET_LIVE_POLL_MS >= minuteEnd) break;
       await sleep(MARKET_LIVE_POLL_MS);
     }
     if (error) console.error(`${new Date(minuteStart).toISOString()} KRX 분봉 수집 실패 · ${error}`);

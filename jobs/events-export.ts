@@ -27,6 +27,9 @@ async function main() {
     console.log(`${today} 한국·미국 캘린더 수집 완료본 유지`);
     return;
   }
+  const round = calendarCollectionRound(current.getTime());
+  const fresh = (feed: Feed | undefined) => process.argv.includes("--skip-if-current") &&
+    feed?.error === null && Date.parse(feed.updatedAt ?? "") >= round && Date.parse(feed.updatedAt ?? "") <= current.getTime();
   async function refreshKoreanMacro() {
     let quotes: KoreanConsensusQuote[] | null = null;
     const krConsensus = await refreshFeed(prior.feeds.krConsensus, async () => {
@@ -36,19 +39,19 @@ async function main() {
     const official = await refreshKoreanMacroFeeds(prior.feeds, current, download, quotes);
     return { ...official, krConsensus };
   }
-  const refreshDart = shouldRefreshDart(macroOnly, prior.feeds.dart);
+  const refreshDart = !fresh(prior.feeds.dart) && shouldRefreshDart(macroOnly, prior.feeds.dart);
   let generatedAt: string | undefined;
   // Extra US macro runs do not refresh any of the Korean macro feeds.
   const skipMacro = usEarningsOnly || koreanMacroOnly;
-  const krPromise: Promise<Record<string, Feed>> = usEarningsOnly || (macroOnly && !koreanMacroOnly) ? Promise.resolve({}) : refreshKoreanMacro();
-  const earnings = koreanMacroOnly || macroOnly ? Promise.resolve(prior.feeds.usEarnings) :
+  const krPromise: Promise<Record<string, Feed>> = ["krRate","krCpi","krJobs","krIndustry","krGdp","krExports","krConsensus"].every(key=>fresh(prior.feeds[key])) || usEarningsOnly || (macroOnly && !koreanMacroOnly) ? Promise.resolve({}) : refreshKoreanMacro();
+  const earnings = fresh(prior.feeds.usEarnings) || koreanMacroOnly || macroOnly ? Promise.resolve(prior.feeds.usEarnings) :
     refreshFeed(prior.feeds.usEarnings, () => collectUsEarnings(today), now);
   const [show, dart] = skipMacro ? [prior.feeds.show, prior.feeds.dart] : await Promise.all([
-    refreshFeed(prior.feeds.show, async () => { const parsed = parseShowMyTrades(JSON.parse(await download(SHOWMYTRADES_URL)), current); generatedAt = parsed.generatedAt; return mergeRecentEvents(prior.feeds.show?.events ?? [], parsed.events, current); }, now),
+    fresh(prior.feeds.show) ? prior.feeds.show : refreshFeed(prior.feeds.show, async () => { const parsed = parseShowMyTrades(JSON.parse(await download(SHOWMYTRADES_URL)), current); generatedAt = parsed.generatedAt; return mergeRecentEvents(prior.feeds.show?.events ?? [], parsed.events, current); }, now),
     !refreshDart ? Promise.resolve(prior.feeds.dart!) : collectDartEarnings(current).catch(error => ({updatedAt:prior.feeds.dart?.updatedAt ?? null, error:error instanceof Error ? error.message : "DART 수집 실패", capAsOf:prior.feeds.dart?.capAsOf ?? null, companies:prior.feeds.dart?.companies ?? [], events:prior.feeds.dart?.events ?? []})),
   ]);
   if (show && !skipMacro) show.generatedAt = generatedAt ?? prior.feeds.show?.generatedAt;
-  const ism = skipMacro ? prior.feeds.ism : await refreshFeed(prior.feeds.ism, async () => {
+  const ism = skipMacro || (fresh(prior.feeds.ism) && fresh(prior.feeds.show)) ? prior.feeds.ism : await refreshFeed(prior.feeds.ism, async () => {
     if(show.error) throw new Error("ShowMyTrades 일정 수집 실패");
     const found = headlineIsm(show.events);
     if(!found.length) throw new Error("제공처에서 ISM PMI 일정을 찾지 못했습니다");

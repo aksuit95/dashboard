@@ -48,7 +48,7 @@ export async function readPublishedMinervini(universe: MinerviniUniverse, now = 
   return { snapshot, stale, expectedDate, error: stale ? "예약 수집·배포 대기 중입니다. 마지막 저장 결과의 기준일을 확인하세요." : null };
 }
 
-export async function exportMinerviniPublication(file = minerviniPublicationPath, now = new Date(), collect = fetchMinerviniSnapshot) {
+export async function exportMinerviniPublication(file = minerviniPublicationPath, now = new Date(), collect = fetchMinerviniSnapshot, repair = false) {
   const asOf = minerviniSession(now);
   if (krxCloseTime(asOf) !== "15:30") return { asOf, changed: false, ok: true, errors: [] };
   const previous = await readMinerviniPublication(file);
@@ -56,7 +56,7 @@ export async function exportMinerviniPublication(file = minerviniPublicationPath
   const errors: string[] = [];
   let changed = false;
   for (const universe of minerviniUniverseIds) {
-    if (snapshots[universe]?.asOf === asOf) continue;
+    if (!repair && snapshots[universe]?.asOf === asOf) continue;
     if (snapshots[universe] && snapshots[universe]!.asOf > asOf) { errors.push(`${universe}: 배포 기준일 역행`); continue; }
     try {
       const snapshot = await collect(asOf, fetch, now, universe);

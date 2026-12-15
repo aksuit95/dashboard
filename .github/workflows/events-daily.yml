@@ -7,7 +7,7 @@ permissions:
   contents: write
 concurrency:
   group: events-daily-production
-  cancel-in-progress: false
+  queue: max
 jobs:
   collect-and-publish:
     runs-on: ubuntu-latest
@@ -37,7 +37,7 @@ jobs:
           BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           if [ ! -f data/events/board.json ]; then exit 1; fi
-          git add -- data/events/board.json
+          git add -- data/events/board.json data/events/dart-codes.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

@@ -42,7 +42,7 @@ export function dueChecks(scheduledTime) {
   const precedingKr = () => lastTradingDay(dayBefore(date), krHoliday, krReviewed);
   const eveningCheck = Date.parse(`${date}T20:10:00+09:00`);
   if (closeCompleted) {
-    add("stock-radar-daily", "sector-daily-production", at(18), { kind: "radar", date });
+    add("stock-radar-daily", "stock-radar-production", at(18), { kind: "radar", date });
     add("market-liquidity-daily", "market-liquidity-production", at(18, 30), { kind: "liquidity", date });
     add("short-selling-daily", "short-selling-daily", at(20), { kind: "short", date, universe: "kospi200" }, { window: 220 });
     add("short-selling-kosdaq150-daily", "short-selling-daily", at(20), { kind: "short", date, universe: "kosdaq150" }, { delay: 30, window: 210 });
@@ -54,7 +54,7 @@ export function dueChecks(scheduledTime) {
   // The original 08:20 recovery covers the preceding evening (Monday through Friday mornings).
   if (businessDay(date) && minute >= at(8, 40) && minute < at(9, 5)) {
     const previous = precedingKr();
-    if (previous) add("stock-radar-daily", "sector-daily-production", at(8, 20), { kind: "radar", date: previous });
+    if (previous) add("stock-radar-daily", "stock-radar-production", at(8, 20), { kind: "radar", date: previous });
   }
   if (businessDay(date)) {
     add("market-alerts", "market-alerts", at(21, 10), { kind: "alerts", cutoff: eveningCheck }, { inputs: { skip_if_fresh: true } });
@@ -70,6 +70,9 @@ export function dueChecks(scheduledTime) {
   }
   add("pension-disclosures", "pension-disclosures-production", at(18, 30), { kind: "pension", month: date.slice(0, 7) });
   add("events-daily", "events-daily-production", at(calendarCollectionTime.hour, calendarCollectionTime.minute), { kind: "events" });
+
+  // One additional check for an incomplete calendar, without collecting healthy feeds again.
+  add("events-daily", "events-daily-production", at(3,10), { kind: "events" });
 
   if (minute >= at(3, 30) && minute < at(12)) {
     const parts = Object.fromEntries(newYork.formatToParts(scheduledTime).map(part => [part.type, part.value]));

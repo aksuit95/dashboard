@@ -6,6 +6,10 @@ on:
     - cron: '40 11 * * 1-5' # 20:40 KST, retry missing Korean close snapshots only
   workflow_dispatch:
     inputs:
+      recovery_only:
+        description: Repair only missing Korean close data
+        type: boolean
+        default: false
       force:
         description: Recollect and publish even if today's completed session already exists
         type: boolean
@@ -16,7 +20,7 @@ permissions:
 
 concurrency:
   group: sector-daily-production
-  cancel-in-progress: false
+  queue: max
 
 jobs:
   collect-and-publish:
@@ -36,62 +40,26 @@ jobs:
       - run: npm ci
       - name: Determine which Korean close snapshots need recovery
         id: recovery
-        if: github.event.schedule == '40 11 * * 1-5'
-        shell: bash
-        run: |
-          node --import tsx --input-type=module <<'JS'
-          import { appendFileSync, readFileSync } from 'node:fs';
-          import { reviewedCloseSession } from './lib/market/reviewed-close-session.ts';
-
-          const date = reviewedCloseSession();
-          const read = (path) => {
-            try { return JSON.parse(readFileSync(path, 'utf8')); }
-            catch (error) {
-              if (error.code !== 'ENOENT' && !(error instanceof SyntaxError)) throw error;
-              return {};
-            }
-          };
-          const isStale = (path, field = 'asOf') => read(path)[field] !== date;
-          const adr = isStale('data/adr/board.json');
-          const sectors = isStale('data/sectors/board.json', 'latestDate');
-          const needed = {
-            market_caps: isStale('data/valuation/market-caps.json'),
-            value_investing: ['board', 'kospi200', 'kosdaq150'].some(name =>
-              isStale(`data/value-investing/${name}.json`, 'marketDate')),
-            membership: ['kospi200', 'kosdaq150'].some(name =>
-              read('data/value-investing/' + name + '.json').membership?.date !== date),
-            stock_returns: isStale('data/stock-returns/board.json'),
-            adr,
-            adr_output: adr || ['adr_kospi', 'adr_kosdaq'].some(name => {
-              const meta = read(`public/data/market-indicators-live/${name}.meta.json`);
-              return meta.status !== 'ok' || meta.asOf !== date;
-            }),
-            sectors,
-            sector_caps: sectors || !read('data/sectors/market-caps.json').dates?.[date],
-          };
-          const outputs = { ...needed, publish: Object.values(needed).some(Boolean) };
-          appendFileSync(process.env.GITHUB_OUTPUT, Object.entries(outputs).map(([key, value]) => `${key}=${value}\n`).join(''));
-          console.log(date, '복구 대상', Object.keys(needed).filter(key => needed[key]).join(', ') || '없음');
-          JS
+        run: node --import tsx jobs/close-status.ts
       - name: Collect KRX market capitalizations
         id: market-caps
-        if: steps.recovery.outputs.market_caps != 'false'
+        if: inputs.force || steps.recovery.outputs.market_caps != 'false'
         continue-on-error: true
         env:
           KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
-        run: npm run valuation:market-caps:export
+        run: npm run valuation:market-caps:export -- --repair
       - name: Refresh value-investing prices from verified KRX market caps
         id: value-investing
-        if: steps.recovery.outputs.value_investing != 'false'
+        if: inputs.force || steps.recovery.outputs.value_investing != 'false'
         continue-on-error: true
         env:
           ECOS_API_KEY: ${{ secrets.ECOS_API_KEY }}
         run: npm run value-investing:export -- --from-market-caps
       - name: Collect KRX closes for investment risk outlook
         id: investment-risk
-        if: github.event.schedule != '40 11 * * 1-5'
+        if: inputs.force || steps.recovery.outputs.investment_risk != 'false'
         continue-on-error: true
         env:
           KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
@@ -100,24 +68,24 @@ jobs:
         run: npx tsx jobs/investment-risk-export.ts
       - name: Collect KRX stock returns
         id: stock-returns
-        if: steps.recovery.outputs.stock_returns != 'false'
+        if: inputs.force || steps.recovery.outputs.stock_returns != 'false'
         continue-on-error: true
         run: npx tsx jobs/stock-returns-export.ts
       - name: Collect proxy closes
         id: proxy-close
-        if: github.event.schedule != '40 11 * * 1-5'
+        if: inputs.force || steps.recovery.outputs.proxy_close != 'false'
         continue-on-error: true
         env:
           KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
         run: npm run proxy-close:export
       - name: Collect Minervini analysis
         id: minervini
-        if: github.event.schedule != '40 11 * * 1-5'
+        if: inputs.force || steps.recovery.outputs.minervini != 'false'
         continue-on-error: true
-        run: npm run minervini:export
+        run: npm run minervini:export -- --repair
       - name: Collect ADR from Naver KRX closes
         id: adr
-        if: steps.recovery.outputs.adr != 'false'
+        if: inputs.force || steps.recovery.outputs.adr != 'false'
         continue-on-error: true
         env:
           KRX_ID: ${{ secrets.KRX_ID }}
@@ -125,29 +93,30 @@ jobs:
         run: npm run adr:export
       - name: Collect Korean cash index closes from Naver
         id: cash-index
-        if: github.event.schedule != '40 11 * * 1-5'
+        if: inputs.force || steps.recovery.outputs.cash_index != 'false'
         continue-on-error: true
         run: npx tsx jobs/naver-cash-index-export.ts
       - name: Collect long-term Korean indicators and exchange rate
         id: market-indicators
-        if: steps.recovery.outputs.adr_output != 'false'
+        if: inputs.force || steps.recovery.outputs.adr_output != 'false' || (github.event.schedule != '40 11 * * 1-5' && !inputs.recovery_only)
         continue-on-error: true
         shell: bash
         env:
           KRX_ID: ${{ secrets.KRX_ID }}
           KRX_PW: ${{ secrets.KRX_PW }}
-          RECOVERY: ${{ github.event.schedule == '40 11 * * 1-5' }}
+          RECOVERY: ${{ github.event.schedule == '40 11 * * 1-5' || inputs.recovery_only }}
         run: |
-          indicators=(adr_kospi adr_kosdaq)
+          indicators=()
+          if [ "${{ steps.recovery.outputs.adr_output }}" != "false" ] || [ "${{ inputs.force }}" = "true" ]; then indicators+=(adr_kospi adr_kosdaq); fi
           if [ "$RECOVERY" != "true" ]; then indicators+=(usdkrw); fi
           python scripts/market_indicators/collect.py --only "${indicators[@]}"
       - name: Collect and validate both indices
         id: sectors
-        if: steps.recovery.outputs.sectors != 'false'
+        if: inputs.force || steps.recovery.outputs.sectors != 'false'
         continue-on-error: true
         shell: bash
         env:
-          FORCE: ${{ inputs.force || 'false' }}
+          FORCE: ${{ inputs.force || steps.recovery.outputs.sectors == 'true' }}
         run: |
           for attempt in 1 2 3; do
             if [ "$FORCE" = "true" ]; then
@@ -160,12 +129,12 @@ jobs:
           done
       - name: Collect annual consensus estimates
         id: annual-estimates
-        if: github.event.schedule != '40 11 * * 1-5' && steps.sectors.outcome == 'success'
+        if: inputs.force || steps.recovery.outputs.annual_estimates != 'false' && steps.sectors.outcome != 'failure'
         continue-on-error: true
         run: npx tsx jobs/annual-estimates-export.ts
       - name: Collect sector market caps
         id: sector-caps
-        if: steps.recovery.outputs.sector_caps != 'false'
+        if: inputs.force || steps.recovery.outputs.sector_caps != 'false'
         continue-on-error: true
         env:
           KRX_ID: ${{ secrets.KRX_ID }}
@@ -173,12 +142,12 @@ jobs:
         run: npx tsx jobs/sector-market-caps-export.ts
       - name: Collect KRX index daily closes from Naver
         id: sector-index
-        if: github.event.schedule != '40 11 * * 1-5'
+        if: inputs.force || steps.recovery.outputs.sector_index != 'false'
         continue-on-error: true
         run: npx tsx jobs/sector-index-export.ts
       - name: Collect KRX index candles and volume
         id: index-bars
-        if: github.event.schedule != '40 11 * * 1-5'
+        if: inputs.force || steps.recovery.outputs.index_bars != 'false'
         continue-on-error: true
         env:
           KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
@@ -187,7 +156,7 @@ jobs:
         run: npx tsx jobs/index-bars-export.ts
       - name: Sync value screens with KRX index constituents
         id: membership
-        if: steps.recovery.outputs.membership != 'false' || steps.value-investing.outcome == 'success'
+        if: inputs.force || steps.recovery.outputs.membership != 'false' || steps.value-investing.outcome == 'success'
         continue-on-error: true
         env:
           KRX_ID: ${{ secrets.KRX_ID }}
@@ -195,15 +164,20 @@ jobs:
           KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
         run: npm run value-investing:export -- --sync-membership
+      - name: Verify all close outputs before publishing
+        id: verify
+        continue-on-error: true
+        env:
+          CLOSE_SESSION: ${{ steps.recovery.outputs.date }}
+        run: node --import tsx jobs/close-status.ts --publish
       - name: Commit daily snapshots and trigger Vercel Git deployment
-        if: steps.recovery.outputs.publish != 'false'
         shell: bash
         env:
           OWNER: ${{ github.repository_owner }}
           OWNER_ID: ${{ github.event.repository.owner.id }}
           BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          git add -- data/sectors/board.json public/data/market-indicators-live
+          git add -- data/close-status.json data/sectors/board.json public/data/market-indicators-live
           if [ -f data/index-technical/bars.json ]; then git add -- data/index-technical/bars.json; fi
           if [ -f data/sectors/market-caps.json ]; then
             git add -- data/sectors/market-caps.json
@@ -246,9 +220,13 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit --author="$OWNER <$OWNER_ID+$OWNER@users.noreply.github.com>" -m 'chore(data): publish daily Korean market snapshots'
-          git fetch origin "$BRANCH"
-          git rebase "origin/$BRANCH"
-          git push origin "HEAD:$BRANCH"
+          for attempt in 1 2 3; do
+            git fetch origin "$BRANCH"
+            git rebase "origin/$BRANCH"
+            if git push origin "HEAD:$BRANCH"; then exit 0; fi
+            sleep "$((attempt * 5))"
+          done
+          exit 1
       - name: Report collection failures after publishing available results
-        if: steps.membership.outcome == 'failure' || steps.sectors.outcome == 'failure' || steps.sector-caps.outcome == 'failure' || steps.sector-index.outcome == 'failure' || steps.index-bars.outcome == 'failure' || steps.annual-estimates.outcome == 'failure' || steps.minervini.outcome == 'failure' || steps.proxy-close.outcome == 'failure' || steps.market-caps.outcome == 'failure' || steps.value-investing.outcome == 'failure' || steps.investment-risk.outcome == 'failure' || steps.stock-returns.outcome == 'failure' || steps.adr.outcome == 'failure' || steps.market-indicators.outcome == 'failure' || steps.cash-index.outcome == 'failure'
+        if: steps.verify.outcome == 'failure' || steps.membership.outcome == 'failure' || steps.sectors.outcome == 'failure' || steps.sector-caps.outcome == 'failure' || steps.sector-index.outcome == 'failure' || steps.index-bars.outcome == 'failure' || steps.annual-estimates.outcome == 'failure' || steps.minervini.outcome == 'failure' || steps.proxy-close.outcome == 'failure' || steps.market-caps.outcome == 'failure' || steps.value-investing.outcome == 'failure' || steps.investment-risk.outcome == 'failure' || steps.stock-returns.outcome == 'failure' || steps.adr.outcome == 'failure' || steps.market-indicators.outcome == 'failure' || steps.cash-index.outcome == 'failure'
         run: exit 1

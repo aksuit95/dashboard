@@ -6,7 +6,7 @@ const repoApi = `https://api.github.com/repos/${repository}`;
 const branchApi = `${repoApi}/git/ref/heads/${branch}`;
 const workflowApi = `${repoApi}/actions/workflows/sector-daily.yml`;
 const activeStatuses = ["queued", "in_progress", "requested", "waiting", "pending"];
-const cron = "20 7 * * MON-FRI";
+const crons = ["20 7 * * MON-FRI","0 8 * * MON-FRI","30 22 * * MON-FRI"];
 
 function requestOptions() {
   return { redirect: "manual", cache: "no-store", signal: AbortSignal.timeout(12_000) };
@@ -74,39 +74,51 @@ async function activeRun(fetcher, token) {
 }
 
 export async function checkSectorClose(env, scheduledTime, fetcher = fetch, now = Date.now()) {
-  const date = new Date(scheduledTime + 9 * 3_600_000).toISOString().slice(0, 10);
+  const local = new Date(scheduledTime + 9 * 3_600_000);
+  const morning = local.getUTCHours() === 7;
+  const date = new Date(local.getTime() - (morning ? 86400000 : 0)).toISOString().slice(0,10);
   const currentDate = new Date(now + 9 * 3_600_000).toISOString().slice(0, 10);
   const weekday = new Date(`${date}T00:00:00Z`).getUTCDay();
   const close = Date.parse(`${date}T${krxCloseTime(date)}:00+09:00`);
-  if (currentDate !== date || weekday === 0 || weekday === 6 || KR_HOLIDAYS[date] || now < close) {
+  if (currentDate !== local.toISOString().slice(0,10) || weekday === 0 || weekday === 6 || KR_HOLIDAYS[date] || now < close) {
     return { result: "no_completed_session", date };
   }
-  if (!hasKrxCalendar(date) || KR_UNCONFIRMED[date]) return { result: "calendar_unverified", date };
+  if (!hasKrxCalendar(date) || (KR_UNCONFIRMED[date] && krxCloseTime(date) === "15:30")) return { result: "calendar_unverified", date };
 
   const token = env.GITHUB_WORKFLOW_TOKEN;
   if (!token) throw new Error("Missing GITHUB_WORKFLOW_TOKEN");
+  async function complete(head, published) {
+    if (published !== date) return published > date;
+    const response = await fetcher("https://raw.githubusercontent.com/"+repository+"/"+head+"/data/close-status.json", requestOptions());
+    if (response.status === 404) return false;
+    if (!response.ok) throw new Error("Close status HTTP "+response.status);
+    const state = await response.json();
+    if (state.version !== 1 || !Array.isArray(state.missing) || !/^\d{4}-\d{2}-\d{2}$/.test(state.date))
+      throw new Error("Cannot verify close status");
+    return state.date === date && !state.missing.length;
+  }
   const head = await branchHead(fetcher, token);
   let publishedDate = await sectorDate(fetcher, head);
-  if (publishedDate >= date) return { result: "already_published", date, publishedDate };
+  if (await complete(head, publishedDate)) return { result: "already_published", date, publishedDate };
 
   const latestHead = await branchHead(fetcher, token);
   if (latestHead !== head) {
     publishedDate = await sectorDate(fetcher, latestHead);
-    if (publishedDate >= date) return { result: "already_published", date, publishedDate };
+    if (await complete(latestHead, publishedDate)) return { result: "already_published", date, publishedDate };
   }
   const status = await activeRun(fetcher, token);
   if (status) return { result: "workflow_active", date, status };
 
   await github(fetcher, token, `${workflowApi}/dispatches`, {
     method: "POST",
-    body: JSON.stringify({ ref: branch }),
+    body: JSON.stringify({ ref: branch, inputs: { recovery_only: morning || publishedDate === date } }),
   });
   return { result: "dispatch_accepted", date, publishedDate };
 }
 
 export default {
   async scheduled(event, env) {
-    if (event.cron.toUpperCase() !== cron) throw new Error("Unexpected backup schedule");
+    if (!crons.includes(event.cron.toUpperCase())) throw new Error("Unexpected backup schedule");
     console.log(JSON.stringify(await checkSectorClose(env, event.scheduledTime)));
   },
 };

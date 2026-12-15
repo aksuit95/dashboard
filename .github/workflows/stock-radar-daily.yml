@@ -15,9 +15,8 @@ permissions:
   contents: write
 
 concurrency:
-  # Serialize Git snapshot publications with the existing Korean market batch.
-  group: sector-daily-production
-  cancel-in-progress: false
+  group: stock-radar-production
+  queue: max
 
 jobs:
   collect-and-publish:
@@ -72,6 +71,10 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit --author="$OWNER <$OWNER_ID+$OWNER@users.noreply.github.com>" -m 'chore(data): publish KRX stock radar'
-          git fetch origin "$BRANCH"
-          git rebase "origin/$BRANCH"
-          git push origin "HEAD:$BRANCH"
+          for attempt in 1 2 3; do
+            git fetch origin "$BRANCH"
+            git rebase "origin/$BRANCH"
+            if git push origin "HEAD:$BRANCH"; then exit 0; fi
+            sleep "$((attempt * 5))"
+          done
+          exit 1

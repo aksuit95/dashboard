@@ -22,7 +22,7 @@ export type FinancialReport = {
   year: number; quarter: 1 | 2 | 3 | 4; periodEnd: string; reportCode: string; scope: "CFS" | "OFS";
   receipt: string; filedAt: string; fetchedAt: string; currency: "KRW";
   values: Record<Metric, number | null>; evidence: Partial<Record<Metric, Evidence[]>>; warnings: string[];
-  accounts?: DisclosedAccount[];
+  originalAccounts?: DisclosedAccount[]; accounts?: DisclosedAccount[];
 };
 export type FinancialCompany = {
   code: string; name: string; corpCode: string | null; industry: string; financial: boolean | null;

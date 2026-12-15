@@ -17,7 +17,7 @@ permissions:
 concurrency:
   # Serialize both market collectors because they publish to the same branch.
   group: short-selling-daily
-  cancel-in-progress: false
+  queue: max
 
 jobs:
   collect:

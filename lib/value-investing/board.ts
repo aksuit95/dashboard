@@ -1,3 +1,4 @@
+import { convertDart } from "@/lib/financials/dart-fx";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { isDeepStrictEqual } from "node:util";
@@ -43,7 +44,7 @@ export async function readValueBoard(index?: ValueUniverse, completed = false): 
 
 function isCompleted(board: ValueBoard | null): board is ValueBoard & { rate: NonNullable<ValueBoard["rate"]> } {
   return Boolean(board && board.rate?.date === board.marketDate &&
-    board.stocks.some(({ data }) => data.market?.date === board.marketDate));
+    board.stocks.every(({ data }) => data.market?.date === board.marketDate));
 }
 
 export async function readValueScreenBoard(index: ValueUniverse | undefined, marketDate: string | null, selected: boolean) {
@@ -150,7 +151,7 @@ export async function refreshValueBoardsFromMarketCaps(now = new Date()) {
       if (!isDeepStrictEqual(data.market, market) || !isDeepStrictEqual(data.rate, rate) || !isDeepStrictEqual(data.warnings, warnings)) changed = true;
       return { company, data: validateValuePublication({ ...data, market, marketDate, rate, publishedAt, warnings }, company.code) };
     });
-    if (!verified) throw new Error((index ?? "담당 업종") + " KRX 정규장 종가·시총 확인 실패");
+    if (!verified || (verified !== board.stocks.length && (!index || board.membership?.date===marketDate))) throw new Error((index ?? "담당 업종") + " KRX 정규장 종가·시총 확인 실패");
     return { index, changed, verified, previous: board, board: { ...board, stocks, marketDate, rate, publishedAt } };
   });
   for (const update of updates) {
@@ -168,6 +169,8 @@ export async function syncValueMembership(now = new Date()) {
       if (!previous || previous.marketDate !== date) throw new Error(date + " 정규장 가격 갱신 대기");
       const members = await indexMembers(date, index);
       if (members.membership.date !== date) throw new Error(date + " 구성종목 확인 대기");
+      if (previous.stocks.some(({company,data})=>members.codes.has(company.code) && !data.market))
+        throw new Error("잔류 종목 종가·시총 누락");
       if (members.codes.size === previous.stocks.length && previous.stocks.every(({ company }) => members.codes.has(company.code))) {
         if (previous.membership?.date !== date) {
           await saveValueBoard(index, { ...previous, membership: members.membership, publishedAt: new Date().toISOString() }, previous);
@@ -241,7 +244,9 @@ export async function collectValueBoard(now = new Date(), onProgress: (message: 
             const rows = filing.statements[scope];
             if (!rows) continue;
             try {
-              reports.push(normalizeApiReport(rows, source.corpCode, filing.year, filing.quarter, scope, now, xml ? { xml, enrichNotes } : undefined));
+              const converted = await convertDart(rows, filing.year, filing.quarter);
+              if (converted.note) warnings.push(converted.note);
+              reports.push(normalizeApiReport(converted.rows, source.corpCode, filing.year, filing.quarter, scope, now, !converted.note && xml ? { xml, enrichNotes } : undefined));
             }
             catch (error) { warnings.push(error instanceof Error ? error.message : "재무제표 정규화 실패"); }
           }
@@ -260,7 +265,8 @@ export async function collectValueBoard(now = new Date(), onProgress: (message: 
           const latest = source?.filings.find(filing => filing.year === saved.year && filing.quarter === saved.quarter);
           if (latest && latest.receipt !== saved.receipt) continue;
           try {
-            reports.push(normalizeArchivedReport(saved, archive.corpCode, now, await readSavedPeerOriginal(saved.receipt)));
+            if (saved.originalAccounts) warnings.push(...saved.warnings.filter(w=>w.startsWith("USD 원문")));
+            reports.push(normalizeArchivedReport(saved, archive.corpCode, now, saved.originalAccounts ? undefined : await readSavedPeerOriginal(saved.receipt)));
           } catch { /* A saved filing with unusable evidence remains missing. */ }
         }
       }

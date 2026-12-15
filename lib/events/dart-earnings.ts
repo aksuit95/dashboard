@@ -1,7 +1,9 @@
+import { readFile } from "node:fs/promises";
+import { atomicJson } from "@/lib/atomic-json";
 import { readDartZipMembers } from "@/lib/dart/zip";
 import { readMarketCaps } from "@/lib/valuation/market-caps";
 import { fetchNaverValuationMarketCaps } from "@/lib/valuation/naver-market-caps";
-import { extractCorpXml, parseCorpCodes } from "@/lib/financials/source";
+import { extractCorpXml, parseCorpCodes, savedCorpCodes } from "@/lib/financials/source";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
 import { addDays, seoulDate, type MarketEvent } from "./calendar";
 
@@ -124,10 +126,17 @@ export async function collectDartEarnings(now=new Date(), key=process.env.DART_A
   if(!key)throw new Error("DART_API_KEY 설정 필요");
   const asOf=minerviniSession(now), today=seoulDate(now);
   let codes:Record<string,string>;
+  const path = "data/events/dart-codes.json";
+  let cached = false;
   try {
     const corpResponse=await dartFetch("corpCode.xml",{},key);
     codes=parseCorpCodes(extractCorpXml(Buffer.from(await corpResponse.arrayBuffer())));
-  } catch (error) { throw new Error(`DART 기업 목록 수집 실패: ${error instanceof Error ? error.message : "알 수 없는 오류"}`); }
+  } catch {
+    codes=await savedCorpCodes(now);
+    cached=true;
+    console.warn("DART 기업 목록 연결 실패 · 저장된 기업 식별자로 공시 재조회");
+  }
+  if (!cached) await atomicJson(path,{at:now.getTime(),data:codes});
   let top: Company[];
   try {
     const saved = await readMarketCaps().catch(() => null);
@@ -138,6 +147,13 @@ export async function collectDartEarnings(now=new Date(), key=process.env.DART_A
         ? [{ ISU_SRT_CD: code, ISU_ABBRV: security.name, MKT_ID: "STK", MKTCAP: cap, TDD_CLSPRC: close, LIST_SHRS: cap / close }]
         : [];
     });
+    if (cached) {
+      const radar = JSON.parse(await readFile("data/stock-radar/board.json","utf8"));
+      if (radar.universeAsOf!==asOf || radar.asOf!==asOf) throw new Error("DART 저장본 대조용 보통주 목록 미확인");
+      const common = new Set(radar.rows.filter((r:{market:string})=>r.market==="KOSPI").map((r:{code:string})=>r.code));
+      const ranked = rows.filter(r=>common.has(r.ISU_SRT_CD)).sort((a,b)=>b.MKTCAP-a.MKTCAP).slice(0,30);
+      if (ranked.length!==30 || ranked.some(r=>!codes[r.ISU_SRT_CD])) throw new Error("DART 저장본 상위 30종목 대조 실패");
+    }
     top = selectTopCompanies(rows, codes);
   } catch (error) {
     throw new Error("코스피 정규장 시총 확인 실패: " + (error instanceof Error ? error.message : "알 수 없는 오류"));

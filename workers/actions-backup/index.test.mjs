@@ -64,8 +64,9 @@ describe("Cloudflare workflow calendars", () => {
   it("selects only the intended calendar and retry scopes", () => {
     const calendar = Array.from({ length: 288 }, (_, index) => dueChecks(time("00:00") + index * 300_000))
       .flat().filter(round => round.check.kind === "events");
-    expect(calendar).toHaveLength(5);
-    expect(new Set(calendar.map(round => round.original))).toEqual(new Set([time("02:30")]));
+    expect(calendar).toHaveLength(10);
+    expect(calendar[5].fallbackStart).toBe(time("03:30"));
+    expect(new Set(calendar.map(round => round.original))).toEqual(new Set([time("02:30"),time("03:10")]));
     expect(calendar[0]).toMatchObject({ workflow: "events-daily.yml", fallbackStart: time("02:50") });
     expect(calendar[0].inputs).toBeUndefined();
     expect(dueChecks(time("02:50", "2026-12-06")).some(round => round.check.kind === "events")).toBe(true);
@@ -234,4 +235,14 @@ describe("published snapshot checks", () => {
     expect(await publicationCurrent(check, {}, file("2026-12-01"), time("18:20"))).toBe(false);
     expect(await publicationCurrent(check, {}, file(date), time("18:20"))).toBe(true);
   });
+});
+
+it("keeps successful 02:30 feeds during the additional 03:30 check", async () => {
+  const round = dueChecks(time("03:30")).find(x=>x.check.kind==="events");
+  const feeds = Object.fromEntries(["show","ism","dart","krRate","krCpi","krJobs","krIndustry","krGdp","krExports","krConsensus","usEarnings"]
+    .map(key=>[key,{updatedAt:new Date(time("02:54")).toISOString(),error:null}]));
+  const current = () => publicationCurrent(round.check,round,async()=>Response.json({feeds}),time("03:30"));
+  expect(await current()).toBe(true);
+  feeds.dart.error="timeout";
+  expect(await current()).toBe(false);
 });

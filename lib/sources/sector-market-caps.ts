@@ -93,7 +93,12 @@ export async function collectSectorCaps() {
     if (old?.dates[date]) {
       collected[date] = old.dates[date];
       if (old.sourceByDate?.[date]) sourceByDate[date] = old.sourceByDate[date];
-      continue;
+      if (date !== latest || (["kospi200","kosdaq150"] as const).every(key =>
+        sectors.snapshots[key][date].rows.every(({code,price}) => {
+          const item = old.dates[date][code];
+          return price != null && item?.close === price && item.cap > 0 &&
+            (marketCaps?.asOf !== date || item.cap === marketCaps.values[code]);
+        }))) continue;
     }
     try {
       const readDay = async (source: CapSource, load: (market: "STK" | "KSQ", rows: { code: string; price: number | null }[]) => Promise<Record<string, CapRow>>) => {
@@ -104,7 +109,7 @@ export async function collectSectorCaps() {
           const caps = await load(market, rows);
           const matching = matchingCaps(rows, caps);
           const matched = Object.keys(matching).length;
-          if (matched < Math.ceil(rows.length * 0.9)) throw new Error(`${market} 정규장 종가·시총 대조 부족 ${matched}/${rows.length}`);
+          if (matched < (date === latest ? rows.length : Math.ceil(rows.length * 0.9))) throw new Error(`${market} 정규장 종가·시총 대조 부족 ${matched}/${rows.length}`);
           for (const code of Object.keys(matching)) day[code] = caps[code];
         }
         return { day, source };
