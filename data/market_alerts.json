@@ -2,7 +2,7 @@
   "schema_version": "market-alerts.v2",
   "source": "네이버페이 증권 관리·거래정지·시장경보 목록",
   "source_url": "https://stock.naver.com/market/stock/kr/management/investmentAlert",
-  "observed_at": "2026-12-15T17:34:51.890545+09:00",
+  "observed_at": "2026-12-15T21:30:51.799271+09:00",
   "alerts": {
     "012030": [
       "투자주의"
@@ -995,6 +995,9 @@
       "거래정지"
     ],
     "265690": [
+      "거래정지"
+    ],
+    "299030": [
       "거래정지"
     ]
   },
@@ -2190,6 +2193,10 @@
     "265690": {
       "name": "ACE 러시아MSCI(합성)",
       "market": "KOSPI"
+    },
+    "299030": {
+      "name": "하나기술",
+      "market": "KOSDAQ"
     }
   }
 }
