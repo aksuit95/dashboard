@@ -44,7 +44,7 @@ export function TradingViewChart({ code, name }: { code: string; name: string })
     setHover(null);
     const chart = createChart(element, {
       width: element.clientWidth, height: 420,
-      layout: { background: { type: ColorType.Solid, color: "#151a22" }, textColor: "#a1a1aa" },
+      layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#96a4b7" },
       grid: { vertLines: { color: "#ffffff04" }, horzLines: { color: "#ffffff0a" } },
       rightPriceScale: { borderColor: "#ffffff10", scaleMargins: { top: 0.08, bottom: 0.25 } },
       timeScale: { borderColor: "#ffffff10" }, localization: { locale: "ko-KR" },

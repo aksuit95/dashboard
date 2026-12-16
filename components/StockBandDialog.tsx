@@ -33,7 +33,7 @@ export function StockBandDialog({ code, name, bars, onClose }: { code: string; n
   useEffect(() => {
     const element = host.current;
     if (!element || !levels.length) return;
-    const chart = createChart(element, { width: element.clientWidth, height: 360, layout: { background: { type: ColorType.Solid, color: "#151a22" }, textColor: "#a1a1aa" }, grid: { vertLines: { color: "#ffffff04" }, horzLines: { color: "#ffffff0a" } }, timeScale: { borderColor: "#ffffff10" }, rightPriceScale: { borderColor: "#ffffff10" }, localization: { locale: "ko-KR" } });
+    const chart = createChart(element, { width: element.clientWidth, height: 360, layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#96a4b7" }, grid: { vertLines: { color: "#ffffff04" }, horzLines: { color: "#ffffff0a" } }, timeScale: { borderColor: "#ffffff10" }, rightPriceScale: { borderColor: "#ffffff10" }, localization: { locale: "ko-KR" } });
     const price = chart.addLineSeries({ color: "#f4f4f5", lineWidth: 2, title: "KRX 종가", priceLineVisible: false });
     price.setData(matched.map(p => ({ time: p.date, value: p.price })));
     levels.forEach((level, index) => { const series = chart.addLineSeries({ color: colors[index], lineWidth: 1, title: `${level}배`, priceLineVisible: false }); series.setData(matched.map(p => ({ time: p.date, value: p.denominator * level }))); });

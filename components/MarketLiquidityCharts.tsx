@@ -35,7 +35,7 @@ export function LiquidityChart({ series, comparison }: { series: LiquiditySeries
     if (!element || !points.length) return;
     const chart = createChart(element, {
       width: element.clientWidth, height: 280,
-      layout: { background: { type: ColorType.Solid, color: "#151a22" }, textColor: "#a1a1aa" },
+      layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#96a4b7" },
       grid: { vertLines: { color: "#252b34" }, horzLines: { color: "#252b34" } },
       leftPriceScale: { visible: reference.length > 0, borderColor: "#333b46" },
       rightPriceScale: { borderColor: "#333b46" },

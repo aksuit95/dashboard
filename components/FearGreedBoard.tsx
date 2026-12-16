@@ -126,7 +126,7 @@ function HistoryChart({ points }: { points: { date: string; value: number }[] })
     const element = host.current;
     const chart = createChart(element, {
       width: element.clientWidth, height: 280,
-      layout: { background: { type: ColorType.Solid, color: "#151a22" }, textColor: "#a1a1aa" },
+      layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#96a4b7" },
       grid: { vertLines: { color: "#ffffff06" }, horzLines: { color: "#ffffff0c" } },
       rightPriceScale: { borderColor: "#27272a" },
       timeScale: { borderColor: "#27272a" },

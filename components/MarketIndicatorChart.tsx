@@ -55,7 +55,7 @@ function ChartPanel({ title, description, lines, onHover, thresholds = false }: 
     if (!element || !lines.length) return;
     const chart = createChart(element, {
       width: element.clientWidth, height: element.clientHeight,
-      layout: { background: { type: ColorType.Solid, color: "#151a22" }, textColor: "#a1a1aa" },
+      layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#96a4b7" },
       grid: { vertLines: { color: "#242b35" }, horzLines: { color: "#242b35" } },
       leftPriceScale: { visible: lines.some(line => line.axis === "left"), borderColor: "#333b46" },
       rightPriceScale: { visible: lines.some(line => line.axis === "right"), borderColor: "#333b46" },

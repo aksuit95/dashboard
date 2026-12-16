@@ -3,6 +3,7 @@ import { MarketLiveProvider } from "@/components/MarketLiveProvider";
 import { Shell } from "@/components/Shell";
 import { StockChartProvider } from "@/components/StockChartProvider";
 import "./globals.css";
+import "./research.css";
 
 export const metadata: Metadata = {
   title: "mk리서치",

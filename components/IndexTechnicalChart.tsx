@@ -48,7 +48,7 @@ function markerDate(time?: Time) {
 function makeChart(element: HTMLDivElement, points: IndexTechnicalPoint[], inspect: (p: IndexTechnicalPoint | null) => void) {
   const chart = createChart(element, {
     autoSize: true,
-    layout: { background: { type: ColorType.Solid, color: "#151a22" }, textColor: "#a1a1aa" },
+    layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#96a4b7" },
     grid: { vertLines: { color: "#212833" }, horzLines: { color: "#272f3c" } },
     rightPriceScale: { borderColor: "#353d4b" },
     timeScale: { borderColor: "#353d4b", minBarSpacing: 1, rightOffset: 2 },

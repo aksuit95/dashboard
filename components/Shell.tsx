@@ -70,7 +70,7 @@ function SectionIcon({ name }: { name: IconName }) {
 }
 
 function isActive(pathname: string, href: string) {
-  return pathname === href || (href === "/investor-flow/kospi200" && pathname.startsWith("/investor-flow/")) ||
+  return pathname === href || (href === "/stock-changes" && pathname.startsWith("/stock-changes/")) || (href === "/investor-flow/kospi200" && pathname.startsWith("/investor-flow/")) ||
     (href === "/value-investing" && pathname.startsWith("/value-investing/"));
 }
 
@@ -143,11 +143,11 @@ export function Shell({ children, sectorArtifactHref }: { children: React.ReactN
   const current = groups.flatMap((group) => group.items).concat(bottomLinks).find((item) => isActive(pathname, item.href));
 
   return (
-    <div className={`min-h-screen md:grid ${collapsed ? "md:grid-cols-[3.5rem_minmax(0,1fr)]" : "md:grid-cols-[250px_minmax(0,1fr)]"}`}>
-      <aside className="border-b border-white/[0.08] bg-[#10151c] md:sticky md:top-0 md:h-screen md:overflow-y-auto md:border-b-0 md:border-r">
+    <div data-research={pathname} className={`min-h-screen md:grid ${collapsed ? "md:grid-cols-[3.5rem_minmax(0,1fr)]" : "md:grid-cols-[250px_minmax(0,1fr)]"}`}>
+      <aside data-sidebar="" className="border-b border-white/[0.08] bg-[#10151c] md:sticky md:top-0 md:h-screen md:overflow-y-auto md:border-b-0 md:border-r">
         <div className={`flex items-center gap-3 px-4 md:py-3 ${compactValuePage ? "py-2" : "py-4"} ${collapsed ? "md:flex-col md:px-2" : "md:gap-2 md:px-3"}`}>
           <Link href="/" onClick={() => setMenuOpen(false)} className="flex min-w-0 flex-1 items-center gap-3" aria-label={lang === "ko" ? "mk리서치 홈" : "MK Research home"}>
-            <span aria-hidden="true" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-400 text-[11px] font-extrabold tracking-[-0.06em] text-[#092019]">mk</span>
+            <span aria-hidden="true" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-400 text-[11px] font-extrabold tracking-[-0.06em] text-[#092019]"><svg width="25" height="25" viewBox="0 0 26 26" fill="currentColor"><path d="M2 12 7 7v16H2zm8-6 5-5v22h-5zm8 8 5-5v14h-5z"/></svg></span>
             <span className={`min-w-0 ${collapsed ? "md:hidden" : ""}`}><span className="block text-[15px] font-bold tracking-tight text-zinc-100">{lang === "ko" ? "mk리서치" : "MK Research"}</span><span className="mt-0.5 block text-[10px] tracking-wide text-zinc-500">MARKET RESEARCH</span></span>
           </Link>
           <button type="button" onClick={toggleLang} className={`rounded-md border border-white/10 px-2 py-1 text-[11px] font-semibold text-zinc-400 transition hover:border-white/20 hover:text-white focus-visible:outline-2 focus-visible:outline-emerald-400 ${collapsed ? "md:hidden" : ""}`} aria-label={lang === "ko" ? "Switch to English" : "한국어로 전환"}>{lang === "ko" ? "EN" : "KO"}</button>

@@ -1,5 +1,6 @@
 "use client";
 
+import { Distribution } from "./MarketVisuals";
 import { useMemo, useState } from "react";
 import { StockChartButton } from "@/components/StockChartProvider";
 import { radarSignal, radarThresholds, type RadarMarket, type RadarMetrics, type RadarPeriod, type RadarRow, type RadarTab } from "@/lib/stock-radar/model";
@@ -106,14 +107,16 @@ export function StockRadarBoard({ rows, asOf, fetchedAt }: { rows: RadarRow[]; a
 
   return <section aria-label="신고가·신저가 레이더 분석">
     <div className="mb-4 grid grid-cols-1 gap-2 sm:grid-cols-3" aria-label="분석 유형">
-      {tabs.map(item => <button key={item.id} type="button" aria-pressed={tab === item.id} onClick={() => { setTab(item.id); setPage(1); }}
+      {tabs.map(item => <button key={item.id} data-signal={item.id} type="button" aria-pressed={tab === item.id} onClick={() => { setTab(item.id); setPage(1); }}
         className={`relative rounded-xl border bg-[#151a22] px-4 py-3 text-left transition focus-visible:outline-2 focus-visible:outline-emerald-400 ${tab === item.id ? "border-emerald-400/60 bg-emerald-400/[0.06]" : "border-white/10 hover:border-white/30"}`}>
         <span className="flex items-center justify-between gap-2"><span className="text-sm font-semibold text-zinc-100">{item.label}</span><span className={`text-lg font-semibold tabular-nums ${item.tone}`}>{matches[item.id].length.toLocaleString("ko-KR")}<span className="ml-1 text-xs font-normal">종목</span></span></span>
         <span className="mt-1 block text-xs text-zinc-400">{item.detail}</span>
+        <Distribution values={matches[item.id].map(m=>m.signal)}/>
       </button>)}
     </div>
 
     <div className="overflow-hidden rounded-xl border border-white/10 bg-[#151a22]">
+      <div className="mk-list"><h2>{active.label} 종목 <span>{visible.length.toLocaleString("ko-KR")}</span></h2><button onClick={()=>{setMarket("ALL");setQuery("");setTurnover("");setMarketCap("");setPeriod("52w");setThreshold(radarThresholds[0]);setSort(null);setPage(1)}}>↺ 필터 초기화</button></div>
       <div className="border-b border-white/10 px-4 py-4">
         <div className="flex flex-wrap items-end gap-3">
           <label className="text-xs text-zinc-400">시장<select value={market} onChange={e => { setMarket(e.target.value as typeof market); setPage(1); }} className={inputStyle}>

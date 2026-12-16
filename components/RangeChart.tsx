@@ -28,7 +28,7 @@ export function RangeChart({
     if (!element) return;
     const chart: IChartApi = createChart(element, {
       height: 220,
-      layout: { background: { type: ColorType.Solid, color: "#151a22" }, textColor: "#a1a1aa" },
+      layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#96a4b7" },
       grid: { vertLines: { color: "#27272a" }, horzLines: { color: "#27272a" } },
       rightPriceScale: { borderColor: "#27272a" },
       timeScale: { borderColor: "#27272a", minBarSpacing: 0.05 },

@@ -41,7 +41,7 @@ function FlowChart({ points, prices = [], period, overlay, divisor = 1e8, unit, 
     if (!host.current || !hasData) return;
     const element = host.current;
     const chart = createChart(element, { width: element.clientWidth, height: 330,
-      layout: { background: { type: ColorType.Solid, color: "#151a22" }, textColor: "#a1a1aa" },
+      layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#96a4b7" },
       grid: { vertLines: { color: "#ffffff05" }, horzLines: { color: "#ffffff0b" } },
       rightPriceScale: { borderColor: "#ffffff15" }, leftPriceScale: { visible: overlay, borderColor: "#ffffff15" },
       timeScale: { borderColor: "#ffffff15" }, localization: { locale: "ko-KR" },

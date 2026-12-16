@@ -15,7 +15,7 @@ function StockRadarChart({ points, markers }: { points: RadarPoint[]; markers: S
     if (!host.current) return;
     const chart = createChart(host.current, {
       height: 260, autoSize: true,
-      layout: { background: { type: ColorType.Solid, color: "#151a22" }, textColor: "#a1a1aa" },
+      layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#96a4b7" },
       grid: { vertLines: { color: "#252c35" }, horzLines: { color: "#252c35" } },
       rightPriceScale: { borderColor: "#343b45" }, timeScale: { borderColor: "#343b45" },
       localization: { priceFormatter: formatPrice },

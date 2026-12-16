@@ -191,7 +191,7 @@ function IntradayChart({ symbol, points, change, closing, session: { openAt, clo
     const instance = createChart(element, {
       autoSize: true,
       height: 144,
-      layout: { background: { type: ColorType.Solid, color: "#151a22" }, textColor: "#a1a1aa", fontSize: 10 },
+      layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#96a4b7", fontSize: 10 },
       grid: { vertLines: { visible: false }, horzLines: { color: "rgba(255,255,255,0.07)" } },
       rightPriceScale: { borderColor: "rgba(255,255,255,0.08)" },
       timeScale: {

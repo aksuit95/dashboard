@@ -13,7 +13,7 @@ export function MarketTurnoverChart({ market, points, error, asOf, collectedAt }
   useEffect(() => {
     if (!host.current || !filtered.length) return;
     const element = host.current;
-    const chart = createChart(element, { width: element.clientWidth, height: 260, layout: { background: { type: ColorType.Solid, color: "#151a22" }, textColor: "#a1a1aa" }, grid: { vertLines: { color: "#ffffff05" }, horzLines: { color: "#ffffff0b" } }, timeScale: { borderColor: "#ffffff15" }, rightPriceScale: { borderColor: "#ffffff15" }, localization: { locale: "ko-KR" } });
+    const chart = createChart(element, { width: element.clientWidth, height: 260, layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#96a4b7" }, grid: { vertLines: { color: "#ffffff05" }, horzLines: { color: "#ffffff0b" } }, timeScale: { borderColor: "#ffffff15" }, rightPriceScale: { borderColor: "#ffffff15" }, localization: { locale: "ko-KR" } });
     const series = chart.addHistogramSeries({ color: "#38bdf8", priceFormat: { type: "custom", formatter: (value: number) => value.toLocaleString("ko-KR", { maximumFractionDigits: 0 }) } });
     series.setData(filtered.map(p => ({ time: p.date, value: p.value / 1e8 })));
     chart.subscribeCrosshairMove(param => setHoveredDate(typeof param.time === "string" && param.seriesData.has(series) ? param.time : null));

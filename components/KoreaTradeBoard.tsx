@@ -31,7 +31,7 @@ function Chart({ points, onMonth, preliminary }: { preliminary: boolean; points:
     const chart = createChart(element, {
       width: element.clientWidth,
       height: element.clientHeight,
-      layout: { background: { type: ColorType.Solid, color: "#151a22" }, textColor: "#a1a1aa" },
+      layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#96a4b7" },
       grid: { vertLines: { color: "#242b35" }, horzLines: { color: "#242b35" } },
       rightPriceScale: { borderColor: "#333b46" },
       timeScale: { borderColor: "#333b46" },

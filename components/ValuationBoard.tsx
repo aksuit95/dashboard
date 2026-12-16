@@ -101,7 +101,7 @@ function ValuationChart({ series, universe, allSeries, onSelect }: { series: Val
     const element = host.current;
     const chart = createChart(element, {
       width: element.clientWidth, height: 370,
-      layout: { background: { type: ColorType.Solid, color: "#151a22" }, textColor: "#a1a1aa" },
+      layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: "#96a4b7" },
       grid: { vertLines: { color: "#ffffff04" }, horzLines: { color: "#ffffff0a" } },
       rightPriceScale: { borderColor: "#ffffff10", scaleMargins: { top: 0.15, bottom: 0.1 } },
       timeScale: { borderColor: "#ffffff10" },
