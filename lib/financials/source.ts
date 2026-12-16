@@ -8,7 +8,7 @@ import { fetchIndexMembers } from "@/lib/sources/minervini";
 import { krxCloseTime } from "@/config/market-calendar";
 import { readMarketCaps, type ValuationMarketCaps } from "@/lib/valuation/market-caps";
 import { classifyFinancial, parseFinancialReport, type DartAccount } from "./parse";
-import { metricLabels, type FinancialCompany, type FinancialPublication, type FinancialUniverse } from "./types";
+import { metricLabels, type FinancialCompany, type FinancialReport, type FinancialPublication, type FinancialUniverse } from "./types";
 
 const root = path.join(process.cwd(), "data", "financials");
 const cacheRoot = path.join(process.cwd(), "tmp", "financial-cache-v1");
@@ -130,6 +130,18 @@ export function reportRequestsForCompany(now: Date, period: ReportPeriod | undef
   if (period && !all.some(p => p.year === period.year && p.quarter === period.quarter)) throw new Error("요청한 재무기간은 수집 대상 기간이 아닙니다.");
   return period && hasReports ? [period] : all;
 }
+export async function financialFromRows(raw:DartAccount[], corpCode:string, year:number, quarter:ReportPeriod["quarter"], scope:FinancialReport["scope"], now:Date) {
+  const converted = await convertDart(raw, year, quarter);
+  const report = parseFinancialReport(converted.rows, { corpCode, year, quarter, scope, now });
+  if (converted.note) {
+    report.warnings.unshift(converted.note);
+    report.originalAccounts = raw.filter(r => ["BS","CF","IS","CIS"].includes(r.sj_div)).map(r => ({
+      id:r.account_id, name:r.account_nm, statement:r.sj_div, currency:r.currency,
+      amount:quarter !== 4 && ["IS","CIS"].includes(r.sj_div) ? r.thstrm_add_amount ?? "" : r.thstrm_amount ?? ""
+    }));
+  }
+  return report;
+}
 async function collectReport(corpCode: string, year: number, quarter: 1 | 2 | 3 | 4, now: Date, refresh: boolean) {
   const reportCode = { 1: "11013", 2: "11012", 3: "11014", 4: "11011" }[quarter];
   return cached(`report-${corpCode}-${year}-${reportCode}`, year < now.getUTCFullYear() - 1 ? 30 : 1, refresh, async () => {
@@ -138,16 +150,7 @@ async function collectReport(corpCode: string, year: number, quarter: 1 | 2 | 3 
         const data = await dartRequest("fnlttSinglAcntAll.json", { corp_code: corpCode, bsns_year: String(year), reprt_code: reportCode, fs_div: scope });
         if (!Array.isArray(data.list)) throw new Error("DART 계정 목록 형식 오류");
         const raw = data.list as DartAccount[];
-        const converted = await convertDart(raw, year, quarter);
-        const report = parseFinancialReport(converted.rows, { corpCode, year, quarter, scope, now });
-        if (converted.note) {
-          report.warnings.unshift(converted.note);
-          report.originalAccounts = raw.filter(r => ["BS","CF","IS","CIS"].includes(r.sj_div)).map(r => ({
-            id:r.account_id, name:r.account_nm, statement:r.sj_div, currency:r.currency,
-            amount:quarter !== 4 && ["IS","CIS"].includes(r.sj_div) ? r.thstrm_add_amount ?? "" : r.thstrm_amount ?? ""
-          }));
-        }
-        return report;
+        return await financialFromRows(raw,corpCode,year,quarter,scope,now);
       } catch (e) { if (e instanceof DartApiError && e.status === "013") continue; throw e; }
     }
     return null;
@@ -168,12 +171,12 @@ export function financialSummary(publication: FinancialPublication): FinancialPu
     return { ...rest, evidence: _evidence.bonds ? { bonds: _evidence.bonds } : {} };
   }) })) };
 }
-export async function collectFinancials(options: { universe?: FinancialUniverse; refresh?: boolean; codes?: string[]; retryFailed?: boolean; limit?: number; period?: ReportPeriod; onProgress?: (text: string) => void } = {}) {
+export async function collectFinancials(options: { universe?: FinancialUniverse; roster?: {code:string; name:string}[]; refresh?: boolean; codes?: string[]; retryFailed?: boolean; limit?: number; period?: ReportPeriod; onProgress?: (text: string) => void } = {}) {
   const now = new Date(), refresh = options.refresh ?? false;
   const universe = options.universe ?? "kospi200", destination = financialPath(universe);
   reportRequestsForCompany(now, options.period, true); // Validate before any network request or checkpoint.
   const previous = await readFinancialPublication(destination);
-  const [members, codes] = await Promise.all([fetchIndexMembers(universe), corpCodes(refresh)]);
+  const [members, codes] = await Promise.all([options.roster ?? fetchIndexMembers(universe), corpCodes(refresh)]);
   if (options.codes?.some(code => !members.some(m => m.code === code))) throw new Error("선택 종목이 현재 지수 구성에 없습니다.");
   // Public, saved FCF is reusable only as a separately labelled vendor reference.
   let references: { data?: { compositionDate: string; sourceUpdatedAt: string | null; stocks: { code: string; values: { fcf?: number | null } }[] } } = {};
@@ -239,7 +242,7 @@ export async function collectFinancials(options: { universe?: FinancialUniverse;
     // Checkpoint full membership, retaining last successful company reports when interrupted.
     const collected = new Map(companies.map(c => [c.code, c]));
     const all = members.map(m => collected.get(m.code) ?? oldByCode.get(m.code) ?? ({ code: m.code, name: m.name, corpCode: codes[m.code] ?? null, industry: sectors[m.code] ?? "미확인", financial: null, fiscalMonth: null, reports: [], errors: ["수집 대기"], attemptedAt: null, referenceFcf: null, market: null } satisfies FinancialCompany));
-    const publication: FinancialPublication = { schemaVersion: 1, publishedAt: new Date().toISOString(), membershipAt: now.toISOString(), membershipSource: `NAVER ${universe === "kospi200" ? "코스피200" : "코스닥150"} 구성종목 API (현재 구성·과거 시점 구성 아님)`, companies: all };
+    const publication: FinancialPublication = { schemaVersion: 1, publishedAt: new Date().toISOString(), membershipAt: now.toISOString(), membershipSource: options.roster ? "일별 검증 지수 구성종목" : `NAVER ${universe === "kospi200" ? "코스피200" : "코스닥150"} 구성종목 API (현재 구성·과거 시점 구성 아님)`, companies: all };
     await atomicJson(destination, publication);
   }
   return (await readFinancialPublication(destination))!;
