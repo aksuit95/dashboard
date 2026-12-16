@@ -143,31 +143,31 @@ export function Shell({ children, sectorArtifactHref }: { children: React.ReactN
   const current = groups.flatMap((group) => group.items).concat(bottomLinks).find((item) => isActive(pathname, item.href));
 
   return (
-    <div data-research={pathname} className={`min-h-screen md:grid ${collapsed ? "md:grid-cols-[3.5rem_minmax(0,1fr)]" : "md:grid-cols-[250px_minmax(0,1fr)]"}`}>
-      <aside data-sidebar="" className="border-b border-white/[0.08] bg-[#10151c] md:sticky md:top-0 md:h-screen md:overflow-y-auto md:border-b-0 md:border-r">
-        <div className={`flex items-center gap-3 px-4 md:py-3 ${compactValuePage ? "py-2" : "py-4"} ${collapsed ? "md:flex-col md:px-2" : "md:gap-2 md:px-3"}`}>
+    <div data-research={pathname} className={`min-h-screen lg:grid ${collapsed ? "lg:grid-cols-[3.5rem_minmax(0,1fr)]" : "lg:grid-cols-[250px_minmax(0,1fr)]"}`}>
+      <aside data-sidebar="" className="border-b border-white/[0.08] bg-[#10151c] lg:sticky lg:top-0 lg:h-screen lg:overflow-y-auto lg:border-b-0 lg:border-r">
+        <div className={`flex items-center gap-3 px-4 lg:py-3 ${compactValuePage ? "py-2" : "py-4"} ${collapsed ? "lg:flex-col lg:px-2" : "lg:gap-2 lg:px-3"}`}>
           <Link href="/" onClick={() => setMenuOpen(false)} className="flex min-w-0 flex-1 items-center gap-3" aria-label={lang === "ko" ? "mk리서치 홈" : "MK Research home"}>
             <span aria-hidden="true" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-400 text-[11px] font-extrabold tracking-[-0.06em] text-[#092019]"><svg width="25" height="25" viewBox="0 0 26 26" fill="currentColor"><path d="M2 12 7 7v16H2zm8-6 5-5v22h-5zm8 8 5-5v14h-5z"/></svg></span>
-            <span className={`min-w-0 ${collapsed ? "md:hidden" : ""}`}><span className="block text-[15px] font-bold tracking-tight text-zinc-100">{lang === "ko" ? "mk리서치" : "MK Research"}</span><span className="mt-0.5 block text-[10px] tracking-wide text-zinc-500">MARKET RESEARCH</span></span>
+            <span className={`min-w-0 ${collapsed ? "lg:hidden" : ""}`}><span className="block text-[15px] font-bold tracking-tight text-zinc-100">{lang === "ko" ? "mk리서치" : "MK Research"}</span><span className="mt-0.5 block whitespace-nowrap text-[10px] tracking-wide text-zinc-500">MARKET RESEARCH</span></span>
           </Link>
-          <button type="button" onClick={toggleLang} className={`rounded-md border border-white/10 px-2 py-1 text-[11px] font-semibold text-zinc-400 transition hover:border-white/20 hover:text-white focus-visible:outline-2 focus-visible:outline-emerald-400 ${collapsed ? "md:hidden" : ""}`} aria-label={lang === "ko" ? "Switch to English" : "한국어로 전환"}>{lang === "ko" ? "EN" : "KO"}</button>
-          <button type="button" onClick={toggleSidebar} aria-expanded={!collapsed} aria-controls="main-navigation" aria-label={sidebarLabel} title={sidebarLabel} className="hidden h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-white/10 text-zinc-300 hover:bg-white/5 focus-visible:outline-2 focus-visible:outline-emerald-400 md:inline-flex">
+          <button type="button" onClick={toggleLang} className={`rounded-md border border-white/10 px-2 py-1 text-[11px] font-semibold text-zinc-400 transition hover:border-white/20 hover:text-white focus-visible:outline-2 focus-visible:outline-emerald-400 ${collapsed ? "lg:hidden" : ""}`} aria-label={lang === "ko" ? "Switch to English" : "한국어로 전환"}>{lang === "ko" ? "EN" : "KO"}</button>
+          <button type="button" onClick={toggleSidebar} aria-expanded={!collapsed} aria-controls="main-navigation" aria-label={sidebarLabel} title={sidebarLabel} className="hidden h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-white/10 text-zinc-300 hover:bg-white/5 focus-visible:outline-2 focus-visible:outline-emerald-400 lg:inline-flex">
             <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <rect x="2.5" y="3.5" width="13" height="11" rx="2" />
               <path d="M6 4v10" />
               <path d={collapsed ? "m9 6.5 2.5 2.5L9 11.5" : "M11.5 6.5 9 9l2.5 2.5"} />
             </svg>
           </button>
-          <button type="button" onClick={() => setMenuOpen((open) => !open)} aria-expanded={menuOpen} aria-controls="main-navigation" aria-label={lang === "ko" ? (menuOpen ? "메뉴 닫기" : "메뉴 열기") : (menuOpen ? "Close menu" : "Open menu")} className="rounded-lg border border-white/10 p-2 text-zinc-300 hover:bg-white/5 focus-visible:outline-2 focus-visible:outline-emerald-400 md:hidden">
+          <button type="button" onClick={() => setMenuOpen((open) => !open)} aria-expanded={menuOpen} aria-controls="main-navigation" aria-label={lang === "ko" ? (menuOpen ? "메뉴 닫기" : "메뉴 열기") : (menuOpen ? "Close menu" : "Open menu")} className="rounded-lg border border-white/10 p-2 text-zinc-300 hover:bg-white/5 focus-visible:outline-2 focus-visible:outline-emerald-400 lg:hidden">
             <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true">{menuOpen ? <path d="m4 4 10 10M14 4 4 14" /> : <path d="M3 5h12M3 9h12M3 13h12" />}</svg>
           </button>
         </div>
-        {!compactValuePage && <div className="flex items-center justify-between border-t border-white/[0.06] px-5 py-2.5 text-xs text-zinc-500 md:hidden"><span>{lang === "ko" ? "현재 화면" : "Current page"}</span><span className="font-medium text-zinc-300">{pathname === "/health" && lang === "ko" ? "수집 상태" : current?.[lang] ?? "mk리서치"}</span></div>}
-        <nav id="main-navigation" aria-label={lang === "ko" ? "주요 메뉴" : "Main navigation"} className={`${menuOpen ? "block" : "hidden"} border-t border-white/[0.06] px-3 pb-5 pt-2 ${collapsed ? "md:hidden" : "md:block"} md:border-t-0 md:pb-2 md:pt-0`}>
+        {!compactValuePage && <div className="flex items-center justify-between border-t border-white/[0.06] px-5 py-2.5 text-xs text-zinc-500 lg:hidden"><span>{lang === "ko" ? "현재 화면" : "Current page"}</span><span className="font-medium text-zinc-300">{pathname === "/health" && lang === "ko" ? "수집 상태" : current?.[lang] ?? "mk리서치"}</span></div>}
+        <nav id="main-navigation" aria-label={lang === "ko" ? "주요 메뉴" : "Main navigation"} className={`${menuOpen ? "block" : "hidden"} border-t border-white/[0.06] px-3 pb-5 pt-2 ${collapsed ? "lg:hidden" : "lg:block"} lg:border-t-0 lg:pb-2 lg:pt-0`}>
           {groups.map((group) => (
-            <section key={group.icon} className="mb-4 md:mb-1">
-              <h2 className="flex items-center gap-2 px-2.5 pb-1.5 pt-2 text-[11px] font-semibold tracking-wide text-zinc-400 md:pb-0 md:pt-1"><span className="text-emerald-400/80"><SectionIcon name={group.icon} /></span>{group.title[lang]}</h2>
-              <ul className="space-y-0.5 md:space-y-0">
+            <section key={group.icon} className="mb-4 lg:mb-1">
+              <h2 className="flex items-center gap-2 px-2.5 pb-1.5 pt-2 text-[11px] font-semibold tracking-wide text-zinc-400 lg:pb-0 lg:pt-1"><span className="text-emerald-400/80"><SectionIcon name={group.icon} /></span>{group.title[lang]}</h2>
+              <ul className="space-y-0.5 lg:space-y-0">
                 {group.items.map((item) => {
                   const active = isActive(pathname, item.href);
                   const until = item.href === "/market-live" ? marketLiveUntil
@@ -175,7 +175,7 @@ export function Shell({ children, sectorArtifactHref }: { children: React.ReactN
                   return (
                     <Fragment key={item.href}>
                       <li>
-                        <Link href={item.href} onClick={() => setMenuOpen(false)} aria-current={active ? "page" : undefined} className={`relative flex items-center gap-2 rounded-lg px-3 py-2 text-[13px] leading-5 transition focus-visible:outline-2 focus-visible:outline-emerald-400 md:py-1 ${active ? "bg-emerald-400/10 font-semibold text-emerald-300 before:absolute before:bottom-1 before:left-0 before:top-1 before:w-0.5 before:rounded-full before:bg-emerald-400" : "text-zinc-300 hover:bg-white/[0.05] hover:text-zinc-100"}`}>
+                        <Link href={item.href} onClick={() => setMenuOpen(false)} aria-current={active ? "page" : undefined} className={`relative flex items-center gap-2 rounded-lg px-3 py-2 text-[13px] leading-5 transition focus-visible:outline-2 focus-visible:outline-emerald-400 lg:py-1 ${active ? "bg-emerald-400/10 font-semibold text-emerald-300 before:absolute before:bottom-1 before:left-0 before:top-1 before:w-0.5 before:rounded-full before:bg-emerald-400" : "text-zinc-300 hover:bg-white/[0.05] hover:text-zinc-100"}`}>
                           <span>{item[lang]}</span>
                           {until > 0 && <LiveBadge until={until} label={lang === "ko" ? "실시간" : "Live"} />}
                         </Link>
@@ -187,9 +187,9 @@ export function Shell({ children, sectorArtifactHref }: { children: React.ReactN
                             target="_blank"
                             rel="noopener noreferrer"
                             onClick={() => setMenuOpen(false)}
-                            className="flex items-center justify-between gap-2 rounded-lg px-3 py-2 text-[13px] leading-5 text-zinc-300 transition hover:bg-white/[0.05] hover:text-zinc-100 focus-visible:outline-2 focus-visible:outline-emerald-400 md:py-1"
+                            className="flex items-center justify-between gap-2 rounded-lg px-3 py-2 text-[13px] leading-5 text-zinc-300 transition hover:bg-white/[0.05] hover:text-zinc-100 focus-visible:outline-2 focus-visible:outline-emerald-400 lg:py-1"
                           >
-                            <span>{lang === "ko" ? "미국/일본/중국 섹터 등락률" : "US / Japan / China sectors"}</span>
+                            <span>{lang === "ko" ? "미국·일본·중국 섹터 등락률" : "US / Japan / China sectors"}</span>
                             <span aria-hidden="true" className="text-zinc-500">↗</span>
                             <span className="sr-only">{lang === "ko" ? "새 탭에서 열기" : "Opens in a new tab"}</span>
                           </a>
@@ -201,10 +201,10 @@ export function Shell({ children, sectorArtifactHref }: { children: React.ReactN
               </ul>
             </section>
           ))}
-          <div className="mt-5 border-t border-white/[0.07] pt-3 md:mt-1 md:pt-1">
+          <div className="mt-5 border-t border-white/[0.07] pt-3 lg:mt-1 lg:pt-1">
             {bottomLinks.map(item => (
               <Link key={item.href} href={item.href} onClick={() => setMenuOpen(false)} aria-current={pathname === item.href ? "page" : undefined}
-                className={`block rounded-lg px-3 py-2 text-xs transition focus-visible:outline-2 focus-visible:outline-emerald-400 md:py-1.5 ${pathname === item.href ? "bg-emerald-400/10 font-semibold text-emerald-300" : "text-zinc-400 hover:bg-white/5 hover:text-zinc-200"}`}>
+                className={`block rounded-lg px-3 py-2 text-xs transition focus-visible:outline-2 focus-visible:outline-emerald-400 lg:py-1.5 ${pathname === item.href ? "bg-emerald-400/10 font-semibold text-emerald-300" : "text-zinc-400 hover:bg-white/5 hover:text-zinc-200"}`}>
                 {item[lang]} {item.href === "/health" && <span aria-hidden="true" className="float-right">↗</span>}
               </Link>
             ))}
@@ -212,10 +212,10 @@ export function Shell({ children, sectorArtifactHref }: { children: React.ReactN
         </nav>
       </aside>
       <div className="min-w-0">
-        <main className={`mx-auto max-w-6xl px-4 md:px-8 md:py-6 ${compactValuePage ? "py-2" : "py-6"}`}>
+        <main className={`mx-auto max-w-6xl px-4 lg:px-8 lg:py-6 ${compactValuePage ? "py-2" : "py-6"}`}>
           <LiveMenuReporter.Provider value={reportLive}>{children}</LiveMenuReporter.Provider>
         </main>
-        <footer className={`px-4 text-xs text-zinc-500 md:px-8 md:pb-8 ${compactValuePage ? "pb-3" : "pb-8"}`}>정보 제공용이며 투자 권유나 매매 신호가 아닙니다. 시세는 개인 화면용으로만 사용합니다.</footer>
+        <footer className={`px-4 text-xs text-zinc-500 lg:px-8 lg:pb-8 ${compactValuePage ? "pb-3" : "pb-8"}`}>정보 제공용이며 투자 권유나 매매 신호가 아닙니다. 시세는 개인 화면용으로만 사용합니다.</footer>
       </div>
     </div>
   );

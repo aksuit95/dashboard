@@ -59,7 +59,7 @@ export function SingleStockBoard() {
         basisDetail={liveTime ? "기초종목 · KRX 정규장 시세" : `기초종목 · ${krxCloseDetail(priceDate)}`} />
       <SessionStrip now={now} />
       {problem ? <p className="text-xs text-amber-300">{problem}</p> : null}
-      <div className="grid gap-6 sm:grid-cols-2">
+      <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,20rem),1fr))] gap-6">
         {board ? board.names.map((group) => <NameColumn key={group.code} group={group} />) : <Skeleton />}
       </div>
     </div>
@@ -122,15 +122,13 @@ function Legend({ kind, text }: { kind: Exclude<SessionKind, "closed">; text: st
 function NameColumn({ group }: { group: SingleStockGroup }) {
   return (
     <section>
-      <div className="mb-3 flex items-start justify-between gap-3">
-        <h2 className="text-lg font-medium"><StockChartButton code={group.code} name={group.name} /></h2>
-        <div className="text-right">
-          <p className={`text-sm font-medium tabular-nums ${tone(group.changePct)}`}>
+      <div className="mb-3 grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-3 gap-y-1 break-keep">
+        <h2 className="shrink-0 whitespace-nowrap text-lg font-medium"><StockChartButton code={group.code} name={group.name} /></h2>
+        <p className={`text-right text-sm font-medium tabular-nums ${tone(group.changePct)}`}>
             {group.price == null ? "—" : `₩${formatNumber(group.price, 0)}`} · {group.changePct == null ? "—" : `${formatSigned(group.changePct)}%`}
           </p>
-          <p className="mt-1 text-[11px] text-zinc-500">{group.priceAsOf} · {group.priceBasis === "KRX_REGULAR_LIVE" ? `KRX 정규장 현재가${group.priceTime ? ` (${group.priceTime.slice(11, 19)} KST)` : " · 확인 중"}` : `KRX 15:30 종가`} · 전일 대비</p>
-          {group.priceNotice ? <p className="mt-1 text-[11px] text-amber-300">{group.priceNotice}</p> : null}
-        </div>
+        <p className="col-span-full text-[11px] text-zinc-500">{group.priceAsOf} · {group.priceBasis === "KRX_REGULAR_LIVE" ? `KRX 정규장 현재가${group.priceTime ? ` (${group.priceTime.slice(11, 19)} KST)` : " · 확인 중"}` : `KRX 15:30 종가`} · 전일 대비</p>
+        {group.priceNotice ? <p className="col-span-full text-[11px] text-amber-300">{group.priceNotice}</p> : null}
       </div>
       <div className="space-y-3">
         {group.products.map((card) => (
@@ -149,12 +147,12 @@ function ProductCard({ card }: { card: SingleStockCard }) {
         <span className="rounded-md border border-white/15 px-1.5 py-0.5 text-[10px] tracking-wide text-zinc-300">{card.brand}</span>
         <h3 className="text-sm text-zinc-300">{card.product}</h3>
       </div>
-      <div className="mt-3 flex items-end justify-between gap-4">
+      <div className="mt-3 flex flex-wrap items-end justify-between gap-x-3 gap-y-1 break-keep">
         <div>
           <p className={`text-3xl font-semibold tabular-nums ${tone(card.change)}`}>
             {card.price == null ? "—" : `₩${formatNumber(card.price, 0)}`}
           </p>
-          <p className={`mt-1 text-sm tabular-nums ${tone(card.change)}`}>
+          <p className={`mt-1 text-xs tabular-nums ${tone(card.change)}`}>
             {card.change == null || card.changePct == null
               ? card.error ?? "대비 없음"
               : `${direction} ${formatNumber(Math.abs(card.change), 0)}  ${formatSigned(card.changePct)}% · 전일 대비`}

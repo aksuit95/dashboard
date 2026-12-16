@@ -57,7 +57,7 @@
     a[aria-label]
     > span:last-child
     span:last-child {
-    letter-spacing: 0.15em;
+    letter-spacing: 0.065em;
     font: 600 9px Arial;
     color: #8290a7;
   }
@@ -77,11 +77,17 @@
   }
   [data-research] #main-navigation li a {
     min-height: 34px;
-    padding: 7px 8px 7px 35px;
+    padding: 7px 8px 7px 28px;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
     font-size: 13px;
     color: #b4bfce;
     border-radius: 7px;
     letter-spacing: -0.025em;
+  }
+  [data-research] #main-navigation a[target="_blank"] {
+    font-size: 12px;
+    gap: 4px;
   }
   [data-research] #main-navigation li a[aria-current] {
     color: var(--accent);
@@ -723,6 +729,7 @@
   }
   [data-research] main :is(button, a).bg-rose-950,
   [data-research] main span.bg-rose-950,
+  [data-research] main [aria-label="지수 선택"] button[aria-pressed="true"],
   [data-research] main button[aria-pressed="true"].bg-zinc-100,
   [data-research] .short-board .ss-tabs button[aria-pressed="true"] {
     background: #193a36;

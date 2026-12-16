@@ -28,7 +28,7 @@ const direction = (n: number | null | undefined): Tone => n == null || n === 0 ?
 function Signal({ label, value, status, tone = "neutral" }: { label: string; value: string; status?: string; tone?: Tone }) {
   return <tr className="border-t border-white/[0.08]">
     <th scope="row" className="py-1.5 pr-2 text-left font-normal text-zinc-300">{label}</th>
-    <td className="py-1.5 text-right font-medium tabular-nums text-zinc-100">{value}</td>
+    <td className="py-1.5 whitespace-nowrap text-right font-medium tabular-nums text-zinc-100">{value}</td>
     <td className={`py-1.5 pl-2 text-right text-xs ${tones[tone]}`}>{status}</td>
   </tr>;
 }
@@ -36,7 +36,7 @@ function Signal({ label, value, status, tone = "neutral" }: { label: string; val
 function SignalTable({ title, children }: { title: string; children: React.ReactNode }) {
   return <section className={panel} aria-label={title}>
     <h3 className="mb-2 text-sm font-semibold text-zinc-100">{title}</h3>
-    <table className="w-full text-xs sm:text-sm">
+    <table className="w-full break-keep text-xs sm:text-sm">
       <thead className="sr-only"><tr><th>지표</th><th>현재값</th><th>상태</th></tr></thead>
       <tbody>{children}</tbody>
     </table>
@@ -61,8 +61,8 @@ function Signals({ analysis, breadth, timeframe, rules }: { analysis: IndexTechn
   const scoreTone = score.status === "강세" ? "up" : score.status === "약세" ? "down" : "flat";
   const side = (value: number | null) => value === null ? "미확인" : value > 0 ? "강세" : value < 0 ? "약세" : "중립";
 
-  return <section aria-labelledby="index-signals" className="space-y-3">
-    <div className="rounded-xl border border-white/10 bg-[#18212c] px-4 py-3.5 sm:px-5">
+  return <section aria-labelledby="index-signals" className="@container space-y-3">
+    <div className="rounded-xl border border-white/10 bg-[#151a22] px-4 py-3.5 sm:px-5">
       <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
         <h2 id="index-signals" className="text-sm font-medium text-zinc-300">종합 신호</h2>
         <strong className={`text-xl ${tones[scoreTone]}`}>{score.status}</strong>
@@ -78,7 +78,7 @@ function Signals({ analysis, breadth, timeframe, rules }: { analysis: IndexTechn
         <p className="mt-2 leading-relaxed">각 항목은 +1·0·−1점입니다. 20일선 위 종목 비율은 55% 이상에 +1점, 45% 이하에 −1점을 줍니다. 확인된 항목이 3개 이상일 때 평균 점수가 +0.5 이상이면 강세, −0.5 이하면 약세입니다.</p>
       </details>
     </div>
-    <div className="grid gap-3 lg:grid-cols-[1fr_1.12fr_1.2fr]">
+    <div className="grid gap-3 @min-[40rem]:grid-cols-2 @min-[40rem]:@max-[56rem]:[&>section:last-child]:col-span-full @min-[56rem]:grid-cols-[1fr_1.12fr_1.2fr]">
       <SignalTable title="이격도 · 지수별 백분위">
         {disparities.map(item => <Signal key={item.period} label={`${item.period}${unit}`} value={format(item.value)}
           status={item.rank === null ? item.status : `${item.status} · P${format(item.rank)}`}
@@ -105,7 +105,7 @@ function Signals({ analysis, breadth, timeframe, rules }: { analysis: IndexTechn
 
 function Levels({ analysis, rules, timeframe }: { analysis: IndexTechnicalAnalysis; rules: IndexRules; timeframe: IndexTimeframe }) {
   const { levels, chartLatest } = analysis;
-  return <div className="grid gap-3 lg:grid-cols-3">
+  return <div className="grid gap-3 grid-cols-[repeat(auto-fit,minmax(min(100%,17rem),1fr))]">
     <section className={panel} aria-label="스윙 지지·저항">
       <h2 className="text-sm font-semibold">스윙 지지·저항</h2>
       <dl className="mt-2 divide-y divide-white/[0.08] text-sm tabular-nums">

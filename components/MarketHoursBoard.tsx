@@ -1,5 +1,5 @@
 "use client";
-import { DataFreshness } from "@/components/DataFreshness";
+
 
 import { useEffect, useMemo, useState } from "react";
 import { KR_CALENDAR_YEARS } from "@/config/market-calendar";
@@ -39,7 +39,10 @@ export function MarketHoursBoard() {
   const dateLabel = new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", month: "long", day: "numeric", weekday: "long" }).format(start);
   const dst = timeText(zonedTime(localDate(now, "America/New_York"), 570, "America/New_York")) === "22:30";
   return <div className="space-y-5">
-    <DataFreshness basis={date} basisDetail="표시 시간표 날짜 · 한국시간(KST)" updateDetail="공식 거래시간 규칙으로 계산" />
+    <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-zinc-400">
+      <span>시간표 기준일 <time className="font-medium text-zinc-200" dateTime={date}>{date}</time></span>
+      <span>한국시간(KST) · 공식 거래시간 규칙으로 계산</span>
+    </p>
     <section className="flex flex-wrap items-center justify-between gap-5 rounded-2xl border border-white/10 bg-gradient-to-br from-[#19262a] to-[#151a22] p-5 sm:p-6">
       <div>
         <div className="flex items-center gap-2 text-xs font-medium text-emerald-300"><span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" /> LIVE SESSION CLOCK</div>
@@ -79,7 +82,7 @@ export function MarketHoursBoard() {
         <div className="min-w-[740px]">
           <div className="ml-28 grid grid-cols-8 pb-3 font-mono text-[10px] text-zinc-500">{[0, 3, 6, 9, 12, 15, 18, 21].map(h => <span key={h}>{String(h).padStart(2, "0")}:00</span>)}</div>
           <div className="relative">
-            {cursor >= 0 && cursor < 100 && <div className="pointer-events-none absolute bottom-0 top-0 z-20" style={{ left: `calc(112px + (100% - 112px) * ${cursor / 100})` }}><div className="absolute -top-6 -translate-x-1/2 whitespace-nowrap rounded bg-rose-400 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-[#11151c]">{timeText(now)}</div><div className="h-full border-l border-rose-400/80" /></div>}
+            {cursor >= 0 && cursor < 100 && <div className="pointer-events-none absolute bottom-0 top-0 z-20" style={{ left: `calc(112px + (100% - 112px) * ${cursor / 100})` }}><div className={`absolute -top-6 ${cursor > 96 ? "-translate-x-full" : "-translate-x-1/2"} whitespace-nowrap rounded bg-rose-400 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-[#11151c]`}>{timeText(now)}</div><div className="h-full border-l border-rose-400/80" /></div>}
             {MARKETS.map(m => {
               const visible = sessions.filter(s => s.market === m.id && s.end > start && s.start < end);
               const note = calendarNote(m.id, m.id === "us" ? localDate(start + 18 * 3600_000, m.zone) : date);
