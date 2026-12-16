@@ -45,7 +45,7 @@ async function main() {
   const skipMacro = usEarningsOnly || koreanMacroOnly;
   const krPromise: Promise<Record<string, Feed>> = ["krRate","krCpi","krJobs","krIndustry","krGdp","krExports","krConsensus"].every(key=>fresh(prior.feeds[key])) || usEarningsOnly || (macroOnly && !koreanMacroOnly) ? Promise.resolve({}) : refreshKoreanMacro();
   const earnings = fresh(prior.feeds.usEarnings) || koreanMacroOnly || macroOnly ? Promise.resolve(prior.feeds.usEarnings) :
-    refreshFeed(prior.feeds.usEarnings, () => collectUsEarnings(today), now);
+    refreshFeed(prior.feeds.usEarnings, () => collectUsEarnings(today, prior.feeds.usEarnings?.events), now);
   const [show, dart] = skipMacro ? [prior.feeds.show, prior.feeds.dart] : await Promise.all([
     fresh(prior.feeds.show) ? prior.feeds.show : refreshFeed(prior.feeds.show, async () => { const parsed = parseShowMyTrades(JSON.parse(await download(SHOWMYTRADES_URL)), current); generatedAt = parsed.generatedAt; return mergeRecentEvents(prior.feeds.show?.events ?? [], parsed.events, current); }, now),
     !refreshDart ? Promise.resolve(prior.feeds.dart!) : collectDartEarnings(current).catch(error => ({updatedAt:prior.feeds.dart?.updatedAt ?? null, error:error instanceof Error ? error.message : "DART 수집 실패", capAsOf:prior.feeds.dart?.capAsOf ?? null, companies:prior.feeds.dart?.companies ?? [], events:prior.feeds.dart?.events ?? []})),

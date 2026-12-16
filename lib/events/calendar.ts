@@ -3,7 +3,7 @@ import { localDate } from "@/lib/market/market-hours";
 export type MarketEvent = {
   id: string; date: string; time: string | null; country: "KR" | "US";
   category: "매크로" | "실적"; title: string; detail: string; source: string; sourceName: string; tentative?: boolean;
-  dateThrough?: string;
+  dateThrough?: string; usDate?: string;
   forecast?: string; actual?: string; previous?: string;
   forecastSource?: string; forecastLabel?: string;
 };

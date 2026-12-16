@@ -6,6 +6,7 @@ import { addDays, type MarketEvent } from "@/lib/events/calendar";
 type CalendarEntry = Pick<MarketEvent, "id" | "date" | "time" | "title" | "category">;
 type Props = {
   today: string;
+  start?: string;
   end: string;
   entries: CalendarEntry[];
   details: Record<string, ReactNode>;
@@ -17,7 +18,7 @@ const monthLabel = new Intl.DateTimeFormat("ko-KR", { year: "numeric", month: "l
 const utcDate = (date: string) => new Date(`${date}T00:00:00Z`);
 const dot = (category: CalendarEntry["category"]) => category === "실적" ? "bg-rose-400" : "bg-sky-400";
 
-export default function MarketEventCalendar({today, end, entries, details}: Props) {
+export default function MarketEventCalendar({today, start = today, end, entries, details}: Props) {
   const [selected, setSelected] = useState(today);
   const firstOfMonth = `${selected.slice(0, 7)}-01`;
   const first = utcDate(firstOfMonth);
@@ -36,7 +37,7 @@ export default function MarketEventCalendar({today, end, entries, details}: Prop
     <section aria-label="월간 일정" className="overflow-hidden rounded-xl border border-white/10 bg-[#151a22]">
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 p-3 sm:p-4">
         <div className="flex items-center gap-2">
-          <button type="button" aria-label="이전 달" disabled={firstOfMonth <= today} onClick={() => setSelected(today)}
+          <button type="button" aria-label="이전 달" disabled={firstOfMonth <= start} onClick={() => setSelected(addDays(firstOfMonth, -1))}
             className="size-9 rounded-lg border border-white/15 text-lg text-white hover:bg-white/10 disabled:opacity-30 disabled:hover:bg-transparent">‹</button>
           <h2 aria-live="polite" className="min-w-28 text-center text-base font-semibold tabular-nums text-white sm:text-lg">{monthLabel.format(first)}</h2>
           <button type="button" aria-label="다음 달" disabled={nextMonth > end} onClick={() => setSelected(nextMonth)}
@@ -58,7 +59,7 @@ export default function MarketEventCalendar({today, end, entries, details}: Prop
             {weekdays.map((day, col) => {
               const date = addDays(startOfGrid, week * 7 + col);
               const inMonth = date.startsWith(firstOfMonth.slice(0, 7));
-              const inRange = inMonth && date >= today && date <= end;
+              const inRange = inMonth && date >= start && date <= end;
               const dayEntries = entriesByDate.get(date) ?? [];
               const isToday = date === today;
               const isSelected = date === selected && inRange;
