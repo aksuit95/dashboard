@@ -61,6 +61,7 @@ describe("네이버 ADR 계산", () => {
       ])) });
     }) as typeof fetch;
     await expect(listStocksFromVerifiedMarketCaps("KOSPI", asOf, snapshot, response(1))).resolves.toEqual(codes.slice(1, -1));
+    await expect(listStocksFromVerifiedMarketCaps("KOSPI", asOf, { ...snapshot, source: "NAVER_KRX_CLOSE" }, response(1))).resolves.toEqual(codes.slice(1, -1));
     await expect(listStocksFromVerifiedMarketCaps("KOSPI", asOf, snapshot, response(6))).rejects.toThrow("거래 상태 확인 부족");
     await expect(listStocksFromVerifiedMarketCaps("KOSPI", "2026-12-09", snapshot, response(0))).rejects.toThrow("KRX 웹 종목 목록 없음");
   });

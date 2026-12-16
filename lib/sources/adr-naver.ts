@@ -101,7 +101,7 @@ async function listStocks(market: "KOSPI" | "KOSDAQ", fetchImpl: typeof fetch): 
 }
 
 export async function listStocksFromVerifiedMarketCaps(market: "KOSPI" | "KOSDAQ", asOf: string, snapshot: ValuationMarketCaps | null, fetchImpl: typeof fetch): Promise<string[]> {
-  if (snapshot?.asOf !== asOf || snapshot.source !== "KRX_WEB_VERIFIED" || !snapshot.securities) {
+  if (snapshot?.asOf !== asOf || !snapshot.securities) {
     throw new Error(`${asOf} KRX 웹 종목 목록 없음`);
   }
   const codes = Object.keys(snapshot.values);
@@ -137,7 +137,7 @@ export async function listStocksFromVerifiedMarketCaps(market: "KOSPI" | "KOSDAQ
     throw new Error(`${asOf} ${market} 네이버 KRX 거래 상태 확인 부족 (${checked}/${members.length})`);
   }
   if (missing.length) console.warn(`${asOf} ${market} 거래 상태 미확인 ${missing.length}종목 제외 · ${missing.join(", ")}`);
-  console.log(`${asOf} ${market} KRX 웹 목록과 네이버 거래 상태 확인 · 거래 가능 ${active.length}/${members.length}종목`);
+  console.log(`${asOf} ${market} 시총 목록과 네이버 거래 상태 확인 · 거래 가능 ${active.length}/${members.length}종목`);
   return active.sort();
 }
 
@@ -158,6 +158,14 @@ async function collectStockLists(asOf: string, fetchImpl: typeof fetch) {
       lists[market] = await listStocks(market, fetchImpl);
     } catch (error) {
       if (verified) throw error;
+      if (saved?.asOf === asOf && saved.source === "NAVER_KRX_CLOSE" && saved.securities) {
+        try {
+          lists[market] = await listStocksFromVerifiedMarketCaps(market, asOf, saved, fetchImpl);
+          continue;
+        } catch (fallbackError) {
+          console.warn(market, "당일 시총 목록 거래 상태 대조 실패", (fallbackError as Error).message);
+        }
+      }
       console.warn(`${asOf} ${market} 네이버 순위 목록 검증 실패 · ${(error as Error).message} · KRX 웹 통계 재조회`);
       verified = await fetchValuationMarketCaps(asOf);
       lists[market] = await listStocksFromVerifiedMarketCaps(market, asOf, verified, fetchImpl);

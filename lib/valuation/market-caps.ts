@@ -1,3 +1,4 @@
+import { fetchKrxDailyCloses } from "@/lib/sources/krx-daily-prices";
 import path from "node:path";
 import { krxCloseTimeKst } from "@/config/market-calendar";
 import { createInvestorKrxWebQuery } from "@/lib/sources/investor-flow-krx-web";
@@ -24,9 +25,17 @@ export function validateMarketCaps(value: unknown): ValuationMarketCaps {
 export async function readMarketCaps(file = marketCapsPath): Promise<ValuationMarketCaps | null> {
   return readJsonPublication(file, validateMarketCaps);
 }
-export async function fetchValuationMarketCaps(asOf: string, query: Query = createInvestorKrxWebQuery(undefined, undefined, { allowInvalidRows: true }), now = new Date()): Promise<ValuationMarketCaps> {
+export async function fetchCloseBatchCaps(asOf: string) {
+  return fetchValuationMarketCaps(asOf, undefined, new Date(), async (code, date) => {
+    const bar = (await fetchKrxDailyCloses(code, date, fetch, 1)).at(-1);
+    return bar?.date === date ? bar.close : null;
+  });
+}
+
+export async function fetchValuationMarketCaps(asOf: string, query: Query = createInvestorKrxWebQuery(undefined, undefined, { allowInvalidRows: true }), now = new Date(), repairClose?: (code: string, date: string) => Promise<number | null>): Promise<ValuationMarketCaps> {
   const values: ValuationMarketCaps["values"] = {}, closes: ValuationMarketCaps["closes"] = {};
   const securities: NonNullable<ValuationMarketCaps["securities"]> = {};
+  const pending: { code: string; shares: number; close: number }[] = [];
   for (const market of ["STK", "KSQ"]) {
     const payload = await query("MDCSTAT01501", { trdDd: asOf.replaceAll("-", ""), mktId: market });
     if (!Array.isArray(payload.OutBlock_1) || payload.OutBlock_1.length < 10) throw new Error("KRX 시장별 시총 누락");
@@ -35,9 +44,24 @@ export async function fetchValuationMarketCaps(asOf: string, query: Query = crea
       const close = parse(row.TDD_CLSPRC), cap = parse(row.MKTCAP), shares = parse(row.LIST_SHRS);
       if (!/^[0-9A-Z]{6}$/.test(code) || row.MKT_ID !== market || Object.hasOwn(values, code)) throw new Error("KRX 시총 종목·시장 검증 오류");
       const valid = [close, cap, shares].every(Number.isSafeInteger) && close > 0 && cap > 0 && shares > 0 && close * shares === cap;
+      if (!valid && Number.isSafeInteger(shares) && shares > 0) pending.push({ code, shares, close });
       values[code] = valid ? cap : null; closes[code] = valid ? close : null;
       if (typeof row.ISU_ABBRV === "string" && row.ISU_ABBRV.trim()) securities[code] = { name: row.ISU_ABBRV.trim(), market: market === "STK" ? "KOSPI" : "KOSDAQ" };
     }
+  }
+  if (repairClose && pending.length) {
+    let repaired = 0;
+    for (let i = 0; i < pending.length; i += 16) {
+      await Promise.all(pending.slice(i, i + 16).map(async ({ code, shares, close }) => {
+        const daily = await repairClose(code, asOf).catch(() => null);
+        if (!daily || daily <= 0 || !Number.isSafeInteger(daily) || !Number.isSafeInteger(daily * shares)) return;
+        if (close > 0 && daily !== close) return;
+        values[code] = daily * shares;
+        closes[code] = daily;
+        repaired++;
+      }));
+    }
+    console.log(asOf, "KRX 웹 상장주식수 × 네이버 KRX 정규장 종가 복구", repaired, "/", pending.length);
   }
   return validateMarketCaps({ version: 1, source: "KRX_WEB_VERIFIED", asOf, fetchedAt: now.toISOString(), exchange: "KRX", priceTime: marketCapCloseTime(asOf), priceBasis: "KRX_REGULAR_CLOSE", values, closes, securities });
 }

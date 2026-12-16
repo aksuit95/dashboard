@@ -1,6 +1,6 @@
 import { loadEnv } from "@/lib/env";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
-import { fetchValuationMarketCaps, marketCapsPath, readMarketCaps } from "@/lib/valuation/market-caps";
+import { fetchCloseBatchCaps, marketCapsPath, readMarketCaps } from "@/lib/valuation/market-caps";
 import { fetchNaverValuationMarketCaps } from "@/lib/valuation/naver-market-caps";
 import { atomicJson } from "@/lib/atomic-json";
 async function main() {
@@ -12,7 +12,7 @@ async function main() {
   try { data = await fetchNaverValuationMarketCaps(asOf); }
   catch (error) {
     console.warn("네이버 시총 확인 실패 · KRX 웹 통계로 재조회", (error as Error).message);
-    try { data = await fetchValuationMarketCaps(asOf); }
+    try { data = await fetchCloseBatchCaps(asOf); }
     catch (webError) {
       if (asOf === new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul" }).format(new Date())) throw webError;
       console.warn("KRX 웹 통계 확인 실패 · 기준일 상장주식수로 재조회", (webError as Error).message);

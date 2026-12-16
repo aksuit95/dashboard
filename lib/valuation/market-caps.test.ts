@@ -14,6 +14,17 @@ describe("KRX 웹 시가총액", () => {
     expect(query).toHaveBeenCalledWith("MDCSTAT01501", { trdDd: "20261103", mktId: "STK" });
     expect(query).toHaveBeenCalledWith("MDCSTAT01501", { trdDd: "20261103", mktId: "KSQ" });
   });
+  it("당일 상장주식수와 정규장 종가가 확인된 시총만 복구한다", async () => {
+    const query = async (_: string, p: Record<string, string>) => ({
+      OutBlock_1: rows(p.mktId).map((r, i) => i < 3 ? { ...r, MKTCAP: "-" } : r)
+    });
+    const repair = vi.fn(async (code: string) => code.endsWith("2") ? 101 : 100);
+    const data = await fetchValuationMarketCaps("2026-12-15", query, new Date(), repair);
+    expect(repair).toHaveBeenCalledTimes(6);
+    expect(data.values["100000"]).toBe(100000);
+    expect(data.values["100002"]).toBeNull();
+    await expect(fetchValuationMarketCaps("2026-12-15", query, new Date(), async () => null)).rejects.toThrow("유효 자료 부족");
+  });
   it("일부 시총 오류는 해당 종목만 결측으로 보존하고 대량 오류는 거부한다", async () => {
     const data = await fetchValuationMarketCaps("2026-11-03", async (_bld, p) => ({ OutBlock_1: rows(p.mktId).map((r, i) => p.mktId === "STK" && i === 0 ? { ...r, MKTCAP: "1" } : r) }));
     expect(data.values["100000"]).toBeNull();

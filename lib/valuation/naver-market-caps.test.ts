@@ -45,6 +45,22 @@ describe("Naver capitalization at the KRX regular close", () => {
     expect(snapshot.values.K00000).toBe(195500000);
   });
 
+  it("recovers shares from dated raw fields when bulk quotes fail, never using their price", async () => {
+    vi.mocked(fetchNaverKrxStockBatch).mockResolvedValue({});
+    vi.mocked(readNaverMarketPages).mockImplementation(async function* (market) {
+      yield Array.from({ length: 500 }, (_, index) => ({
+        itemCode: (market === "KOSPI" ? "K" : "Q") + String(index).padStart(5, "0"),
+        stockEndType: "stock", stockName: String(index), marketStatus: "OPEN",
+        stockExchangeType: { name: market, code: market === "KOSPI" ? "KS" : "KQ", zoneId: "Asia/Seoul" },
+        localTradedAt: date + "T16:20:00+09:00", closePriceRaw: 192000, marketValueRaw: 192000000,
+      }));
+    });
+    const result = await fetchNaverValuationMarketCaps(date);
+    expect(result.values.K00000).toBe(195500000);
+    vi.mocked(fetchKrxDailyCloses).mockResolvedValue([{ date: "2026-12-01", close: 100 }]);
+    await expect(fetchNaverValuationMarketCaps(date)).rejects.toThrow("0/500");
+  });
+
   it("rejects shares quoted on a different trading date", async () => {
     sessionQuotes("2026-12-03T16:00:00+09:00");
     await expect(fetchNaverValuationMarketCaps(date)).rejects.toThrow("0/500");
