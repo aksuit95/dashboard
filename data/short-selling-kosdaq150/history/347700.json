@@ -1,8 +1,8 @@
 {
   "schema_version": "short-selling.krx-close.v1",
-  "dataset_id": "098af540b3160c8ff49b",
+  "dataset_id": "e5553132675b29fe41e8",
   "as_of": "2026-12-15",
-  "collected_at": "2026-12-15T17:23:03.712979+09:00",
+  "collected_at": "2026-12-16T13:58:52.939378+09:00",
   "price_basis": {
     "exchange": "KRX",
     "session": "regular",
@@ -9184,15 +9184,15 @@
       "short_value": 1220054275,
       "short_volume_ratio_pct": 2.740478378802484,
       "short_value_ratio_pct": 2.7583493570993913,
-      "balance_quantity": null,
-      "balance_value": null,
-      "balance_ratio_pct": null,
+      "balance_quantity": 772994,
+      "balance_value": 19131601500,
+      "balance_ratio_pct": 1.5,
       "lending_quantity": 3039748,
       "lending_change": 5617,
       "return_pct": 2.0618556701030855,
       "date": "2026-12-11",
       "session_status": "trading",
-      "balance_status": "publication_pending",
+      "balance_status": "reported",
       "lending_status": "reported",
       "name": "스피어",
       "lending_published_at": null,
@@ -9294,10 +9294,10 @@
       "lending_status": "reported",
       "name": "스피어",
       "lending_published_at": null,
-      "lending_change_shares_pct": 0.33822384750959633,
       "lending_source": "토스증권",
       "lending_updated_at": "2026-12-15T19:00:28+09:00",
-      "lending_collected_at": "2026-12-15T23:36:05.908698+09:00"
+      "lending_collected_at": "2026-12-15T23:36:05.908698+09:00",
+      "lending_change_shares_pct": 0.33822384750959633
     }
   ]
 }
