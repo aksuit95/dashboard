@@ -21,7 +21,7 @@ function Evidence({ signal }: { signal: Signal }) {
   </li>;
 }
 
-type FollowUp = { basis: string; data: RecommendationPerformance };
+type FollowUp = NonNullable<RecommendationPerformance["nextClose"]>;
 
 function Rows({ rows, followUp, showFiveSession, period }: {
   rows: RecommendationView[]; followUp?: FollowUp; showFiveSession: boolean; period: RecommendationPeriod;
@@ -55,11 +55,11 @@ function Rows({ rows, followUp, showFiveSession, period }: {
           </p>}
           {followUp && <dl className="mt-2 grid grid-cols-2 gap-1 rounded-md bg-white/5 p-2 text-xs tabular-nums sm:grid-cols-4">
             {performanceColumns.map(({ key, label }) => {
-              const value = followUp.data.byCode.get(stock.code)?.[key];
+              const value = followUp.byCode.get(stock.code)?.[key];
               return <div key={key}>
                 <dt className="text-zinc-400">{label}</dt>
                 <dd className={colors[value == null || value === 0 ? "neutral" : value > 0 ? "up" : "down"]}>
-                  {value == null ? performanceStatus(key, followUp.basis, followUp.data) : signed(value)}
+                  {value == null ? performanceStatus(key, followUp.basis, followUp) : signed(value)}
                 </dd>
               </div>;
             })}

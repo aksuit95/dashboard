@@ -99,9 +99,8 @@ export async function loadRecommendationPerformance(snapshot: RecommendationHist
   const byCode = new Map(stocks.map(stock => [stock.code,
     returnsFromRecommendation(snapshot.date, stock.close ?? NaN, asOf, targets, history.get(stock.code) ?? [])]));
   const bySector = new Map(sectors.map(row => [row.sector, sectorReturns(row, snapshot.date, asOf, targets, history)]));
-  // The contrarian study enters at the next session's close. Reuse the same KRX observations.
-  const nextClose = snapshot.period ? null : nextClosePerformance(targets.day1, asOf,
-    snapshot.recommendations.sell.map(row => row.stock.code), history);
+  // Candidate returns share the next-session close used in the overall performance summary.
+  const nextClose = nextClosePerformance(targets.day1, asOf, stocks.map(stock => stock.code), history);
   return { asOf, targets, byCode, bySector, nextClose };
 }
 

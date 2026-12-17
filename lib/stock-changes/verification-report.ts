@@ -92,12 +92,12 @@ export async function loadVerificationReport(period: VerifiedPublication["period
 
 export type VerificationReport = Awaited<ReturnType<typeof loadVerificationReport>>;
 
-export async function archivedMarketPerformance(snapshot: RecommendationHistory, performance: RecommendationPerformance) {
+export async function archivedMarketPerformance(snapshot: RecommendationHistory, performance: NonNullable<RecommendationPerformance["nextClose"]>) {
   const indices = new Map(await Promise.all((["KOSPI", "KOSDAQ"] as const).map(async market => {
     const points = await readKrxCashIndexPublication(market).then(data => data.points).catch(() => []);
     return [market, new Map(points.map(point => [point.date, point.value]))] as const;
   })));
-  const entry = snapshot.date;
+  const entry = performance.basis;
   const targets = performance.targets;
   function collect(side: typeof sides[number]) {
     return snapshot.recommendations[side].map(({ rank, stock }) => {
