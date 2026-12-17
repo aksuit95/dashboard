@@ -1,10 +1,14 @@
 import { loadRankingSummary } from "@/lib/stock-changes/ranking-performance";
+import { loadContrarianSummary } from "@/lib/stock-changes/contrarian-performance";
 import type { RecommendationPeriod } from "@/lib/stock-changes/recommendations";
 import { signed } from "@/lib/stock-changes/rank";
 import { sectorPerformanceColumns } from "@/lib/stock-changes/recommendation-performance";
 
 export async function RankingPerformanceSummary({ period }: { period: RecommendationPeriod }) {
-  const summary = await loadRankingSummary(period).catch(() => null);
+  const [summary, contrarian] = await Promise.all([
+    loadRankingSummary(period).catch(() => null),
+    loadContrarianSummary().catch(() => null),
+  ]);
   const title = period === "5" ? "5거래일 매수·매도 전체 성과" : "하루 매수·매도 전체 성과";
   return <section aria-label={title} className="mb-4 rounded-xl border border-white/10 bg-[#151a22] p-4">
     <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
@@ -21,12 +25,16 @@ export async function RankingPerformanceSummary({ period }: { period: Recommenda
             </tr>
           </thead>
           <tbody>
-          {(["buy", "sell"] as const).map(side => {
-            const data = summary[side];
-            return <tr key={side} className="border-t border-white/10 align-top">
+          {[
+            { id: "buy", label: "매수 후보", data: summary.buy, color: "text-rose-300" },
+            { id: "sell", label: "매도 후보", data: summary.sell, color: "text-sky-300" },
+            ...(contrarian ? [{ id: "contrarian", label: "역발상 매수", data: contrarian, color: "text-amber-200" }] : []),
+          ].map(({ id, label, data, color }) => {
+            return <tr key={id} className="border-t border-white/10 align-top">
               <th scope="row" className="py-3 pr-3">
-                <span className={side === "buy" ? "text-rose-300" : "text-sky-300"}>{side === "buy" ? "매수 후보" : "매도 후보"}</span>
+                <span className={color}>{label}</span>
                 <span className="mt-1 block font-normal text-zinc-400">추천 {data.total}건</span>
+                {id === "contrarian" && <span className="block text-[11px] font-normal text-zinc-500">하루 순위 기반</span>}
               </th>
               {data.periods.map(result => <td key={result.key} className="py-3 pr-3">
                 <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
@@ -37,7 +45,7 @@ export async function RankingPerformanceSummary({ period }: { period: Recommenda
                     <strong className="text-base text-zinc-100">{result.winRate === null ? "—" : `${result.winRate.toFixed(1)}%`}</strong>
                   </div>
                 </div>
-                <p className="mt-1 text-zinc-400">{side === "buy" ? "상승" : "하락"} {result.wins}/{result.count}건 · 평가 {result.count}/{data.total}건</p>
+                <p className="mt-1 text-zinc-400">{id === "sell" ? "하락" : "상승"} {result.wins}/{result.count}건 · 평가 {result.count}/{data.total}건</p>
                 {(result.pending > 0 || result.missing > 0) && <p className="mt-1 text-[11px] text-zinc-500">
                   {result.pending > 0 && `대기 ${result.pending}건`}{result.pending > 0 && result.missing > 0 && " · "}{result.missing > 0 && `결측 ${result.missing}건`}
                 </p>}
