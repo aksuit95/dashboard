@@ -1,5 +1,4 @@
 import { ContrarianPanel } from "./ContrarianPanel";
-import { RankingPerformanceSummary } from "./RankingPerformanceSummary";
 import Link from "next/link";
 import { DataFreshness } from "@/components/DataFreshness";
 import { PageHeader } from "@/components/PageHeader";
@@ -63,7 +62,6 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
       <Link href={weekly ? "/stock-changes/history?period=5" : "/stock-changes/history"}
         className="rounded-md border border-white/15 px-4 py-2 text-sm font-medium text-zinc-300 hover:border-white/30">날짜별 순위</Link>
     </nav>
-    <RankingPerformanceSummary period={period} />
     {(!board.verified || board.error) && <p role="status" className="mb-4 rounded-lg border border-amber-400/25 bg-amber-400/5 p-3 text-sm text-amber-200">
       {board.error ?? "기준 거래일 KRX 15:30 종가 확인을 기다리는 중입니다."}
     </p>}
