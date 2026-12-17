@@ -47,9 +47,15 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
   const control = "h-10 rounded-lg border border-white/15 bg-[#0f151d] px-3 text-sm text-zinc-100";
 
   return <div>
-    <PageHeader title="종목 변화 레이더" description={weekly
-      ? "5거래일 전 대비 방향 점수가 크게 개선되거나 악화된 종목을 매수·매도 각각 최대 10개씩 보여줍니다."
-      : "직전 거래일 대비 방향 점수가 크게 개선되거나 악화된 종목을 매수·매도 각각 최대 10개씩 보여줍니다."} />
+    <div className="flex flex-wrap items-start justify-between gap-x-4">
+      <PageHeader title="종목 변화 레이더" description={weekly
+        ? "5거래일 전 대비 방향 점수가 크게 개선되거나 악화된 종목을 매수·매도 각각 최대 10개씩 보여줍니다."
+        : "직전 거래일 대비 방향 점수가 크게 개선되거나 악화된 종목을 매수·매도 각각 최대 10개씩 보여줍니다."} />
+      <Link href={weekly ? "/stock-changes/history?period=5" : "/stock-changes/history"}
+        className="mb-4 inline-flex min-h-11 shrink-0 items-center gap-2 rounded-lg bg-emerald-400 px-4 text-sm font-semibold text-[#092019] hover:bg-emerald-300">
+        날짜별 순위 <span aria-hidden="true">→</span>
+      </Link>
+    </div>
     <DataFreshness basis={board.date} updatedAt={board.generatedAt} basisDetail={`KRX 정규장 15:30 KST · 비교일 ${(weekly ? referenceDate : board.previous) ?? "미확인"}`}
       updateDetail="순위 계산 시각 · 원본 갱신 시각은 각 근거에 표시" />
     <nav aria-label="순위 비교 기간" className="mb-4 flex gap-2">
@@ -86,7 +92,6 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
         </select>
       </label>
       <button className="h-10 rounded-lg bg-emerald-400 px-4 text-sm font-semibold text-[#092019] hover:bg-emerald-300">적용</button>
-      <Link href={weekly ? "/stock-changes/history?period=5" : "/stock-changes/history"} className="flex h-10 items-center rounded-lg border border-white/15 px-3 text-sm text-zinc-200 hover:border-white/30">날짜별 순위</Link>
     </form>
     {comparison.coverage && <p className="mb-2 text-right text-xs text-zinc-400">
       {weekly ? "5거래일 종가 비교" : "두 거래일 종가 비교"} {number.format(comparison.coverage.prices)}종목
