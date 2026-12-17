@@ -1,5 +1,6 @@
 import { saveContrarian } from "@/lib/stock-changes/contrarian-history";
 import { saveContrarianPerformance } from "@/lib/stock-changes/contrarian-performance";
+import { saveRankingPerformance } from "@/lib/stock-changes/ranking-performance";
 import { atomicJson } from "@/lib/atomic-json";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { loadChangeBoard } from "@/lib/stock-changes/board";
@@ -77,6 +78,9 @@ async function main() {
   // A missing optional flow archive must not block the normal rankings.
   await saveContrarian([...days.keys()]).catch(error => console.error("역발상 매수 저장 실패", error));
   await saveContrarianPerformance(now).catch(error => console.error("역발상 성과 저장 실패", error));
+  for (const period of ["1", "5"] as const) {
+    await saveRankingPerformance(period, now).catch(error => console.error(`${period}거래일 순위 성과 저장 실패`, error));
+  }
   if (savedDates.length) console.log(`매수·매도 순위 저장 · ${savedDates.join(", ")}`);
   if (savedWeeklyDates.length) console.log(`5거래일 매수·매도 순위 저장 · ${savedWeeklyDates.join(", ")}`);
 }

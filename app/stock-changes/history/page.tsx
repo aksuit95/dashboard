@@ -1,6 +1,7 @@
 import { readContrarian } from "@/lib/stock-changes/contrarian-history";
 import { loadContrarianPerformance } from "@/lib/stock-changes/recommendation-performance";
 import { ContrarianPanel } from "../ContrarianPanel";
+import { RankingPerformanceSummary } from "../RankingPerformanceSummary";
 import Link from "next/link";
 import { unstable_cache } from "next/cache";
 import { DataFreshness } from "@/components/DataFreshness";
@@ -102,6 +103,7 @@ export default async function StockChangeHistoryPage({ searchParams }: { searchP
           {label}
         </Link>)}
     </nav>
+    <RankingPerformanceSummary period={period} />
     {dates && dates.length > 0 && <form action="/stock-changes/history" className="mb-4 flex flex-wrap items-end gap-2">
       {weekly && <input type="hidden" name="period" value={period} />}
       <label className="grid min-w-40 gap-1 text-xs text-zinc-400">거래일
