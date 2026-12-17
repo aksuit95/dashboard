@@ -40,7 +40,7 @@ export function SectorReturnsBoard({ market = "kr" }: { market?: "kr" | "us" }) 
         const url = isUs
           ? `/api/valuation/us-sectors${date ? `?date=${date}` : ""}`
           : `/api/valuation/sectors?universe=${universe}${date ? `&date=${date}` : ""}`;
-        const response = await fetch(url, { cache: "no-store", signal: controller.signal });
+        const response = await fetch(url, { signal: controller.signal });
         if (!response.ok) {
           const failure = await response.json() as { error?: string };
           throw new Error(failure.error ?? "등락률을 불러오지 못했습니다. 다시 시도해 주세요.");

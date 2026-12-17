@@ -1,5 +1,6 @@
+import { publicDataHeaders } from "@/lib/public-data-headers";
 import { NextResponse } from "next/server";
-import { financialPath, readFinancialPublication } from "@/lib/financials/source";
+import { publishedFinancials } from "@/lib/financials/source";
 import { financialMarkets, type FinancialMarket } from "@/lib/financials/types";
 import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-close-session";
 import { readRiskPrices } from "@/lib/investment-risk/history";
@@ -39,7 +40,7 @@ async function priceOutlook(): Promise<RiskOutlook["price"]> {
 }
 
 async function financialOutlook(market: FinancialMarket): Promise<MarketFinancialOutlook | null> {
-  const publication = await readFinancialPublication(financialPath(financialMarkets[market].universe));
+  const publication = await publishedFinancials(financialMarkets[market].universe);
   if (!publication) return null;
   let covered = 0;
   const rows = publication.companies.flatMap(company => {
@@ -54,6 +55,7 @@ async function financialOutlook(market: FinancialMarket): Promise<MarketFinancia
 }
 
 export async function GET() {
+  const started = Date.now();
   const [price, kospi, kosdaq] = await Promise.allSettled([priceOutlook(), financialOutlook("KOSPI"), financialOutlook("KOSDAQ")]);
   const result: RiskOutlook = {
     price: price.status === "fulfilled" ? price.value : null,
@@ -62,5 +64,5 @@ export async function GET() {
       KOSDAQ: kosdaq.status === "fulfilled" ? kosdaq.value : null,
     },
   };
-  return NextResponse.json(result, { headers: { "Cache-Control": "no-store" } });
+  return NextResponse.json(result, { headers: publicDataHeaders(result.price && result.financial.KOSPI && result.financial.KOSDAQ ? 300 : 0, started) });
 }

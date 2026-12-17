@@ -310,23 +310,17 @@ export function InvestorFlowBoard({ universe, view }: { universe: MinerviniUnive
   useEffect(() => {
     const controller = new AbortController();
     setLoading(true); setError(null); setBoard(null); setFlow(null); setFlowFailure(null);
-    fetch(`/api/investor-flow?universe=${universe}&view=${view}`, { signal: controller.signal, cache: "no-store" }).then(async response => {
+    fetch(`/api/investor-flow?universe=${universe}&view=${view}&include=toss`, { signal: controller.signal }).then(async response => {
       const data = await response.json();
       if (!response.ok) throw new Error(data.error ?? "수급 조회 실패");
-      setBoard(data);
+      if (controller.signal.aborted) return;
+      const { toss, ...snapshot } = data;
+      setBoard(snapshot);
+      if (toss) setFlow(toss);
+      else setFlowFailure(data.collectionError ?? "저장된 수급 자료가 없습니다.");
     }).catch(e => { if (!controller.signal.aborted) setError(e.message); }).finally(() => { if (!controller.signal.aborted) setLoading(false); });
     return () => controller.abort();
   }, [universe, view, refresh]);
-  useEffect(() => {
-    if (!board) return;
-    const controller = new AbortController();
-    fetch(`/api/investor-flow/toss?universe=${universe}&view=${view}&asOf=${board.asOf}`, { signal: controller.signal, cache: "no-store" }).then(async response => {
-      const body = await response.json();
-      if (!response.ok) throw new Error(body.error ?? "저장 수급 조회 실패");
-      if (!controller.signal.aborted) setFlow(body);
-    }).catch(error => { if (!controller.signal.aborted) setFlowFailure(error.message); });
-    return () => controller.abort();
-  }, [universe, view, board]);
 
   const indexFlow = flow && "prices" in flow ? flow : null;
   const stockFlow = flow && "rows" in flow ? flow : null;

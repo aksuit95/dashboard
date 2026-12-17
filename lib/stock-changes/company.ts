@@ -1,9 +1,8 @@
 import { shiftDate, localDate } from "@/lib/market/market-hours";
-import { financialPath, readFinancialPublication } from "@/lib/financials/source";
+import { readSignalInputs } from "./signal-inputs";
 import type { Snapshot } from "@/lib/events/refresh";
 import type { AnnualHistory } from "@/lib/valuation/annual-estimates";
 import { dartReportUrl } from "@/lib/value-investing/model";
-import { readValueBoard } from "@/lib/value-investing/board";
 import { finite, sign, signed } from "./rank";
 import { observed, readJson, type SignalScope } from "./flows";
 import type { SourceStatus } from "./prices";
@@ -99,10 +98,7 @@ function materialChange(next: number | null, previous: number | null, metric: st
 }
 
 export async function financialSignals({ dates, now, add }: SignalScope): Promise<SourceStatus[]> {
-  const [financials, values] = await Promise.all([
-    Promise.all((["kospi200", "kosdaq150"] as const).map(i => readFinancialPublication(financialPath(i)).catch(() => null))),
-    Promise.all(([undefined, "kospi200", "kosdaq150"] as const).map(i => readValueBoard(i).catch(() => null))),
-  ]);
+  const { financials, values } = await readSignalInputs();
   const today = localDate(now.getTime()), start = dates.at(-1)!;
   const filed = (stamp: string) => /^\d{4}-\d{2}-\d{2}$/.test(stamp) && stamp <= today;
   let latestFinancial: string | null = null, recentFinancial = 0, latestValue: string | null = null, recentValue = 0;

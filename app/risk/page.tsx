@@ -6,7 +6,7 @@ import { loadRiskCharts } from "@/lib/sources/risk-charts";
 import { RangeChart } from "@/components/RangeChart";
 import { formatNumber } from "@/lib/format";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 function formatPlain(value: number | null) {
   return value == null ? "—" : formatNumber(value);

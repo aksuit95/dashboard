@@ -1,3 +1,4 @@
+import { publicDataHeaders } from "@/lib/public-data-headers";
 import { isMinerviniUniverse } from "@/config/minervini";
 import { krxCloseTime, krxCloseTimeKst } from "@/config/market-calendar";
 import { resolveSectorDate, sectorDateRange, sectorPublicationClock } from "@/lib/market/sector-date";
@@ -30,5 +31,5 @@ export async function GET(request: Request) {
   const hasRegularClose = standardClose || snapshot.priceTime === krxCloseTimeKst(session);
   const capsPriceTime = caps?.priceTimeByDate?.[session] ?? null;
   const marketCaps = standardClose || capsPriceTime === krxCloseTimeKst(session) ? matchingCaps(snapshot.rows, caps?.dates[session]) : {};
-  return Response.json({ snapshot, indexDaily, indexReturns: indexPeriodReturns(indices, universe, session), marketCaps, marketCapsPriceTime: capsPriceTime, stale: publication.needsRefresh === true, expectedDate: session, error: hasRegularClose ? (publication.needsRefresh ? "KRX 정규장 기준 등락률 재수집을 기다리고 있습니다." : null) : `${session} KRX 정규장 종가가 없습니다.`, ...range, requestedDate: date ?? range.latestDate, publishedAt: publication.publishedAt }, { headers: { "Cache-Control": "no-store" } });
+  return Response.json({ snapshot, indexDaily, indexReturns: indexPeriodReturns(indices, universe, session), marketCaps, marketCapsPriceTime: capsPriceTime, stale: publication.needsRefresh === true, expectedDate: session, error: hasRegularClose ? (publication.needsRefresh ? "KRX 정규장 기준 등락률 재수집을 기다리고 있습니다." : null) : `${session} KRX 정규장 종가가 없습니다.`, ...range, requestedDate: date ?? range.latestDate, publishedAt: publication.publishedAt }, { headers: publicDataHeaders(hasRegularClose && !publication.needsRefresh ? 300 : 0) });
 }

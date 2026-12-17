@@ -47,20 +47,23 @@ export function FinancialHealthBoard() {
   const [selected, setSelected] = useState<string | null>(null);
   const [period, setPeriod] = useState("latest");
   const [universe, setUniverse] = useState<FinancialUniverse>("kospi200");
+  const [initialized, setInitialized] = useState(false);
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
+    setInitialized(true);
     if (params.get("universe") === "kosdaq150") setUniverse("kosdaq150");
     const code = params.get("code");
     if (code && /^[0-9A-Z]{6}$/.test(code)) { setKind("all"); setQuery(code); setSelected(code); }
   }, []);
   useEffect(() => {
+    if (!initialized) return;
     const controller = new AbortController(); setBusy(true); setError(null); setBoard(null);
-    fetch(`/api/financials?universe=${universe}`, { cache: "no-store", signal: controller.signal }).then(async r => {
+    fetch(`/api/financials?universe=${universe}`, { signal: controller.signal }).then(async r => {
       const data = await r.json(); if (!r.ok) throw new Error(data.error ?? "저장 자료 조회 실패");
       if (!controller.signal.aborted) { setBoard(data); setError(data.error); }
     }).catch(e => { if (!controller.signal.aborted) setError(e instanceof Error ? e.message : "조회 실패"); }).finally(() => { if (!controller.signal.aborted) setBusy(false); });
     return () => controller.abort();
-  }, [reload, universe]);
+  }, [initialized, reload, universe]);
   const companies = board?.publication?.companies;
   const analyzed = useMemo(() => (companies ?? []).map(c => { const company = selectedReports(c, period); return { company, analysis: analyzeCompany(company) }; }), [companies, period]);
   const industries = [...new Set(analyzed.map(r => r.company.industry))].sort((a, b) => a.localeCompare(b, "ko"));
@@ -140,7 +143,7 @@ function CompanyDetail({ company, period, universe }: { company: FinancialCompan
   const [detailError, setDetailError] = useState<string | null>(null);
   useEffect(() => {
     const controller = new AbortController();
-    fetch(`/api/financials/${encodeURIComponent(company.code)}?universe=${universe}`, { cache: "no-store", signal: controller.signal }).then(async response => {
+    fetch(`/api/financials/${encodeURIComponent(company.code)}?universe=${universe}`, { signal: controller.signal }).then(async response => {
       const data = await response.json();
       if (!response.ok || data.company?.code !== company.code) throw new Error(data.error ?? "공시 계정 조회 실패");
       if (!controller.signal.aborted) setDetail(data.company);

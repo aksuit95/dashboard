@@ -6,6 +6,8 @@ import { revalidatePath } from "next/cache";
 import { ingestQuotes } from "@/lib/ingest/run";
 import { loadPostCloseStatus, type PostCloseStatusRow } from "@/lib/market/post-close-status";
 
+export const dynamic = "force-dynamic";
+
 const stateLabels: Record<PostCloseStatusRow["status"], { label: string; color: string }> = {
   ready: { label: "확정", color: "border-emerald-300/25 bg-emerald-400/10 text-emerald-200" },
   waiting: { label: "수집 대기", color: "border-sky-300/25 bg-sky-400/10 text-sky-200" },
@@ -66,7 +68,7 @@ export default async function HealthPage() {
         action={async () => {
           "use server";
           await ingestQuotes(getDb());
-          revalidatePath("/", "layout");
+          revalidatePath("/health");
         }}
       >
         <button type="submit" className="rounded-md bg-white/10 px-3 py-1.5 text-sm">지금 시세 수집</button>

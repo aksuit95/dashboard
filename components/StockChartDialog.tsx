@@ -50,7 +50,7 @@ export default function StockChartDialog({ stock, onClose }: { stock: StockChart
           params.set("fetchedAt", radar.fetchedAt);
         }
         const response = await fetch("/api/stock-radar/" + encodeURIComponent(code) + "?" + params, {
-          signal: controller.signal, cache: "no-store",
+          signal: controller.signal,
         });
         const data = await response.json() as StockChartData & { error?: string };
         if (!response.ok || !Array.isArray(data.points) || data.points.length < 2) {

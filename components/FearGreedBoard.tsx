@@ -28,20 +28,28 @@ export function FearGreedBoard() {
 
   useEffect(() => {
     const controller = new AbortController();
+    let nextCheck = 0;
+    let loading = false;
     async function load() {
+      if (document.hidden || loading || Date.now() < nextCheck) return;
+      loading = true;
+      const boundary = nextFearGreedRefresh();
+      nextCheck = Math.min(boundary, Date.now() + 60_000);
       setBusy(true);
       try {
-        const response = await fetch("/api/fear-greed", { signal: controller.signal, cache: "no-store" });
+        const response = await fetch("/api/fear-greed", { signal: controller.signal });
         const data = await response.json() as Board & { error?: string };
         if (!response.ok || !("snapshot" in data)) throw new Error();
         if (!controller.signal.aborted) {
           // Preserve an existing chart even if a new server instance has no saved data.
           setBoard((previous) => data.snapshot ? data : previous?.snapshot ? { ...previous, stale: true } : data);
+          if (data.snapshot && !data.stale) nextCheck = boundary;
           setError(data.error ?? null);
         }
       } catch {
         if (!controller.signal.aborted) setError("지수를 갱신하지 못했습니다. 마지막 표시값을 유지합니다.");
       } finally {
+        loading = false;
         if (!controller.signal.aborted) setBusy(false);
       }
     }
@@ -54,7 +62,7 @@ export function FearGreedBoard() {
       }, nextFearGreedRefresh() - Date.now() + 1000);
     }
     schedule();
-    // Returning to a tab reads the daily cache; it does not force a CNN request.
+    // Sleeping tabs only catch up after the 08:00 KST boundary or a failed read.
     const onVisible = () => { if (!document.hidden) void load(); };
     document.addEventListener("visibilitychange", onVisible);
     return () => {

@@ -2,7 +2,7 @@ import { SemiconductorBoard } from "@/components/SemiconductorBoard";
 import { etfCollectionRound } from "@/lib/etf/collection-session";
 import { readEtfPublication } from "@/lib/etf/publication";
 import { latestDataTime } from "@/lib/format";
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 export default async function EtfHoldingsPage() {
   const publication = await readEtfPublication();
   let expected: string | null = null;

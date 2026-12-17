@@ -1,6 +1,22 @@
+import { readdirSync } from "node:fs";
 import type { NextConfig } from "next";
 import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
 
+// Next 15 matches tracing rules against route substrings. Exclude explicit files
+// so that Windows and Linux builds resolve the same published data.
+const jsonFiles = (folder: string) => {
+  const dir = "./data/" + folder;
+  try {
+    return readdirSync(dir).filter(name => name.endsWith(".json")).map(name => dir + "/" + name);
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") return [];
+    throw error;
+  }
+};
+const financials = jsonFiles("financials");
+const replay = jsonFiles("market-live-publication");
+const flows = "./data/investor-flow/board.json";
+const closes = "./.dashboard-build/krx-closes.json";
 const stockChangeFiles = [
   "./data/stock-changes/scores.json",
   "./data/stock-changes/five-session-backfill.json",
@@ -9,21 +25,34 @@ const stockChangeFiles = [
   "./data/stock-radar/board.json", "./data/sectors/board.json", "./data/investor-flow/board.json",
   "./data/valuation/market-caps.json", "./data/stock-returns/board.json",
   "./data/stocks.json", "./data/short-selling-kosdaq150/stocks.json", "./data/market_alerts.json",
-  "./data/lending.json", "./data/short-selling-kosdaq150/lending.json", "./data/market-live-publication/*.json",
+  "./data/lending.json", "./data/short-selling-kosdaq150/lending.json", closes,
   "./data/minervini/board.json", "./data/events/board.json", "./data/etf/holdings.json", "./data/pension/board.json",
-  "./data/financials/*.json", "./data/value-investing/*.json", "./data/valuation/annual-estimates.json",
+  "./.dashboard-build/signal-inputs.json", "./data/valuation/annual-estimates.json",
   "./data/proxy-close/board.json", "./data/market-liquidity/*.json", "./public/data/market-indicators-live/sox*.json",
 ];
 
 const nextConfig: NextConfig = {
   serverExternalPackages: ["node:sqlite"],
+  outputFileTracingExcludes: {
+    "/*": ["./tmp/**/*", "./data/*.sqlite*", "./data/financials/archive/**/*", "./.shorting-cache/**/*",
+      "./data/market.sqlite", "./data/market-live-archive.sqlite", ...jsonFiles("financials/archive")],
+    "/stock-changes": [...financials, ...jsonFiles("value-investing"), ...replay],
+    "/stock-changes/history": [flows, "./data/stock-radar/board.json", "./data/stock-changes/scores.json",
+      "./data/sectors/board.json", "./data/etf/holdings.json", "./data/stock-returns/board.json",
+      "./data/valuation/market-caps.json", "./.dashboard-build/signal-inputs.json", closes],
+    "/value-investing": [...financials, flows, "./data/sectors/board.json"],
+    "/api/market-live(?!/)": replay, // /archive needs the full minute-by-minute replay.
+    "/api/briefing/automatic": [flows, "./data/sectors/board.json"],
+    "/market-liquidity": [flows, "./data/sectors/board.json"],
+    "/api/investor-flow/pension": [flows],
+  },
   outputFileTracingIncludes: { "/etf-holdings": ["./data/etf/holdings.json"], "/api/investor-flow/pension": ["./data/pension/board.json"], "/risk": ["./public/data/market-indicators-live/*.json"], "/adr": ["./data/adr/board.json", "./data/market-liquidity/board.json", "./data/market-liquidity/kofia.json"], "/events": ["./data/events/board.json"], "/api/proxy/adr-premium": ["./data/proxy-close/board.json"], "/api/proxy/samsung-preferred": ["./data/proxy-close/board.json"], "/api/minervini": ["./data/minervini/board.json"], "/api/valuation/us-sectors": ["./data/us-sectors/board.json"],
     "/api/cron/proxy-close/*": ["./data/proxy-close/board.json"],
     "/api/briefing": ["./public/data/market-indicators-live/kospi*.json", "./public/data/market-indicators-live/kosdaq*.json", "./data/sectors/board.json", "./data/investor-flow/board.json", "./data/index-technical/breadth.json", "./data/market-liquidity/board.json", "./data/market-liquidity/kofia.json"],
     "/api/briefing/automatic": ["./public/data/briefing-archive/*.json"],
     "/api/briefing/automatic/pdf": ["./public/data/briefing-archive/*.json"],
     "/health": ["./data/sectors/board.json", "./data/investor-flow/board.json"],
-    "/api/market-live": ["./data/sectors/board.json", "./data/valuation/market-caps.json", "./data/market-live-publication/*.json", "./public/data/market-indicators-live/kospi*.json", "./public/data/market-indicators-live/kosdaq*.json"],
+    "/api/market-live": ["./data/sectors/board.json", "./data/valuation/market-caps.json", closes, "./public/data/market-indicators-live/kospi*.json", "./public/data/market-indicators-live/kosdaq*.json"],
     "/api/market-live/archive": ["./data/sectors/board.json", "./data/sectors/market-caps.json", "./data/valuation/market-caps.json", "./data/market-live-publication/*.json", "./public/data/market-indicators-live/kospi*.json", "./public/data/market-indicators-live/kosdaq*.json"],
     "/api/rising": ["./data/sectors/board.json", "./data/sectors/market-caps.json"],
     "/api/valuation/sectors": ["./data/sectors/board.json", "./data/sectors/index-daily.json", "./data/sectors/market-caps.json"],

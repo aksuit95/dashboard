@@ -162,8 +162,8 @@ async function loadSavedClose(date: string, baselineDate: string | null) {
       if (local) return local;
     } catch { /* Use the published archive if the local reader is unavailable. */ }
   }
-  const { readMarketLivePublication } = await import("./market-live-publication");
-  return validMarketLiveClose(readMarketLivePublication(date)?.closingSnapshot, date, baselineDate);
+  const { publishedClosingSnapshot } = await import("./published-closing-snapshot");
+  return validMarketLiveClose(publishedClosingSnapshot(date), date, baselineDate);
 }
 
 export async function collectMarketLiveClosingSnapshot(verified: ReadonlySet<string>) {

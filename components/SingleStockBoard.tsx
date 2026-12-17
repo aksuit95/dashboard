@@ -3,7 +3,8 @@ import { StockChartButton } from "@/components/StockChartProvider";
 import { DataFreshness, krxCloseDetail, latestDataTime } from "@/components/DataFreshness";
 import { useQuoteBoard } from "@/components/useQuoteBoard";
 import { liveQuoteUntil, useReportLiveMenu } from "@/components/LiveMenuStatus";
-import { marketLiveTradingWindow } from "@/lib/market/market-live-session";
+import { marketLiveRefreshDelay } from "@/lib/market/market-live-refresh";
+import { marketLiveTradingWindow, resolveMarketLiveSession } from "@/lib/market/market-live-session";
 
 import { useEffect, useMemo, useState } from "react";
 import { formatClock, formatHm, seoulMinutes, seoulSession, sessionLabels, sessionSpans, type SessionKind } from "@/lib/market/kr-session";
@@ -26,13 +27,23 @@ function isBoard(value: unknown): value is SingleStockBoard {
   return Array.isArray(names) && names.every(group => ["KRX_REGULAR_CLOSE", "KRX_REGULAR_LIVE"].includes(group.priceBasis) && /^\d{4}-\d{2}-\d{2}$/.test(group.priceAsOf));
 }
 
+function refreshDelay(board: SingleStockBoard, now: number) {
+  const session = resolveMarketLiveSession(now);
+  if (session.state === "closed" && board.names.every(item =>
+    item.priceBasis === "KRX_REGULAR_CLOSE" && item.priceAsOf === session.date && item.price != null)) {
+    return Math.max(1000, marketLiveRefreshDelay(session, now));
+  }
+  return session.state === "open" || session.state === "auction"
+    ? Math.max(1000, Math.min(60_000, session.closeAt - now)) : 60_000;
+}
+
 function tone(value: number | null): string {
   if (value == null || value === 0) return "text-zinc-200";
   return value > 0 ? "text-rose-400" : "text-sky-400";
 }
 
 export function SingleStockBoard() {
-  const { board, problem } = useQuoteBoard("/api/single-stock/board", isBoard);
+  const { board, problem } = useQuoteBoard("/api/single-stock/board", isBoard, refreshDelay);
   const [now, setNow] = useState<Date | null>(null);
 
   useEffect(() => {

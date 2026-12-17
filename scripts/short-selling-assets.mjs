@@ -1,4 +1,4 @@
-import { cp, mkdir, rm } from 'node:fs/promises';
+import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 
@@ -14,5 +14,16 @@ for (const [name, source] of [['sample', 'examples/short-selling'], ['live', 'da
   for (const file of ['summary.json', 'stocks.json', 'market_history.json', 'market_alerts.json']) {
     if (existsSync(resolve(from, file))) await cp(resolve(from, file), resolve(target, file));
   }
-  if (existsSync(resolve(from, 'history'))) await cp(resolve(from, 'history'), resolve(target, 'history'), { recursive: true });
+  // Keep the original publications in data/. Ship only the six fields read by
+  // ShortSellingBoard's three charts, retaining every session and all file metadata.
+  const history = resolve(from, 'history');
+  if (!existsSync(history)) continue;
+  await mkdir(resolve(target, 'history'), { recursive: true });
+  for (const file of await readdir(history)) {
+    if (!file.endsWith('.json')) continue;
+    const source = JSON.parse(await readFile(resolve(history, file), 'utf8'));
+    const rows = source.rows.map(({ date, session_status, close, short_value_ratio_pct, balance_ratio_pct, lending_quantity }) =>
+      ({ date, session_status, close, short_value_ratio_pct, balance_ratio_pct, lending_quantity }));
+    await writeFile(resolve(target, 'history', file), JSON.stringify({ ...source, rows }));
+  }
 }

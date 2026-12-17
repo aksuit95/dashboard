@@ -1,3 +1,4 @@
+import { publicDataHeaders } from "@/lib/public-data-headers";
 import fs from "node:fs/promises";
 import path from "node:path";
 export const dynamic = "force-dynamic";
@@ -15,6 +16,6 @@ export async function GET(request: Request) {
       rows: data.snapshots[asOf], indexDaily: data.indexDaily?.[asOf] ?? null,
       indexReturns: data.indexReturns?.[asOf] ?? {},
       nasdaqReturns: data.nasdaqReturns?.[asOf] ?? {},
-    }, { headers: { "Cache-Control": "no-store" } });
+    }, { headers: publicDataHeaders(300) });
   } catch { return Response.json({ error: "미국 섹터 데이터 수집·배포 대기 중입니다." }, { status: 503 }); }
 }

@@ -1,3 +1,4 @@
+import { publicDataHeaders } from "@/lib/public-data-headers";
 import kospi from "@/data/valuation/kospi200.json";
 import kosdaq from "@/data/valuation/kosdaq150.json";
 
@@ -10,5 +11,5 @@ export function GET(request: Request) {
   const snapshot = universe === "kosdaq150" ? kosdaq : kospi;
   // Static import includes the committed snapshot in the deployment bundle.
   // Production never reads a workstation path or requires QuantiWise/Excel.
-  return Response.json({ data: snapshot.data, exportedAt: snapshot.exportedAt }, { headers: { "Cache-Control": "no-store" } });
+  return Response.json({ data: snapshot.data, exportedAt: snapshot.exportedAt }, { headers: publicDataHeaders(300) });
 }

@@ -1,3 +1,4 @@
+import { publicDataHeaders } from "@/lib/public-data-headers";
 import { isMinerviniUniverse } from "@/config/minervini";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { buildRisingBoard } from "@/lib/market/rising";
@@ -22,6 +23,6 @@ export async function GET(request: Request) {
     const data = buildRisingBoard(sessions.map(date => published[date] ?? null));
     const caps = await readSectorCaps().catch(() => null);
     const marketCaps = matchingCaps(published[publication.latestDate].rows, caps?.dates[publication.latestDate]);
-    return Response.json({ ...data, marketCaps, capsFetchedAt: caps?.fetchedAt ?? null, asOf: publication.latestDate, fetchedAt: published[publication.latestDate].fetchedAt, publishedAt: publication.publishedAt, sessions: sessions.length }, { headers: { "Cache-Control": "no-store" } });
+    return Response.json({ ...data, marketCaps, capsFetchedAt: caps?.fetchedAt ?? null, asOf: publication.latestDate, fetchedAt: published[publication.latestDate].fetchedAt, publishedAt: publication.publishedAt, sessions: sessions.length }, { headers: publicDataHeaders(300) });
   } catch (error) { return Response.json({ error: error instanceof Error ? error.message : "데이터 조회 실패" }, { status: 503 }); }
 }

@@ -109,7 +109,7 @@ export function InvestmentRiskOutlook({ market, query, alerts, observedAt, alert
   const [loading, setLoading] = useState(true);
   useEffect(() => {
     const controller = new AbortController();
-    fetch("/api/investment-risk/outlook", { cache: "no-store", signal: controller.signal })
+    fetch("/api/investment-risk/outlook", { signal: controller.signal })
       .then(async response => {
         if (!response.ok) throw new Error("위험 후보 조회 실패");
         setOutlook(await response.json());

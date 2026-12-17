@@ -147,7 +147,7 @@ export function Shell({ children, sectorArtifactHref }: { children: React.ReactN
     <div data-research={pathname} className={`min-h-screen lg:grid ${collapsed ? "lg:grid-cols-[3.5rem_minmax(0,1fr)]" : "lg:grid-cols-[250px_minmax(0,1fr)]"}`}>
       <aside data-sidebar="" className="border-b border-white/[0.08] bg-[#10151c] lg:sticky lg:top-0 lg:h-screen lg:overflow-y-auto lg:border-b-0 lg:border-r">
         <div className={`flex items-center gap-3 px-4 lg:py-3 ${compactValuePage ? "py-2" : "py-4"} ${collapsed ? "lg:flex-col lg:px-2" : "lg:gap-2 lg:px-3"}`}>
-          <Link href="/" onClick={() => setMenuOpen(false)} className="flex min-w-0 flex-1 items-center gap-3" aria-label={lang === "ko" ? "mk리서치 홈" : "MK Research home"}>
+          <Link prefetch={false} href="/" onClick={() => setMenuOpen(false)} className="flex min-w-0 flex-1 items-center gap-3" aria-label={lang === "ko" ? "mk리서치 홈" : "MK Research home"}>
             <span aria-hidden="true" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-400 text-[11px] font-extrabold tracking-[-0.06em] text-[#092019]"><svg width="25" height="25" viewBox="0 0 26 26" fill="currentColor"><path d="M2 12 7 7v16H2zm8-6 5-5v22h-5zm8 8 5-5v14h-5z"/></svg></span>
             <span className={`min-w-0 ${collapsed ? "lg:hidden" : ""}`}><span className="block text-[15px] font-bold tracking-tight text-zinc-100">{lang === "ko" ? "mk리서치" : "MK Research"}</span><span className="mt-0.5 block whitespace-nowrap text-[10px] tracking-wide text-zinc-500">MARKET RESEARCH</span></span>
           </Link>
@@ -176,7 +176,7 @@ export function Shell({ children, sectorArtifactHref }: { children: React.ReactN
                   return (
                     <Fragment key={item.href}>
                       <li>
-                        <Link href={item.href} onClick={() => setMenuOpen(false)} aria-current={active ? "page" : undefined} className={`relative flex items-center gap-2 rounded-lg px-3 py-2 text-[13px] leading-5 transition focus-visible:outline-2 focus-visible:outline-emerald-400 lg:py-1 ${active ? "bg-emerald-400/10 font-semibold text-emerald-300 before:absolute before:bottom-1 before:left-0 before:top-1 before:w-0.5 before:rounded-full before:bg-emerald-400" : "text-zinc-300 hover:bg-white/[0.05] hover:text-zinc-100"}`}>
+                        <Link prefetch={false} href={item.href} onClick={() => setMenuOpen(false)} aria-current={active ? "page" : undefined} className={`relative flex items-center gap-2 rounded-lg px-3 py-2 text-[13px] leading-5 transition focus-visible:outline-2 focus-visible:outline-emerald-400 lg:py-1 ${active ? "bg-emerald-400/10 font-semibold text-emerald-300 before:absolute before:bottom-1 before:left-0 before:top-1 before:w-0.5 before:rounded-full before:bg-emerald-400" : "text-zinc-300 hover:bg-white/[0.05] hover:text-zinc-100"}`}>
                           <span>{item[lang]}</span>
                           {until > 0 && <LiveBadge until={until} label={lang === "ko" ? "실시간" : "Live"} />}
                         </Link>
@@ -204,7 +204,7 @@ export function Shell({ children, sectorArtifactHref }: { children: React.ReactN
           ))}
           <div className="mt-5 border-t border-white/[0.07] pt-3 lg:mt-1 lg:pt-1">
             {bottomLinks.map(item => (
-              <Link key={item.href} href={item.href} onClick={() => setMenuOpen(false)} aria-current={pathname === item.href ? "page" : undefined}
+              <Link prefetch={false} key={item.href} href={item.href} onClick={() => setMenuOpen(false)} aria-current={pathname === item.href ? "page" : undefined}
                 className={`block rounded-lg px-3 py-2 text-xs transition focus-visible:outline-2 focus-visible:outline-emerald-400 lg:py-1.5 ${pathname === item.href ? "bg-emerald-400/10 font-semibold text-emerald-300" : "text-zinc-400 hover:bg-white/5 hover:text-zinc-200"}`}>
                 {item[lang]} {item.href === "/health" && <span aria-hidden="true" className="float-right">↗</span>}
               </Link>

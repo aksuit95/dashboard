@@ -1,3 +1,4 @@
+import { deploymentRead } from "@/lib/deployment-read";
 import { convertDart } from "./dart-fx";
 import { localDate } from "@/lib/market/market-hours";
 import fs from "node:fs/promises";
@@ -15,6 +16,9 @@ const cacheRoot = path.join(process.cwd(), "tmp", "financial-cache-v1");
 export const financialPublicationPath = path.join(root, "board.json");
 export type { FinancialUniverse } from "./types";
 export function financialPath(universe: FinancialUniverse) { return universe === "kospi200" ? financialPublicationPath : path.join(root, "kosdaq150.json"); }
+export const publishedFinancials = deploymentRead((universe: FinancialUniverse) =>
+  readFinancialPublication(financialPath(universe)));
+
 export async function readFinancialPublication(file = financialPublicationPath): Promise<FinancialPublication | null> {
   let parsed: FinancialPublication;
   try { parsed = JSON.parse(await fs.readFile(file, "utf8")); }

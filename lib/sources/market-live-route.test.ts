@@ -53,12 +53,25 @@ describe("shared KRX intraday response", () => {
     expect((await GET(request())).headers.get("cache-control")).toBe("no-store");
   });
 
-  it("keeps local and closed responses uncached", async () => {
+  it("keeps local and mismatched session responses uncached", async () => {
     vi.stubEnv("VERCEL", "");
     expect((await GET(request())).headers.get("cache-control")).toBe("no-store");
     vi.stubEnv("VERCEL", "1");
     vi.mocked(loadMarketLiveBoard).mockResolvedValue({ ...board, state: "closed" });
     expect((await GET(request())).headers.get("vercel-cdn-cache-control")).toBeNull();
+  });
+
+  it("shares settled closes but expires before the next opening", async () => {
+    vi.mocked(loadMarketLiveBoard).mockResolvedValue({ ...board, state: "closed" });
+    for (const [time, seconds] of [
+      ["2026-11-20T15:31:00", 60],
+      ["2026-11-20T16:00:00", 300],
+      ["2026-11-21T12:00:00", 300],
+      ["2026-11-23T08:59:54", 6],
+    ] as const) {
+      vi.mocked(Date.now).mockReturnValue(Date.parse(time + "+09:00"));
+      expect((await GET(request())).headers.get("vercel-cdn-cache-control")).toBe(`public, s-maxage=${seconds}`);
+    }
   });
 
   it("rejects alternate query keys before requesting market data", async () => {

@@ -8,6 +8,7 @@ import { readStableWorkbook } from "./xlsx";
 
 const created: { directory: string; file: string; output: string }[] = [];
 afterEach(async () => {
+  vi.restoreAllMocks();
   vi.unstubAllEnvs();
   for (const { file, directory, output } of created.splice(0)) {
     await fs.unlink(file).catch(() => undefined);
@@ -90,10 +91,12 @@ describe("엑셀에서 배포 JSON 내보내기", () => {
 
   it("Vercel에서는 로컬 파일 경로 없이 포함된 JSON을 응답한다", async () => {
     vi.stubEnv("VERCEL", "1");
+    vi.spyOn(Date, "now").mockReturnValue(Date.parse("2026-11-20T14:00:00+09:00"));
     vi.stubEnv("VALUATION_WORKBOOK_PATH", "Z:/not-present/workbook.xlsx");
     const response = GET(new Request("http://localhost/api/valuation"));
     expect(response.status).toBe(200);
-    expect(response.headers.get("Cache-Control")).toBe("no-store");
+    expect(response.headers.get("Cache-Control")).toBe("public, max-age=0, must-revalidate");
+    expect(response.headers.get("Vercel-CDN-Cache-Control")).toBe("public, s-maxage=300");
     const body = await response.json();
     expect(body.data.series.length).toBeGreaterThan(0);
     expect(body.exportedAt).toMatch(/^\d{4}-/);

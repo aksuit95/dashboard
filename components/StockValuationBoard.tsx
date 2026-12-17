@@ -37,7 +37,7 @@ function StockValuationUniverse({ universe }: { universe: "kospi200" | "kosdaq15
     setBusy(true);
     const capRequest = (async () => {
       try {
-        const response = await fetch("/api/valuation/stocks/market-caps", { cache: "no-store", signal });
+        const response = await fetch("/api/valuation/stocks/market-caps", { signal });
         const result = await response.json() as ValuationMarketCaps & { error?: string };
         if (!response.ok || result.priceBasis !== "KRX_REGULAR_CLOSE" || !result.values) throw new Error(result.error ?? "시가총액 데이터를 읽지 못했습니다.");
         if (!signal?.aborted) { setCaps(result); setCapError(null); }
@@ -46,7 +46,7 @@ function StockValuationUniverse({ universe }: { universe: "kospi200" | "kosdaq15
       }
     })();
     try {
-      const response = await fetch(`/api/valuation/stocks?universe=${universe}`, { cache: "no-store", signal });
+      const response = await fetch(`/api/valuation/stocks?universe=${universe}`, { signal });
       const result = await response.json() as StockValuationSnapshot & { error?: string };
       if (!response.ok || !result.data?.stocks?.length || !result.data.metrics?.length) throw new Error(result.error ?? "개별종목 데이터를 읽지 못했습니다.");
       if (!signal?.aborted) { setData(result.data); setExportedAt(result.exportedAt); setError(null); }

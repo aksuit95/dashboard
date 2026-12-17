@@ -8,7 +8,7 @@ import { reviewedCloseSession as minerviniSession } from "@/lib/market/reviewed-
 import { MarketIndicatorChart } from "@/components/MarketIndicatorChart";
 import { readLiquidityComparison } from "@/lib/sources/liquidity-comparison";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 export default async function AdrPage() {
   const [data, liquidity] = await Promise.all([readAdr().catch(() => null), readLiquidityComparison()]);
   let expected: string | null = null;

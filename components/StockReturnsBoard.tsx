@@ -40,7 +40,7 @@ export function StockReturnsBoard({ region = "kr" }: { region?: "kr" | "us" }) {
     async function load() {
       setBusy(true); setError(null); setBoard(null);
       try {
-        const response = await fetch(isUs ? "/api/valuation/us-sectors" : `/api/stock-returns?market=${market}`, { cache: "no-store", signal: controller.signal });
+        const response = await fetch(isUs ? "/api/valuation/us-sectors" : `/api/stock-returns?market=${market}`, { signal: controller.signal });
         if (isUs) {
           const data = await response.json() as UsSectorBoard & { error?: string };
           if (!response.ok) throw new Error(data.error || "데이터를 불러오지 못했습니다.");

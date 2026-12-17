@@ -5,7 +5,7 @@ import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { krxCloseTime } from "@/config/market-calendar";
 import { readStockRadar } from "@/lib/stock-radar/publication";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 export default async function StockRadarPage() {
   const snapshot = await readStockRadar().catch(() => null);

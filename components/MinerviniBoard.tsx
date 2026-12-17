@@ -40,7 +40,7 @@ export function MinerviniBoard({ universe = "kospi200" }: { universe?: Minervini
     async function load() {
       setBusy(true);
       try {
-        const response = await fetch(`/api/minervini?universe=${universe}`, { cache: "no-store", signal: controller.signal });
+        const response = await fetch(`/api/minervini?universe=${universe}`, { signal: controller.signal });
         if (!response.ok) throw new Error();
         const data = await response.json() as Board;
         if (!("snapshot" in data)) throw new Error();

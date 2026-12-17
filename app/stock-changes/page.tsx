@@ -5,12 +5,10 @@ import { PageHeader } from "@/components/PageHeader";
 import { RecommendationList } from "./Lists";
 import { MarketContextCards } from "./MarketContextCards";
 import { SectorLeaders } from "./SectorLeaders";
-import { loadChangeBoard } from "@/lib/stock-changes/board";
+import { loadChangeView } from "@/lib/stock-changes/view";
 import { groupLabels, type Group } from "@/lib/stock-changes/rank";
 import { shortlistRecommendations, type RecommendationSide, type RecommendationPeriod } from "@/lib/stock-changes/recommendations";
-import { loadScoreChanges } from "@/lib/stock-changes/publication";
 import { buyStretchStartDate } from "@/lib/stock-changes/buy-stretch";
-import { loadFiveSessionMarketContext } from "@/lib/stock-changes/five-session-market-context";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
@@ -21,15 +19,14 @@ const statusLabels = { used: "반영", context: "참고", missing: "자료 부�
 
 type Filters = { q?: string; market?: string; group?: string; trend?: string; period?: string };
 export default async function StockChangesPage({ searchParams }: { searchParams: Promise<Filters> }) {
-  const [board, filters] = await Promise.all([loadChangeBoard(), searchParams]);
+  const filters = await searchParams;
   const q = typeof filters.q === "string" ? filters.q.trim().slice(0, 40) : "";
   const market = filters.market === "KOSPI" || filters.market === "KOSDAQ" ? filters.market : "";
   const group = typeof filters.group === "string" && Object.hasOwn(groupLabels, filters.group) ? filters.group as Group : "";
   const onlyConfirmed = filters.trend === "confirmed";
   const period = filters.period === "5" ? "5" : "1";
   const weekly = period === "5";
-  const comparison = await loadScoreChanges(board, period);
-  const context = weekly ? await loadFiveSessionMarketContext(comparison.date ?? board.date, new Date(board.generatedAt)) : board.context;
+  const { board, comparison, context } = await loadChangeView(period);
   const referenceDate = weekly ? comparison.fiveSessionDate : comparison.previous;
   const periodHref = (target: RecommendationPeriod) => {
     const params = new URLSearchParams();

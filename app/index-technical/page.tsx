@@ -2,7 +2,7 @@ import { IndexTechnicalBoard } from "@/components/IndexTechnicalBoard";
 import { PageHeader } from "@/components/PageHeader";
 import { loadIndexTechnical } from "@/lib/sources/index-technical";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 export default async function IndexTechnicalPage() {
   return <>

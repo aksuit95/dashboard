@@ -31,7 +31,7 @@ function ValuationUniverse({ universe }: { universe: "kospi200" | "kosdaq150" })
     reading.current = true;
     setBusy(true);
     try {
-      const response = await fetch(`/api/valuation?universe=${universe}`, { cache: "no-store", signal });
+      const response = await fetch(`/api/valuation?universe=${universe}`, { signal });
       const result = await response.json() as { data: ValuationData | null; exportedAt?: string; error?: string };
       if (!response.ok || !result.data?.series?.length) throw new Error(result.error ?? "내보낸 데이터를 읽지 못했습니다.");
       if (!signal?.aborted) { setData(result.data); setExportedAt(result.exportedAt ?? null); setError(null); }

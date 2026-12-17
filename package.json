@@ -7,7 +7,7 @@
   },
   "scripts": {
     "predev": "node scripts/short-selling-assets.mjs",
-    "prebuild": "node scripts/short-selling-assets.mjs",
+    "prebuild": "node scripts/short-selling-assets.mjs && tsx scripts/deployment-data.ts",
     "dev": "next dev --hostname 127.0.0.1",
     "build": "next build",
     "start": "next start",

@@ -1,24 +1,10 @@
-import { MARKET_LIVE_POLL_MS, type MarketLiveResponse } from "@/lib/market/market-live";
-import { marketLiveTradingWindow } from "@/lib/market/market-live-session";
+import type { MarketLiveResponse } from "@/lib/market/market-live";
+import { marketLiveRefreshDelay } from "@/lib/market/market-live-refresh";
+import { noStore, publicDataHeaders } from "@/lib/public-data-headers";
 import { loadMarketLiveBoard } from "@/lib/sources/market-live";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
-
-const noStore = { "Cache-Control": "no-store" };
-
-function boardCacheHeaders(board: MarketLiveResponse, now: number): HeadersInit {
-  if (process.env.VERCEL !== "1" || (board.state !== "open" && board.state !== "auction")) return noStore;
-  const window = marketLiveTradingWindow(board.date);
-  if (!window) return noStore;
-  const [start, end] = board.state === "open" ? [window.openAt, window.auctionAt] : [window.auctionAt, window.closeAt];
-  const ttl = Math.floor(Math.min(MARKET_LIVE_POLL_MS, end - now) / 1000);
-  if (now < start || ttl < 1) return noStore;
-  return {
-    "Cache-Control": "public, max-age=0, must-revalidate",
-    "Vercel-CDN-Cache-Control": `public, s-maxage=${ttl}`,
-  };
-}
 
 export async function GET(request: Request) {
   if (new URL(request.url).search) {
@@ -28,7 +14,9 @@ export async function GET(request: Request) {
     const board = await loadMarketLiveBoard();
     const { rotationStocks: _stocks, sectorStocks, closingSnapshot: _closing, ...result } = board;
     const response: MarketLiveResponse = { ...result, sectorStocks: sectorStocks ?? [] };
-    return Response.json(response, { headers: boardCacheHeaders(response, Date.now()) });
+    const now = Date.now();
+    const delay = marketLiveRefreshDelay(response, now);
+    return Response.json(response, { headers: publicDataHeaders(Math.min(300, delay / 1000), now) });
   } catch {
     return Response.json({ error: "장중 시세를 불러오지 못했습니다." }, { status: 503, headers: noStore });
   }

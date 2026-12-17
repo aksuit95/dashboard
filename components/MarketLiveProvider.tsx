@@ -2,14 +2,11 @@
 
 import { usePathname } from "next/navigation";
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
-import { MARKET_LIVE_POLL_MS, type MarketLiveResponse } from "@/lib/market/market-live";
-import { resolveMarketLiveSession } from "@/lib/market/market-live-session";
+import type { MarketLiveResponse } from "@/lib/market/market-live";
+import { marketLiveRefreshDelay } from "@/lib/market/market-live-refresh";
 import {
   readMarketLiveSurgeHistory, saveMarketLiveSurgeHistory, updateMarketLiveSurge, type MarketLiveSurge,
 } from "@/lib/market/market-live-surge";
-
-const visitKey = "market-live:visited";
-const idlePollMs = 60_000;
 
 const MarketLiveContext = createContext<{
   board: MarketLiveResponse | null;
@@ -21,46 +18,31 @@ const MarketLiveContext = createContext<{
 
 export function MarketLiveProvider({ children }: { children: ReactNode }) {
   const onMarketPage = usePathname() === "/market-live";
-  const [enabled, setEnabled] = useState(onMarketPage);
   const [board, setBoard] = useState<MarketLiveResponse | null>(null);
   const [nowSurge, setNowSurge] = useState<MarketLiveSurge | null>(null);
   const [failed, setFailed] = useState(false);
   const [refreshing, setRefreshing] = useState(true);
-  const onMarketPageRef = useRef(onMarketPage);
   const refresh = useRef<() => void>(() => undefined);
 
   useEffect(() => {
-    const returningToMarket = onMarketPage && !onMarketPageRef.current;
-    onMarketPageRef.current = onMarketPage;
-    if (onMarketPage) setEnabled(true);
-
-    try {
-      if (onMarketPage) sessionStorage.setItem(visitKey, "1");
-      else if (sessionStorage.getItem(visitKey) === "1") setEnabled(true);
-    } catch {
-      // The provider remains active across routes if browser storage is unavailable.
-    }
-
-    if (returningToMarket) refresh.current();
-  }, [onMarketPage]);
-
-  useEffect(() => {
-    if (!enabled) return;
+    if (!onMarketPage) return;
     let active = true;
     let timer: number | undefined;
     let pending: AbortController | null = null;
-    let delay = MARKET_LIVE_POLL_MS;
+    let dueAt = 0;
     const history = readMarketLiveSurgeHistory();
 
-    async function load() {
+    function schedule() {
       window.clearTimeout(timer);
-      if (!active || pending) return;
-      const background = document.hidden || !onMarketPageRef.current;
-      if (background && resolveMarketLiveSession(Date.now()).state !== "open") {
-        timer = window.setTimeout(load, idlePollMs);
-        return;
-      }
+      if (!active || pending || document.hidden) return;
+      const wait = dueAt - Date.now();
+      if (wait > 0) timer = window.setTimeout(schedule, wait);
+      else void load();
+    }
 
+    async function load() {
+      if (!active || pending || document.hidden) return;
+      window.clearTimeout(timer);
       const controller = new AbortController();
       pending = controller;
       setRefreshing(true);
@@ -74,33 +56,31 @@ export function MarketLiveProvider({ children }: { children: ReactNode }) {
         setNowSurge(updateMarketLiveSurge(history, value));
         if (history.collectedAt !== previousCollection) saveMarketLiveSurgeHistory(history);
         setFailed(false);
-        delay = value.state === "open" || value.state === "auction" ? MARKET_LIVE_POLL_MS : idlePollMs;
+        const now = Date.now();
+        dueAt = now + Math.max(1000, marketLiveRefreshDelay(value, now) || 60_000);
       } catch {
         if (active) setFailed(true);
+        dueAt = Date.now() + 60_000;
       } finally {
         pending = null;
         if (active) {
           setRefreshing(false);
-          timer = window.setTimeout(load, delay);
+          schedule();
         }
       }
     }
 
-    function onVisibility() {
-      if (!document.hidden) void load();
-    }
-
     refresh.current = () => void load();
-    document.addEventListener("visibilitychange", onVisibility);
-    void load();
+    document.addEventListener("visibilitychange", schedule);
+    schedule();
     return () => {
       active = false;
       window.clearTimeout(timer);
       pending?.abort();
-      document.removeEventListener("visibilitychange", onVisibility);
+      document.removeEventListener("visibilitychange", schedule);
       refresh.current = () => undefined;
     };
-  }, [enabled]);
+  }, [onMarketPage]);
 
   return (
     <MarketLiveContext.Provider value={{ board, nowSurge, failed, refreshing, refresh: () => refresh.current() }}>

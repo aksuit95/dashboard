@@ -30,7 +30,7 @@ export function TradingViewChart({ code, name }: { code: string; name: string })
     setError(null); setHover(null);
     void (async () => {
       try {
-        const response = await fetch(`/api/valuation/stocks/candles?code=${encodeURIComponent(code)}&basis=krx-1530`, { cache: "no-store", signal: controller.signal });
+        const response = await fetch(`/api/valuation/stocks/candles?code=${encodeURIComponent(code)}&basis=krx-1530`, { signal: controller.signal });
         const result = await response.json() as { code?: string; bars?: MinerviniBar[]; priceBasis?: string; asOf?: string; fetchedAt?: string; error?: string };
         if (!response.ok || !result.bars?.length || result.code !== code || result.priceBasis !== "KRX_REGULAR_CLOSE" || !result.asOf || !result.fetchedAt) throw new Error(result.error ?? "KRX 정규장 일봉을 확인할 수 없습니다.");
         if (!controller.signal.aborted) setBook({ code, bars: result.bars, priceBasis: result.priceBasis, asOf: result.asOf, fetchedAt: result.fetchedAt });

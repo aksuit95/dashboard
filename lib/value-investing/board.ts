@@ -1,3 +1,4 @@
+import { deploymentRead } from "@/lib/deployment-read";
 import { convertDart } from "@/lib/financials/dart-fx";
 import fs from "node:fs/promises";
 import path from "node:path";
@@ -47,12 +48,14 @@ function isCompleted(board: ValueBoard | null): board is ValueBoard & { rate: No
     board.stocks.every(({ data }) => data.market?.date === board.marketDate));
 }
 
+export const publishedValueBoard = deploymentRead(readValueBoard);
+
 export async function readValueScreenBoard(index: ValueUniverse | undefined, marketDate: string | null, selected: boolean) {
-  const current = await readValueBoard(index).catch(() => null);
+  const current = await publishedValueBoard(index).catch(() => null);
   if (!selected || !marketDate || (isCompleted(current) && current.marketDate === marketDate)) {
     return { board: current, marketDate, previousSelection: false };
   }
-  const saved = await readValueBoard(index, true).catch(() => null);
+  const saved = await publishedValueBoard(index, true).catch(() => null);
   const completed = [current, saved].filter(isCompleted).filter(board => board.marketDate <= marketDate)
     .sort((a, b) => b.marketDate.localeCompare(a.marketDate) || b.publishedAt.localeCompare(a.publishedAt))[0];
   return completed
@@ -63,7 +66,7 @@ export async function readValueScreenBoard(index: ValueUniverse | undefined, mar
 async function saveValueBoard(index: ValueUniverse | undefined, board: ValueBoard, previous: ValueBoard | null) {
   // Keep the exact inputs to the most recent selection before replacing the live board.
   if (isCompleted(previous) && (previous.marketDate < board.marketDate || !isCompleted(board))) {
-    const saved = await readValueBoard(index, true).catch(() => null);
+    const saved = await publishedValueBoard(index, true).catch(() => null);
     if (!isCompleted(saved) || saved.marketDate < previous.marketDate ||
         (saved.marketDate === previous.marketDate && saved.publishedAt < previous.publishedAt)) {
       await atomicJson(file(index, true), previous);

@@ -1,5 +1,5 @@
 import { readMarketLiveClose, validMarketLiveClose } from "@/lib/sources/market-live-close";
-import { readMarketLivePublication } from "@/lib/sources/market-live-publication";
+import { publishedClosingSnapshot } from "@/lib/sources/published-closing-snapshot";
 import type { MarketLiveClosingSnapshot } from "@/lib/market/market-live";
 import { backfilledClosingActivity } from "./closing-activity-backfill";
 import { positive } from "./rank";
@@ -21,7 +21,7 @@ export function closingActivity(date: string, previous: string | undefined, now:
   try {
     const saved = publishedCloses.get(date);
     if (saved) return available(saved) ?? backfilledClosingActivity(date, now);
-    const verified = available(readMarketLivePublication(date)?.closingSnapshot);
+    const verified = available(publishedClosingSnapshot(date));
     if (verified) publishedCloses.set(date, verified);
     if (verified) return verified;
   } catch { /* The dated backfill can still be present. */ }

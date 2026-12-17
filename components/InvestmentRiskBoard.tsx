@@ -25,7 +25,7 @@ export function InvestmentRiskBoard() {
     const controller = new AbortController();
     const load = async (url: string, key: "alerts" | "prices", accept: (value: any) => void) => {
       try {
-        const response = await fetch(url, { cache: "no-store", signal: controller.signal });
+        const response = await fetch(url, { signal: controller.signal });
         if (!response.ok) throw new Error();
         const value = await response.json(); accept(value);
         if (!controller.signal.aborted) setStatus(s => ({ ...s, [key]: "ok" }));
@@ -36,7 +36,7 @@ export function InvestmentRiskBoard() {
       setAlerts(value);
     });
     for (const listing of marketKeys) {
-      void fetch(`/api/financials?universe=${financialMarkets[listing].universe}`, { cache: "no-store", signal: controller.signal })
+      void fetch(`/api/financials?universe=${financialMarkets[listing].universe}`, { signal: controller.signal })
         .then(async response => {
           if (!response.ok) throw new Error();
           const data: FinancialBoard = await response.json();

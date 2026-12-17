@@ -12,7 +12,7 @@ import {
   MARKET_LIVE_SECTOR_REFRESH_SECONDS, marketLiveFrameTime, marketLiveReplaySectorStocks, summarizeMarketLiveHourlyLeaders,
   type MarketLiveArchiveResponse, type MarketLiveHourlyLeader, type MarketLiveSectorResponse,
 } from "@/lib/market/market-live-archive";
-import { marketLiveTradingWindow } from "@/lib/market/market-live-session";
+import { marketLiveTradingWindow, resolveMarketLiveSession } from "@/lib/market/market-live-session";
 import { marketLiveRotationWindows } from "@/lib/market/market-live";
 
 type ArchiveDay = NonNullable<MarketLiveArchiveResponse["day"]>;
@@ -83,23 +83,36 @@ function useArchive(date: string | null, refresh: number, live: boolean, closed 
   useEffect(() => {
     if (date === null) return;
     const loadVisible = () => reload.current();
-    const timer = live || waitingForClose ? window.setInterval(loadVisible, minute) : undefined;
+    let timer: number | undefined;
+    function schedule() {
+      if (!live && !waitingForClose) return;
+      let delay = MARKET_LIVE_SECTOR_REFRESH_SECONDS * 1000;
+      if (!live) {
+        const now = Date.now();
+        const session = resolveMarketLiveSession(now);
+        delay = now - session.closeAt < 30 * minute ? minute : 15 * minute;
+      }
+      timer = window.setTimeout(() => { loadVisible(); schedule(); }, delay);
+    }
+    schedule();
     document.addEventListener("visibilitychange", loadVisible);
     return () => {
-      window.clearInterval(timer);
+      window.clearTimeout(timer);
       document.removeEventListener("visibilitychange", loadVisible);
     };
   }, [date, live, waitingForClose]);
-  const previousLive = useRef(live);
+  const previousLive = useRef<boolean | null>(null);
   useEffect(() => {
-    const changed = previousLive.current !== live;
+    // The initial archive fetch already covers the first board received on mount.
+    if (!live && !closed) return;
+    const changed = previousLive.current !== null && previousLive.current !== live;
     previousLive.current = live;
     if (!changed) return;
     reload.current();
     if (live) return;
     const afterClose = window.setTimeout(() => reload.current(), MARKET_LIVE_SECTOR_REFRESH_SECONDS * 1000);
     return () => window.clearTimeout(afterClose);
-  }, [live]);
+  }, [live, closed]);
   return { archive, busy, failed };
 }
 
