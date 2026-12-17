@@ -49,6 +49,7 @@ const groups: { icon: IconName; title: { ko: string; en: string }; items: { href
     items: [
       { href: "/proxy", ko: "글로벌 프록시", en: "Global proxy" },
       { href: "/futures", ko: "글로벌 시장", en: "Global markets" },
+      { href: "/memory", ko: "메모리 가격", en: "Memory prices" },
       { href: "/single-stock", ko: "단일종목 ETF", en: "Single-stock ETF" },
       { href: "/market-hours", ko: "시장 운영시간", en: "Market hours" },
     ],
