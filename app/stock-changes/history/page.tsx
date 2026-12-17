@@ -1,3 +1,4 @@
+import { ContrarianPanel } from "../ContrarianPanel";
 import Link from "next/link";
 import { unstable_cache } from "next/cache";
 import { DataFreshness } from "@/components/DataFreshness";
@@ -110,6 +111,7 @@ export default async function StockChangeHistoryPage({ searchParams }: { searchP
         updateDetail={snapshot.reconstructed ? "검증된 저장 자료로 복원한 순위" : "순위 저장 시각"} />
       <p className="mb-3 text-sm text-zinc-400">{weekly ? "5거래일 종가 비교" : "두 거래일 종가 비교"} {number.format(snapshot.compared)}종목</p>
       {weekly && <MarketContextCards cards={snapshot.context ?? []} weekly />}
+      {!weekly && <ContrarianPanel date={snapshot.date} capturedAt={snapshot.capturedAt} performance={performance?.nextClose ?? null} />}
       <SectorLeaders data={snapshot.sectorLeadership} period={period} />
       {snapshot.sectorLeadership && <SectorPerformance leadership={snapshot.sectorLeadership} performance={performance} />}
       {performance ? <PerformanceSummary basis={snapshot.date} data={performance}

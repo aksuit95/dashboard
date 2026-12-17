@@ -1,3 +1,4 @@
+import { saveContrarian } from "@/lib/stock-changes/contrarian-history";
 import { atomicJson } from "@/lib/atomic-json";
 import { reviewedCloseSession } from "@/lib/market/reviewed-close-session";
 import { loadChangeBoard } from "@/lib/stock-changes/board";
@@ -72,6 +73,8 @@ async function main() {
   const [savedDates, savedWeeklyDates] = await Promise.all([
     saveRecommendationHistory(days, now), saveFiveSessionRecommendationHistory(days, now),
   ]);
+  // A missing optional flow archive must not block the normal rankings.
+  await saveContrarian([...days.keys()]).catch(error => console.error("역발상 매수 저장 실패", error));
   if (savedDates.length) console.log(`매수·매도 순위 저장 · ${savedDates.join(", ")}`);
   if (savedWeeklyDates.length) console.log(`5거래일 매수·매도 순위 저장 · ${savedWeeklyDates.join(", ")}`);
 }

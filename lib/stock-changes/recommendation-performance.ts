@@ -99,7 +99,18 @@ export async function loadRecommendationPerformance(snapshot: RecommendationHist
   const byCode = new Map(stocks.map(stock => [stock.code,
     returnsFromRecommendation(snapshot.date, stock.close ?? NaN, asOf, targets, history.get(stock.code) ?? [])]));
   const bySector = new Map(sectors.map(row => [row.sector, sectorReturns(row, snapshot.date, asOf, targets, history)]));
-  return { asOf, targets, byCode, bySector };
+  // The contrarian study enters at the next session's close. Reuse the same KRX observations.
+  const basis = targets.day1;
+  const nextClose = basis && !snapshot.period ? {
+    basis, targets: performanceTargets(basis, asOf), asOf,
+    byCode: new Map<string, PerformanceValues>(),
+  } : null;
+  if (nextClose) for (const { stock } of snapshot.recommendations.sell) {
+    const rows = history.get(stock.code) ?? [];
+    const close = rows.find(row => row.date === nextClose.basis)?.close;
+    nextClose.byCode.set(stock.code, returnsFromRecommendation(nextClose.basis, close ?? NaN, asOf, nextClose.targets, rows));
+  }
+  return { asOf, targets, byCode, bySector, nextClose };
 }
 
 export type RecommendationPerformance = NonNullable<Awaited<ReturnType<typeof loadRecommendationPerformance>>>;

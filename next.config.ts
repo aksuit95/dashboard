@@ -32,8 +32,9 @@ const nextConfig: NextConfig = {
     "/market-liquidity": ["./data/market-liquidity/board.json", "./data/market-liquidity/kofia.json"],
     "/api/stock-returns": ["./data/stock-returns/board.json"],
     "/stock-radar": ["./data/stock-radar/board.json"],
-    "/stock-changes": stockChangeFiles,
+    "/stock-changes": [...stockChangeFiles, "./data/stock-changes/history/contrarian/*.json"],
     "/stock-changes/history": [
+      "./data/stock-changes/history/contrarian/*.json",
       "./public/data/market-indicators-live/kospi*.json", "./public/data/market-indicators-live/kosdaq*.json",
       "./data/stock-changes/history/*.json", "./data/stock-changes/history/five-session/*.json",
       "./data/stock-changes/verified-publications/*/*.json", "./data/stock-changes/verified-performance/*/*.json",
