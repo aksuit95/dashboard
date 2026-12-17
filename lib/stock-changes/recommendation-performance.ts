@@ -100,17 +100,35 @@ export async function loadRecommendationPerformance(snapshot: RecommendationHist
     returnsFromRecommendation(snapshot.date, stock.close ?? NaN, asOf, targets, history.get(stock.code) ?? [])]));
   const bySector = new Map(sectors.map(row => [row.sector, sectorReturns(row, snapshot.date, asOf, targets, history)]));
   // The contrarian study enters at the next session's close. Reuse the same KRX observations.
-  const basis = targets.day1;
-  const nextClose = basis && !snapshot.period ? {
-    basis, targets: performanceTargets(basis, asOf), asOf,
-    byCode: new Map<string, PerformanceValues>(),
-  } : null;
-  if (nextClose) for (const { stock } of snapshot.recommendations.sell) {
-    const rows = history.get(stock.code) ?? [];
-    const close = rows.find(row => row.date === nextClose.basis)?.close;
-    nextClose.byCode.set(stock.code, returnsFromRecommendation(nextClose.basis, close ?? NaN, asOf, nextClose.targets, rows));
-  }
+  const nextClose = snapshot.period ? null : nextClosePerformance(targets.day1, asOf,
+    snapshot.recommendations.sell.map(row => row.stock.code), history);
   return { asOf, targets, byCode, bySector, nextClose };
+}
+
+function nextClosePerformance(basis: string | null, asOf: string, codes: string[], history: ReadonlyMap<string, Observation[]>) {
+  if (!basis) return null;
+  const targets = performanceTargets(basis, asOf);
+  const byCode = new Map<string, PerformanceValues>();
+  for (const code of codes) {
+    const rows = history.get(code) ?? [];
+    const close = rows.find(row => row.date === basis)?.close;
+    byCode.set(code, returnsFromRecommendation(basis, close ?? NaN, asOf, targets, rows));
+  }
+  return { basis, targets, asOf, byCode };
+}
+
+// Replayed picks predate the daily recommendation archive. Never invent a published ranking.
+export async function loadContrarianPerformance(date: string, codes: string[], now = new Date(),
+  load: LoadObservations = fetchKrxDailyObservationRange) {
+  let asOf: string;
+  try { asOf = reviewedCloseSession(now, 0); }
+  catch { return null; }
+  const basis = performanceTargets(date, asOf).day1;
+  const history = new Map<string, Observation[]>();
+  if (basis && basis < asOf) await Promise.all(codes.map(async code => {
+    history.set(code, await load(code, date, asOf).catch(() => []));
+  }));
+  return nextClosePerformance(basis, asOf, codes, history);
 }
 
 export type RecommendationPerformance = NonNullable<Awaited<ReturnType<typeof loadRecommendationPerformance>>>;

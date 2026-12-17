@@ -14,7 +14,7 @@ export async function ContrarianPanel({ date, capturedAt, performance }: Props) 
       <h2 className="font-semibold text-amber-100">역발상 매수 {day && <span className="ml-1 text-sm">{codes.length}종목</span>}</h2>
       {!history && <Link href={`/stock-changes/history?date=${date}#contrarian`} className="text-xs text-amber-200 underline underline-offset-4">날짜별 1·5·20거래일 성과 →</Link>}
     </div>
-    <p className="mt-2 text-xs leading-5 text-zinc-400">{date} KRX 15:30 KST · 저장된 하루 매도 상위 10개 중 당일 4% 이상 하락 · 최근 5거래일 기관 순매도, 외국인 순매수 또는 중립 · RS는 참고용{day?.reconstructed && " · 과거 순위로 복원"}</p>
+    <p className="mt-2 text-xs leading-5 text-zinc-400">{date} KRX 15:30 KST · 하루 매도 상위 10개 중 당일 4% 이상 하락 · 최근 5거래일 기관 순매도, 외국인 순매수 또는 중립 · RS는 참고용{day?.reconstructed && " · 과거 자료로 복원"}</p>
     {!day ? <p className="mt-3 text-sm">이 날짜의 역발상 매수 기록이 없습니다.</p> : <>
       {day.missing > 0 && <p className="mt-2 text-xs text-amber-200">수급 미확인 {day.missing}종목 제외</p>}
       {!codes.length ? <p className="mt-3 text-sm text-zinc-300">확인된 조건 충족 종목이 없습니다.</p> :

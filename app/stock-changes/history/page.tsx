@@ -1,3 +1,5 @@
+import { readContrarian } from "@/lib/stock-changes/contrarian-history";
+import { loadContrarianPerformance } from "@/lib/stock-changes/recommendation-performance";
 import { ContrarianPanel } from "../ContrarianPanel";
 import Link from "next/link";
 import { unstable_cache } from "next/cache";
@@ -70,15 +72,19 @@ export default async function StockChangeHistoryPage({ searchParams }: { searchP
   const period = query.period === "5" ? "5" : "1";
   const weekly = period === "5";
   const directory = weekly ? fiveSessionHistoryDirectory : undefined;
-  const dates = await listRecommendationHistory(directory).catch(() => null);
+  const rankingDates = await listRecommendationHistory(directory).catch(() => null);
+  const extra = weekly ? [] : await listRecommendationHistory("data/stock-changes/history/contrarian").catch(() => []);
+  const dates = extra.length ? [...new Set([...(rankingDates ?? []), ...extra])].sort().reverse() : rankingDates;
   const requested = typeof query.date === "string" ? query.date : undefined;
   const date = requested ?? dates?.[0];
   const now = new Date();
+  const replay = date && extra.includes(date) && !rankingDates?.includes(date) ? await readContrarian(date) : null;
+  const replayPerformance = replay ? await loadContrarianPerformance(replay.date, replay.rows.map(r => r.code), now, cachedKrxRange) : null;
   const snapshotPromise = date && dates?.includes(date) ? readRecommendationHistory(date, directory).catch(() => null) : Promise.resolve(null);
   const [snapshot, performance, verification] = await Promise.all([
     snapshotPromise,
     snapshotPromise.then(value => value && loadRecommendationPerformance(value, now, cachedKrxRange)),
-    loadVerificationReport(period, date, now).catch(() => null),
+    replay ? null : loadVerificationReport(period, date, now).catch(() => null),
   ]);
   const archived = snapshot && performance && verification && !verification.selected
     ? await archivedMarketPerformance(snapshot, performance) : null;
@@ -100,13 +106,16 @@ export default async function StockChangeHistoryPage({ searchParams }: { searchP
       {weekly && <input type="hidden" name="period" value={period} />}
       <label className="grid min-w-40 gap-1 text-xs text-zinc-400">거래일
         <select name="date" defaultValue={date && dates.includes(date) ? date : dates[0]} className="h-10 rounded-lg border border-white/15 bg-[#0f151d] px-3 text-sm text-zinc-100">
-          {dates.map(session => <option key={session} value={session}>{session}</option>)}
+          {dates.map(session => <option key={session} value={session}>{session}{extra.includes(session) && !rankingDates?.includes(session) ? " · 역발상 복원" : ""}</option>)}
         </select>
       </label>
       <button className="h-10 rounded-lg bg-emerald-400 px-4 text-sm font-semibold text-[#092019] hover:bg-emerald-300">조회</button>
     </form>}
-    <VerifiedPerformance report={verification} archived={archived} date={date} reconstructed={snapshot?.reconstructed} now={now} />
-    {snapshot ? <>
+    {!replay && <VerifiedPerformance report={verification} archived={archived} date={date} reconstructed={snapshot?.reconstructed} now={now} />}
+    {replay ? <>
+      <p className="mb-3 text-sm text-zinc-400">당시 원자료로 다시 계산한 역발상 매수 기록입니다. 실제 공개 순위의 성과 집계에서는 제외합니다.</p>
+      <ContrarianPanel date={replay.date} capturedAt={replay.capturedAt} performance={replayPerformance} />
+    </> : snapshot ? <>
       <DataFreshness basis={snapshot.date} updatedAt={snapshot.savedAt} basisDetail={`KRX 정규장 15:30 KST 종가 · 비교일 ${snapshot.previous}`}
         updateDetail={snapshot.reconstructed ? "검증된 저장 자료로 복원한 순위" : "순위 저장 시각"} />
       <p className="mb-3 text-sm text-zinc-400">{weekly ? "5거래일 종가 비교" : "두 거래일 종가 비교"} {number.format(snapshot.compared)}종목</p>
