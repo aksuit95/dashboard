@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { StockChartButton } from "@/components/StockChartProvider";
 import { signed, type Signal } from "@/lib/stock-changes/rank";
-import { performanceColumns, performanceStatus, type RecommendationPerformance } from "@/lib/stock-changes/recommendation-performance";
+import { performanceColumns, performanceStatus, type CandidatePerformance } from "@/lib/stock-changes/recommendation-performance";
 import type { RecommendationView, RecommendationSide, RecommendationPeriod } from "@/lib/stock-changes/recommendations";
 
 const number = new Intl.NumberFormat("ko-KR");
@@ -21,7 +21,7 @@ function Evidence({ signal }: { signal: Signal }) {
   </li>;
 }
 
-type FollowUp = NonNullable<RecommendationPerformance["nextClose"]>;
+type FollowUp = CandidatePerformance;
 
 function Rows({ rows, followUp, showFiveSession, period }: {
   rows: RecommendationView[]; followUp?: FollowUp; showFiveSession: boolean; period: RecommendationPeriod;

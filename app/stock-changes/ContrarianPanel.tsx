@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { readContrarian } from "@/lib/stock-changes/contrarian-history";
 import { signed } from "@/lib/stock-changes/rank";
-import { sectorPerformanceColumns as periods, summarizePerformance, type RecommendationPerformance } from "@/lib/stock-changes/recommendation-performance";
+import { sectorPerformanceColumns as periods, summarizePerformance, type CandidatePerformance } from "@/lib/stock-changes/recommendation-performance";
 
-type Props = { date: string; capturedAt?: string; performance?: RecommendationPerformance["nextClose"] };
+type Props = { date: string; capturedAt?: string; performance?: CandidatePerformance | null };
 
 export async function ContrarianPanel({ date, capturedAt, performance }: Props) {
   const day = await readContrarian(date, capturedAt);
@@ -49,7 +49,7 @@ export async function ContrarianPanel({ date, capturedAt, performance }: Props) 
             </tr></tfoot>}
           </table>
         </div>}
-      {history && codes.length > 0 && <p className="mt-3 text-xs text-zinc-400">추천 다음 거래일 {performance?.basis ?? "미확인"} KRX 15:30 KST 종가 기준 · 비용 제외 · {performance ? `최근 완료일 ${performance.asOf}` : "종가 일정 확인 불가"}</p>}
+      {history && codes.length > 0 && <p className="mt-3 text-xs text-zinc-400">추천일 {performance?.basis ?? "미확인"} KRX 15:30 KST 종가 기준 · {performance ? `최근 완료일 ${performance.asOf}` : "종가 일정 확인 불가"}</p>}
     </>}
   </section>;
 }

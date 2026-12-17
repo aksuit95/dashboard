@@ -99,13 +99,10 @@ export async function loadRecommendationPerformance(snapshot: RecommendationHist
   const byCode = new Map(stocks.map(stock => [stock.code,
     returnsFromRecommendation(snapshot.date, stock.close ?? NaN, asOf, targets, history.get(stock.code) ?? [])]));
   const bySector = new Map(sectors.map(row => [row.sector, sectorReturns(row, snapshot.date, asOf, targets, history)]));
-  // Candidate returns share the next-session close used in the overall performance summary.
-  const nextClose = nextClosePerformance(targets.day1, asOf, stocks.map(stock => stock.code), history);
-  return { asOf, targets, byCode, bySector, nextClose };
+  return { basis: snapshot.date, asOf, targets, byCode, bySector };
 }
 
-function nextClosePerformance(basis: string | null, asOf: string, codes: string[], history: ReadonlyMap<string, Observation[]>) {
-  if (!basis) return null;
+function recommendationClosePerformance(basis: string, asOf: string, codes: string[], history: ReadonlyMap<string, Observation[]>) {
   const targets = performanceTargets(basis, asOf);
   const byCode = new Map<string, PerformanceValues>();
   for (const code of codes) {
@@ -122,15 +119,15 @@ export async function loadContrarianPerformance(date: string, codes: string[], n
   let asOf: string;
   try { asOf = reviewedCloseSession(now, 0); }
   catch { return null; }
-  const basis = performanceTargets(date, asOf).day1;
   const history = new Map<string, Observation[]>();
-  if (basis && basis < asOf) await Promise.all(codes.map(async code => {
+  if (date < asOf) await Promise.all(codes.map(async code => {
     history.set(code, await load(code, date, asOf).catch(() => []));
   }));
-  return nextClosePerformance(basis, asOf, codes, history);
+  return recommendationClosePerformance(date, asOf, codes, history);
 }
 
 export type RecommendationPerformance = NonNullable<Awaited<ReturnType<typeof loadRecommendationPerformance>>>;
+export type CandidatePerformance = Pick<RecommendationPerformance, "basis" | "targets" | "asOf" | "byCode">;
 
 export function summarizePerformance(codes: string[], period: Period, values: RecommendationPerformance["byCode"]) {
   const returns = codes.flatMap(code => {

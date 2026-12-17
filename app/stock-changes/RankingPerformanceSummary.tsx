@@ -55,7 +55,7 @@ export async function RankingPerformanceSummary({ period }: { period: Recommenda
           </tbody>
         </table>
       </div>
-      <p className="mt-2 text-[11px] leading-5 text-zinc-400">추천 다음 거래일 KRX 15:30 종가 기준 · 추천 건별 평균 주가 수익률 · 매수는 상승, 매도는 하락 시 승리 · 가격 기준일 {summary.buy.asOf}{summary.reconstructed > 0 && ` · 복원 순위 ${summary.reconstructed}일 포함`}</p>
+      <p className="mt-2 text-[11px] leading-5 text-zinc-400">추천일 KRX 15:30 종가 기준 · 다음 거래일 종가부터 예측 성과 평가 · 추천 건별 평균 주가 수익률 · 매수는 상승, 매도는 하락 시 승리 · 가격 기준일 {summary.buy.asOf}{summary.reconstructed > 0 && ` · 복원 순위 ${summary.reconstructed}일 포함`}</p>
     </>}
   </section>;
 }

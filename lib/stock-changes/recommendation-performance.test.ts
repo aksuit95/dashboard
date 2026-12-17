@@ -10,12 +10,12 @@ const observation = (date: string, close: number | null, reference: number | nul
 const anchor = observation(basis, 100, null);
 
 describe("저장 순위의 KRX 종가 후속 성과", () => {
-  it("하루 순위가 없는 복원일에도 다음 종가부터 1·5·20일을 계산한다", async () => {
-    const prices = [observation("2026-11-03", 100, 97), observation("2026-11-04", 101, 100),
-      observation("2026-11-10", 105, 101), observation("2026-12-01", 120, 105)];
+  it("하루 순위가 없는 복원일에도 추천일 종가부터 1·5·20일을 계산한다", async () => {
+    const prices = [observation("2026-11-02", 100, 97), observation("2026-11-03", 101, 100),
+      observation("2026-11-09", 105, 101), observation("2026-11-30", 120, 105)];
     const result = await loadContrarianPerformance("2026-11-02", ["005930", "000660"],
       new Date("2026-12-16T18:00:00+09:00"), async code => code === "005930" ? prices : []);
-    expect(result?.basis).toBe("2026-11-03");
+    expect(result?.basis).toBe("2026-11-02");
     const values = result?.byCode.get("005930");
     expect(values?.day1).toBeCloseTo(1);
     expect(values?.day5).toBeCloseTo(5);

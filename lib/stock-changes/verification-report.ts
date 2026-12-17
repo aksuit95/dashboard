@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { krxCloseAt } from "@/config/market-calendar";
 import { readKrxCashIndexPublication } from "@/lib/sources/krx-cash-index-publication";
 import type { RecommendationHistory } from "./recommendation-history";
-import type { RecommendationPerformance } from "./recommendation-performance";
+import type { CandidatePerformance } from "./recommendation-performance";
 import { median, percent, positive } from "./rank";
 import {
   isValidVerificationReturn, verificationHorizons, verificationSchedule, type VerificationHorizon, type VerifiedPerformance,
@@ -92,7 +92,7 @@ export async function loadVerificationReport(period: VerifiedPublication["period
 
 export type VerificationReport = Awaited<ReturnType<typeof loadVerificationReport>>;
 
-export async function archivedMarketPerformance(snapshot: RecommendationHistory, performance: NonNullable<RecommendationPerformance["nextClose"]>) {
+export async function archivedMarketPerformance(snapshot: RecommendationHistory, performance: CandidatePerformance) {
   const indices = new Map(await Promise.all((["KOSPI", "KOSDAQ"] as const).map(async market => {
     const points = await readKrxCashIndexPublication(market).then(data => data.points).catch(() => []);
     return [market, new Map(points.map(point => [point.date, point.value]))] as const;

@@ -48,8 +48,8 @@ export default async function StockChangeHistoryPage({ searchParams }: { searchP
     snapshotPromise.then(value => value && loadRecommendationPerformance(value, now, cachedKrxRange)),
     replay ? null : loadVerificationReport(period, date, now).catch(() => null),
   ]);
-  const followUp = performance?.nextClose ?? undefined;
-  const archived = snapshot && followUp && verification && !verification.selected
+  const followUp = performance ?? undefined;
+  const archived = snapshot && followUp
     ? await archivedMarketPerformance(snapshot, followUp) : null;
 
   return <div>
@@ -83,10 +83,10 @@ export default async function StockChangeHistoryPage({ searchParams }: { searchP
         updateDetail={snapshot.reconstructed ? "검증된 저장 자료로 복원한 순위" : "순위 저장 시각"} />
       <p className="mb-3 text-sm text-zinc-400">{weekly ? "5거래일 종가 비교" : "두 거래일 종가 비교"} {number.format(snapshot.compared)}종목</p>
       {weekly && <MarketContextCards cards={snapshot.context ?? []} weekly />}
-      {!weekly && <ContrarianPanel date={snapshot.date} capturedAt={snapshot.capturedAt} performance={performance?.nextClose ?? null} />}
+      {!weekly && <ContrarianPanel date={snapshot.date} capturedAt={snapshot.capturedAt} performance={performance ?? null} />}
       <SectorLeaders data={snapshot.sectorLeadership} period={period} />
       {snapshot.sectorLeadership && <SectorPerformance leadership={snapshot.sectorLeadership} performance={performance} />}
-      {followUp ? <p className="mb-3 text-xs text-zinc-400">개별 종목 성과 · 추천 다음 거래일 {followUp.basis} KRX 15:30 KST 종가 기준 · 최신 완료일 {followUp.asOf}</p>
+      {followUp ? <p className="mb-3 text-xs text-zinc-400">개별 종목 성과 · 추천일 {followUp.basis} KRX 15:30 KST 종가 기준 · 최신 완료일 {followUp.asOf}</p>
         : <p role="status" className="mb-3 text-sm text-zinc-400">성과 기준 거래일을 확인할 수 없습니다.</p>}
       <div className="grid gap-4 lg:grid-cols-2">
         <RecommendationList side="buy" rows={snapshot.recommendations.buy} onlyConfirmed={false} streakAvailable={snapshot.streakAvailable} followUp={followUp} period={period} />

@@ -110,13 +110,17 @@ export function VerifiedPerformance({ report, archived, date, reconstructed, now
   report: Report | null; archived: Archived | null; date?: string; reconstructed?: boolean; now: Date;
 }) {
   return <section aria-labelledby="published-performance-title" className="mb-4 rounded-xl border border-white/10 bg-[#151a22] p-4">
-    <h2 id="published-performance-title" className="font-semibold">{archived ? "보관 순위의 시장 대비 성과" : "실제 공개 후 시장 대비 성과"}</h2>
-    <p className="mt-1 text-xs text-zinc-400">{archived ? "추천 다음 거래일 KRX 15:30 종가를 기준으로 계산한 참고 성과입니다." : "공개 확인 후 처음 도래하는 KRX 15:30 종가를 기준으로 삼습니다."} 종목 등락률에서 같은 기간 소속 시장 지수 등락률을 뺀 값의 중앙값입니다.</p>
+    <h2 id="published-performance-title" className="font-semibold">{archived ? "추천일 기준 시장 대비 성과" : "실제 공개 후 시장 대비 성과"}</h2>
+    <p className="mt-1 text-xs text-zinc-400">{archived ? "추천일 KRX 15:30 종가 기준으로 계산한 예측 성과입니다." : "공개 확인 후 처음 도래하는 KRX 15:30 종가를 기준으로 삼습니다."} 종목 등락률에서 같은 기간 소속 시장 지수 등락률을 뺀 값의 중앙값입니다.</p>
+    {archived && <CandidatePerformance selected={archived} now={now} label={date + (reconstructed ? " 복원 순위" : " 보관 순위")} />}
     {!report ? <p role="status" className="mt-3 text-sm text-zinc-400">공개 검증 기록을 불러오지 못했습니다.</p> : <>
-      {report.selected ? <CandidatePerformance selected={report.selected} now={now} label={date + " 최초 공개 순위"} /> : date && reconstructed !== undefined &&
+      {report.selected ? archived ? <details className="mt-4 border-t border-white/10 pt-3">
+        <summary className="cursor-pointer text-sm font-medium">최초 공개 순위의 시장 대비 성과</summary>
+        <p className="mt-2 text-xs text-zinc-400">공개 확인 후 처음 도래하는 KRX 15:30 종가 기준입니다.</p>
+        <CandidatePerformance selected={report.selected} now={now} label={date + " 최초 공개 순위"} />
+      </details> : <CandidatePerformance selected={report.selected} now={now} label={date + " 최초 공개 순위"} /> : date && reconstructed !== undefined &&
         <p className="mt-2 text-xs text-zinc-400">{reconstructed ? "선택 거래일의 복원 순위는 공개 후 성과 집계에서 제외됩니다." :
           "선택 거래일의 최초 공개 순위를 확인할 수 없습니다."}</p>}
-      {archived && <CandidatePerformance selected={archived} now={now} label={date + (reconstructed ? " 복원 순위" : " 보관 순위")} />}
       {report.publications > 0 ? <details className="mt-4 border-t border-white/10 pt-3" open={!report.selected && !archived}>
         <summary className="cursor-pointer text-sm font-medium">실제 공개 후 누적 성과 · 공개 순위 {readableNumber.format(report.publications)}건</summary>
         <p className="mt-2 text-xs text-zinc-400">최초 공개 후 첫 KRX 15:30 종가를 기준으로 집계합니다. 복원 순위는 제외합니다.</p>
