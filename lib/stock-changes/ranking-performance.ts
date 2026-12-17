@@ -1,3 +1,4 @@
+import { readFiveContrarian } from "./five-contrarian";
 import { recommendationHistoryDirectory, fiveSessionHistoryDirectory, listRecommendationHistory, readRecommendationHistory, type RecommendationHistory } from "./recommendation-history";
 import { readCandidatePerformance, saveCandidatePerformance, summarizeCandidatePerformance } from "./candidate-performance";
 import type { RecommendationSide, RecommendationPeriod } from "./recommendations";
@@ -33,7 +34,18 @@ export async function loadRankingSummary(period: RecommendationPeriod) {
   const buy = summarizeCandidatePerformance(sideDays(days, "buy"), publication, "buy");
   const sell = summarizeCandidatePerformance(sideDays(days, "sell"), publication, "sell");
   if (!buy || !sell) return null;
+  const weekly = period === "5" ? await readFiveContrarian() : {};
+  const covered = days.filter(day => weekly[day.date]?.buy.capturedAt === day.capturedAt);
+  function contrarian(side: RecommendationSide) {
+    const cohorts = covered.map(day => {
+      const candidates = day.recommendations[side === "buy" ? "sell" : "buy"];
+      const { rows } = weekly[day.date][side];
+      return { date: day.date, rows: candidates.filter(row => rows.some(pick => pick.code === row.stock.code)).map(row => row.stock) };
+    });
+    return summarizeCandidatePerformance(cohorts, publication, side);
+  }
   return {
+    weeklyBuy: contrarian("buy"), weeklySell: contrarian("sell"),
     buy, sell, days: days.length,
     reconstructed: days.filter(day => day.reconstructed).length,
   };

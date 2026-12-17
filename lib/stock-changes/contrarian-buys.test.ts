@@ -1,5 +1,5 @@
 import { expect, it } from "vitest";
-import { contrarianBuys } from "./contrarian-buys";
+import { contrarianBuys, selectContrarian } from "./contrarian-buys";
 
 const dates = ["2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06"];
 const flows = dates.map((date,i) => ({date, foreign:i === 4 ? -4 : 1, institution:i === 4 ? 3 : -1}));
@@ -20,4 +20,16 @@ it("rejects gaps, duplicates, invalid flows, neutral institutions and foreign sa
     expect(pick(90,-5,rows).base).toHaveLength(0);
   }
   expect(pick(70,-4,[...flows,{date:"2026-11-09",institution:100,foreign:-100}])).toEqual(pick(70));
+});
+
+it("mirrors the cumulative price and flow conditions for five-session signals", () => {
+  const screen = (side: "buy" | "sell", change: number, institution: number, foreign: number) =>
+    selectContrarian([{ rank: 3, stock: { code: "A", change } }], dates[4], dates,
+      new Map([["A", dates.map(date => ({ date, institution, foreign }))]]), side, 8).base;
+  expect(screen("buy", -8, -1, 0)).toHaveLength(1);
+  expect(screen("sell", 8, 1, 0)).toHaveLength(1);
+  expect(screen("sell", 7.99, 1, -1)).toHaveLength(0);
+  expect(screen("sell", 8, 0, -1)).toHaveLength(0);
+  expect(screen("sell", 8, 1, 1)).toHaveLength(0);
+  expect(screen("buy", -7.99, -1, 0)).toHaveLength(0);
 });

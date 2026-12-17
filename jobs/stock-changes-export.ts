@@ -1,3 +1,4 @@
+import { saveFiveContrarian } from "@/lib/stock-changes/five-contrarian";
 import { saveContrarian } from "@/lib/stock-changes/contrarian-history";
 import { saveContrarianPerformance } from "@/lib/stock-changes/contrarian-performance";
 import { saveRankingPerformance } from "@/lib/stock-changes/ranking-performance";
@@ -77,6 +78,7 @@ async function main() {
   ]);
   // A missing optional flow archive must not block the normal rankings.
   await saveContrarian([...days.keys()]).catch(error => console.error("역발상 매수 저장 실패", error));
+  await saveFiveContrarian(days).catch(error => console.error("5거래일 역발상 저장 실패", error));
   await saveContrarianPerformance(now).catch(error => console.error("역발상 성과 저장 실패", error));
   for (const period of ["1", "5"] as const) {
     await saveRankingPerformance(period, now).catch(error => console.error(`${period}거래일 순위 성과 저장 실패`, error));

@@ -83,7 +83,7 @@ export default async function StockChangeHistoryPage({ searchParams }: { searchP
         updateDetail={snapshot.reconstructed ? "검증된 저장 자료로 복원한 순위" : "순위 저장 시각"} />
       <p className="mb-3 text-sm text-zinc-400">{weekly ? "5거래일 종가 비교" : "두 거래일 종가 비교"} {number.format(snapshot.compared)}종목</p>
       {weekly && <MarketContextCards cards={snapshot.context ?? []} weekly />}
-      {!weekly && <ContrarianPanel date={snapshot.date} capturedAt={snapshot.capturedAt} performance={performance ?? null} />}
+      <ContrarianPanel weekly={weekly} date={snapshot.date} capturedAt={snapshot.capturedAt} performance={performance ?? null} />
       <SectorLeaders data={snapshot.sectorLeadership} period={period} />
       {snapshot.sectorLeadership && <SectorPerformance leadership={snapshot.sectorLeadership} performance={performance} />}
       {followUp ? <p className="mb-3 text-xs text-zinc-400">개별 종목 성과 · 추천일 {followUp.basis} KRX 15:30 KST 종가 기준 · 최신 완료일 {followUp.asOf}</p>

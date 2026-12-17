@@ -92,10 +92,11 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
     {comparison.coverage && <p className="mb-2 text-right text-xs text-zinc-400">
       {weekly ? "5거래일 종가 비교" : "두 거래일 종가 비교"} {number.format(comparison.coverage.prices)}종목
     </p>}
-    <nav aria-label="레이더 바로가기" className="mb-3 flex gap-2 lg:hidden">
+    <nav aria-label="레이더 바로가기" className="mb-3 flex flex-wrap gap-2 lg:hidden">
       <a href="#recommendation-buy" className="rounded-md border border-white/10 px-3 py-1.5 text-xs text-rose-300">매수</a>
       <a href="#recommendation-sell" className="rounded-md border border-white/10 px-3 py-1.5 text-xs text-sky-300">매도</a>
-      {!weekly && <a href="#contrarian" className="rounded-md border border-white/10 px-3 py-1.5 text-xs text-amber-200">역발상 매수</a>}
+      <a href="#contrarian" className="rounded-md border border-white/10 px-3 py-1.5 text-xs text-amber-200">역발상 매수</a>
+      {weekly && <a href="#contrarian-sell" className="rounded-md border border-white/10 px-3 py-1.5 text-xs text-violet-200">역발상 매도</a>}
     </nav>
     <p role="status" className="mb-3 text-sm text-zinc-300">
       {comparison.date && referenceDate ? <>점수 기준 {referenceDate} → {comparison.date} · KRX 15:30 KST
@@ -109,7 +110,7 @@ export default async function StockChangesPage({ searchParams }: { searchParams:
       5거래일 전 비교일 {comparison.fiveSessionDate} · KRX 15:30 KST · 참고용 점수 변화
       {comparison.fiveSessionReconstructed && " · 당시 저장 자료로 복원"}
     </p>}
-    {!weekly && comparison.date && <ContrarianPanel date={comparison.date} />}
+    {comparison.date && <ContrarianPanel weekly={weekly} date={comparison.date} capturedAt={weekly ? comparison.capturedAt ?? undefined : undefined} />}
     {weekly && !comparison.coverage?.prices
       ? <p className="rounded-xl border border-white/10 bg-[#151a22] px-4 py-5 text-sm text-zinc-300">5거래일 전과 비교할 수 있는 KRX 점수 자료가 아직 없습니다.</p>
       : <div className="grid gap-4 lg:grid-cols-2">
