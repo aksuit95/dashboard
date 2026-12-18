@@ -248,7 +248,7 @@ async function collectBoard(session: Session): Promise<MarketLiveBoardData> {
   const indexes = marketLiveSymbols.map((symbol, i) => {
     const live = liveIndexes[i];
     const isClosed = state === "closed";
-    const price = isClosed ? final[i].index : live.price;
+    const price = isClosed ? final[i].index ?? (standardClose ? live.price : null) : live.price;
     const asOf = isClosed ? price == null ? null : closedStamp : live.asOf;
     const base = previous[i].index ?? (baselineDate && live.previousDate === baselineDate ? live.previousClose : null);
     const changePct = marketLiveChange(price, base ?? undefined);

@@ -131,11 +131,12 @@ function IndexCard({ symbol, index, loading, closed, session }: {
       <div className="px-4 pb-2 pt-4">
         <div className="flex items-baseline justify-between gap-2">
           <h2 className="text-sm font-semibold">{indexNames[symbol]}</h2>
-          <span className="text-xs tabular-nums text-zinc-400">{closed ? "종가" : "시세"} {clock(index?.asOf ?? null)}</span>
+          <span className="text-xs tabular-nums text-zinc-400">{closed ? "KRX 종가" : "시세"} {clock(index?.asOf ?? null)}</span>
         </div>
         <div className="mt-1.5 flex flex-wrap items-baseline gap-x-3 gap-y-0.5 tabular-nums">
           <p className="text-2xl font-semibold tracking-tight">{index?.price == null ? "—" : formatNumber(index.price)}</p>
           <p className={`text-sm font-semibold ${direction(change)}`}>{percent(change)}</p>
+          {closing && <span className="text-xs text-zinc-400">전 거래일 종가 대비</span>}
         </div>
         {(marketBreadth || index?.turnover != null) && (
           <dl className="mt-2 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-xs tabular-nums">
@@ -155,7 +156,7 @@ function IndexCard({ symbol, index, loading, closed, session }: {
                 <dd className="font-medium">{formatNumber(point.value)} <span className={`ml-0.5 ${direction(point.changePct)}`}>{percent(point.changePct)}</span></dd>
               </div>
             ))}
-            <div className="text-zinc-400"><dt className="sr-only">등락률 기준</dt><dd>전 거래일 종가 대비</dd></div>
+            {!closing && <div className="text-zinc-400"><dt className="sr-only">등락률 기준</dt><dd>전 거래일 종가 대비</dd></div>}
           </dl>
         )}
       </div>

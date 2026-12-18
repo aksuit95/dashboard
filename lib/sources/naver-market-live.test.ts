@@ -144,6 +144,24 @@ describe("Naver KRX intraday index", () => {
     });
   });
 
+  it.each([
+    ["CLOSE", "2026-11-18T15:32:00+09:00", 5150.48],
+    ["OPEN", "2026-11-18T15:30:00+09:00", null],
+    ["CLOSE", "2026-11-18T15:29:00+09:00", null],
+    ["CLOSE", "2026-11-17T15:32:00+09:00", null],
+  ] as const)("마감 지수 검증 %s %s", async (marketStatus, localTradedAt, expected) => {
+    const fetcher = vi.fn<typeof fetch>()
+      .mockResolvedValueOnce(Response.json({ domesticIndex: { KOSPI: {
+        itemCode: "KOSPI", meta: { exchangeCode: "KRX", marketCode: "KOSPI", zoneId: "Asia/Seoul" },
+        price: { currentPrice: "5150.48", localTradedAt, marketStatus },
+      } } }))
+      .mockResolvedValueOnce(Response.json(chart))
+      .mockResolvedValueOnce(Response.json([{ localDateTime: "20261118153000", currentPrice: 5150.35 }]));
+    const index = await fetchNaverLiveIndex("KOSPI", date, openAt, closeAt, closeAt + 600_000, fetcher);
+    expect(index.price).toBe(expected);
+    expect(index.asOf).toBe(expected === null ? null : new Date(closeAt).toISOString());
+  });
+
   it("재개장 전 일별 차트가 넘어가도 특별장 전체를 지정해 복원한다", async () => {
     const special = "2026-11-19";
     const fetcher = vi.fn<typeof fetch>()

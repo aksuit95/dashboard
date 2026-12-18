@@ -213,6 +213,10 @@ function parseIndexQuote(payload: unknown, symbol: IndexSymbol, session: Session
   const data = indexQuoteData(payload, symbol);
   if (!data) return null;
   const price = positive(data.price.currentPrice);
+  if (session.now >= session.closeAt) {
+    if (!isClosedKrxIndex(data.price, session.date) || price === null) return null;
+    return { price, asOf: new Date(session.closeAt).toISOString(), turnover: null, breadth: null };
+  }
   const asOf = sessionTime(data.price.localTradedAt, session);
   if (price === null || !asOf) return null;
   return { price, asOf, turnover: nonNegative(data.price.tradingValue), breadth: parseBreadth(data.breadth) };
@@ -225,15 +229,19 @@ function indexQuoteData(payload: unknown, symbol: IndexSymbol) {
   return { price: record(row.price), breadth: row.breadth };
 }
 
+function isClosedKrxIndex(quote: Record<string, unknown>, date: string) {
+  const stamp = typeof quote.localTradedAt === "string" ? quote.localTradedAt : "";
+  const close = Date.parse(`${date}T${krxCloseTime(date)}:00+09:00`);
+  const tradedAt = Date.parse(stamp);
+  return quote.marketStatus === "CLOSE" && stamp.slice(0, 10) === date && stamp.endsWith("+09:00") &&
+    Number.isFinite(tradedAt) && tradedAt >= close;
+}
+
 export async function fetchNaverKrxIndexCloseTurnover(symbol: IndexSymbol, date: string, verifiedClose: number, fetcher: typeof fetch = fetch) {
   const payload = await readJson(`${NAVER_MARKET_API}/integration/v1/indicators?domesticIndexCodes=${symbol}`, fetcher);
   const quote = indexQuoteData(payload, symbol)?.price;
-  const stamp = typeof quote?.localTradedAt === "string" ? quote.localTradedAt : "";
-  const close = Date.parse(`${date}T${krxCloseTime(date)}:00+09:00`);
-  const tradedAt = Date.parse(stamp);
   const turnover = positive(quote?.tradingValue);
-  if (quote?.marketStatus !== "CLOSE" || stamp.slice(0, 10) !== date || !stamp.endsWith("+09:00") ||
-      !Number.isFinite(tradedAt) || tradedAt < close || positive(quote.currentPrice) !== verifiedClose ||
+  if (!quote || !isClosedKrxIndex(quote, date) || positive(quote.currentPrice) !== verifiedClose ||
       turnover === null || !Number.isSafeInteger(turnover)) {
     throw new Error(`${symbol} 네이버 KRX 정규장 마감 거래대금 미확인`);
   }
@@ -293,7 +301,8 @@ export async function fetchNaverLiveIndex(symbol: IndexSymbol, date: string, ope
   const points = ranged.length
     ? [...new Map([...dayPoints, ...ranged].map(point => [point.time, point])).values()].sort((a, b) => a.time.localeCompare(b.time))
     : dayPoints;
-  const point = points.at(-1);
+  // The final index can settle after the 15:30 bar. Only a closed KRX quote confirms it.
+  const point = closed ? undefined : points.at(-1);
   return {
     price: quote?.price ?? point?.value ?? null,
     asOf: quote?.asOf ?? point?.time ?? null,
