@@ -1,3 +1,4 @@
+import { deploymentReader } from "@/lib/deployment-reader";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { krxCloseTime } from "@/config/market-calendar";
@@ -44,12 +45,14 @@ export function matchingCaps(rows: { code: string; price: number | null }[], cap
   return Object.fromEntries(rows.flatMap(row => { const item = caps?.[row.code]; return item && Number.isSafeInteger(item.cap) && item.cap > 0 && item.close === row.price ? [[row.code, item.cap]] : []; }));
 }
 
+const deployedSectorCaps = deploymentReader(readSectorCaps);
+
 export async function readHeatmapSectorCapitalization(day: NonNullable<MarketLiveArchiveResponse["day"]>) {
   const asOf = day.baselineDate;
   if (!day.stockTape?.stocks.length || asOf >= day.date || closeTimeFor(asOf) !== "15:30 KST") return undefined;
 
   const members = [...new Map(day.stockTape.stocks.map(stock => [stock.code, stock])).values()];
-  const publication = await readSectorCaps().catch(() => null);
+  const publication = await deployedSectorCaps().catch(() => null);
   const byCode = matchingCaps(members.map(({ code, close }) => ({ code, price: close })), publication?.dates[asOf]);
   if (Object.keys(byCode).length < members.length) {
     const fallback = await readMarketCaps().catch(() => null);

@@ -1,3 +1,4 @@
+import { deploymentReader } from "@/lib/deployment-reader";
 import { fetchKrxDailyCloses } from "@/lib/sources/krx-daily-prices";
 import path from "node:path";
 import { krxCloseTimeKst } from "@/config/market-calendar";
@@ -22,8 +23,9 @@ export function validateMarketCaps(value: unknown): ValuationMarketCaps {
   if (Object.values(p.values).filter(v => v !== null).length < 10 || Object.values(p.values).filter(v => v === null).length > Math.max(2, Math.floor(Object.keys(p.values).length * 0.01))) throw new Error("KRX 시총 유효 자료 부족");
   return p;
 }
+const deployedCaps = deploymentReader(() => readJsonPublication(marketCapsPath, validateMarketCaps));
 export async function readMarketCaps(file = marketCapsPath): Promise<ValuationMarketCaps | null> {
-  return readJsonPublication(file, validateMarketCaps);
+  return file === marketCapsPath ? deployedCaps() : readJsonPublication(file, validateMarketCaps);
 }
 export async function fetchCloseBatchCaps(asOf: string) {
   return fetchValuationMarketCaps(asOf, undefined, new Date(), async (code, date) => {

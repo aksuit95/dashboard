@@ -31,15 +31,22 @@ export function packMarketLiveReplayStocks(
   if (previous?.openAt === openAt) {
     for (const row of previous.stocks) stocks.set(`${row.market}:${row.code}:${row.sector}`, { ...row, prices: [...row.prices] });
   }
+  // Most minute samples repeat the same identity. Only construct a composite
+  // key on the first occurrence or when a code changes market or sector.
+  const lastByCode = new Map<string, ReplayStock>();
   for (const frame of frames) {
     const slot = Math.floor((Date.parse(marketLiveFrameTime(frame)) - openAt) / minuteMs);
     if (!Number.isInteger(slot) || slot < 0) continue;
     for (const { code, market, sector, price, close } of frame.stocks) {
-      const key = `${market}:${code}:${sector}`;
-      const row: ReplayStock = stocks.get(key) ?? { code, market, sector, close, name: names.get(code), prices: [] };
+      let row = lastByCode.get(code);
+      if (!row || row.market !== market || row.sector !== sector) {
+        const key = `${market}:${code}:${sector}`;
+        row = stocks.get(key) ?? { code, market, sector, close, name: names.get(code), prices: [] };
+        stocks.set(key, row);
+        lastByCode.set(code, row);
+      }
       row.prices[slot] = price;
       if (close !== row.close) row.correctedCloses = { ...row.correctedCloses, [slot]: close };
-      stocks.set(key, row);
     }
   }
   return { openAt, stocks: [...stocks.values()] };
@@ -90,16 +97,21 @@ export function summarizeMarketLiveArchiveSectors(
   minimumCoverage = 0,
 ): MarketLiveSector[] {
   const groups = new Map<string, { count: number; up: number; change: number; oldest: number }>();
+  const quoteTimes = new Map<string, number>();
   for (const stock of stocks) {
     const change = marketLiveChange(stock.price, stock.close);
     if (change === null) continue;
-    const quoted = Date.parse(stock.asOf);
+    let quoted = quoteTimes.get(stock.asOf);
+    if (quoted === undefined) {
+      quoted = Date.parse(stock.asOf);
+      quoteTimes.set(stock.asOf, quoted);
+    }
     const group = groups.get(stock.sector) ?? { count: 0, up: 0, change: 0, oldest: quoted };
     group.count++;
     group.up += Number(change > 0);
     group.change += change;
     group.oldest = Math.min(group.oldest, quoted);
-    groups.set(stock.sector, group);
+    if (group.count === 1) groups.set(stock.sector, group);
   }
   return [...totals].map(([name, total]) => {
     const group = groups.get(name);

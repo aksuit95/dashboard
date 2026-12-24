@@ -83,23 +83,30 @@ export async function fetchNaverStockMinuteChart(code: string, session: Session,
   throw new Error("네이버 KRX 종목 분봉 기준 불일치");
 }
 
-export function parseNaverStockMinutes(chart: Record<string, unknown>, session: Session) {
-  const points = new Map<number, number>();
-  if (!Array.isArray(chart.priceInfos)) return points;
-  const day = session.date.replaceAll("-", "");
+// All stocks in one replay share the same session and collection cutoff.
+export function createStockMinuteParser(session: Session) {
+  const allowed = new Map<string, number>();
   const midnight = Date.parse(`${session.date}T00:00:00+09:00`);
-  const latest = Math.min(session.closeAt, session.now);
-  for (const item of chart.priceInfos) {
-    const row = record(item);
-    const stamp = row.localDateTime;
-    if (typeof stamp !== "string" || !stamp.startsWith(day) || !/^(?:[01]\d|2[0-3])[0-5]\d00$/.test(stamp.slice(8))) continue;
-    const at = midnight + (+stamp.slice(8, 10) * 60 + +stamp.slice(10, 12)) * 60_000;
-    // The feed uses minute-start labels and can include off-session rows.
-    if (at < session.openAt || at > latest || (at < session.closeAt && at + 60_000 > session.now)) continue;
-    const price = positive(row.currentPrice);
-    if (price !== null) points.set(at, price);
+  const latest = Math.min(session.closeAt, session.now, midnight + 86_400_000 - 1);
+  for (let at = Math.max(midnight, Math.ceil(session.openAt / 60_000) * 60_000); at <= latest; at += 60_000) {
+    // Minute-start labels require a completed minute, except the closing print.
+    if (at < session.closeAt && at + 60_000 > session.now) continue;
+    allowed.set(seoulStamp(at), at);
   }
-  return points;
+  return (chart: Record<string, unknown>) => {
+    const points = new Map<number, number>();
+    if (!Array.isArray(chart.priceInfos)) return points;
+    for (const item of chart.priceInfos) {
+      const row = record(item);
+      const stamp = row.localDateTime;
+      if (typeof stamp !== "string") continue;
+      const at = allowed.get(stamp);
+      if (at === undefined) continue;
+      const price = positive(row.currentPrice);
+      if (price !== null) points.set(at, price);
+    }
+    return points;
+  };
 }
 
 export function naverStockPreviousKrxClose(chart: Record<string, unknown>, baselineDate: string) {

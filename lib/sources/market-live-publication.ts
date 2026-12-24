@@ -39,8 +39,12 @@ function publishedDates() {
   }
 }
 
+// Bound the cache to one verified session, even when browsing many historical dates.
+let deployedArchive: PublishedArchive | undefined;
+
 export function readMarketLivePublication(date: string): PublishedArchive | null {
   if (!isMarketLiveArchiveDate(date)) return null;
+  if (process.env.VERCEL === "1" && deployedArchive?.day.date === date) return deployedArchive;
   let saved: PublishedArchive;
   try {
     saved = JSON.parse(readFileSync(path.join(marketLivePublicationDir, `${date}.json`), "utf8"));
@@ -54,7 +58,9 @@ export function readMarketLivePublication(date: string): PublishedArchive | null
       saved.radar?.date !== date || saved.radar.baselineDate !== baseline || saved.radar.live !== false) {
     throw new Error("저장된 KRX 섹터 기록의 기준을 확인할 수 없습니다.");
   }
-  return krxCloseTime(baseline) === "15:30" ? saved : null;
+  if (krxCloseTime(baseline) !== "15:30") return null;
+  if (process.env.VERCEL === "1") deployedArchive = saved;
+  return saved;
 }
 
 export async function marketLiveReplayNames(date?: string): Promise<Map<string, string>> {

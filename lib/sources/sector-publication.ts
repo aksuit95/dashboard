@@ -1,3 +1,4 @@
+import { deploymentReader } from "@/lib/deployment-reader";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { atomicJson } from "@/lib/atomic-json";
@@ -39,7 +40,13 @@ export function validateSectorPublication(value: unknown, allowLegacy = false): 
   }
   return data;
 }
-export async function readSectorPublication(file = sectorPublicationPath): Promise<SectorPublication | null> {
+const deployedSectors = deploymentReader(() => loadSectorPublication(sectorPublicationPath));
+
+export function readSectorPublication(file = sectorPublicationPath) {
+  return file === sectorPublicationPath ? deployedSectors() : loadSectorPublication(file);
+}
+
+async function loadSectorPublication(file: string): Promise<SectorPublication | null> {
   try {
     const data = JSON.parse(await fs.readFile(file, "utf8")) as SectorPublication;
     // Version 4 confirms the day's close but can contain returns based on a special-session close.

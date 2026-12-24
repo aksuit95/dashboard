@@ -36,6 +36,7 @@ export function zonedTime(date: string, minutes: number, zone: string): number {
   for (let i = 0; i < 3; i++) {
     const p = partsAt(guess, zone);
     const wall = Date.parse(`${p.date}T00:00:00Z`) + (p.hour * 3600 + p.minute * 60 + p.second) * 1000;
+    if (wall === target) break;
     guess += target - wall;
   }
   return guess;

@@ -10,7 +10,7 @@ import { calculateMarketLiveRadar } from "@/lib/market/market-live-rotation";
 import type { MarketLiveMember, MarketLiveRotationStock } from "@/lib/market/market-live";
 import { loadMarketLiveMembers, type resolveMarketLiveSession } from "./market-live";
 import {
-  fetchNaverKrxTradingHalts, fetchNaverStockMinuteChart, isRetryableNaverStockMinuteError, naverStockPreviousKrxClose, parseNaverStockMinutes,
+  fetchNaverKrxTradingHalts, fetchNaverStockMinuteChart, isRetryableNaverStockMinuteError, naverStockPreviousKrxClose, createStockMinuteParser,
 } from "./naver-market-live";
 import { readSectorPublication } from "./sector-publication";
 
@@ -92,6 +92,7 @@ async function collectReplay(session: Session, now: number, closing?: MarketLive
   for (const stock of closing?.stocks ?? []) officialCloses.set(stock.code, stock.close);
   const signal = AbortSignal.timeout(25_000);
   const window = { ...session, now };
+  const parseMinutes = createStockMinuteParser(window);
   const tracks: Track[] = [];
   const charted = new Set<MarketLiveMember>();
   const halts = loadMarketLiveTradingHalts(session, now, members).catch(() => undefined);
@@ -112,7 +113,7 @@ async function collectReplay(session: Session, now: number, closing?: MarketLive
         if (signal.aborted) return;
         try {
           const chart = await fetchNaverStockMinuteChart(member.code, window, signal);
-          const prices = parseNaverStockMinutes(chart, window);
+          const prices = parseMinutes(chart);
           if (!prices.size) continue;
           charted.add(member);
           const close = officialCloses.get(member.code) ?? naverStockPreviousKrxClose(chart, session.baselineDate);

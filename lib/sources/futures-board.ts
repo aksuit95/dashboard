@@ -107,16 +107,22 @@ export function asiaMarketSession(symbol: string, period: YahooChartQuote["regul
   return asiaMarketStatus(symbol, period, now).session;
 }
 
+const asiaClocks = new Map<string, Intl.DateTimeFormat>();
+
 function asiaMarketStatus(symbol: string, period: YahooChartQuote["regularSession"], now: Date): Pick<MarketCard, "session" | "openUntil"> {
   const japan = symbol === "^N225";
   const taiwan = symbol === "^TWII";
   const hongKong = symbol === "^HSI" || symbol === "HSTECH.HK";
   const india = symbol === "^NSEI";
   const timeZone = japan ? "Asia/Tokyo" : taiwan ? "Asia/Taipei" : india ? "Asia/Kolkata" : hongKong ? "Asia/Hong_Kong" : "Asia/Shanghai";
-  const parts = new Intl.DateTimeFormat("en-CA", {
-    timeZone,
-    weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23",
-  }).formatToParts(now);
+  let clock = asiaClocks.get(timeZone);
+  if (!clock) {
+    clock = new Intl.DateTimeFormat("en-CA", {
+      timeZone, weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23",
+    });
+    asiaClocks.set(timeZone, clock);
+  }
+  const parts = clock.formatToParts(now);
   const read = (key: string) => parts.find((part) => part.type === key)?.value;
   if (read("weekday") === "Sat" || read("weekday") === "Sun") return { session: "closed" };
   const minute = Number(read("hour")) * 60 + Number(read("minute"));
