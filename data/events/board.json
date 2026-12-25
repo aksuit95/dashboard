@@ -1,7 +1,7 @@
 {
   "feeds": {
     "show": {
-      "updatedAt": "2026-12-24T17:50:50.331Z",
+      "updatedAt": "2026-12-25T17:50:48.355Z",
       "error": null,
       "events": [
         {
@@ -416,10 +416,10 @@
           "tentative": false
         }
       ],
-      "generatedAt": "2026-12-24T17:50:50Z"
+      "generatedAt": "2026-12-25T17:50:12Z"
     },
     "ism": {
-      "updatedAt": "2026-12-24T17:50:50.331Z",
+      "updatedAt": "2026-12-25T17:50:48.355Z",
       "error": null,
       "events": [
         {
@@ -449,10 +449,10 @@
           "previous": "55.8"
         }
       ],
-      "generatedAt": "2026-12-24T17:50:50Z"
+      "generatedAt": "2026-12-25T17:50:12Z"
     },
     "dart": {
-      "updatedAt": "2026-12-24T17:50:50.331Z",
+      "updatedAt": "2026-12-25T17:50:48.355Z",
       "error": null,
       "capAsOf": "2026-12-24",
       "companies": [
@@ -700,12 +700,12 @@
       ]
     },
     "krRate": {
-      "updatedAt": "2026-12-24T17:50:50.331Z",
+      "updatedAt": "2026-12-25T17:50:48.355Z",
       "error": null,
       "events": []
     },
     "krCpi": {
-      "updatedAt": "2026-12-24T17:50:50.331Z",
+      "updatedAt": "2026-12-25T17:50:48.355Z",
       "error": null,
       "events": [
         {
@@ -723,12 +723,12 @@
       ]
     },
     "krJobs": {
-      "updatedAt": "2026-12-24T17:50:50.331Z",
+      "updatedAt": "2026-12-25T17:50:48.355Z",
       "error": null,
       "events": []
     },
     "krIndustry": {
-      "updatedAt": "2026-12-24T17:50:50.331Z",
+      "updatedAt": "2026-12-25T17:50:48.355Z",
       "error": null,
       "events": [
         {
@@ -746,12 +746,12 @@
       ]
     },
     "krGdp": {
-      "updatedAt": "2026-12-24T17:50:50.331Z",
+      "updatedAt": "2026-12-25T17:50:48.355Z",
       "error": null,
       "events": []
     },
     "krExports": {
-      "updatedAt": "2026-12-24T17:50:50.331Z",
+      "updatedAt": "2026-12-25T17:50:48.355Z",
       "error": null,
       "events": [
         {
@@ -770,12 +770,12 @@
       ]
     },
     "krConsensus": {
-      "updatedAt": "2026-12-24T17:50:50.331Z",
+      "updatedAt": "2026-12-25T17:50:48.355Z",
       "error": null,
       "events": []
     },
     "usEarnings": {
-      "updatedAt": "2026-12-24T17:50:50.331Z",
+      "updatedAt": "2026-12-25T17:50:48.355Z",
       "error": null,
       "events": [
         {
@@ -916,6 +916,21 @@
           "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-21"
         },
         {
+          "id": "us-earnings-nflx-2027-01-22",
+          "category": "실적",
+          "country": "US",
+          "title": "넷플릭스 (NFLX) 실적 발표",
+          "date": "2027-01-22",
+          "usDate": "2027-01-21",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 장 마감 후 예상",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-21",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$0.67",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-21"
+        },
+        {
           "id": "us-earnings-ms-2027-01-21",
           "category": "실적",
           "country": "US",
@@ -962,6 +977,21 @@
           "sourceName": "Nasdaq · Zacks",
           "forecast": "$15.22",
           "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-21"
+        },
+        {
+          "id": "us-earnings-pg-2027-01-22",
+          "category": "실적",
+          "country": "US",
+          "title": "P&G (PG) 실적 발표",
+          "date": "2027-01-22",
+          "usDate": "2027-01-22",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 장 시작 전 예상",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-22",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$1.81",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-22"
         }
       ]
     }
