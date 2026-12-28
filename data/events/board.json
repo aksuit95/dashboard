@@ -1,7 +1,7 @@
 {
   "feeds": {
     "show": {
-      "updatedAt": "2026-12-27T17:50:56.217Z",
+      "updatedAt": "2026-12-28T17:50:59.502Z",
       "error": null,
       "events": [
         {
@@ -178,10 +178,10 @@
           "country": "US",
           "category": "매크로",
           "title": "FOMC Minutes",
-          "detail": "시장 영향도 높음",
+          "detail": "제공처 일정 미확정 · 원문 확인 필요",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": false
+          "tentative": true
         },
         {
           "id": "smt-usd-ism-services-employment-index.20270106T1500",
@@ -294,10 +294,10 @@
           "country": "US",
           "category": "매크로",
           "title": "Producer Price Index ex Food & Energy MoM",
-          "detail": "대상 기간 2026-12",
+          "detail": "대상 기간 2026-12 · 제공처 일정 미확정 · 원문 확인 필요",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": false,
+          "tentative": true,
           "previous": "0.4%"
         },
         {
@@ -307,10 +307,10 @@
           "country": "US",
           "category": "매크로",
           "title": "Producer Price Index MoM",
-          "detail": "대상 기간 2026-12",
+          "detail": "대상 기간 2026-12 · 제공처 일정 미확정 · 원문 확인 필요",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": false,
+          "tentative": true,
           "previous": "-0.1%"
         },
         {
@@ -320,10 +320,10 @@
           "country": "US",
           "category": "매크로",
           "title": "Consumer Price Index ex Food & Energy MoM",
-          "detail": "대상 기간 2026-12",
+          "detail": "대상 기간 2026-12 · 제공처 일정 미확정 · 원문 확인 필요",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": false,
+          "tentative": true,
           "previous": "0.2%"
         },
         {
@@ -333,10 +333,10 @@
           "country": "US",
           "category": "매크로",
           "title": "Consumer Price Index ex Food & Energy YoY",
-          "detail": "대상 기간 2026-12",
+          "detail": "대상 기간 2026-12 · 제공처 일정 미확정 · 원문 확인 필요",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": false,
+          "tentative": true,
           "previous": "2.9%"
         },
         {
@@ -346,10 +346,10 @@
           "country": "US",
           "category": "매크로",
           "title": "Consumer Price Index MoM",
-          "detail": "대상 기간 2026-12",
+          "detail": "대상 기간 2026-12 · 제공처 일정 미확정 · 원문 확인 필요",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": false,
+          "tentative": true,
           "previous": "-0.1%"
         },
         {
@@ -359,10 +359,10 @@
           "country": "US",
           "category": "매크로",
           "title": "Consumer Price Index YoY",
-          "detail": "대상 기간 2026-12",
+          "detail": "대상 기간 2026-12 · 제공처 일정 미확정 · 원문 확인 필요",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": false,
+          "tentative": true,
           "previous": "3.7%"
         },
         {
@@ -414,12 +414,38 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false
+        },
+        {
+          "id": "smt-usd-durable-goods-orders-ex-transportation.20270127T1330",
+          "date": "2027-01-27",
+          "time": "22:30",
+          "country": "US",
+          "category": "매크로",
+          "title": "Durable Goods Orders ex Transportation",
+          "detail": "대상 기간 2026-12",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "previous": "-0.2%"
+        },
+        {
+          "id": "smt-usd-durable-goods-orders.20270127T1330",
+          "date": "2027-01-27",
+          "time": "22:30",
+          "country": "US",
+          "category": "매크로",
+          "title": "Durable Goods Orders",
+          "detail": "대상 기간 2026-12",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "previous": "-1.6%"
         }
       ],
-      "generatedAt": "2026-12-27T17:50:45Z"
+      "generatedAt": "2026-12-28T17:50:04Z"
     },
     "ism": {
-      "updatedAt": "2026-12-27T17:50:56.217Z",
+      "updatedAt": "2026-12-28T17:50:59.502Z",
       "error": null,
       "events": [
         {
@@ -449,76 +475,83 @@
           "previous": "55.8"
         }
       ],
-      "generatedAt": "2026-12-27T17:50:45Z"
+      "generatedAt": "2026-12-28T17:50:04Z"
     },
     "dart": {
-      "updatedAt": "2026-12-27T17:50:56.217Z",
+      "updatedAt": "2026-12-28T17:50:59.502Z",
       "error": null,
-      "capAsOf": "2026-12-24",
+      "capAsOf": "2026-12-28",
       "companies": [
         {
           "code": "005930",
           "corpCode": "00126380",
           "name": "삼성전자",
-          "marketCap": 1073961380289600,
+          "marketCap": 1044729987249600,
           "status": "확인되지 않음"
         },
         {
           "code": "000660",
           "corpCode": "00164779",
           "name": "SK하이닉스",
-          "marketCap": 832609331554000,
+          "marketCap": 801510171462000,
           "status": "확인되지 않음"
         },
         {
           "code": "402340",
           "corpCode": "01596425",
           "name": "SK스퀘어",
-          "marketCap": 94193734572000,
+          "marketCap": 91027558620000,
           "status": "확인되지 않음"
         },
         {
           "code": "373220",
           "corpCode": "01515323",
           "name": "LG에너지솔루션",
-          "marketCap": 79209000000000,
+          "marketCap": 80028000000000,
           "status": "확인되지 않음"
-        },
-        {
-          "code": "009150",
-          "corpCode": "00126371",
-          "name": "삼성전기",
-          "marketCap": 70212074240000,
-          "status": "발표완료",
-          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261012800250"
         },
         {
           "code": "207940",
           "corpCode": "00877059",
           "name": "삼성바이오로직스",
-          "marketCap": 69247916126000,
+          "marketCap": 71093232264000,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261007800351"
+        },
+        {
+          "code": "009150",
+          "corpCode": "00126371",
+          "name": "삼성전기",
+          "marketCap": 68494119232000,
+          "status": "발표완료",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261012800250"
         },
         {
           "code": "005380",
           "corpCode": "00164742",
           "name": "현대차",
-          "marketCap": 66431809638000,
+          "marketCap": 63278079012000,
           "status": "발표완료"
         },
         {
           "code": "032830",
           "corpCode": "00126256",
           "name": "삼성생명",
-          "marketCap": 55600000000000,
+          "marketCap": 54900000000000,
+          "status": "확인되지 않음"
+        },
+        {
+          "code": "068270",
+          "corpCode": "00413046",
+          "name": "셀트리온",
+          "marketCap": 51532679958000,
           "status": "확인되지 않음"
         },
         {
           "code": "028260",
           "corpCode": "00149655",
           "name": "삼성물산",
-          "marketCap": 52055793501000,
+          "marketCap": 51001704224500,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261014800572"
         },
@@ -530,53 +563,46 @@
           "status": "예정"
         },
         {
-          "code": "068270",
-          "corpCode": "00413046",
-          "name": "셀트리온",
-          "marketCap": 49211388068000,
-          "status": "확인되지 않음"
-        },
-        {
           "code": "000270",
           "corpCode": "00106641",
           "name": "기아",
-          "marketCap": 43531049277000,
+          "marketCap": 42515975482200,
           "status": "발표완료"
         },
         {
           "code": "012330",
           "corpCode": "00164788",
           "name": "현대모비스",
-          "marketCap": 41362379392500,
+          "marketCap": 40464173542500,
           "status": "확인되지 않음"
         },
         {
           "code": "055550",
           "corpCode": "00382199",
           "name": "신한지주",
-          "marketCap": 39810408178000,
+          "marketCap": 39856699350300,
           "status": "예정"
-        },
-        {
-          "code": "034730",
-          "corpCode": "00181712",
-          "name": "SK",
-          "marketCap": 38498935293000,
-          "status": "확인되지 않음"
         },
         {
           "code": "012450",
           "corpCode": "00126566",
           "name": "한화에어로스페이스",
-          "marketCap": 38002226537000,
+          "marketCap": 37899099735000,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008800483"
+        },
+        {
+          "code": "034730",
+          "corpCode": "00181712",
+          "name": "SK",
+          "marketCap": 36903875827000,
+          "status": "확인되지 않음"
         },
         {
           "code": "034020",
           "corpCode": "00159616",
           "name": "두산에너빌리티",
-          "marketCap": 35166806915400,
+          "marketCap": 34141909081800,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022800612"
         },
@@ -584,49 +610,49 @@
           "code": "006400",
           "corpCode": "00126362",
           "name": "삼성SDI",
-          "marketCap": 33026144422500,
+          "marketCap": 32485365449500,
           "status": "발표완료"
         },
         {
           "code": "086790",
           "corpCode": "00547583",
           "name": "하나금융지주",
-          "marketCap": 30567965574400,
+          "marketCap": 30406515052000,
           "status": "확인되지 않음"
         },
         {
           "code": "329180",
           "corpCode": "01390344",
           "name": "HD현대중공업",
-          "marketCap": 29231701162500,
+          "marketCap": 28496972587500,
           "status": "발표완료"
         },
         {
           "code": "066570",
           "corpCode": "00401731",
           "name": "LG전자",
-          "marketCap": 28856237512200,
+          "marketCap": 27590328330000,
           "status": "확인되지 않음"
         },
         {
           "code": "000810",
           "corpCode": "00139214",
           "name": "삼성화재",
-          "marketCap": 26699188854000,
+          "marketCap": 26922426219000,
           "status": "확인되지 않음"
         },
         {
           "code": "035420",
           "corpCode": "00266961",
           "name": "NAVER",
-          "marketCap": 25151989196500,
+          "marketCap": 24533107443400,
           "status": "확인되지 않음"
         },
         {
           "code": "018260",
           "corpCode": "00126186",
           "name": "삼성에스디에스",
-          "marketCap": 23669156916000,
+          "marketCap": 23475781451000,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261006800215"
         },
@@ -634,22 +660,22 @@
           "code": "010120",
           "corpCode": "00105855",
           "name": "LS ELECTRIC",
-          "marketCap": 23415000000000,
+          "marketCap": 22980000000000,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261016800208"
-        },
-        {
-          "code": "011200",
-          "corpCode": "00164645",
-          "name": "HMM",
-          "marketCap": 22543387483000,
-          "status": "확인되지 않음"
         },
         {
           "code": "138040",
           "corpCode": "00860332",
           "name": "메리츠금융지주",
-          "marketCap": 22340860945500,
+          "marketCap": 22474738763900,
+          "status": "확인되지 않음"
+        },
+        {
+          "code": "011200",
+          "corpCode": "00164645",
+          "name": "HMM",
+          "marketCap": 22307577990500,
           "status": "확인되지 않음"
         },
         {
@@ -657,20 +683,20 @@
           "corpCode": "01350869",
           "name": "우리금융지주",
           "marketCap": 22249221477600,
-          "status": "확인되지 않음"
+          "status": "예정"
         },
         {
           "code": "005490",
           "corpCode": "00155319",
           "name": "POSCO홀딩스",
-          "marketCap": 22029144506000,
+          "marketCap": 21949902979000,
           "status": "확인되지 않음"
         },
         {
-          "code": "298040",
-          "corpCode": "01316245",
-          "name": "효성중공업",
-          "marketCap": 20476707408000,
+          "code": "010130",
+          "corpCode": "00102858",
+          "name": "고려아연",
+          "marketCap": 20580747434000,
           "status": "확인되지 않음"
         }
       ],
@@ -696,16 +722,39 @@
           "detail": "실적 공시 시각과 다를 수 있음",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800222",
           "sourceName": "DART"
+        },
+        {
+          "id": "dart-316140-ir",
+          "date": "2027-01-04",
+          "time": null,
+          "country": "KR",
+          "category": "실적",
+          "title": "우리금융지주 실적 설명회",
+          "detail": "실적 공시 시각과 다를 수 있음",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800621",
+          "sourceName": "DART"
         }
       ]
     },
     "krRate": {
-      "updatedAt": "2026-12-27T17:50:56.217Z",
+      "updatedAt": "2026-12-28T17:50:59.502Z",
       "error": null,
-      "events": []
+      "events": [
+        {
+          "id": "krRate-2027-01-14",
+          "date": "2027-01-14",
+          "time": null,
+          "country": "KR",
+          "category": "매크로",
+          "title": "한국은행 기준금리",
+          "source": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&pYear=2027",
+          "sourceName": "한국은행",
+          "detail": "통화정책방향 결정회의"
+        }
+      ]
     },
     "krCpi": {
-      "updatedAt": "2026-12-27T17:50:56.217Z",
+      "updatedAt": "2026-12-28T17:50:59.502Z",
       "error": null,
       "events": [
         {
@@ -723,12 +772,12 @@
       ]
     },
     "krJobs": {
-      "updatedAt": "2026-12-27T17:50:56.217Z",
+      "updatedAt": "2026-12-28T17:50:59.502Z",
       "error": null,
       "events": []
     },
     "krIndustry": {
-      "updatedAt": "2026-12-27T17:50:56.217Z",
+      "updatedAt": "2026-12-28T17:50:59.502Z",
       "error": null,
       "events": [
         {
@@ -746,12 +795,12 @@
       ]
     },
     "krGdp": {
-      "updatedAt": "2026-12-27T17:50:56.217Z",
+      "updatedAt": "2026-12-28T17:50:59.502Z",
       "error": null,
       "events": []
     },
     "krExports": {
-      "updatedAt": "2026-12-27T17:50:56.217Z",
+      "updatedAt": "2026-12-28T17:50:59.502Z",
       "error": null,
       "events": [
         {
@@ -770,12 +819,12 @@
       ]
     },
     "krConsensus": {
-      "updatedAt": "2026-12-27T17:50:56.217Z",
+      "updatedAt": "2026-12-28T17:50:59.502Z",
       "error": null,
       "events": []
     },
     "usEarnings": {
-      "updatedAt": "2026-12-27T17:50:56.217Z",
+      "updatedAt": "2026-12-28T17:50:59.502Z",
       "error": null,
       "events": [
         {
