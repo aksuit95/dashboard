@@ -1,84 +1,9 @@
 {
   "feeds": {
     "show": {
-      "updatedAt": "2026-12-29T17:51:04.535Z",
+      "updatedAt": "2026-12-30T17:50:58.687Z",
       "error": null,
       "events": [
-        {
-          "id": "smt-usd-core-pce-mom.20261218T1330",
-          "date": "2026-12-23",
-          "time": "22:30",
-          "country": "US",
-          "category": "매크로",
-          "title": "Core Personal Consumption Expenditure - Price Index  MoM",
-          "detail": "대상 기간 2026-11",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "forecast": "0.2%",
-          "actual": "0.2%",
-          "previous": "0.3%"
-        },
-        {
-          "id": "smt-usd-core-pce-yoy.20261218T1330",
-          "date": "2026-12-23",
-          "time": "22:30",
-          "country": "US",
-          "category": "매크로",
-          "title": "Core Personal Consumption Expenditure - Price Index  YoY",
-          "detail": "대상 기간 2026-11",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "forecast": "3.4%",
-          "actual": "3.4%",
-          "previous": "3.3%"
-        },
-        {
-          "id": "smt-usd-durable-goods-orders-ex-transportation.20261222T1330",
-          "date": "2026-12-23",
-          "time": "22:30",
-          "country": "US",
-          "category": "매크로",
-          "title": "Durable Goods Orders ex Transportation",
-          "detail": "대상 기간 2026-11",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "forecast": "0.5%",
-          "actual": "-0.2%",
-          "previous": "0.5%"
-        },
-        {
-          "id": "smt-usd-durable-goods-orders.20261222T1330",
-          "date": "2026-12-23",
-          "time": "22:30",
-          "country": "US",
-          "category": "매크로",
-          "title": "Durable Goods Orders",
-          "detail": "대상 기간 2026-11",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "forecast": "-0.6%",
-          "actual": "-1.6%",
-          "previous": "0.2%"
-        },
-        {
-          "id": "smt-usd-gdp-annualized.20261223T1330",
-          "date": "2026-12-23",
-          "time": "22:30",
-          "country": "US",
-          "category": "매크로",
-          "title": "Gross Domestic Product Annualized",
-          "detail": "대상 기간 2026-07",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": false,
-          "forecast": "4.3%",
-          "actual": "4.3%",
-          "previous": "4.3%"
-        },
         {
           "id": "smt-usd-chicago-pmi.20261230T1445",
           "date": "2026-12-30",
@@ -91,6 +16,7 @@
           "sourceName": "ShowMyTrades",
           "tentative": false,
           "forecast": "56.6",
+          "actual": "53.9",
           "previous": "57.4"
         },
         {
@@ -528,12 +454,25 @@
           "sourceName": "ShowMyTrades",
           "tentative": false,
           "previous": "4.3%"
+        },
+        {
+          "id": "smt-usd-chicago-pmi.20270129T1445",
+          "date": "2027-01-29",
+          "time": "23:45",
+          "country": "US",
+          "category": "매크로",
+          "title": "Chicago PMI",
+          "detail": "대상 기간 2027-01",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "previous": "53.9"
         }
       ],
-      "generatedAt": "2026-12-29T17:51:04Z"
+      "generatedAt": "2026-12-30T17:50:04Z"
     },
     "ism": {
-      "updatedAt": "2026-12-29T17:51:04.535Z",
+      "updatedAt": "2026-12-30T17:50:58.687Z",
       "error": null,
       "events": [
         {
@@ -563,90 +502,90 @@
           "previous": "55.8"
         }
       ],
-      "generatedAt": "2026-12-29T17:51:04Z"
+      "generatedAt": "2026-12-30T17:50:04Z"
     },
     "dart": {
-      "updatedAt": "2026-12-29T17:51:04.535Z",
+      "updatedAt": "2026-12-30T17:50:58.687Z",
       "error": null,
-      "capAsOf": "2026-12-29",
+      "capAsOf": "2026-12-30",
       "companies": [
         {
           "code": "005930",
           "corpCode": "00126380",
           "name": "삼성전자",
-          "marketCap": 1058761055908800,
+          "marketCap": 1029529662868800,
           "status": "확인되지 않음"
         },
         {
           "code": "000660",
           "corpCode": "00164779",
           "name": "SK하이닉스",
-          "marketCap": 817766550601000,
+          "marketCap": 794442180532000,
           "status": "확인되지 않음"
         },
         {
           "code": "402340",
           "corpCode": "01596425",
           "name": "SK스퀘어",
-          "marketCap": 93270266586000,
+          "marketCap": 90236014632000,
           "status": "확인되지 않음"
         },
         {
           "code": "373220",
           "corpCode": "01515323",
           "name": "LG에너지솔루션",
-          "marketCap": 82953000000000,
+          "marketCap": 85878000000000,
           "status": "확인되지 않음"
         },
         {
           "code": "207940",
           "corpCode": "00877059",
           "name": "삼성바이오로직스",
-          "marketCap": 71238915117000,
+          "marketCap": 77260473041000,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261007800351"
-        },
-        {
-          "code": "009150",
-          "corpCode": "00126371",
-          "name": "삼성전기",
-          "marketCap": 68792894016000,
-          "status": "발표완료",
-          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261012800250"
         },
         {
           "code": "005380",
           "corpCode": "00164742",
           "name": "현대차",
-          "marketCap": 64702344456000,
+          "marketCap": 64600611210000,
           "status": "발표완료"
+        },
+        {
+          "code": "009150",
+          "corpCode": "00126371",
+          "name": "삼성전기",
+          "marketCap": 64552002048000,
+          "status": "발표완료",
+          "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261012800250"
         },
         {
           "code": "032830",
           "corpCode": "00126256",
           "name": "삼성생명",
-          "marketCap": 54900000000000,
+          "marketCap": 54000000000000,
           "status": "확인되지 않음"
         },
         {
           "code": "068270",
           "corpCode": "00413046",
           "name": "셀트리온",
-          "marketCap": 52113002930500,
+          "marketCap": 53970036442500,
           "status": "확인되지 않음"
         },
         {
           "code": "105560",
           "corpCode": "00688996",
           "name": "KB금융",
-          "marketCap": 51358783883200,
+          "marketCap": 50507533321600,
           "status": "예정"
         },
         {
           "code": "028260",
           "corpCode": "00149655",
           "name": "삼성물산",
-          "marketCap": 50271950110000,
+          "marketCap": 48488106719000,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261014800572"
         },
@@ -654,28 +593,28 @@
           "code": "000270",
           "corpCode": "00106641",
           "name": "기아",
-          "marketCap": 42594058081800,
+          "marketCap": 42437892882600,
           "status": "발표완료"
         },
         {
           "code": "012330",
           "corpCode": "00164788",
           "name": "현대모비스",
-          "marketCap": 41586930855000,
+          "marketCap": 41542020562500,
           "status": "확인되지 않음"
         },
         {
           "code": "055550",
           "corpCode": "00382199",
           "name": "신한지주",
-          "marketCap": 40597358107100,
+          "marketCap": 40041864039500,
           "status": "예정"
         },
         {
           "code": "012450",
           "corpCode": "00126566",
           "name": "한화에어로스페이스",
-          "marketCap": 40064762577000,
+          "marketCap": 38775677552000,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008800483"
         },
@@ -683,21 +622,21 @@
           "code": "034730",
           "corpCode": "00181712",
           "name": "SK",
-          "marketCap": 38136421778000,
+          "marketCap": 37701405560000,
           "status": "확인되지 않음"
         },
         {
           "code": "006400",
           "corpCode": "00126362",
           "name": "삼성SDI",
-          "marketCap": 36348072399500,
+          "marketCap": 36579834816500,
           "status": "발표완료"
         },
         {
           "code": "034020",
           "corpCode": "00159616",
           "name": "두산에너빌리티",
-          "marketCap": 35807368061400,
+          "marketCap": 35743311946800,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261022800612"
         },
@@ -705,57 +644,71 @@
           "code": "086790",
           "corpCode": "00547583",
           "name": "하나금융지주",
-          "marketCap": 30971591880400,
+          "marketCap": 30621782415200,
           "status": "확인되지 않음"
         },
         {
           "code": "329180",
           "corpCode": "01390344",
           "name": "HD현대중공업",
-          "marketCap": 29704026675000,
+          "marketCap": 29494104225000,
           "status": "발표완료"
         },
         {
           "code": "066570",
           "corpCode": "00401731",
           "name": "LG전자",
-          "marketCap": 27622787539800,
+          "marketCap": 27298195441800,
           "status": "확인되지 않음"
         },
         {
           "code": "000810",
           "corpCode": "00139214",
           "name": "삼성화재",
-          "marketCap": 26877778746000,
+          "marketCap": 26967073692000,
           "status": "확인되지 않음"
         },
         {
           "code": "035420",
           "corpCode": "00266961",
           "name": "NAVER",
-          "marketCap": 25025039093300,
+          "marketCap": 24612451257900,
           "status": "확인되지 않음"
         },
         {
           "code": "010120",
           "corpCode": "00105855",
           "name": "LS ELECTRIC",
-          "marketCap": 24240000000000,
+          "marketCap": 23490000000000,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261016800208"
+        },
+        {
+          "code": "011200",
+          "corpCode": "00164645",
+          "name": "HMM",
+          "marketCap": 23297977859000,
+          "status": "확인되지 않음"
+        },
+        {
+          "code": "005490",
+          "corpCode": "00155319",
+          "name": "POSCO홀딩스",
+          "marketCap": 23178146647500,
+          "status": "확인되지 않음"
         },
         {
           "code": "138040",
           "corpCode": "00860332",
           "name": "메리츠금융지주",
-          "marketCap": 23211066765100,
+          "marketCap": 23160862583200,
           "status": "확인되지 않음"
         },
         {
           "code": "018260",
           "corpCode": "00126186",
           "name": "삼성에스디에스",
-          "marketCap": 22856979963000,
+          "marketCap": 23050355428000,
           "status": "발표완료",
           "source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261006800215"
         },
@@ -763,28 +716,14 @@
           "code": "316140",
           "corpCode": "01350869",
           "name": "우리금융지주",
-          "marketCap": 22507076693400,
+          "marketCap": 22101875640000,
           "status": "예정"
-        },
-        {
-          "code": "005490",
-          "corpCode": "00155319",
-          "name": "POSCO홀딩스",
-          "marketCap": 22385731377500,
-          "status": "확인되지 않음"
-        },
-        {
-          "code": "011200",
-          "corpCode": "00164645",
-          "name": "HMM",
-          "marketCap": 22354739889000,
-          "status": "확인되지 않음"
         },
         {
           "code": "298040",
           "corpCode": "01316245",
           "name": "효성중공업",
-          "marketCap": 21474434044000,
+          "marketCap": 20803066588000,
           "status": "확인되지 않음"
         }
       ],
@@ -825,7 +764,7 @@
       ]
     },
     "krRate": {
-      "updatedAt": "2026-12-29T18:30:47.813Z",
+      "updatedAt": "2026-12-30T17:50:58.687Z",
       "error": null,
       "events": [
         {
@@ -842,7 +781,7 @@
       ]
     },
     "krCpi": {
-      "updatedAt": "2026-12-29T18:30:47.813Z",
+      "updatedAt": "2026-12-30T17:50:58.687Z",
       "error": null,
       "events": [
         {
@@ -860,12 +799,12 @@
       ]
     },
     "krJobs": {
-      "updatedAt": "2026-12-29T18:30:47.813Z",
+      "updatedAt": "2026-12-30T17:50:58.687Z",
       "error": null,
       "events": []
     },
     "krIndustry": {
-      "updatedAt": "2026-12-29T18:30:47.813Z",
+      "updatedAt": "2026-12-30T17:50:58.687Z",
       "error": null,
       "events": [
         {
@@ -883,12 +822,12 @@
       ]
     },
     "krGdp": {
-      "updatedAt": "2026-12-29T18:30:47.813Z",
+      "updatedAt": "2026-12-30T17:50:58.687Z",
       "error": null,
       "events": []
     },
     "krExports": {
-      "updatedAt": "2026-12-29T18:30:47.813Z",
+      "updatedAt": "2026-12-30T17:50:58.687Z",
       "error": null,
       "events": [
         {
@@ -910,28 +849,14 @@
       ]
     },
     "krConsensus": {
-      "updatedAt": "2026-12-29T18:30:47.813Z",
+      "updatedAt": "2026-12-30T17:50:58.687Z",
       "error": null,
       "events": []
     },
     "usEarnings": {
-      "updatedAt": "2026-12-29T17:51:04.535Z",
+      "updatedAt": "2026-12-30T17:50:58.687Z",
       "error": null,
       "events": [
-        {
-          "id": "us-earnings-bhp-2026-12-29",
-          "category": "실적",
-          "country": "US",
-          "title": "BHP (BHP) 실적 발표",
-          "date": "2026-12-29",
-          "usDate": "2026-12-29",
-          "dateThrough": "2026-12-30",
-          "time": null,
-          "tentative": true,
-          "detail": "미국 발표 시간대 미제공",
-          "source": "https://www.nasdaq.com/market-activity/earnings?date=2026-12-29",
-          "sourceName": "Nasdaq · Zacks"
-        },
         {
           "id": "us-earnings-jpm-2027-01-14",
           "category": "실적",
@@ -1056,21 +981,6 @@
           "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-21"
         },
         {
-          "id": "us-earnings-nflx-2027-01-22",
-          "category": "실적",
-          "country": "US",
-          "title": "넷플릭스 (NFLX) 실적 발표",
-          "date": "2027-01-22",
-          "usDate": "2027-01-21",
-          "time": null,
-          "tentative": true,
-          "detail": "미국 장 마감 후 예상",
-          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-21",
-          "sourceName": "Nasdaq · Zacks",
-          "forecast": "$0.67",
-          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-21"
-        },
-        {
           "id": "us-earnings-ms-2027-01-21",
           "category": "실적",
           "country": "US",
@@ -1084,6 +994,21 @@
           "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-21",
           "sourceName": "Nasdaq · Zacks",
           "forecast": "$2.80",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-21"
+        },
+        {
+          "id": "us-earnings-nflx-2027-01-22",
+          "category": "실적",
+          "country": "US",
+          "title": "넷플릭스 (NFLX) 실적 발표",
+          "date": "2027-01-22",
+          "usDate": "2027-01-21",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 장 마감 후 예상",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-21",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$0.67",
           "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-21"
         },
         {
@@ -1211,6 +1136,161 @@
           "sourceName": "Nasdaq · Zacks",
           "forecast": "$3.32",
           "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-26"
+        },
+        {
+          "id": "us-earnings-msft-2027-01-27",
+          "category": "실적",
+          "country": "US",
+          "title": "마이크로소프트 (MSFT) 실적 발표",
+          "date": "2027-01-27",
+          "usDate": "2027-01-27",
+          "dateThrough": "2027-01-28",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 발표 시간대 미제공",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$4.86",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27"
+        },
+        {
+          "id": "us-earnings-meta-2027-01-27",
+          "category": "실적",
+          "country": "US",
+          "title": "메타 (META) 실적 발표",
+          "date": "2027-01-27",
+          "usDate": "2027-01-27",
+          "dateThrough": "2027-01-28",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 발표 시간대 미제공",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$8.12",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27"
+        },
+        {
+          "id": "us-earnings-tsla-2027-01-27",
+          "category": "실적",
+          "country": "US",
+          "title": "테슬라 (TSLA) 실적 발표",
+          "date": "2027-01-27",
+          "usDate": "2027-01-27",
+          "dateThrough": "2027-01-28",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 발표 시간대 미제공",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$0.25",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27"
+        },
+        {
+          "id": "us-earnings-asml-2027-01-27",
+          "category": "실적",
+          "country": "US",
+          "title": "ASML (ASML) 실적 발표",
+          "date": "2027-01-27",
+          "usDate": "2027-01-27",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 장 시작 전 예상",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$16.98",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27"
+        },
+        {
+          "id": "us-earnings-ibm-2027-01-27",
+          "category": "실적",
+          "country": "US",
+          "title": "IBM (IBM) 실적 발표",
+          "date": "2027-01-27",
+          "usDate": "2027-01-27",
+          "dateThrough": "2027-01-28",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 발표 시간대 미제공",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$4.63",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27"
+        },
+        {
+          "id": "us-earnings-lrcx-2027-01-27",
+          "category": "실적",
+          "country": "US",
+          "title": "램리서치 (LRCX) 실적 발표",
+          "date": "2027-01-27",
+          "usDate": "2027-01-27",
+          "dateThrough": "2027-01-28",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 발표 시간대 미제공",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$2.34",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27"
+        },
+        {
+          "id": "us-earnings-gev-2027-01-27",
+          "category": "실적",
+          "country": "US",
+          "title": "GE 버노바 (GEV) 실적 발표",
+          "date": "2027-01-27",
+          "usDate": "2027-01-27",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 장 시작 전 예상",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$6.83",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27"
+        },
+        {
+          "id": "us-earnings-aph-2027-01-27",
+          "category": "실적",
+          "country": "US",
+          "title": "암페놀 (APH) 실적 발표",
+          "date": "2027-01-27",
+          "usDate": "2027-01-27",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 장 시작 전 예상",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$0.82",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27"
+        },
+        {
+          "id": "us-earnings-dhr-2027-01-27",
+          "category": "실적",
+          "country": "US",
+          "title": "다나허 (DHR) 실적 발표",
+          "date": "2027-01-27",
+          "usDate": "2027-01-27",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 장 시작 전 예상",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$2.49",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27"
+        },
+        {
+          "id": "us-earnings-t-2027-01-27",
+          "category": "실적",
+          "country": "US",
+          "title": "AT&T (T) 실적 발표",
+          "date": "2027-01-27",
+          "usDate": "2027-01-27",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 장 시작 전 예상",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$0.54",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27"
         }
       ]
     }
