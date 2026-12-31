@@ -1,7 +1,7 @@
 {
   "feeds": {
     "show": {
-      "updatedAt": "2026-12-30T17:50:58.687Z",
+      "updatedAt": "2026-12-31T17:50:48.267Z",
       "error": null,
       "events": [
         {
@@ -38,7 +38,7 @@
           "country": "US",
           "category": "매크로",
           "title": "ISM Manufacturing Employment Index",
-          "detail": "일정 변경됨 · 대상 기간 2026-12",
+          "detail": "대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
@@ -51,7 +51,7 @@
           "country": "US",
           "category": "매크로",
           "title": "ISM Manufacturing New Orders Index",
-          "detail": "일정 변경됨 · 대상 기간 2026-12",
+          "detail": "대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
@@ -64,10 +64,11 @@
           "country": "US",
           "category": "매크로",
           "title": "ISM Manufacturing PMI",
-          "detail": "일정 변경됨 · 대상 기간 2026-12",
+          "detail": "대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "forecast": "55.1",
           "previous": "55.4"
         },
         {
@@ -77,10 +78,11 @@
           "country": "US",
           "category": "매크로",
           "title": "ISM Manufacturing Prices Paid",
-          "detail": "일정 변경됨 · 대상 기간 2026-12",
+          "detail": "대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "forecast": "69.5",
           "previous": "70.2"
         },
         {
@@ -94,6 +96,7 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "forecast": "7.75M",
           "previous": "7.739M"
         },
         {
@@ -107,6 +110,7 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "forecast": "45K",
           "previous": "76K"
         },
         {
@@ -128,7 +132,7 @@
           "country": "US",
           "category": "매크로",
           "title": "ISM Services Employment Index",
-          "detail": "일정 변경됨 · 대상 기간 2026-12",
+          "detail": "대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
@@ -141,7 +145,7 @@
           "country": "US",
           "category": "매크로",
           "title": "ISM Services New Orders Index",
-          "detail": "일정 변경됨 · 대상 기간 2026-12",
+          "detail": "대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
@@ -154,10 +158,11 @@
           "country": "US",
           "category": "매크로",
           "title": "ISM Services PMI",
-          "detail": "일정 변경됨 · 대상 기간 2026-12",
+          "detail": "대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "forecast": "55.3",
           "previous": "55.8"
         },
         {
@@ -167,7 +172,7 @@
           "country": "US",
           "category": "매크로",
           "title": "ISM Services Prices Paid",
-          "detail": "일정 변경됨 · 대상 기간 2026-12",
+          "detail": "대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
@@ -226,82 +231,82 @@
           "previous": "56.4"
         },
         {
-          "id": "smt-usd-core-ppi-mom.20270113T1330",
-          "date": "2027-01-13",
-          "time": "22:30",
-          "country": "US",
-          "category": "매크로",
-          "title": "Producer Price Index ex Food & Energy MoM",
-          "detail": "대상 기간 2026-12 · 제공처 일정 미확정 · 원문 확인 필요",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": true,
-          "previous": "0.4%"
-        },
-        {
-          "id": "smt-usd-ppi-mom.20270113T1330",
-          "date": "2027-01-13",
-          "time": "22:30",
-          "country": "US",
-          "category": "매크로",
-          "title": "Producer Price Index MoM",
-          "detail": "대상 기간 2026-12 · 제공처 일정 미확정 · 원문 확인 필요",
-          "source": "https://showmytrades.com/tools/economic-calendar",
-          "sourceName": "ShowMyTrades",
-          "tentative": true,
-          "previous": "-0.1%"
-        },
-        {
           "id": "smt-usd-core-cpi-mom.20270114T1330",
-          "date": "2027-01-14",
+          "date": "2027-01-13",
           "time": "22:30",
           "country": "US",
           "category": "매크로",
           "title": "Consumer Price Index ex Food & Energy MoM",
-          "detail": "대상 기간 2026-12 · 제공처 일정 미확정 · 원문 확인 필요",
+          "detail": "일정 변경됨 · 대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": true,
+          "tentative": false,
           "previous": "0.2%"
         },
         {
           "id": "smt-usd-core-cpi-yoy.20270114T1330",
-          "date": "2027-01-14",
+          "date": "2027-01-13",
           "time": "22:30",
           "country": "US",
           "category": "매크로",
           "title": "Consumer Price Index ex Food & Energy YoY",
-          "detail": "대상 기간 2026-12 · 제공처 일정 미확정 · 원문 확인 필요",
+          "detail": "일정 변경됨 · 대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": true,
+          "tentative": false,
           "previous": "2.9%"
         },
         {
           "id": "smt-usd-cpi-mom.20270114T1330",
-          "date": "2027-01-14",
+          "date": "2027-01-13",
           "time": "22:30",
           "country": "US",
           "category": "매크로",
           "title": "Consumer Price Index MoM",
-          "detail": "대상 기간 2026-12 · 제공처 일정 미확정 · 원문 확인 필요",
+          "detail": "일정 변경됨 · 대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": true,
+          "tentative": false,
           "previous": "-0.1%"
         },
         {
           "id": "smt-usd-cpi-yoy.20270114T1330",
-          "date": "2027-01-14",
+          "date": "2027-01-13",
           "time": "22:30",
           "country": "US",
           "category": "매크로",
           "title": "Consumer Price Index YoY",
-          "detail": "대상 기간 2026-12 · 제공처 일정 미확정 · 원문 확인 필요",
+          "detail": "일정 변경됨 · 대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
-          "tentative": true,
+          "tentative": false,
           "previous": "3.7%"
+        },
+        {
+          "id": "smt-usd-core-ppi-mom.20270113T1330",
+          "date": "2027-01-14",
+          "time": "22:30",
+          "country": "US",
+          "category": "매크로",
+          "title": "Producer Price Index ex Food & Energy MoM",
+          "detail": "일정 변경됨 · 대상 기간 2026-12",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "previous": "0.4%"
+        },
+        {
+          "id": "smt-usd-ppi-mom.20270113T1330",
+          "date": "2027-01-14",
+          "time": "22:30",
+          "country": "US",
+          "category": "매크로",
+          "title": "Producer Price Index MoM",
+          "detail": "일정 변경됨 · 대상 기간 2026-12",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false,
+          "previous": "-0.1%"
         },
         {
           "id": "smt-usd-retail-sales-control-group.20270115T1330",
@@ -469,10 +474,10 @@
           "previous": "53.9"
         }
       ],
-      "generatedAt": "2026-12-30T17:50:04Z"
+      "generatedAt": "2026-12-31T17:50:45Z"
     },
     "ism": {
-      "updatedAt": "2026-12-30T17:50:58.687Z",
+      "updatedAt": "2026-12-31T17:50:48.267Z",
       "error": null,
       "events": [
         {
@@ -482,10 +487,11 @@
           "country": "US",
           "category": "매크로",
           "title": "ISM Manufacturing PMI",
-          "detail": "일정 변경됨 · 대상 기간 2026-12",
+          "detail": "대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "forecast": "55.1",
           "previous": "55.4"
         },
         {
@@ -495,17 +501,18 @@
           "country": "US",
           "category": "매크로",
           "title": "ISM Services PMI",
-          "detail": "일정 변경됨 · 대상 기간 2026-12",
+          "detail": "대상 기간 2026-12",
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "forecast": "55.3",
           "previous": "55.8"
         }
       ],
-      "generatedAt": "2026-12-30T17:50:04Z"
+      "generatedAt": "2026-12-31T17:50:45Z"
     },
     "dart": {
-      "updatedAt": "2026-12-30T17:50:58.687Z",
+      "updatedAt": "2026-12-31T17:50:48.267Z",
       "error": null,
       "capAsOf": "2026-12-30",
       "companies": [
@@ -630,7 +637,7 @@
           "corpCode": "00126362",
           "name": "삼성SDI",
           "marketCap": 36579834816500,
-          "status": "발표완료"
+          "status": "확인되지 않음"
         },
         {
           "code": "034020",
@@ -764,7 +771,7 @@
       ]
     },
     "krRate": {
-      "updatedAt": "2026-12-30T17:50:58.687Z",
+      "updatedAt": "2026-12-31T17:50:48.267Z",
       "error": null,
       "events": [
         {
@@ -781,53 +788,53 @@
       ]
     },
     "krCpi": {
-      "updatedAt": "2026-12-30T17:50:58.687Z",
+      "updatedAt": "2026-12-31T17:50:48.267Z",
       "error": null,
-      "events": [
-        {
-          "id": "krCpi-2026-12",
-          "date": "2026-12-31",
-          "time": "08:00",
-          "country": "KR",
-          "category": "매크로",
-          "title": "소비자물가",
-          "source": "https://www.kostat.go.kr/newsPln.es?mid=a10305000000&oa_yr=2026&oa_mm=12",
-          "sourceName": "국가데이터처",
-          "detail": "대상 기간 2026-12 · 전년 동월 대비",
-          "previous": "2.7%"
-        }
-      ]
+      "events": []
     },
     "krJobs": {
-      "updatedAt": "2026-12-30T17:50:58.687Z",
-      "error": null,
-      "events": []
-    },
-    "krIndustry": {
-      "updatedAt": "2026-12-30T17:50:58.687Z",
+      "updatedAt": "2026-12-31T17:50:48.267Z",
       "error": null,
       "events": [
         {
-          "id": "krIndustry-2026-11",
-          "date": "2026-12-30",
+          "id": "krJobs-2026-12",
+          "date": "2027-01-13",
           "time": "08:00",
           "country": "KR",
           "category": "매크로",
-          "title": "산업활동",
-          "source": "https://www.kostat.go.kr/newsPln.es?mid=a10305000000&oa_yr=2026&oa_mm=12",
+          "title": "고용동향",
+          "source": "https://www.kostat.go.kr/newsPln.es?mid=a10305000000&oa_yr=2027&oa_mm=01",
           "sourceName": "국가데이터처",
-          "detail": "대상 기간 2026-11 · 전산업생산 전월 대비",
-          "previous": "-2.1%"
+          "detail": "대상 기간 2026-12 · 계절조정 실업률",
+          "previous": "2.6%"
         }
       ]
     },
-    "krGdp": {
-      "updatedAt": "2026-12-30T17:50:58.687Z",
+    "krIndustry": {
+      "updatedAt": "2026-12-31T17:50:48.267Z",
       "error": null,
       "events": []
     },
+    "krGdp": {
+      "updatedAt": "2026-12-31T17:50:48.267Z",
+      "error": null,
+      "events": [
+        {
+          "id": "krGdp-2026-Q4-속보",
+          "date": "2027-01-21",
+          "time": "08:00",
+          "country": "KR",
+          "category": "매크로",
+          "title": "국내총생산",
+          "source": "https://www.bok.or.kr/portal/stats/statsPublictSchdul/listCldr.do?date=2027-01&menuNo=200775",
+          "sourceName": "한국은행",
+          "detail": "대상 기간 2026-Q4 · 실질 GDP 전분기 대비 · 속보치",
+          "previous": "1.0%"
+        }
+      ]
+    },
     "krExports": {
-      "updatedAt": "2026-12-30T17:50:58.687Z",
+      "updatedAt": "2026-12-31T17:50:48.267Z",
       "error": null,
       "events": [
         {
@@ -849,14 +856,43 @@
       ]
     },
     "krConsensus": {
-      "updatedAt": "2026-12-30T17:50:58.687Z",
+      "updatedAt": "2026-12-31T17:50:48.267Z",
       "error": null,
       "events": []
     },
     "usEarnings": {
-      "updatedAt": "2026-12-30T17:50:58.687Z",
+      "updatedAt": "2026-12-31T17:50:48.267Z",
       "error": null,
       "events": [
+        {
+          "id": "us-earnings-bhp-2027-01-05",
+          "category": "실적",
+          "country": "US",
+          "title": "BHP (BHP) 실적 발표",
+          "date": "2027-01-05",
+          "usDate": "2027-01-05",
+          "dateThrough": "2027-01-06",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 발표 시간대 미제공",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-05",
+          "sourceName": "Nasdaq · Zacks"
+        },
+        {
+          "id": "us-earnings-tsm-2027-01-14",
+          "category": "실적",
+          "country": "US",
+          "title": "TSMC (TSM) 실적 발표",
+          "date": "2027-01-14",
+          "usDate": "2027-01-14",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 장 시작 전 예상",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-14",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$5.17",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-14"
+        },
         {
           "id": "us-earnings-jpm-2027-01-14",
           "category": "실적",
@@ -1070,7 +1106,7 @@
           "detail": "미국 장 시작 전 예상",
           "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-26",
           "sourceName": "Nasdaq · Zacks",
-          "forecast": "$2.41",
+          "forecast": "$2.32",
           "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-26"
         },
         {
@@ -1291,6 +1327,54 @@
           "sourceName": "Nasdaq · Zacks",
           "forecast": "$0.54",
           "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-27"
+        },
+        {
+          "id": "us-earnings-ge-2027-01-28",
+          "category": "실적",
+          "country": "US",
+          "title": "GE 에어로스페이스 (GE) 실적 발표",
+          "date": "2027-01-28",
+          "usDate": "2027-01-28",
+          "dateThrough": "2027-01-29",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 발표 시간대 미제공",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-28",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$2.03",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-28"
+        },
+        {
+          "id": "us-earnings-intc-2027-01-28",
+          "category": "실적",
+          "country": "US",
+          "title": "인텔 (INTC) 실적 발표",
+          "date": "2027-01-28",
+          "usDate": "2027-01-28",
+          "dateThrough": "2027-01-29",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 발표 시간대 미제공",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-28",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$0.15",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-28"
+        },
+        {
+          "id": "us-earnings-abt-2027-01-28",
+          "category": "실적",
+          "country": "US",
+          "title": "애보트 (ABT) 실적 발표",
+          "date": "2027-01-28",
+          "usDate": "2027-01-28",
+          "dateThrough": "2027-01-29",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 발표 시간대 미제공",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-28",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$1.64",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-28"
         }
       ]
     }
