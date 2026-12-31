@@ -83,7 +83,7 @@ describe("서울 장 마감 일별 경계", () => {
   it("연말 휴장부터 연초 첫 확인 거래일까지 기준일을 판정한다", () => {
     expect(minerviniSession(new Date("2027-01-01T16:00:00+09:00"))).toBe("2026-12-30");
     expect(minerviniSession(new Date("2027-01-04T15:59:59+09:00"))).toBe("2026-12-30");
-    expect(() => minerviniSession(new Date("2027-01-04T16:00:00+09:00"))).toThrow("특별 운영시간");
+    expect(minerviniSession(new Date("2027-01-04T16:00:00+09:00"))).toBe("2027-01-04");
     expect(minerviniSession(new Date("2027-01-05T16:00:00+09:00"))).toBe("2027-01-05");
     expect(() => minerviniSession(new Date("2027-11-18T16:30:00+09:00"))).toThrow("특별 운영시간");
   });

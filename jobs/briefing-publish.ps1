@@ -13,9 +13,9 @@ $git = $GitExe
 $branch = $Branch
 if (-not (Test-Path -LiteralPath (Join-Path $runner '.git'))) { throw '브리핑 게시 전용 작업 공간이 없습니다.' }
 if (-not (Test-Path -LiteralPath $source)) { Write-Output '게시할 브리핑이 없습니다.'; exit 0 }
-function Test-FlowRepair($Previous, $Report) {
+function Test-BriefingRepair($Previous, $Report) {
   if (@($Previous.flows).Count -ne @($Report.flows).Count) { return $false }
-  $derivedFields = @('createdAt', 'flows', 'closingInsights')
+  $derivedFields = @('createdAt', 'flows', 'closingInsights', 'derivatives')
   $oldFields = @($Previous.PSObject.Properties.Name | Where-Object { $_ -notin $derivedFields })
   $newFields = @($Report.PSObject.Properties.Name | Where-Object { $_ -notin $derivedFields })
   if (Compare-Object $oldFields $newFields -CaseSensitive) { return $false }
@@ -24,6 +24,15 @@ function Test-FlowRepair($Previous, $Report) {
         (ConvertTo-Json -Depth 50 -Compress -InputObject $Report.$field)) { return $false }
   }
   $improved = $false
+  if ($Previous.derivatives.Count -ne $Report.derivatives.Count) { return $false }
+  for ($i = 0; $i -lt $Report.derivatives.Count; $i++) {
+    $before = $Previous.derivatives[$i]
+    $after = $Report.derivatives[$i]
+    if ((ConvertTo-Json -Compress -InputObject $before) -ceq (ConvertTo-Json -Compress -InputObject $after)) { continue }
+    if ($before.label -cne $after.label -or $before.basis -cne $after.basis -or
+        $null -ne $before.value -or -not $after.value -or -not $after.collectedAt) { return $false }
+    $improved = $true
+  }
   for ($i = 0; $i -lt $Report.flows.Count; $i++) {
     $before = $Previous.flows[$i]
     $after = $Report.flows[$i]
@@ -86,7 +95,7 @@ try {
       $existing = Join-Path $archive "$id.json"
       if (-not (Test-Path -LiteralPath $existing -PathType Leaf)) { Write-Warning "Keeping existing published briefing: $id"; continue }
       $previous = Get-Content -LiteralPath $existing -Raw -Encoding utf8 | ConvertFrom-Json
-      if (-not (Test-FlowRepair $previous $report)) { Write-Warning "Keeping existing published briefing: $id"; continue }
+      if (-not (Test-BriefingRepair $previous $report)) { Write-Warning "Keeping existing published briefing: $id"; continue }
     }
     foreach ($entry in $entries) {
       $destination = Join-Path $archive $entry[1]

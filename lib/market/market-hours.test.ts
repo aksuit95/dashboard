@@ -51,14 +51,21 @@ describe("시장 운영시간", () => {
     expect(status("krx", "2026-11-19T16:29:59+09:00").active[0].label).toBe("종가 동시호가");
     expect(status("krx", "2026-11-19T16:30:00+09:00").active).toHaveLength(0);
     expect(status("nxt", "2026-11-19T14:00:00+09:00").uncertain).toBe(true);
-    expect(status("krx", "2027-01-04T10:00:00+09:00")).toMatchObject({
-      active: [], note: "연초 개장 시간 확인 필요", uncertain: true,
-    });
     expect(status("krx", "2027-11-18T14:00:00+09:00")).toMatchObject({
       active: [], note: "수능일 특별 운영시간 확인 필요", uncertain: true,
     });
     expect(status("krx", "2028-01-04T10:00:00+09:00").uncertain).toBe(true);
     expect(status("us", "2027-01-04T10:00:00-05:00").active[0].phase).toBe("regular");
+  });
+
+  it("연말 휴장 뒤 첫 거래일에만 개장 시간을 늦추고 정상 시각에 마감한다", () => {
+    expect(status("krx", "2026-12-31T10:00:00+09:00").next?.start).toBe(Date.parse("2027-01-04T09:30:00+09:00"));
+    expect(status("krx", "2027-01-04T09:30:00+09:00").active.map(s => s.phase)).toEqual(["closing", "auction"]);
+    expect(status("krx", "2027-01-04T10:00:00+09:00").active[0].phase).toBe("regular");
+    expect(status("krx", "2027-01-04T15:30:00+09:00").active).toHaveLength(0);
+    expect(status("nxt", "2027-01-04T08:10:00+09:00").next?.start).toBe(Date.parse("2027-01-04T10:00:30+09:00"));
+    expect(status("nxt", "2027-01-04T10:00:30+09:00").active[0].phase).toBe("regular");
+    expect(status("krx", "2027-01-05T09:00:00+09:00").active[0].phase).toBe("regular");
   });
 
   it("2027년 KRX 거래일과 평일 휴장일에 맞춰 시장 상태를 표시한다", () => {

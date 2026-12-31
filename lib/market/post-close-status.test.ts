@@ -78,7 +78,7 @@ describe("post-close publication status", () => {
   });
 
   it("does not treat an unconfirmed opening session as a regular date", () => {
-    const rows = at("2027-01-04", "17:00:00", null);
+    const rows = at("2027-11-18", "17:00:00", null);
     expect(rows.map(row => [row.status, row.expectedDate, row.publishedDate])).toEqual(Array(3).fill(["waiting", null, null]));
   });
 });

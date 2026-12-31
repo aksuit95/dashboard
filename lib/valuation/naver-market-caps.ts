@@ -107,6 +107,23 @@ export async function fetchNaverValuationMarketCaps(asOf: string, dated = false)
       save(security, close != null && Number.isSafeInteger(cap) ? { close, cap: cap! } : null);
     }));
   }
+  // Retry only missing securities with listed shares for this exact KRX session.
+  if (!dated && members.some(row => closes[row.code] === null)) {
+    for (const market of markets) {
+      const missing = members.filter(row => row.market === market && closes[row.code] === null);
+      if (!missing.length) continue;
+      const service = market === "KOSPI" ? "sto/stk_bydd_trd" : "sto/ksq_bydd_trd";
+      const rows = await requestKrxOpenApi(service, asOf.replaceAll("-", "")).catch(() => []);
+      const byCode = new Map(rows.filter(row => row.MKT_NM === market).map(row => [row.ISU_CD, row]));
+      for (const security of missing) {
+        const row = byCode.get(security.code);
+        const shares = positive(row?.LIST_SHRS), close = positive(row?.TDD_CLSPRC), cap = positive(row?.MKTCAP);
+        if (!shares || !close || !cap || shares * close !== cap) continue;
+        const bar = (await fetchKrxDailyCloses(security.code, asOf, fetch, 1).catch(() => [])).at(-1);
+        if (bar?.date === asOf && bar.close === close) save(security, { close, cap });
+      }
+    }
+  }
   for (const market of markets) {
     const marketMembers = members.filter(row => row.market === market);
     const verified = marketMembers.filter(row => values[row.code] !== null).length;

@@ -1,6 +1,6 @@
 import fs from "node:fs/promises";
 import path from "node:path";
-import { buildLocalBriefing, fillMissingBriefingFlows, writeBriefingFiles } from "@/lib/market/briefing-generation";
+import { buildLocalBriefing, fillMissingBriefingData, writeBriefingFiles } from "@/lib/market/briefing-generation";
 import { scheduledBriefings } from "@/lib/market/briefing-schedule";
 import { briefingDirectories, deletedBriefingIds } from "@/lib/market/briefing-archive";
 
@@ -34,15 +34,18 @@ async function main() {
     if ((await deletedBriefingIds(store, shared, publisherArchive)).has(name)) continue;
     try {
       const saved = await savedBriefing(name);
-      if (saved && !saved.flows.some(flow => flow.error)) { console.log(`${name}: 이미 생성됨`); continue; }
+      if (saved && !saved.flows.some(flow => flow.error) && !saved.derivatives?.some(metric => metric.value === null)) {
+        console.log(`${name}: 이미 생성됨`);
+        continue;
+      }
       const current = await buildLocalBriefing(entry.type, entry.period.end, root, now);
-      const report = saved ? fillMissingBriefingFlows(saved, current) : current;
-      if (!report) { console.log(`${name}: 추가 수급 자료 없음`); continue; }
+      const report = saved ? fillMissingBriefingData(saved, current) : current;
+      if (!report) { console.log(`${name}: 추가 자료 없음`); continue; }
       const optionalDeadline = Date.parse(`${entry.period.end}T20:00:00+09:00`);
       if (!report.indices.some(x => x.error) && now.getTime() < optionalDeadline &&
         (report.sectors.some(x => x.error) || report.flows.some(x => x.error))) throw new Error("선택 자료 대기, 20시까지 재시도");
       if (await writeBriefingFiles(root, report, async () => !(await deletedBriefingIds(store, shared, publisherArchive)).has(name))) {
-        console.log(`${name}: ${saved ? "누락 수급 보완 완료" : "자동 생성 완료"}`);
+        console.log(`${name}: ${saved ? "누락 자료 보완 완료" : "자동 생성 완료"}`);
       }
     } catch (error) {
       console.error(`${name}: ${(error as Error).message}`);

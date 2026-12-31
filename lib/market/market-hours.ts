@@ -1,4 +1,4 @@
-import { hasKrxCalendar, KR_CSAT_2026, KR_HOLIDAYS, KR_UNCONFIRMED, US_EARLY_CLOSE, US_HOLIDAYS, krxCloseAt } from "@/config/market-calendar";
+import { hasKrxCalendar, KR_CSAT_2026, KR_FIRST_SESSION_2027, KR_HOLIDAYS, KR_UNCONFIRMED, US_EARLY_CLOSE, US_HOLIDAYS, krxCloseAt } from "@/config/market-calendar";
 
 export type MarketId = "krx" | "nxt" | "us";
 export type Phase = "overnight" | "pre" | "regular" | "after" | "auction" | "closing";
@@ -65,6 +65,8 @@ export function usCashWindow(date: string): Pick<TradingSession, "start" | "end"
 
 export function sessionsForDate(market: MarketId, date: string): TradingSession[] {
   const specialKrx = market === "krx" && date === KR_CSAT_2026;
+  const openingCeremony = date === KR_FIRST_SESSION_2027;
+  const openMinutes = specialKrx || openingCeremony ? 600 : 540;
   if (!specialKrx && calendarNote(market, date)) return [];
   const zone = market === "us" ? usZone : "Asia/Seoul";
   const result: TradingSession[] = [];
@@ -75,19 +77,19 @@ export function sessionsForDate(market: MarketId, date: string): TradingSession[
     const close = krxCloseAt(date);
     const auction = close - 10 * 60_000;
     result.push(
-      { market, label: "정규장 · 접속매매", phase: "regular", start: zonedTime(date, specialKrx ? 600 : 540, zone), end: auction, lane: 0 },
+      { market, label: "정규장 · 접속매매", phase: "regular", start: zonedTime(date, openMinutes, zone), end: auction, lane: 0 },
       { market, label: "종가 동시호가", phase: "auction", start: auction, end: close, lane: 0 },
     );
     if (!specialKrx) {
-      add("장전 시간외종가", "closing", 510, 520);
-      add("시가 단일가 접수", "auction", 510, 540, 1);
+      add("장전 시간외종가", "closing", openMinutes - 30, openMinutes - 20);
+      add("시가 단일가 접수", "auction", openMinutes - 30, openMinutes, 1);
       add("장후 시간외종가", "closing", 940, 960);
       if (date >= "2026-09-14") add("애프터마켓", "after", 960, 1200);
       else add("시간외 단일가", "after", 960, 1080);
     }
   } else if (market === "nxt") {
-    add("프리마켓", "pre", 480, 530);
-    add("메인마켓", "regular", 540.5, 920);
+    if (!openingCeremony) add("프리마켓", "pre", 480, 530);
+    add("메인마켓", "regular", openMinutes + 0.5, 920);
     add("종가매매", "closing", 930, 960, 1);
     add("애프터마켓", "after", date >= "2026-09-14" ? 960 : 940, 1200);
   } else {

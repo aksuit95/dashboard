@@ -12,6 +12,8 @@ export function hasKrxCalendar(date: string): boolean {
 }
 // KRX notice: https://kind.krx.co.kr/external/2026/11/05/000141/20261105000216/99303.htm
 export const KR_CSAT_2026 = "2026-11-19";
+// 2027 opening ceremony: https://www.yna.co.kr/view/AKR20261230048500008
+export const KR_FIRST_SESSION_2027 = "2027-01-04";
 // KRX notice: https://kind.krx.co.kr/external/2025/10/30/000102/20251030000137/99303.htm
 const KR_CSAT_LATE_CLOSES = new Set(krxLateCloses);
 export function krxCloseTime(date: string): "15:30" | "16:30" {
@@ -72,9 +74,6 @@ export const US_TREASURY_HOLIDAYS = new Set([
 export const KR_UNCONFIRMED: Record<string, string> = {
   "2026-01-02": "연초 개장 시간 확인 필요",
   "2026-11-19": "수능일 특별 운영시간 확인 필요",
-  // KRX 2026년 연말 공시 안내의 다음 거래일.
-  // https://kind.krx.co.kr/external/dst/notice/11637/%5B%ED%95%9C%EA%B5%AD%EA%B1%B0%EB%9E%98%EC%86%8C%5D%202026%EB%85%84%20%EC%98%AC%EB%B9%BC%EB%AF%B8%EA%B3%B5%EC%8B%9C%20%EC%95%88%EB%82%B4.pdf
-  "2027-01-04": "연초 개장 시간 확인 필요",
   // 수능 시행일: https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=103512&lev=0&m=020402&opType=N
   "2027-11-18": "수능일 특별 운영시간 확인 필요",
 };

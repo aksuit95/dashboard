@@ -32,8 +32,8 @@ describe("최초 공개 이후 성과 검증", () => {
       entry: "2026-12-28", targets: { day1: "2026-12-29", day5: "2027-01-06", day20: "2027-01-27" },
     });
     expect(verificationSchedule("2026-12-08T15:30:00").entry).toBeNull();
-    expect(verificationSchedule("2026-12-30T18:00:00+09:00").entry).toBeNull();
-    expect(verificationSchedule("2027-01-04T14:00:00+09:00").entry).toBeNull();
+    expect(verificationSchedule("2026-12-30T18:00:00+09:00").entry).toBe("2027-01-04");
+    expect(verificationSchedule("2027-01-04T14:00:00+09:00").entry).toBe("2027-01-04");
     expect(verificationSchedule("2027-01-04T18:00:00+09:00").entry).toBe("2027-01-05");
   });
 

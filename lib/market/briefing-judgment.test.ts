@@ -29,7 +29,7 @@ describe("briefing judgment calendar", () => {
   it("skips holidays and weekends while treating exceptional sessions as trading days", () => {
     expect(nextBriefingTradingDay("2026-12-24")).toBe("2026-12-28");
     expect(nextBriefingTradingDay("2026-11-18")).toBe("2026-11-19");
-    expect(nextBriefingTradingDay("2026-12-30")).toBeNull();
+    expect(nextBriefingTradingDay("2026-12-30")).toBe("2027-01-04");
     expect(nextBriefingTradingDay("2026-02-30")).toBeNull();
   });
 
@@ -39,7 +39,7 @@ describe("briefing judgment calendar", () => {
     expect(canWriteBriefingJudgment("2026-11-19", new Date("2026-11-19T15:30:00+09:00"))).toBe(false);
     expect(canWriteBriefingJudgment("2026-11-19", new Date("2026-11-19T16:30:00+09:00"))).toBe(true);
     expect(canWriteBriefingJudgment("2026-12-25", new Date("2026-12-25T17:00:00+09:00"))).toBe(false);
-    expect(canWriteBriefingJudgment("2027-01-04", new Date("2027-01-04T17:00:00+09:00"))).toBe(false);
+    expect(canWriteBriefingJudgment("2027-01-04", new Date("2027-01-04T17:00:00+09:00"))).toBe(true);
   });
 
   it("opens a reminder by the due trading morning and carries it forward until checked", () => {

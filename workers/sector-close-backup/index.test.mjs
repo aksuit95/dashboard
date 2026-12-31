@@ -47,14 +47,13 @@ describe("regular-close backup dispatch", () => {
     expect(fetcher).toHaveBeenCalledTimes(3);
   });
 
-  it("checks a reviewed 2027 session and defers the unconfirmed opening day", async () => {
+  it("checks the opening day and the following 2027 session", async () => {
     const jan4 = Date.parse("2027-01-04T16:20:00+09:00");
     const jan5 = Date.parse("2027-01-05T16:20:00+09:00");
     const fetcher = githubFixture({ dates: ["2027-01-05"] });
-    await expect(checkSectorClose(env, jan4, fetcher, jan4)).resolves.toEqual({
-      result: "calendar_unverified", date: "2027-01-04",
+    await expect(checkSectorClose(env, jan4, githubFixture({ dates: ["2027-01-04"] }), jan4)).resolves.toMatchObject({
+      result: "already_published", date: "2027-01-04",
     });
-    expect(fetcher).not.toHaveBeenCalled();
     await expect(checkSectorClose(env, jan5, fetcher, jan5)).resolves.toMatchObject({
       result: "already_published", date: "2027-01-05",
     });

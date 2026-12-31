@@ -4,6 +4,7 @@ import path from "node:path";
 import { describe, expect, it, vi } from "vitest";
 import { fetchNaverCashIndex } from "@/lib/sources/naver-cash-index";
 import { buildBriefing } from "./briefing-report";
+import { fillMissingBriefingData } from "./briefing-generation";
 
 vi.mock("@/lib/sources/naver-cash-index", async importOriginal => ({
   ...await importOriginal<typeof import("@/lib/sources/naver-cash-index")>(),
@@ -29,6 +30,24 @@ async function withPublishedIndex(asOf: string, test: (root: string) => Promise<
 }
 
 describe("briefing index closes", () => {
+  it("fills late derivative values once without replacing published values", async () => {
+    await withPublishedIndex("2026-11-20", async root => {
+      vi.mocked(fetchNaverCashIndex).mockResolvedValue([]);
+      const saved = await buildBriefing("daily", "2026-11-20", root, new Date("2026-11-20T17:30:00+09:00"));
+      const current = structuredClone(saved);
+      current.createdAt = "2026-11-20T19:00:00+09:00";
+      Object.assign(current.derivatives[0], { value: "41.49p", collectedAt: current.createdAt });
+      const repaired = fillMissingBriefingData(saved, current)!;
+      expect(repaired.derivatives[0].value).toBe("41.49p");
+      expect(repaired.indices).toEqual(saved.indices);
+      const revised = structuredClone(current);
+      revised.derivatives[0].value = "43.00p";
+      expect(fillMissingBriefingData(repaired, revised)).toBeNull();
+      revised.derivatives[0].basis = "2026-11-23";
+      expect(fillMissingBriefingData(saved, revised)).toBeNull();
+    });
+  });
+
   it("keeps the verified comparison close and queries only the missing trading date", async () => {
     await withPublishedIndex("2026-11-20", async root => {
       vi.mocked(fetchNaverCashIndex).mockImplementation(async market => market === "KOSPI"

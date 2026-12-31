@@ -23,8 +23,7 @@ class TestMarketIndicators(unittest.TestCase):
         utc = dt.timezone.utc
         self.assertEqual(session.latest_session(dt.datetime(2027, 1, 1, 7, tzinfo=utc)).isoformat(), '2026-12-30')
         self.assertEqual(session.latest_session(dt.datetime(2027, 1, 4, 6, 59, tzinfo=utc)).isoformat(), '2026-12-30')
-        with self.assertRaisesRegex(ValueError, '특별 운영시간'):
-            session.latest_session(dt.datetime(2027, 1, 4, 7, tzinfo=utc))
+        self.assertEqual(session.latest_session(dt.datetime(2027, 1, 4, 7, tzinfo=utc)).isoformat(), '2027-01-04')
         self.assertEqual(session.latest_session(dt.datetime(2027, 1, 5, 7, tzinfo=utc)).isoformat(), '2027-01-05')
         self.assertEqual(session.latest_session(dt.datetime(2027, 2, 9, 7, tzinfo=utc)).isoformat(), '2027-02-05')
 

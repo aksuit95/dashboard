@@ -73,7 +73,7 @@ describe("Cloudflare workflow calendars", () => {
     expect(dueChecks(time("08:20")).find(x => x.check.kind === "indicators").inputs.scope).toBe("indexes-and-treasury");
     expect(dueChecks(time("18:20", "2026-12-25")).some(x => x.check.kind === "radar")).toBe(false);
     expect(dueChecks(time("20:20", "2027-01-01")).some(x => x.check.kind === "short")).toBe(false);
-    expect(dueChecks(time("20:20", "2027-01-04")).some(x => x.check.kind === "short")).toBe(false);
+    expect(dueChecks(time("20:20", "2027-01-04")).find(x => x.check.kind === "short")?.check.date).toBe("2027-01-04");
     expect(dueChecks(time("20:20", "2027-01-05")).find(x => x.check.kind === "short")?.check.date).toBe("2027-01-05");
   });
 

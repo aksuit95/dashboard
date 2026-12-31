@@ -1,10 +1,12 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { fetchNaverValuationMarketCaps } from "./naver-market-caps";
 import { fetchKrxDailyCloses } from "@/lib/sources/krx-daily-prices";
+import { requestKrxOpenApi } from "@/lib/sources/krx-openapi";
 import { fetchNaverKrxStockBatch } from "@/lib/sources/naver-market-live";
 import { readNaverMarketPages } from "@/lib/sources/naver-sector-data";
 
 vi.mock("@/lib/sources/krx-daily-prices", () => ({ fetchKrxDailyCloses: vi.fn() }));
+vi.mock("@/lib/sources/krx-openapi", () => ({ requestKrxOpenApi: vi.fn() }));
 vi.mock("@/lib/sources/naver-market-live", () => ({ fetchNaverKrxStockBatch: vi.fn() }));
 vi.mock("@/lib/sources/naver-sector-data", () => ({ readNaverMarketPages: vi.fn() }));
 
@@ -27,6 +29,7 @@ function sessionQuotes(stamp: string) {
 describe("Naver capitalization at the KRX regular close", () => {
   beforeEach(() => {
     vi.resetAllMocks();
+    vi.mocked(requestKrxOpenApi).mockResolvedValue([]);
     vi.mocked(readNaverMarketPages).mockImplementation(async function* (market) {
       yield Array.from({ length: 500 }, (_, index) => ({
         itemCode: (market === "KOSPI" ? "K" : "Q") + String(index).padStart(5, "0"),
@@ -59,6 +62,19 @@ describe("Naver capitalization at the KRX regular close", () => {
     expect(result.values.K00000).toBe(195500000);
     vi.mocked(fetchKrxDailyCloses).mockResolvedValue([{ date: "2026-12-01", close: 100 }]);
     await expect(fetchNaverValuationMarketCaps(date)).rejects.toThrow("0/500");
+  });
+
+  it("repairs missing quotes only when the dated KRX row matches the regular close", async () => {
+    sessionQuotes(date + "T16:00:00+09:00");
+    vi.mocked(fetchKrxDailyCloses).mockRejectedValueOnce(new Error("timeout")).mockRejectedValueOnce(new Error("timeout"));
+    vi.mocked(requestKrxOpenApi).mockResolvedValue([
+      { ISU_CD: "K00000", MKT_NM: "KOSPI", LIST_SHRS: "1000", TDD_CLSPRC: "195500", MKTCAP: "195500000" },
+      { ISU_CD: "K00001", MKT_NM: "KOSPI", LIST_SHRS: "1000", TDD_CLSPRC: "196000", MKTCAP: "196000000" },
+    ]);
+    const snapshot = await fetchNaverValuationMarketCaps(date);
+    expect(requestKrxOpenApi).toHaveBeenCalledWith("sto/stk_bydd_trd", "20261202");
+    expect(snapshot.values.K00000).toBe(195500000);
+    expect(snapshot.values.K00001).toBeNull();
   });
 
   it("rejects shares quoted on a different trading date", async () => {

@@ -2,17 +2,20 @@
 
 
 import { useEffect, useMemo, useState } from "react";
-import { KR_CALENDAR_YEARS } from "@/config/market-calendar";
+import { KR_CALENDAR_YEARS, KR_FIRST_SESSION_2027 } from "@/config/market-calendar";
 import { MARKETS, calendarNote, daySessions, localDate, marketStatus, remainingText, shiftDate, timeText, zonedTime, type Phase, type TradingSession } from "@/lib/market/market-hours";
 
 const tones: Record<Phase, string> = { overnight: "#22d3ee", pre: "#38bdf8", regular: "#34d399", after: "#a78bfa", auction: "#fbbf24", closing: "#fb923c" };
 const legends: [Phase, string][] = [["overnight", "주간거래 / 오버나이트"], ["pre", "프리마켓"], ["regular", "정규 / 본장"], ["after", "애프터마켓"], ["auction", "동시호가·접수"], ["closing", "종가매매"]];
 
+function sessionStart(start: number) {
+  return timeText(start, "Asia/Seoul", new Date(start).getUTCSeconds() !== 0);
+}
+
 function sessionRange(s: TradingSession, date: string) {
   const from = localDate(s.start) < date ? "전일 " : "";
   const to = localDate(s.end) > date ? "익일 " : "";
-  const withSeconds = new Date(s.start).getUTCSeconds() !== 0;
-  return `${from}${timeText(s.start, "Asia/Seoul", withSeconds)}–${to}${timeText(s.end)}`;
+  return `${from}${sessionStart(s.start)}–${to}${timeText(s.end)}`;
 }
 
 export function MarketHoursBoard() {
@@ -64,7 +67,9 @@ export function MarketHoursBoard() {
           <p className="mt-1 text-xs text-zinc-500">{m.subtitle}</p>
           <p className="mt-5 min-h-7 text-lg font-medium" style={{ color: current ? tones[current.phase] : undefined }}>{current ? m.active.map(s => s.label).join(" · ") : m.note ?? "세션 사이 휴식 / 장 마감"}</p>
           <p className="mt-2 font-mono text-sm tabular-nums text-zinc-300">{deadline && !m.uncertain ? `${remainingText(deadline - now)} ${current ? "후 종료" : "후 시작"}` : "공식 운영 공지를 확인하세요"}</p>
-          <p className="mt-3 text-xs text-zinc-500">{current ? `한국 시간 ${sessionRange(current, today)}` : m.next ? `다음: ${localDate(m.next.start)} ${timeText(m.next.start)} ${m.next.label}` : "다음 일정 업데이트 필요"}</p>
+          <p className="mt-3 text-xs text-zinc-500">{current ? `한국 시간 ${sessionRange(current, today)}` : m.next ? `다음: ${localDate(m.next.start)} ${sessionStart(m.next.start)} ${m.next.label}` : "다음 일정 업데이트 필요"}</p>
+          {m.id === "krx" && m.next && localDate(m.next.start) === KR_FIRST_SESSION_2027 && now < Date.parse(`${KR_FIRST_SESSION_2027}T10:00:00+09:00`) &&
+            <p className="mt-1 text-xs text-zinc-300">연초 정규장 10:00–15:30</p>}
         </article>;
       })}
     </div>
