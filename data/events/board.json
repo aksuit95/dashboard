@@ -1,7 +1,7 @@
 {
   "feeds": {
     "show": {
-      "updatedAt": "2026-12-31T17:50:48.267Z",
+      "updatedAt": "2027-01-01T17:50:50.864Z",
       "error": null,
       "events": [
         {
@@ -189,6 +189,7 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "forecast": "0.3%",
           "previous": "0.2%"
         },
         {
@@ -202,6 +203,7 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "forecast": "-79K",
           "previous": "-6K"
         },
         {
@@ -215,6 +217,7 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "forecast": "4.1%",
           "previous": "4%"
         },
         {
@@ -228,6 +231,7 @@
           "source": "https://showmytrades.com/tools/economic-calendar",
           "sourceName": "ShowMyTrades",
           "tentative": false,
+          "forecast": "55",
           "previous": "56.4"
         },
         {
@@ -474,10 +478,10 @@
           "previous": "53.9"
         }
       ],
-      "generatedAt": "2026-12-31T17:50:45Z"
+      "generatedAt": "2027-01-01T17:50:31Z"
     },
     "ism": {
-      "updatedAt": "2026-12-31T17:50:48.267Z",
+      "updatedAt": "2027-01-01T17:50:50.864Z",
       "error": null,
       "events": [
         {
@@ -509,10 +513,10 @@
           "previous": "55.8"
         }
       ],
-      "generatedAt": "2026-12-31T17:50:45Z"
+      "generatedAt": "2027-01-01T17:50:31Z"
     },
     "dart": {
-      "updatedAt": "2026-12-31T17:50:48.267Z",
+      "updatedAt": "2027-01-01T17:50:50.864Z",
       "error": null,
       "capAsOf": "2026-12-30",
       "companies": [
@@ -771,7 +775,7 @@
       ]
     },
     "krRate": {
-      "updatedAt": "2026-12-31T17:50:48.267Z",
+      "updatedAt": "2027-01-01T17:50:50.864Z",
       "error": null,
       "events": [
         {
@@ -788,12 +792,12 @@
       ]
     },
     "krCpi": {
-      "updatedAt": "2026-12-31T17:50:48.267Z",
+      "updatedAt": "2027-01-01T17:50:50.864Z",
       "error": null,
       "events": []
     },
     "krJobs": {
-      "updatedAt": "2026-12-31T17:50:48.267Z",
+      "updatedAt": "2027-01-01T17:50:50.864Z",
       "error": null,
       "events": [
         {
@@ -811,12 +815,24 @@
       ]
     },
     "krIndustry": {
-      "updatedAt": "2026-12-31T17:50:48.267Z",
+      "updatedAt": "2027-01-01T17:50:50.864Z",
       "error": null,
-      "events": []
+      "events": [
+        {
+          "id": "krIndustry-2026-12",
+          "date": "2027-01-29",
+          "time": "08:00",
+          "country": "KR",
+          "category": "매크로",
+          "title": "산업활동",
+          "source": "https://www.kostat.go.kr/newsPln.es?mid=a10305000000&oa_yr=2027&oa_mm=01",
+          "sourceName": "국가데이터처",
+          "detail": "대상 기간 2026-12 · 전산업생산 전월 대비"
+        }
+      ]
     },
     "krGdp": {
-      "updatedAt": "2026-12-31T17:50:48.267Z",
+      "updatedAt": "2027-01-01T17:50:50.864Z",
       "error": null,
       "events": [
         {
@@ -834,7 +850,7 @@
       ]
     },
     "krExports": {
-      "updatedAt": "2026-12-31T17:50:48.267Z",
+      "updatedAt": "2027-01-01T17:50:50.864Z",
       "error": null,
       "events": [
         {
@@ -856,12 +872,12 @@
       ]
     },
     "krConsensus": {
-      "updatedAt": "2026-12-31T17:50:48.267Z",
+      "updatedAt": "2027-01-01T17:50:50.864Z",
       "error": null,
       "events": []
     },
     "usEarnings": {
-      "updatedAt": "2026-12-31T17:50:48.267Z",
+      "updatedAt": "2027-01-01T17:50:50.864Z",
       "error": null,
       "events": [
         {
@@ -999,22 +1015,6 @@
           "sourceName": "Nasdaq · Zacks",
           "forecast": "$1.70",
           "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-20"
-        },
-        {
-          "id": "us-earnings-tsm-2027-01-21",
-          "category": "실적",
-          "country": "US",
-          "title": "TSMC (TSM) 실적 발표",
-          "date": "2027-01-21",
-          "usDate": "2027-01-21",
-          "dateThrough": "2027-01-22",
-          "time": null,
-          "tentative": true,
-          "detail": "미국 발표 시간대 미제공",
-          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-21",
-          "sourceName": "Nasdaq · Zacks",
-          "forecast": "$5.17",
-          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-21"
         },
         {
           "id": "us-earnings-ms-2027-01-21",
@@ -1375,6 +1375,84 @@
           "sourceName": "Nasdaq · Zacks",
           "forecast": "$1.64",
           "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-28"
+        },
+        {
+          "id": "us-earnings-tmus-2027-01-29",
+          "category": "실적",
+          "country": "US",
+          "title": "T모바일 (TMUS) 실적 발표",
+          "date": "2027-01-29",
+          "usDate": "2027-01-28",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 장 마감 후 예상",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-28",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$2.71",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-28"
+        },
+        {
+          "id": "us-earnings-xom-2027-01-29",
+          "category": "실적",
+          "country": "US",
+          "title": "엑슨모빌 (XOM) 실적 발표",
+          "date": "2027-01-29",
+          "usDate": "2027-01-29",
+          "dateThrough": "2027-01-30",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 발표 시간대 미제공",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-29",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$3.88",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-29"
+        },
+        {
+          "id": "us-earnings-cvx-2027-01-29",
+          "category": "실적",
+          "country": "US",
+          "title": "셰브론 (CVX) 실적 발표",
+          "date": "2027-01-29",
+          "usDate": "2027-01-29",
+          "dateThrough": "2027-01-30",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 발표 시간대 미제공",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-29",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$5.41",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-29"
+        },
+        {
+          "id": "us-earnings-vz-2027-01-29",
+          "category": "실적",
+          "country": "US",
+          "title": "버라이즌 (VZ) 실적 발표",
+          "date": "2027-01-29",
+          "usDate": "2027-01-29",
+          "dateThrough": "2027-01-30",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 발표 시간대 미제공",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-29",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$1.16",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-29"
+        },
+        {
+          "id": "us-earnings-axp-2027-01-29",
+          "category": "실적",
+          "country": "US",
+          "title": "아메리칸 익스프레스 (AXP) 실적 발표",
+          "date": "2027-01-29",
+          "usDate": "2027-01-29",
+          "time": null,
+          "tentative": true,
+          "detail": "미국 장 시작 전 예상",
+          "source": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-29",
+          "sourceName": "Nasdaq · Zacks",
+          "forecast": "$4.30",
+          "forecastSource": "https://www.nasdaq.com/market-activity/earnings?date=2027-01-29"
         }
       ]
     }
