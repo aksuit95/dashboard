@@ -1,7 +1,7 @@
 {
   "feeds": {
     "show": {
-      "updatedAt": "2027-01-01T17:50:50.864Z",
+      "updatedAt": "2027-01-02T17:51:13.798Z",
       "error": null,
       "events": [
         {
@@ -476,12 +476,60 @@
           "sourceName": "ShowMyTrades",
           "tentative": false,
           "previous": "53.9"
+        },
+        {
+          "id": "smt-usd-ism-manufacturing-employment-index.20270201T1500",
+          "date": "2027-02-02",
+          "time": "00:00",
+          "country": "US",
+          "category": "매크로",
+          "title": "ISM Manufacturing Employment Index",
+          "detail": "대상 기간 2027-01",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false
+        },
+        {
+          "id": "smt-usd-ism-manufacturing-new-orders-index.20270201T1500",
+          "date": "2027-02-02",
+          "time": "00:00",
+          "country": "US",
+          "category": "매크로",
+          "title": "ISM Manufacturing New Orders Index",
+          "detail": "대상 기간 2027-01",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false
+        },
+        {
+          "id": "smt-usd-ism-manufacturing-pmi.20270201T1500",
+          "date": "2027-02-02",
+          "time": "00:00",
+          "country": "US",
+          "category": "매크로",
+          "title": "ISM Manufacturing PMI",
+          "detail": "대상 기간 2027-01",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false
+        },
+        {
+          "id": "smt-usd-ism-manufacturing-prices-paid.20270201T1500",
+          "date": "2027-02-02",
+          "time": "00:00",
+          "country": "US",
+          "category": "매크로",
+          "title": "ISM Manufacturing Prices Paid",
+          "detail": "대상 기간 2027-01",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false
         }
       ],
-      "generatedAt": "2027-01-01T17:50:31Z"
+      "generatedAt": "2027-01-02T17:50:45Z"
     },
     "ism": {
-      "updatedAt": "2027-01-01T17:50:50.864Z",
+      "updatedAt": "2027-01-02T17:51:13.798Z",
       "error": null,
       "events": [
         {
@@ -511,12 +559,24 @@
           "tentative": false,
           "forecast": "55.3",
           "previous": "55.8"
+        },
+        {
+          "id": "smt-usd-ism-manufacturing-pmi.20270201T1500",
+          "date": "2027-02-02",
+          "time": "00:00",
+          "country": "US",
+          "category": "매크로",
+          "title": "ISM Manufacturing PMI",
+          "detail": "대상 기간 2027-01",
+          "source": "https://showmytrades.com/tools/economic-calendar",
+          "sourceName": "ShowMyTrades",
+          "tentative": false
         }
       ],
-      "generatedAt": "2027-01-01T17:50:31Z"
+      "generatedAt": "2027-01-02T17:50:45Z"
     },
     "dart": {
-      "updatedAt": "2027-01-01T17:50:50.864Z",
+      "updatedAt": "2027-01-02T17:51:13.798Z",
       "error": null,
       "capAsOf": "2026-12-30",
       "companies": [
@@ -775,7 +835,7 @@
       ]
     },
     "krRate": {
-      "updatedAt": "2027-01-01T17:50:50.864Z",
+      "updatedAt": "2027-01-02T17:51:13.798Z",
       "error": null,
       "events": [
         {
@@ -793,12 +853,12 @@
     },
     "krCpi": {
       "updatedAt": "2027-01-01T17:50:50.864Z",
-      "error": null,
+      "error": "fetch failed",
       "events": []
     },
     "krJobs": {
       "updatedAt": "2027-01-01T17:50:50.864Z",
-      "error": null,
+      "error": "fetch failed",
       "events": [
         {
           "id": "krJobs-2026-12",
@@ -816,7 +876,7 @@
     },
     "krIndustry": {
       "updatedAt": "2027-01-01T17:50:50.864Z",
-      "error": null,
+      "error": "fetch failed",
       "events": [
         {
           "id": "krIndustry-2026-12",
@@ -832,7 +892,7 @@
       ]
     },
     "krGdp": {
-      "updatedAt": "2027-01-01T17:50:50.864Z",
+      "updatedAt": "2027-01-02T17:51:13.798Z",
       "error": null,
       "events": [
         {
@@ -851,7 +911,7 @@
     },
     "krExports": {
       "updatedAt": "2027-01-01T17:50:50.864Z",
-      "error": null,
+      "error": "fetch failed",
       "events": [
         {
           "id": "krExports-2026-12-잠정",
@@ -872,12 +932,12 @@
       ]
     },
     "krConsensus": {
-      "updatedAt": "2027-01-01T17:50:50.864Z",
+      "updatedAt": "2027-01-02T17:51:13.798Z",
       "error": null,
       "events": []
     },
     "usEarnings": {
-      "updatedAt": "2027-01-01T17:50:50.864Z",
+      "updatedAt": "2027-01-02T17:51:13.798Z",
       "error": null,
       "events": [
         {
